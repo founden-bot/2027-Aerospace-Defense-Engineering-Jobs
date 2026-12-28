@@ -1,0 +1,29 @@
+name: Daily Aerospace Jobs Update
+
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh live SpaceJobs.Now aerospace data
+        run: python3 scripts/update.py
+      - name: Commit updated snapshot if changed
+        run: |
+          git config user.name "founden-bot"
+          git config user.email "bot@founden.ai"
+          git add README.md data/latest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update live aerospace jobs snapshot ($(date -u +%Y-%m-%d))"
+            git push
+          fi

@@ -1,0 +1,1995 @@
+{
+  "roles": {
+    "name": "Open space industry jobs",
+    "description": "Open space industry jobs read from space companies' own careers sites, grouped by kind of work (with median and typical posted pay where a rate is posted by at least three employers) and by employer. Refreshed every night. The board covers the employers it reads, not the whole labor market.",
+    "source": "https://spacejobs.now/roles",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "measurement_technique": "Read from employers' public job boards, every night",
+    "limitations": [
+      "Source coverage is selective: the employers the board reads, plus the job boards it labels as such.",
+      "Posted pay is what listings state, not actual earnings or a representative wage survey.",
+      "The latest refresh timestamp does not establish that every source refreshed at the same moment.",
+      "Discovery dates describe when this board first saw a listing, not when an employer created the vacancy."
+    ],
+    "updated": "2026-12-28T06:05:48.125088+00:00",
+    "temporal_coverage": "2026-12-28",
+    "totals": {
+      "open_roles": 20550,
+      "platforms_live": 252,
+      "new_last_7d": 1917,
+      "new_last_7d_measurement": "Still-open jobs first seen on the board in the last 7 days (the 7 board days ending today) at an employer already tracked. Each employer's first week on the board (its back-catalog import) is excluded, the same rule recent_market_momentum applies, so adding an employer never appears as a hiring spike."
+    },
+    "recent_market_momentum": {
+      "unit": "jobs per week",
+      "measurement": "Jobs first listed each ISO week (from each posting's first-seen date), counting jobs that newly appeared at an already-tracked employer that week, whether still open or since closed. A discovery count, distinct from the still-open new_last_7d above; coverage and classification changes can affect this series. Each employer's first week on the board is excluded, as is the current partial week.",
+      "avg_new_roles_per_week": 1766,
+      "weeks_measured": 4,
+      "weekly": [
+        {
+          "week_start": "2026-11-02",
+          "new_roles": 3696
+        },
+        {
+          "week_start": "2026-11-09",
+          "new_roles": 2393
+        },
+        {
+          "week_start": "2026-11-16",
+          "new_roles": 1469
+        },
+        {
+          "week_start": "2026-11-23",
+          "new_roles": 1081
+        },
+        {
+          "week_start": "2026-11-30",
+          "new_roles": 1913
+        },
+        {
+          "week_start": "2026-12-07",
+          "new_roles": 2074
+        },
+        {
+          "week_start": "2026-12-14",
+          "new_roles": 1937
+        },
+        {
+          "week_start": "2026-12-21",
+          "new_roles": 1140
+        }
+      ]
+    },
+    "us_jobs_by_who_may_apply": {
+      "measurement": "Open space jobs with a US site whose full posting we hold and have read, each counted once, by the firmest limit on citizenship, clearance or work permission that applies to it. A posting that states no limit may still be under one: its employer decides. Smaller than totals.open_roles, which also counts jobs outside the US, jobs whose full text we do not hold, paid AI-training work, and each posting of a job advertised more than once under one title.",
+      "as_of": "2026-12-28T08:03:53.487Z",
+      "source": "https://spacejobs.now/space-jobs-non-us-citizens",
+      "us_jobs_read": 13313,
+      "by_limit": [
+        {
+          "label": "US persons, or an export license",
+          "open_count": 5146
+        },
+        {
+          "label": "US citizens only",
+          "open_count": 4379
+        },
+        {
+          "label": "US persons, green card included",
+          "open_count": 1852
+        },
+        {
+          "label": "No citizenship limit stated",
+          "open_count": 967
+        },
+        {
+          "label": "Ask about citizenship",
+          "open_count": 633
+        },
+        {
+          "label": "No visa sponsorship",
+          "open_count": 143
+        },
+        {
+          "label": "Most nationalities",
+          "open_count": 142
+        },
+        {
+          "label": "Open to applicants from abroad",
+          "open_count": 25
+        },
+        {
+          "label": "Right to work needed",
+          "open_count": 25
+        },
+        {
+          "label": "Security clearance needed",
+          "open_count": 1
+        }
+      ]
+    },
+    "open_by_work_type": [
+      {
+        "slug": "business-programs",
+        "label": "Programs & Business",
+        "open_count": 3367,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 149000,
+        "typical_low": 111000,
+        "typical_high": 265000,
+        "rate_samples": 1797,
+        "platforms": 126
+      },
+      {
+        "slug": "ground-software",
+        "label": "Ground Software & IT",
+        "open_count": 2540,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 158000,
+        "typical_low": 137000,
+        "typical_high": 270000,
+        "rate_samples": 1491,
+        "platforms": 103
+      },
+      {
+        "slug": "manufacturing",
+        "label": "Manufacturing & Technicians",
+        "open_count": 2494,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 90000,
+        "typical_low": 68100,
+        "typical_high": 187000,
+        "rate_samples": 1311,
+        "platforms": 93
+      },
+      {
+        "slug": "systems-test",
+        "label": "Systems, Integration & Test",
+        "open_count": 2361,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 149000,
+        "typical_low": 120000,
+        "typical_high": 252000,
+        "rate_samples": 1420,
+        "platforms": 118
+      },
+      {
+        "slug": "mechanical-structures",
+        "label": "Mechanical, Structures & Thermal",
+        "open_count": 1550,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 146000,
+        "typical_low": 115000,
+        "typical_high": 235000,
+        "rate_samples": 895,
+        "platforms": 103
+      },
+      {
+        "slug": "supply-chain-facilities",
+        "label": "Supply Chain & Facilities",
+        "open_count": 1475,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 106000,
+        "typical_low": 70800,
+        "typical_high": 200000,
+        "rate_samples": 694,
+        "platforms": 83
+      },
+      {
+        "slug": "ai-training",
+        "label": "AI Training for Engineers & Scientists",
+        "open_count": 1327,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 166000,
+        "typical_low": 83200,
+        "typical_high": 326000,
+        "rate_samples": 405,
+        "platforms": 13
+      },
+      {
+        "slug": "avionics-electrical",
+        "label": "Avionics & Electrical",
+        "open_count": 1289,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 158000,
+        "typical_low": 126000,
+        "typical_high": 253000,
+        "rate_samples": 805,
+        "platforms": 97
+      },
+      {
+        "slug": "quality-safety",
+        "label": "Quality & Mission Assurance",
+        "open_count": 1032,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 118000,
+        "typical_low": 85400,
+        "typical_high": 219000,
+        "rate_samples": 528,
+        "platforms": 70
+      },
+      {
+        "slug": "gnc-flight-software",
+        "label": "Flight Software & GNC",
+        "open_count": 1004,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 165000,
+        "typical_low": 136000,
+        "typical_high": 265000,
+        "rate_samples": 641,
+        "platforms": 93
+      },
+      {
+        "slug": "rf-communications",
+        "label": "RF, Communications & Payloads",
+        "open_count": 602,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 165000,
+        "typical_low": 140000,
+        "typical_high": 270000,
+        "rate_samples": 386,
+        "platforms": 68
+      },
+      {
+        "slug": "launch-mission-ops",
+        "label": "Launch & Mission Operations",
+        "open_count": 484,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 132000,
+        "typical_low": 110000,
+        "typical_high": 225000,
+        "rate_samples": 269,
+        "platforms": 66
+      },
+      {
+        "slug": "science-imaging",
+        "label": "Science, Imaging & Earth Data",
+        "open_count": 451,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 140000,
+        "typical_low": 86300,
+        "typical_high": 270000,
+        "rate_samples": 229,
+        "platforms": 57
+      },
+      {
+        "slug": "propulsion",
+        "label": "Propulsion & Engines",
+        "open_count": 383,
+        "currency": "USD",
+        "unit": "per hour",
+        "median": 150000,
+        "typical_low": 120000,
+        "typical_high": 240000,
+        "rate_samples": 227,
+        "platforms": 42
+      }
+    ],
+    "open_by_platform": [
+      {
+        "slug": "spacex",
+        "name": "SpaceX",
+        "kind": "employer",
+        "open_count": 3614
+      },
+      {
+        "slug": "lockheed-martin",
+        "name": "Lockheed Martin",
+        "kind": "employer",
+        "open_count": 1882
+      },
+      {
+        "slug": "amazon-leo",
+        "name": "Amazon Leo",
+        "kind": "employer",
+        "open_count": 928
+      },
+      {
+        "slug": "superannotate",
+        "name": "SuperAnnotate (SME)",
+        "kind": "ai-program",
+        "open_count": 840
+      },
+      {
+        "slug": "northrop-grumman",
+        "name": "Northrop Grumman",
+        "kind": "employer",
+        "open_count": 645
+      },
+      {
+        "slug": "rocket-lab",
+        "name": "Rocket Lab",
+        "kind": "employer",
+        "open_count": 580
+      },
+      {
+        "slug": "cesiumastro",
+        "name": "CesiumAstro",
+        "kind": "employer",
+        "open_count": 497
+      },
+      {
+        "slug": "l3harris",
+        "name": "L3Harris",
+        "kind": "employer",
+        "open_count": 391
+      },
+      {
+        "slug": "relativity-space",
+        "name": "Relativity Space",
+        "kind": "employer",
+        "open_count": 342
+      },
+      {
+        "slug": "thales-alenia-space",
+        "name": "Thales Alenia Space",
+        "kind": "employer",
+        "open_count": 335
+      },
+      {
+        "slug": "nasa",
+        "name": "NASA",
+        "kind": "employer",
+        "open_count": 324
+      },
+      {
+        "slug": "ohb",
+        "name": "OHB",
+        "kind": "employer",
+        "open_count": 286
+      },
+      {
+        "slug": "ast-spacemobile",
+        "name": "AST SpaceMobile",
+        "kind": "employer",
+        "open_count": 254
+      },
+      {
+        "slug": "viasat",
+        "name": "Viasat",
+        "kind": "employer",
+        "open_count": 253
+      },
+      {
+        "slug": "k2-space",
+        "name": "K2 Space",
+        "kind": "employer",
+        "open_count": 237
+      },
+      {
+        "slug": "bae-systems-space",
+        "name": "BAE Systems",
+        "kind": "employer",
+        "open_count": 223
+      },
+      {
+        "slug": "voyager",
+        "name": "Voyager Technologies",
+        "kind": "employer",
+        "open_count": 222
+      },
+      {
+        "slug": "firefly-aerospace",
+        "name": "Firefly Aerospace",
+        "kind": "employer",
+        "open_count": 216
+      },
+      {
+        "slug": "vast",
+        "name": "Vast",
+        "kind": "employer",
+        "open_count": 204
+      },
+      {
+        "slug": "impulse-space",
+        "name": "Impulse Space",
+        "kind": "employer",
+        "open_count": 204
+      },
+      {
+        "slug": "iceye",
+        "name": "ICEYE",
+        "kind": "employer",
+        "open_count": 194
+      },
+      {
+        "slug": "true-anomaly",
+        "name": "True Anomaly",
+        "kind": "employer",
+        "open_count": 192
+      },
+      {
+        "slug": "isar-aerospace",
+        "name": "Isar Aerospace",
+        "kind": "employer",
+        "open_count": 183
+      },
+      {
+        "slug": "united-launch-alliance",
+        "name": "United Launch Alliance",
+        "kind": "employer",
+        "open_count": 172
+      },
+      {
+        "slug": "jpl",
+        "name": "NASA Jet Propulsion Laboratory (JPL)",
+        "kind": "employer",
+        "open_count": 162
+      },
+      {
+        "slug": "astranis",
+        "name": "Astranis",
+        "kind": "employer",
+        "open_count": 143
+      },
+      {
+        "slug": "vantor",
+        "name": "Vantor",
+        "kind": "employer",
+        "open_count": 140
+      },
+      {
+        "slug": "apex",
+        "name": "Apex",
+        "kind": "employer",
+        "open_count": 138
+      },
+      {
+        "slug": "anyone-ai",
+        "name": "Anyone AI",
+        "kind": "ai-program",
+        "open_count": 136
+      },
+      {
+        "slug": "karman-space-defense",
+        "name": "Karman Space & Defense",
+        "kind": "employer",
+        "open_count": 129
+      },
+      {
+        "slug": "caci",
+        "name": "CACI",
+        "kind": "employer",
+        "open_count": 123
+      },
+      {
+        "slug": "planet",
+        "name": "Planet",
+        "kind": "employer",
+        "open_count": 122
+      },
+      {
+        "slug": "anduril",
+        "name": "Anduril",
+        "kind": "employer",
+        "open_count": 122
+      },
+      {
+        "slug": "ursa-major",
+        "name": "Ursa Major",
+        "kind": "employer",
+        "open_count": 120
+      },
+      {
+        "slug": "the-exploration-company",
+        "name": "The Exploration Company",
+        "kind": "employer",
+        "open_count": 118
+      },
+      {
+        "slug": "afterquery",
+        "name": "AfterQuery",
+        "kind": "ai-program",
+        "open_count": 115
+      },
+      {
+        "slug": "muon-space",
+        "name": "Muon Space",
+        "kind": "employer",
+        "open_count": 113
+      },
+      {
+        "slug": "e-space",
+        "name": "E-Space",
+        "kind": "employer",
+        "open_count": 113
+      },
+      {
+        "slug": "varda",
+        "name": "Varda Space Industries",
+        "kind": "employer",
+        "open_count": 110
+      },
+      {
+        "slug": "mit-lincoln-laboratory",
+        "name": "MIT Lincoln Laboratory",
+        "kind": "employer",
+        "open_count": 108
+      },
+      {
+        "slug": "eutelsat",
+        "name": "Eutelsat",
+        "kind": "employer",
+        "open_count": 104
+      },
+      {
+        "slug": "ses",
+        "name": "SES",
+        "kind": "employer",
+        "open_count": 100
+      },
+      {
+        "slug": "intuitive-machines",
+        "name": "Intuitive Machines",
+        "kind": "employer",
+        "open_count": 99
+      },
+      {
+        "slug": "rocketdyne",
+        "name": "Rocketdyne",
+        "kind": "employer",
+        "open_count": 98
+      },
+      {
+        "slug": "rtx",
+        "name": "RTX",
+        "kind": "employer",
+        "open_count": 92
+      },
+      {
+        "slug": "york-space-systems",
+        "name": "York Space Systems",
+        "kind": "employer",
+        "open_count": 87
+      },
+      {
+        "slug": "frontgrade",
+        "name": "Frontgrade Technologies",
+        "kind": "employer",
+        "open_count": 86
+      },
+      {
+        "slug": "barrios-technology",
+        "name": "Barrios Technology",
+        "kind": "employer",
+        "open_count": 80
+      },
+      {
+        "slug": "stoke-space",
+        "name": "Stoke Space",
+        "kind": "employer",
+        "open_count": 79
+      },
+      {
+        "slug": "enjet-aero",
+        "name": "Enjet Aero",
+        "kind": "employer",
+        "open_count": 79
+      },
+      {
+        "slug": "asrc-federal",
+        "name": "ASRC Federal",
+        "kind": "employer",
+        "open_count": 78
+      },
+      {
+        "slug": "general-atomics",
+        "name": "General Atomics",
+        "kind": "employer",
+        "open_count": 76
+      },
+      {
+        "slug": "dlr",
+        "name": "German Aerospace Center (DLR)",
+        "kind": "employer",
+        "open_count": 76
+      },
+      {
+        "slug": "micro1",
+        "name": "micro1",
+        "kind": "ai-program",
+        "open_count": 76
+      },
+      {
+        "slug": "loft-orbital",
+        "name": "Loft Orbital",
+        "kind": "employer",
+        "open_count": 75
+      },
+      {
+        "slug": "rocket-factory-augsburg",
+        "name": "Rocket Factory Augsburg",
+        "kind": "employer",
+        "open_count": 74
+      },
+      {
+        "slug": "northwood-space",
+        "name": "Northwood Space",
+        "kind": "employer",
+        "open_count": 72
+      },
+      {
+        "slug": "iridium",
+        "name": "Iridium",
+        "kind": "employer",
+        "open_count": 72
+      },
+      {
+        "slug": "cowboy-space",
+        "name": "Cowboy Space",
+        "kind": "employer",
+        "open_count": 70
+      },
+      {
+        "slug": "booz-allen",
+        "name": "Booz Allen Hamilton",
+        "kind": "employer",
+        "open_count": 65
+      },
+      {
+        "slug": "xona-space",
+        "name": "Xona Space Systems",
+        "kind": "employer",
+        "open_count": 64
+      },
+      {
+        "slug": "redwire",
+        "name": "Redwire",
+        "kind": "employer",
+        "open_count": 62
+      },
+      {
+        "slug": "open-cosmos",
+        "name": "Open Cosmos",
+        "kind": "employer",
+        "open_count": 61
+      },
+      {
+        "slug": "endurosat",
+        "name": "EnduroSat",
+        "kind": "employer",
+        "open_count": 61
+      },
+      {
+        "slug": "astroscale",
+        "name": "Astroscale",
+        "kind": "employer",
+        "open_count": 60
+      },
+      {
+        "slug": "virgin-galactic",
+        "name": "Virgin Galactic",
+        "kind": "employer",
+        "open_count": 56
+      },
+      {
+        "slug": "space-dynamics-laboratory",
+        "name": "Space Dynamics Laboratory",
+        "kind": "employer",
+        "open_count": 56
+      },
+      {
+        "slug": "x-bow-systems",
+        "name": "X-Bow Systems",
+        "kind": "employer",
+        "open_count": 54
+      },
+      {
+        "slug": "space-kinetic",
+        "name": "Space Kinetic",
+        "kind": "employer",
+        "open_count": 54
+      },
+      {
+        "slug": "sierra-lobo",
+        "name": "Sierra Lobo",
+        "kind": "employer",
+        "open_count": 53
+      },
+      {
+        "slug": "bastion-technologies",
+        "name": "Bastion Technologies",
+        "kind": "employer",
+        "open_count": 52
+      },
+      {
+        "slug": "scitec",
+        "name": "SciTec",
+        "kind": "employer",
+        "open_count": 52
+      },
+      {
+        "slug": "synspective",
+        "name": "Synspective",
+        "kind": "employer",
+        "open_count": 51
+      },
+      {
+        "slug": "beyond-gravity",
+        "name": "Beyond Gravity",
+        "kind": "employer",
+        "open_count": 51
+      },
+      {
+        "slug": "ispace",
+        "name": "ispace",
+        "kind": "employer",
+        "open_count": 50
+      },
+      {
+        "slug": "cnes",
+        "name": "CNES (French space agency)",
+        "kind": "employer",
+        "open_count": 50
+      },
+      {
+        "slug": "inversion-space",
+        "name": "Inversion Space",
+        "kind": "employer",
+        "open_count": 49
+      },
+      {
+        "slug": "oceaneering",
+        "name": "Oceaneering",
+        "kind": "employer",
+        "open_count": 49
+      },
+      {
+        "slug": "quantum-space",
+        "name": "Quantum Space",
+        "kind": "employer",
+        "open_count": 49
+      },
+      {
+        "slug": "millennium-space-systems",
+        "name": "Millennium Space Systems",
+        "kind": "employer",
+        "open_count": 48
+      },
+      {
+        "slug": "honeywell-aerospace",
+        "name": "Honeywell Aerospace",
+        "kind": "employer",
+        "open_count": 48
+      },
+      {
+        "slug": "star-catcher",
+        "name": "Star Catcher",
+        "kind": "employer",
+        "open_count": 46
+      },
+      {
+        "slug": "esa",
+        "name": "European Space Agency (ESA)",
+        "kind": "employer",
+        "open_count": 46
+      },
+      {
+        "slug": "us-space-force",
+        "name": "US Space Force",
+        "kind": "employer",
+        "open_count": 44
+      },
+      {
+        "slug": "agile-space-industries",
+        "name": "Agile Space Industries",
+        "kind": "employer",
+        "open_count": 44
+      },
+      {
+        "slug": "airbus-us-space-and-defense",
+        "name": "Republic Space",
+        "kind": "employer",
+        "open_count": 43
+      },
+      {
+        "slug": "leolabs",
+        "name": "LeoLabs",
+        "kind": "employer",
+        "open_count": 42
+      },
+      {
+        "slug": "turing",
+        "name": "Turing",
+        "kind": "ai-program",
+        "open_count": 41
+      },
+      {
+        "slug": "katalyst-space",
+        "name": "Katalyst Space Technologies",
+        "kind": "employer",
+        "open_count": 40
+      },
+      {
+        "slug": "astrolab",
+        "name": "Astrolab",
+        "kind": "employer",
+        "open_count": 40
+      },
+      {
+        "slug": "telesat",
+        "name": "Telesat",
+        "kind": "employer",
+        "open_count": 39
+      },
+      {
+        "slug": "clearspace",
+        "name": "ClearSpace",
+        "kind": "employer",
+        "open_count": 39
+      },
+      {
+        "slug": "stellar-solutions",
+        "name": "Stellar Solutions",
+        "kind": "employer",
+        "open_count": 39
+      },
+      {
+        "slug": "lunar-outpost",
+        "name": "Lunar Outpost",
+        "kind": "employer",
+        "open_count": 37
+      },
+      {
+        "slug": "peraton",
+        "name": "Peraton",
+        "kind": "employer",
+        "open_count": 35
+      },
+      {
+        "slug": "blacksky",
+        "name": "BlackSky",
+        "kind": "employer",
+        "open_count": 32
+      },
+      {
+        "slug": "constellr",
+        "name": "Constellr",
+        "kind": "employer",
+        "open_count": 32
+      },
+      {
+        "slug": "aerodyne-industries",
+        "name": "Aerodyne Industries",
+        "kind": "employer",
+        "open_count": 32
+      },
+      {
+        "slug": "hawkeye-360",
+        "name": "HawkEye 360",
+        "kind": "employer",
+        "open_count": 31
+      },
+      {
+        "slug": "foundational",
+        "name": "Foundational",
+        "kind": "employer",
+        "open_count": 31
+      },
+      {
+        "slug": "johns-hopkins-apl",
+        "name": "Johns Hopkins APL",
+        "kind": "employer",
+        "open_count": 31
+      },
+      {
+        "slug": "matter-intelligence",
+        "name": "Matter Intelligence",
+        "kind": "employer",
+        "open_count": 31
+      },
+      {
+        "slug": "lawrence-livermore",
+        "name": "Lawrence Livermore National Laboratory",
+        "kind": "employer",
+        "open_count": 31
+      },
+      {
+        "slug": "hyimpulse",
+        "name": "HyImpulse",
+        "kind": "employer",
+        "open_count": 30
+      },
+      {
+        "slug": "omitron",
+        "name": "Omitron",
+        "kind": "employer",
+        "open_count": 30
+      },
+      {
+        "slug": "observable-space",
+        "name": "Observable Space",
+        "kind": "employer",
+        "open_count": 28
+      },
+      {
+        "slug": "elveo-mobile",
+        "name": "Elveo Mobile",
+        "kind": "employer",
+        "open_count": 27
+      },
+      {
+        "slug": "general-dynamics-mission-systems",
+        "name": "General Dynamics Mission Systems",
+        "kind": "employer",
+        "open_count": 27
+      },
+      {
+        "slug": "zeno-power",
+        "name": "Zeno Power",
+        "kind": "employer",
+        "open_count": 27
+      },
+      {
+        "slug": "kepler",
+        "name": "Kepler Communications",
+        "kind": "employer",
+        "open_count": 26
+      },
+      {
+        "slug": "boeing",
+        "name": "Boeing",
+        "kind": "employer",
+        "open_count": 25
+      },
+      {
+        "slug": "blue-canyon-technologies",
+        "name": "Blue Canyon Technologies",
+        "kind": "employer",
+        "open_count": 25
+      },
+      {
+        "slug": "portal-space-systems",
+        "name": "Portal Space Systems",
+        "kind": "employer",
+        "open_count": 25
+      },
+      {
+        "slug": "dawn-aerospace",
+        "name": "Dawn Aerospace",
+        "kind": "employer",
+        "open_count": 24
+      },
+      {
+        "slug": "ati",
+        "name": "ATI",
+        "kind": "employer",
+        "open_count": 24
+      },
+      {
+        "slug": "mercury-systems",
+        "name": "Mercury Systems",
+        "kind": "employer",
+        "open_count": 24
+      },
+      {
+        "slug": "venus-aerospace",
+        "name": "Venus Aerospace",
+        "kind": "employer",
+        "open_count": 24
+      },
+      {
+        "slug": "maiaspace",
+        "name": "MaiaSpace",
+        "kind": "employer",
+        "open_count": 24
+      },
+      {
+        "slug": "mynaric",
+        "name": "Mynaric",
+        "kind": "employer",
+        "open_count": 24
+      },
+      {
+        "slug": "southwest-research-institute",
+        "name": "Southwest Research Institute",
+        "kind": "employer",
+        "open_count": 23
+      },
+      {
+        "slug": "umbra",
+        "name": "Umbra",
+        "kind": "employer",
+        "open_count": 23
+      },
+      {
+        "slug": "skylo",
+        "name": "Skylo",
+        "kind": "employer",
+        "open_count": 23
+      },
+      {
+        "slug": "array-labs",
+        "name": "Array Labs",
+        "kind": "employer",
+        "open_count": 23
+      },
+      {
+        "slug": "logos-space",
+        "name": "Logos Space",
+        "kind": "employer",
+        "open_count": 23
+      },
+      {
+        "slug": "national-air-and-space-museum",
+        "name": "Smithsonian National Air and Space Museum",
+        "kind": "employer",
+        "open_count": 23
+      },
+      {
+        "slug": "shield-ai",
+        "name": "Shield AI",
+        "kind": "employer",
+        "open_count": 23
+      },
+      {
+        "slug": "sovrano-ai",
+        "name": "Sovrano AI",
+        "kind": "ai-program",
+        "open_count": 23
+      },
+      {
+        "slug": "ixo",
+        "name": "IXO",
+        "kind": "ai-program",
+        "open_count": 23
+      },
+      {
+        "slug": "exotrail",
+        "name": "Exotrail",
+        "kind": "employer",
+        "open_count": 22
+      },
+      {
+        "slug": "reflex-aerospace",
+        "name": "Reflex Aerospace",
+        "kind": "employer",
+        "open_count": 22
+      },
+      {
+        "slug": "nanoavionics",
+        "name": "NanoAvionics",
+        "kind": "employer",
+        "open_count": 22
+      },
+      {
+        "slug": "remoexperts",
+        "name": "RemoExperts",
+        "kind": "ai-program",
+        "open_count": 22
+      },
+      {
+        "slug": "general-galactic",
+        "name": "General Galactic",
+        "kind": "employer",
+        "open_count": 21
+      },
+      {
+        "slug": "busek",
+        "name": "Busek",
+        "kind": "employer",
+        "open_count": 21
+      },
+      {
+        "slug": "isispace",
+        "name": "ISISPACE",
+        "kind": "employer",
+        "open_count": 21
+      },
+      {
+        "slug": "loft-federal",
+        "name": "Loft Federal",
+        "kind": "employer",
+        "open_count": 20
+      },
+      {
+        "slug": "terran-orbital",
+        "name": "Terran Orbital",
+        "kind": "employer",
+        "open_count": 19
+      },
+      {
+        "slug": "okapi-orbits",
+        "name": "OKAPI:Orbits",
+        "kind": "employer",
+        "open_count": 19
+      },
+      {
+        "slug": "gravitics",
+        "name": "Gravitics",
+        "kind": "employer",
+        "open_count": 18
+      },
+      {
+        "slug": "rendezvous-robotics",
+        "name": "Rendezvous Robotics",
+        "kind": "employer",
+        "open_count": 18
+      },
+      {
+        "slug": "ge-aerospace",
+        "name": "GE Aerospace",
+        "kind": "employer",
+        "open_count": 17
+      },
+      {
+        "slug": "reflect-orbital",
+        "name": "Reflect Orbital",
+        "kind": "employer",
+        "open_count": 17
+      },
+      {
+        "slug": "hemeria",
+        "name": "Hemeria",
+        "kind": "employer",
+        "open_count": 17
+      },
+      {
+        "slug": "astroforge",
+        "name": "AstroForge",
+        "kind": "employer",
+        "open_count": 17
+      },
+      {
+        "slug": "national-radio-astronomy-observatory",
+        "name": "National Radio Astronomy Observatory",
+        "kind": "employer",
+        "open_count": 17
+      },
+      {
+        "slug": "trivector-services",
+        "name": "TriVector Services",
+        "kind": "employer",
+        "open_count": 17
+      },
+      {
+        "slug": "hubble-network",
+        "name": "Hubble Network",
+        "kind": "employer",
+        "open_count": 16
+      },
+      {
+        "slug": "infleqtion",
+        "name": "Infleqtion",
+        "kind": "employer",
+        "open_count": 16
+      },
+      {
+        "slug": "bluestaq",
+        "name": "Bluestaq",
+        "kind": "employer",
+        "open_count": 16
+      },
+      {
+        "slug": "tomorrow-io",
+        "name": "Tomorrow.io",
+        "kind": "employer",
+        "open_count": 16
+      },
+      {
+        "slug": "quindar",
+        "name": "Quindar",
+        "kind": "employer",
+        "open_count": 15
+      },
+      {
+        "slug": "satellogic",
+        "name": "Satellogic",
+        "kind": "employer",
+        "open_count": 15
+      },
+      {
+        "slug": "redwire-space-europe",
+        "name": "Redwire Space Europe",
+        "kind": "employer",
+        "open_count": 15
+      },
+      {
+        "slug": "capella-space",
+        "name": "Capella Space",
+        "kind": "employer",
+        "open_count": 15
+      },
+      {
+        "slug": "trinzic",
+        "name": "Trinzic",
+        "kind": "employer",
+        "open_count": 15
+      },
+      {
+        "slug": "orbion-space-technology",
+        "name": "Orbion Space Technology",
+        "kind": "employer",
+        "open_count": 15
+      },
+      {
+        "slug": "simera-sense",
+        "name": "Simera Sense",
+        "kind": "employer",
+        "open_count": 15
+      },
+      {
+        "slug": "mid-continent-instruments",
+        "name": "Mid-Continent Instruments and Avionics",
+        "kind": "employer",
+        "open_count": 15
+      },
+      {
+        "slug": "turion-space",
+        "name": "Turion Space",
+        "kind": "employer",
+        "open_count": 14
+      },
+      {
+        "slug": "starfish-space",
+        "name": "Starfish Space",
+        "kind": "employer",
+        "open_count": 14
+      },
+      {
+        "slug": "leonardo-drs",
+        "name": "Leonardo DRS",
+        "kind": "employer",
+        "open_count": 14
+      },
+      {
+        "slug": "virginia-space",
+        "name": "Virginia Space",
+        "kind": "employer",
+        "open_count": 14
+      },
+      {
+        "slug": "trl11",
+        "name": "TRL11",
+        "kind": "employer",
+        "open_count": 14
+      },
+      {
+        "slug": "appliedwork",
+        "name": "Applied Work",
+        "kind": "ai-program",
+        "open_count": 14
+      },
+      {
+        "slug": "albedo",
+        "name": "Albedo",
+        "kind": "employer",
+        "open_count": 13
+      },
+      {
+        "slug": "sidus-space",
+        "name": "Sidus Space",
+        "kind": "employer",
+        "open_count": 13
+      },
+      {
+        "slug": "parsons",
+        "name": "Parsons",
+        "kind": "employer",
+        "open_count": 13
+      },
+      {
+        "slug": "momentus",
+        "name": "Momentus",
+        "kind": "employer",
+        "open_count": 12
+      },
+      {
+        "slug": "overview-energy",
+        "name": "Overview Energy",
+        "kind": "employer",
+        "open_count": 12
+      },
+      {
+        "slug": "seakr",
+        "name": "SEAKR Engineering",
+        "kind": "employer",
+        "open_count": 12
+      },
+      {
+        "slug": "mma-design",
+        "name": "MMA Design",
+        "kind": "employer",
+        "open_count": 12
+      },
+      {
+        "slug": "spaceium",
+        "name": "Spaceium",
+        "kind": "employer",
+        "open_count": 11
+      },
+      {
+        "slug": "beyond-reach-labs",
+        "name": "Beyond Reach Labs",
+        "kind": "employer",
+        "open_count": 11
+      },
+      {
+        "slug": "red-canyon-software",
+        "name": "Red Canyon Engineering & Software",
+        "kind": "employer",
+        "open_count": 11
+      },
+      {
+        "slug": "outpost-space",
+        "name": "Outpost",
+        "kind": "employer",
+        "open_count": 10
+      },
+      {
+        "slug": "gitai",
+        "name": "GITAI",
+        "kind": "employer",
+        "open_count": 10
+      },
+      {
+        "slug": "leaf-space",
+        "name": "Leaf Space",
+        "kind": "employer",
+        "open_count": 10
+      },
+      {
+        "slug": "scout-space",
+        "name": "Scout Space",
+        "kind": "employer",
+        "open_count": 10
+      },
+      {
+        "slug": "trustpoint",
+        "name": "TrustPoint",
+        "kind": "employer",
+        "open_count": 10
+      },
+      {
+        "slug": "spire",
+        "name": "Spire Global",
+        "kind": "employer",
+        "open_count": 9
+      },
+      {
+        "slug": "vyoma",
+        "name": "Vyoma",
+        "kind": "employer",
+        "open_count": 9
+      },
+      {
+        "slug": "mitre",
+        "name": "MITRE",
+        "kind": "employer",
+        "open_count": 9
+      },
+      {
+        "slug": "antares",
+        "name": "Antares",
+        "kind": "employer",
+        "open_count": 8
+      },
+      {
+        "slug": "comtech",
+        "name": "Comtech",
+        "kind": "employer",
+        "open_count": 8
+      },
+      {
+        "slug": "all-space",
+        "name": "ALL.SPACE",
+        "kind": "employer",
+        "open_count": 8
+      },
+      {
+        "slug": "deimos-one",
+        "name": "Deimos-One",
+        "kind": "employer",
+        "open_count": 8
+      },
+      {
+        "slug": "proteus-space",
+        "name": "Proteus Space",
+        "kind": "employer",
+        "open_count": 8
+      },
+      {
+        "slug": "planetiq",
+        "name": "PlanetiQ",
+        "kind": "employer",
+        "open_count": 8
+      },
+      {
+        "slug": "mission-control-space-services",
+        "name": "Mission Control Space Services",
+        "kind": "employer",
+        "open_count": 7
+      },
+      {
+        "slug": "leidos",
+        "name": "Leidos",
+        "kind": "employer",
+        "open_count": 7
+      },
+      {
+        "slug": "neworbit-space",
+        "name": "NewOrbit Space",
+        "kind": "employer",
+        "open_count": 6
+      },
+      {
+        "slug": "exolaunch",
+        "name": "Exolaunch",
+        "kind": "employer",
+        "open_count": 6
+      },
+      {
+        "slug": "hydrosat",
+        "name": "Hydrosat",
+        "kind": "employer",
+        "open_count": 6
+      },
+      {
+        "slug": "interlune",
+        "name": "Interlune",
+        "kind": "employer",
+        "open_count": 6
+      },
+      {
+        "slug": "kapta-space",
+        "name": "Kapta Space",
+        "kind": "employer",
+        "open_count": 6
+      },
+      {
+        "slug": "realtrainai",
+        "name": "RealTrainAI",
+        "kind": "ai-program",
+        "open_count": 6
+      },
+      {
+        "slug": "hadrian",
+        "name": "Hadrian",
+        "kind": "employer",
+        "open_count": 5
+      },
+      {
+        "slug": "orbital-operations",
+        "name": "Orbital Operations",
+        "kind": "employer",
+        "open_count": 5
+      },
+      {
+        "slug": "slingshot-aerospace",
+        "name": "Slingshot Aerospace",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "spaceworks",
+        "name": "SpaceWorks Enterprises",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "vaya-space",
+        "name": "Vaya Space",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "kymeta",
+        "name": "Kymeta",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "advanced-space",
+        "name": "Advanced Space",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "paragon-space-development",
+        "name": "Paragon Space Development",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "solestial",
+        "name": "Solestial",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "usra",
+        "name": "Universities Space Research Association",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "constellation-space",
+        "name": "Constellation Space",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "lodestar-space",
+        "name": "Lodestar Space",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "thinkorbital",
+        "name": "ThinkOrbital",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "qwaltec",
+        "name": "Qwaltec",
+        "kind": "employer",
+        "open_count": 4
+      },
+      {
+        "slug": "epsilon3",
+        "name": "Epsilon3",
+        "kind": "employer",
+        "open_count": 3
+      },
+      {
+        "slug": "hyprspace",
+        "name": "HyPrSpace",
+        "kind": "employer",
+        "open_count": 3
+      },
+      {
+        "slug": "benchmark-space-systems",
+        "name": "Benchmark Space Systems",
+        "kind": "employer",
+        "open_count": 3
+      },
+      {
+        "slug": "look-up-space",
+        "name": "Look Up Space",
+        "kind": "employer",
+        "open_count": 3
+      },
+      {
+        "slug": "general-astronautics",
+        "name": "General Astronautics",
+        "kind": "employer",
+        "open_count": 3
+      },
+      {
+        "slug": "caltech",
+        "name": "California Institute of Technology (Caltech)",
+        "kind": "employer",
+        "open_count": 3
+      },
+      {
+        "slug": "ghgsat",
+        "name": "GHGSat",
+        "kind": "employer",
+        "open_count": 2
+      },
+      {
+        "slug": "space-tango",
+        "name": "Space Tango",
+        "kind": "employer",
+        "open_count": 2
+      },
+      {
+        "slug": "center-for-astrophysics",
+        "name": "Center for Astrophysics, Harvard & Smithsonian",
+        "kind": "employer",
+        "open_count": 2
+      },
+      {
+        "slug": "northern-arizona-university",
+        "name": "Northern Arizona University",
+        "kind": "employer",
+        "open_count": 2
+      },
+      {
+        "slug": "los-alamos-national-laboratory",
+        "name": "Los Alamos National Laboratory",
+        "kind": "employer",
+        "open_count": 2
+      },
+      {
+        "slug": "nsf-ncar",
+        "name": "NSF National Center for Atmospheric Research (NCAR)",
+        "kind": "employer",
+        "open_count": 2
+      },
+      {
+        "slug": "georgia-tech",
+        "name": "Georgia Institute of Technology",
+        "kind": "employer",
+        "open_count": 2
+      },
+      {
+        "slug": "nist",
+        "name": "National Institute of Standards and Technology (NIST)",
+        "kind": "employer",
+        "open_count": 2
+      },
+      {
+        "slug": "doe-office-of-science",
+        "name": "U.S. Department of Energy Office of Science",
+        "kind": "employer",
+        "open_count": 2
+      },
+      {
+        "slug": "terac",
+        "name": "Terac",
+        "kind": "ai-program",
+        "open_count": 2
+      },
+      {
+        "slug": "barber-nichols",
+        "name": "Barber-Nichols",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "thrustme",
+        "name": "ThrustMe",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "thinkom",
+        "name": "ThinKom Solutions",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "skywatch",
+        "name": "SkyWatch",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "seti-institute",
+        "name": "SETI Institute",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "lasp",
+        "name": "Laboratory for Atmospheric and Space Physics",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "university-of-wisconsin-madison",
+        "name": "University of Wisconsin-Madison",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "university-of-florida",
+        "name": "University of Florida",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "maria-mitchell-association",
+        "name": "Maria Mitchell Association",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "university-of-utah",
+        "name": "University of Utah",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "mit-haystack-observatory",
+        "name": "MIT Haystack Observatory",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "texas-christian-university",
+        "name": "Texas Christian University",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "northwestern-university",
+        "name": "Northwestern University",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "university-of-wyoming",
+        "name": "University of Wyoming",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "louisiana-state-university",
+        "name": "Louisiana State University",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "university-of-toledo",
+        "name": "University of Toledo",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "brigham-young-university",
+        "name": "Brigham Young University",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "university-of-rochester",
+        "name": "University of Rochester",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "rochester-institute-of-technology",
+        "name": "Rochester Institute of Technology",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "university-of-oklahoma",
+        "name": "University of Oklahoma",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "institute-for-astronomy-hawaii",
+        "name": "Institute for Astronomy, University of Hawaii",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "uc-berkeley-seti",
+        "name": "Berkeley SETI Research Center, UC Berkeley",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "purdue-university",
+        "name": "Purdue University College of Engineering",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "florida-atlantic-university",
+        "name": "Florida Atlantic University (I-SMART)",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "slac-national-accelerator-laboratory",
+        "name": "SLAC National Accelerator Laboratory",
+        "kind": "employer",
+        "open_count": 1
+      },
+      {
+        "slug": "fleet-ai",
+        "name": "Fleet AI",
+        "kind": "ai-program",
+        "open_count": 1
+      }
+    ]
+  },
+  "pay": {
+    "name": "Space industry pay by kind of work",
+    "description": "Pay posted by space industry employers on their open job listings, not a survey of what everyone in a field earns: median and typical pay, as a year's pay, for each kind of space work (typical: the 25th percentile of what roles pay (the middle of each posted range, as a year's pay: an hourly rate counts at 2,080 hours, 40 a week for 52 weeks) to the 90th-percentile posted top). Pay is compared as a year's pay: an hourly rate counts at 2,080 hours (40 a week for 52 weeks), a weekly one at 52 weeks, a monthly one at 12 months. Only kinds of work with posted rates from at least three employers are included.",
+    "source": "https://spacejobs.now/pay",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "measurement_technique": "Read from space industry employers' public job boards, every night",
+    "limitations": [
+      "Jobs that post no pay may pay more or less",
+      "Non-dollar currencies excluded",
+      "Hourly, weekly and monthly rates converted to a year's pay at 2,080 hours, 52 weeks and 12 months",
+      "No adjustment for location, experience, shift premiums, equity or bonuses",
+      "A posted range whose top is over 3.5 times its bottom is a pay scale for many jobs, not one job's pay: the rate the job title states is used instead, else the job counts as posting no pay"
+    ],
+    "updated": "2026-12-28T06:05:48.125088+00:00",
+    "temporal_coverage": "2026-12-28",
+    "pay_by_work_type": [
+      {
+        "slug": "propulsion",
+        "label": "Propulsion & Engines",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 150000,
+        "typical_low": 120000,
+        "typical_high": 240000,
+        "rate_samples": 227,
+        "platforms": 42,
+        "open_total": 383,
+        "unpriced": 151
+      },
+      {
+        "slug": "mechanical-structures",
+        "label": "Mechanical, Structures & Thermal",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 146000,
+        "typical_low": 115000,
+        "typical_high": 235000,
+        "rate_samples": 895,
+        "platforms": 103,
+        "open_total": 1550,
+        "unpriced": 573
+      },
+      {
+        "slug": "avionics-electrical",
+        "label": "Avionics & Electrical",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 158000,
+        "typical_low": 126000,
+        "typical_high": 253000,
+        "rate_samples": 805,
+        "platforms": 97,
+        "open_total": 1289,
+        "unpriced": 416
+      },
+      {
+        "slug": "rf-communications",
+        "label": "RF, Communications & Payloads",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 165000,
+        "typical_low": 140000,
+        "typical_high": 270000,
+        "rate_samples": 386,
+        "platforms": 68,
+        "open_total": 602,
+        "unpriced": 206
+      },
+      {
+        "slug": "gnc-flight-software",
+        "label": "Flight Software & GNC",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 165000,
+        "typical_low": 136000,
+        "typical_high": 265000,
+        "rate_samples": 641,
+        "platforms": 93,
+        "open_total": 1004,
+        "unpriced": 286
+      },
+      {
+        "slug": "ground-software",
+        "label": "Ground Software & IT",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 158000,
+        "typical_low": 137000,
+        "typical_high": 270000,
+        "rate_samples": 1491,
+        "platforms": 103,
+        "open_total": 2540,
+        "unpriced": 726
+      },
+      {
+        "slug": "systems-test",
+        "label": "Systems, Integration & Test",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 149000,
+        "typical_low": 120000,
+        "typical_high": 252000,
+        "rate_samples": 1420,
+        "platforms": 118,
+        "open_total": 2361,
+        "unpriced": 665
+      },
+      {
+        "slug": "manufacturing",
+        "label": "Manufacturing & Technicians",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 90000,
+        "typical_low": 68100,
+        "typical_high": 187000,
+        "rate_samples": 1311,
+        "platforms": 93,
+        "open_total": 2494,
+        "unpriced": 1069
+      },
+      {
+        "slug": "launch-mission-ops",
+        "label": "Launch & Mission Operations",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 132000,
+        "typical_low": 110000,
+        "typical_high": 225000,
+        "rate_samples": 269,
+        "platforms": 66,
+        "open_total": 484,
+        "unpriced": 204
+      },
+      {
+        "slug": "quality-safety",
+        "label": "Quality & Mission Assurance",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 118000,
+        "typical_low": 85400,
+        "typical_high": 219000,
+        "rate_samples": 528,
+        "platforms": 70,
+        "open_total": 1032,
+        "unpriced": 448
+      },
+      {
+        "slug": "science-imaging",
+        "label": "Science, Imaging & Earth Data",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 140000,
+        "typical_low": 86300,
+        "typical_high": 270000,
+        "rate_samples": 229,
+        "platforms": 57,
+        "open_total": 451,
+        "unpriced": 202
+      },
+      {
+        "slug": "supply-chain-facilities",
+        "label": "Supply Chain & Facilities",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 106000,
+        "typical_low": 70800,
+        "typical_high": 200000,
+        "rate_samples": 694,
+        "platforms": 83,
+        "open_total": 1475,
+        "unpriced": 738
+      },
+      {
+        "slug": "business-programs",
+        "label": "Programs & Business",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 149000,
+        "typical_low": 111000,
+        "typical_high": 265000,
+        "rate_samples": 1797,
+        "platforms": 126,
+        "open_total": 3367,
+        "unpriced": 1175
+      },
+      {
+        "slug": "ai-training",
+        "label": "AI Training for Engineers & Scientists",
+        "currency": "USD",
+        "unit": "per year",
+        "median": 166000,
+        "typical_low": 83200,
+        "typical_high": 326000,
+        "rate_samples": 405,
+        "platforms": 13,
+        "open_total": 1327,
+        "unpriced": 71
+      }
+    ]
+  }
+}

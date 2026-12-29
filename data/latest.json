@@ -11,12 +11,12 @@
       "The latest refresh timestamp does not establish that every source refreshed at the same moment.",
       "Discovery dates describe when this board first saw a listing, not when an employer created the vacancy."
     ],
-    "updated": "2026-12-28T06:05:48.125088+00:00",
-    "temporal_coverage": "2026-12-28",
+    "updated": "2026-12-29T10:55:31.936129+00:00",
+    "temporal_coverage": "2026-12-29",
     "totals": {
-      "open_roles": 20550,
-      "platforms_live": 252,
-      "new_last_7d": 1917,
+      "open_roles": 20464,
+      "platforms_live": 253,
+      "new_last_7d": 1570,
       "new_last_7d_measurement": "Still-open jobs first seen on the board in the last 7 days (the 7 board days ending today) at an employer already tracked. Each employer's first week on the board (its back-catalog import) is excluded, the same rule recent_market_momentum applies, so adding an employer never appears as a hiring spike."
     },
     "recent_market_momentum": {
@@ -61,37 +61,37 @@
     },
     "us_jobs_by_who_may_apply": {
       "measurement": "Open space jobs with a US site whose full posting we hold and have read, each counted once, by the firmest limit on citizenship, clearance or work permission that applies to it. A posting that states no limit may still be under one: its employer decides. Smaller than totals.open_roles, which also counts jobs outside the US, jobs whose full text we do not hold, paid AI-training work, and each posting of a job advertised more than once under one title.",
-      "as_of": "2026-12-28T08:03:53.487Z",
+      "as_of": "2026-12-29T08:03:52.576Z",
       "source": "https://spacejobs.now/space-jobs-non-us-citizens",
-      "us_jobs_read": 13313,
+      "us_jobs_read": 13172,
       "by_limit": [
         {
           "label": "US persons, or an export license",
-          "open_count": 5146
+          "open_count": 5106
         },
         {
           "label": "US citizens only",
-          "open_count": 4379
+          "open_count": 4317
         },
         {
           "label": "US persons, green card included",
-          "open_count": 1852
+          "open_count": 1835
         },
         {
           "label": "No citizenship limit stated",
-          "open_count": 967
+          "open_count": 956
         },
         {
           "label": "Ask about citizenship",
-          "open_count": 633
-        },
-        {
-          "label": "No visa sponsorship",
-          "open_count": 143
+          "open_count": 626
         },
         {
           "label": "Most nationalities",
           "open_count": 142
+        },
+        {
+          "label": "No visa sponsorship",
+          "open_count": 139
         },
         {
           "label": "Open to applicants from abroad",
@@ -111,146 +111,146 @@
       {
         "slug": "business-programs",
         "label": "Programs & Business",
-        "open_count": 3367,
+        "open_count": 3356,
         "currency": "USD",
         "unit": "per hour",
         "median": 149000,
         "typical_low": 111000,
         "typical_high": 265000,
-        "rate_samples": 1797,
-        "platforms": 126
+        "rate_samples": 1788,
+        "platforms": 125
       },
       {
         "slug": "ground-software",
         "label": "Ground Software & IT",
-        "open_count": 2540,
+        "open_count": 2527,
         "currency": "USD",
         "unit": "per hour",
         "median": 158000,
         "typical_low": 137000,
         "typical_high": 270000,
-        "rate_samples": 1491,
-        "platforms": 103
+        "rate_samples": 1479,
+        "platforms": 101
       },
       {
         "slug": "manufacturing",
         "label": "Manufacturing & Technicians",
-        "open_count": 2494,
+        "open_count": 2477,
         "currency": "USD",
         "unit": "per hour",
         "median": 90000,
-        "typical_low": 68100,
+        "typical_low": 67900,
         "typical_high": 187000,
-        "rate_samples": 1311,
-        "platforms": 93
+        "rate_samples": 1296,
+        "platforms": 92
       },
       {
         "slug": "systems-test",
         "label": "Systems, Integration & Test",
-        "open_count": 2361,
+        "open_count": 2349,
         "currency": "USD",
         "unit": "per hour",
-        "median": 149000,
+        "median": 150000,
         "typical_low": 120000,
         "typical_high": 252000,
-        "rate_samples": 1420,
-        "platforms": 118
+        "rate_samples": 1408,
+        "platforms": 116
       },
       {
         "slug": "mechanical-structures",
         "label": "Mechanical, Structures & Thermal",
-        "open_count": 1550,
+        "open_count": 1539,
         "currency": "USD",
         "unit": "per hour",
         "median": 146000,
-        "typical_low": 115000,
+        "typical_low": 116000,
         "typical_high": 235000,
-        "rate_samples": 895,
-        "platforms": 103
+        "rate_samples": 887,
+        "platforms": 100
       },
       {
         "slug": "supply-chain-facilities",
         "label": "Supply Chain & Facilities",
-        "open_count": 1475,
+        "open_count": 1459,
         "currency": "USD",
         "unit": "per hour",
         "median": 106000,
-        "typical_low": 70800,
+        "typical_low": 71100,
         "typical_high": 200000,
-        "rate_samples": 694,
+        "rate_samples": 674,
         "platforms": 83
       },
       {
         "slug": "ai-training",
         "label": "AI Training for Engineers & Scientists",
-        "open_count": 1327,
+        "open_count": 1352,
         "currency": "USD",
         "unit": "per hour",
-        "median": 166000,
+        "median": 167000,
         "typical_low": 83200,
-        "typical_high": 326000,
-        "rate_samples": 405,
+        "typical_high": 333000,
+        "rate_samples": 408,
         "platforms": 13
       },
       {
         "slug": "avionics-electrical",
         "label": "Avionics & Electrical",
-        "open_count": 1289,
+        "open_count": 1285,
         "currency": "USD",
         "unit": "per hour",
         "median": 158000,
-        "typical_low": 126000,
+        "typical_low": 125000,
         "typical_high": 253000,
-        "rate_samples": 805,
-        "platforms": 97
+        "rate_samples": 807,
+        "platforms": 96
       },
       {
         "slug": "quality-safety",
         "label": "Quality & Mission Assurance",
-        "open_count": 1032,
+        "open_count": 1023,
         "currency": "USD",
         "unit": "per hour",
         "median": 118000,
-        "typical_low": 85400,
+        "typical_low": 85000,
         "typical_high": 219000,
-        "rate_samples": 528,
-        "platforms": 70
+        "rate_samples": 526,
+        "platforms": 71
       },
       {
         "slug": "gnc-flight-software",
         "label": "Flight Software & GNC",
-        "open_count": 1004,
+        "open_count": 999,
         "currency": "USD",
         "unit": "per hour",
         "median": 165000,
         "typical_low": 136000,
         "typical_high": 265000,
-        "rate_samples": 641,
-        "platforms": 93
+        "rate_samples": 638,
+        "platforms": 91
       },
       {
         "slug": "rf-communications",
         "label": "RF, Communications & Payloads",
-        "open_count": 602,
+        "open_count": 594,
         "currency": "USD",
         "unit": "per hour",
         "median": 165000,
-        "typical_low": 140000,
+        "typical_low": 139000,
         "typical_high": 270000,
-        "rate_samples": 386,
-        "platforms": 68
+        "rate_samples": 381,
+        "platforms": 67
       },
       {
         "slug": "launch-mission-ops",
         "label": "Launch & Mission Operations",
-        "open_count": 484,
+        "open_count": 489,
         "currency": "USD",
         "unit": "per hour",
         "median": 132000,
         "typical_low": 110000,
         "typical_high": 225000,
-        "rate_samples": 269,
-        "platforms": 66
+        "rate_samples": 274,
+        "platforms": 65
       },
       {
         "slug": "science-imaging",
@@ -262,19 +262,19 @@
         "typical_low": 86300,
         "typical_high": 270000,
         "rate_samples": 229,
-        "platforms": 57
+        "platforms": 56
       },
       {
         "slug": "propulsion",
         "label": "Propulsion & Engines",
-        "open_count": 383,
+        "open_count": 376,
         "currency": "USD",
         "unit": "per hour",
         "median": 150000,
         "typical_low": 120000,
-        "typical_high": 240000,
-        "rate_samples": 227,
-        "platforms": 42
+        "typical_high": 239000,
+        "rate_samples": 224,
+        "platforms": 41
       }
     ],
     "open_by_platform": [
@@ -282,37 +282,37 @@
         "slug": "spacex",
         "name": "SpaceX",
         "kind": "employer",
-        "open_count": 3614
+        "open_count": 3626
       },
       {
         "slug": "lockheed-martin",
         "name": "Lockheed Martin",
         "kind": "employer",
-        "open_count": 1882
+        "open_count": 1884
       },
       {
         "slug": "amazon-leo",
         "name": "Amazon Leo",
         "kind": "employer",
-        "open_count": 928
+        "open_count": 926
       },
       {
         "slug": "superannotate",
         "name": "SuperAnnotate (SME)",
         "kind": "ai-program",
-        "open_count": 840
+        "open_count": 862
       },
       {
         "slug": "northrop-grumman",
         "name": "Northrop Grumman",
         "kind": "employer",
-        "open_count": 645
+        "open_count": 648
       },
       {
         "slug": "rocket-lab",
         "name": "Rocket Lab",
         "kind": "employer",
-        "open_count": 580
+        "open_count": 577
       },
       {
         "slug": "cesiumastro",
@@ -324,13 +324,13 @@
         "slug": "l3harris",
         "name": "L3Harris",
         "kind": "employer",
-        "open_count": 391
+        "open_count": 392
       },
       {
         "slug": "relativity-space",
         "name": "Relativity Space",
         "kind": "employer",
-        "open_count": 342
+        "open_count": 338
       },
       {
         "slug": "thales-alenia-space",
@@ -342,19 +342,19 @@
         "slug": "nasa",
         "name": "NASA",
         "kind": "employer",
-        "open_count": 324
+        "open_count": 325
       },
       {
         "slug": "ohb",
         "name": "OHB",
         "kind": "employer",
-        "open_count": 286
+        "open_count": 285
       },
       {
         "slug": "ast-spacemobile",
         "name": "AST SpaceMobile",
         "kind": "employer",
-        "open_count": 254
+        "open_count": 253
       },
       {
         "slug": "viasat",
@@ -372,25 +372,19 @@
         "slug": "bae-systems-space",
         "name": "BAE Systems",
         "kind": "employer",
-        "open_count": 223
+        "open_count": 226
       },
       {
         "slug": "voyager",
         "name": "Voyager Technologies",
         "kind": "employer",
-        "open_count": 222
+        "open_count": 221
       },
       {
         "slug": "firefly-aerospace",
         "name": "Firefly Aerospace",
         "kind": "employer",
-        "open_count": 216
-      },
-      {
-        "slug": "vast",
-        "name": "Vast",
-        "kind": "employer",
-        "open_count": 204
+        "open_count": 217
       },
       {
         "slug": "impulse-space",
@@ -399,22 +393,28 @@
         "open_count": 204
       },
       {
+        "slug": "vast",
+        "name": "Vast",
+        "kind": "employer",
+        "open_count": 201
+      },
+      {
         "slug": "iceye",
         "name": "ICEYE",
         "kind": "employer",
-        "open_count": 194
+        "open_count": 193
       },
       {
         "slug": "true-anomaly",
         "name": "True Anomaly",
         "kind": "employer",
-        "open_count": 192
+        "open_count": 189
       },
       {
         "slug": "isar-aerospace",
         "name": "Isar Aerospace",
         "kind": "employer",
-        "open_count": 183
+        "open_count": 184
       },
       {
         "slug": "united-launch-alliance",
@@ -432,7 +432,7 @@
         "slug": "astranis",
         "name": "Astranis",
         "kind": "employer",
-        "open_count": 143
+        "open_count": 144
       },
       {
         "slug": "vantor",
@@ -441,34 +441,22 @@
         "open_count": 140
       },
       {
-        "slug": "apex",
-        "name": "Apex",
-        "kind": "employer",
-        "open_count": 138
-      },
-      {
         "slug": "anyone-ai",
         "name": "Anyone AI",
         "kind": "ai-program",
         "open_count": 136
       },
       {
+        "slug": "apex",
+        "name": "Apex",
+        "kind": "employer",
+        "open_count": 133
+      },
+      {
         "slug": "karman-space-defense",
         "name": "Karman Space & Defense",
         "kind": "employer",
-        "open_count": 129
-      },
-      {
-        "slug": "caci",
-        "name": "CACI",
-        "kind": "employer",
-        "open_count": 123
-      },
-      {
-        "slug": "planet",
-        "name": "Planet",
-        "kind": "employer",
-        "open_count": 122
+        "open_count": 132
       },
       {
         "slug": "anduril",
@@ -477,8 +465,20 @@
         "open_count": 122
       },
       {
+        "slug": "planet",
+        "name": "Planet",
+        "kind": "employer",
+        "open_count": 121
+      },
+      {
         "slug": "ursa-major",
         "name": "Ursa Major",
+        "kind": "employer",
+        "open_count": 120
+      },
+      {
+        "slug": "caci",
+        "name": "CACI",
         "kind": "employer",
         "open_count": 120
       },
@@ -495,12 +495,6 @@
         "open_count": 115
       },
       {
-        "slug": "muon-space",
-        "name": "Muon Space",
-        "kind": "employer",
-        "open_count": 113
-      },
-      {
         "slug": "e-space",
         "name": "E-Space",
         "kind": "employer",
@@ -513,6 +507,12 @@
         "open_count": 110
       },
       {
+        "slug": "muon-space",
+        "name": "Muon Space",
+        "kind": "employer",
+        "open_count": 108
+      },
+      {
         "slug": "mit-lincoln-laboratory",
         "name": "MIT Lincoln Laboratory",
         "kind": "employer",
@@ -522,7 +522,7 @@
         "slug": "eutelsat",
         "name": "Eutelsat",
         "kind": "employer",
-        "open_count": 104
+        "open_count": 103
       },
       {
         "slug": "ses",
@@ -549,16 +549,16 @@
         "open_count": 92
       },
       {
-        "slug": "york-space-systems",
-        "name": "York Space Systems",
-        "kind": "employer",
-        "open_count": 87
-      },
-      {
         "slug": "frontgrade",
         "name": "Frontgrade Technologies",
         "kind": "employer",
         "open_count": 86
+      },
+      {
+        "slug": "york-space-systems",
+        "name": "York Space Systems",
+        "kind": "employer",
+        "open_count": 82
       },
       {
         "slug": "barrios-technology",
@@ -579,16 +579,16 @@
         "open_count": 79
       },
       {
+        "slug": "micro1",
+        "name": "micro1",
+        "kind": "ai-program",
+        "open_count": 79
+      },
+      {
         "slug": "asrc-federal",
         "name": "ASRC Federal",
         "kind": "employer",
         "open_count": 78
-      },
-      {
-        "slug": "general-atomics",
-        "name": "General Atomics",
-        "kind": "employer",
-        "open_count": 76
       },
       {
         "slug": "dlr",
@@ -597,14 +597,14 @@
         "open_count": 76
       },
       {
-        "slug": "micro1",
-        "name": "micro1",
-        "kind": "ai-program",
-        "open_count": 76
-      },
-      {
         "slug": "loft-orbital",
         "name": "Loft Orbital",
+        "kind": "employer",
+        "open_count": 75
+      },
+      {
+        "slug": "general-atomics",
+        "name": "General Atomics",
         "kind": "employer",
         "open_count": 75
       },
@@ -615,16 +615,16 @@
         "open_count": 74
       },
       {
-        "slug": "northwood-space",
-        "name": "Northwood Space",
-        "kind": "employer",
-        "open_count": 72
-      },
-      {
         "slug": "iridium",
         "name": "Iridium",
         "kind": "employer",
         "open_count": 72
+      },
+      {
+        "slug": "northwood-space",
+        "name": "Northwood Space",
+        "kind": "employer",
+        "open_count": 71
       },
       {
         "slug": "cowboy-space",
@@ -633,16 +633,10 @@
         "open_count": 70
       },
       {
-        "slug": "booz-allen",
-        "name": "Booz Allen Hamilton",
-        "kind": "employer",
-        "open_count": 65
-      },
-      {
         "slug": "xona-space",
         "name": "Xona Space Systems",
         "kind": "employer",
-        "open_count": 64
+        "open_count": 63
       },
       {
         "slug": "redwire",
@@ -669,28 +663,22 @@
         "open_count": 60
       },
       {
-        "slug": "virgin-galactic",
-        "name": "Virgin Galactic",
+        "slug": "booz-allen",
+        "name": "Booz Allen Hamilton",
         "kind": "employer",
-        "open_count": 56
+        "open_count": 60
       },
       {
         "slug": "space-dynamics-laboratory",
         "name": "Space Dynamics Laboratory",
         "kind": "employer",
+        "open_count": 57
+      },
+      {
+        "slug": "virgin-galactic",
+        "name": "Virgin Galactic",
+        "kind": "employer",
         "open_count": 56
-      },
-      {
-        "slug": "x-bow-systems",
-        "name": "X-Bow Systems",
-        "kind": "employer",
-        "open_count": 54
-      },
-      {
-        "slug": "space-kinetic",
-        "name": "Space Kinetic",
-        "kind": "employer",
-        "open_count": 54
       },
       {
         "slug": "sierra-lobo",
@@ -699,22 +687,22 @@
         "open_count": 53
       },
       {
+        "slug": "scitec",
+        "name": "SciTec",
+        "kind": "employer",
+        "open_count": 53
+      },
+      {
+        "slug": "oceaneering",
+        "name": "Oceaneering",
+        "kind": "employer",
+        "open_count": 52
+      },
+      {
         "slug": "bastion-technologies",
         "name": "Bastion Technologies",
         "kind": "employer",
         "open_count": 52
-      },
-      {
-        "slug": "scitec",
-        "name": "SciTec",
-        "kind": "employer",
-        "open_count": 52
-      },
-      {
-        "slug": "synspective",
-        "name": "Synspective",
-        "kind": "employer",
-        "open_count": 51
       },
       {
         "slug": "beyond-gravity",
@@ -723,8 +711,20 @@
         "open_count": 51
       },
       {
-        "slug": "ispace",
-        "name": "ispace",
+        "slug": "millennium-space-systems",
+        "name": "Millennium Space Systems",
+        "kind": "employer",
+        "open_count": 50
+      },
+      {
+        "slug": "quantum-space",
+        "name": "Quantum Space",
+        "kind": "employer",
+        "open_count": 50
+      },
+      {
+        "slug": "synspective",
+        "name": "Synspective",
         "kind": "employer",
         "open_count": 50
       },
@@ -741,22 +741,16 @@
         "open_count": 49
       },
       {
-        "slug": "oceaneering",
-        "name": "Oceaneering",
+        "slug": "ispace",
+        "name": "ispace",
         "kind": "employer",
         "open_count": 49
       },
       {
-        "slug": "quantum-space",
-        "name": "Quantum Space",
+        "slug": "space-kinetic",
+        "name": "Space Kinetic",
         "kind": "employer",
         "open_count": 49
-      },
-      {
-        "slug": "millennium-space-systems",
-        "name": "Millennium Space Systems",
-        "kind": "employer",
-        "open_count": 48
       },
       {
         "slug": "honeywell-aerospace",
@@ -777,20 +771,8 @@
         "open_count": 46
       },
       {
-        "slug": "us-space-force",
-        "name": "US Space Force",
-        "kind": "employer",
-        "open_count": 44
-      },
-      {
         "slug": "agile-space-industries",
         "name": "Agile Space Industries",
-        "kind": "employer",
-        "open_count": 44
-      },
-      {
-        "slug": "airbus-us-space-and-defense",
-        "name": "Republic Space",
         "kind": "employer",
         "open_count": 43
       },
@@ -837,10 +819,22 @@
         "open_count": 39
       },
       {
+        "slug": "us-space-force",
+        "name": "US Space Force",
+        "kind": "employer",
+        "open_count": 38
+      },
+      {
+        "slug": "airbus-us-space-and-defense",
+        "name": "Republic Space",
+        "kind": "employer",
+        "open_count": 36
+      },
+      {
         "slug": "lunar-outpost",
         "name": "Lunar Outpost",
         "kind": "employer",
-        "open_count": 37
+        "open_count": 35
       },
       {
         "slug": "peraton",
@@ -885,6 +879,12 @@
         "open_count": 31
       },
       {
+        "slug": "omitron",
+        "name": "Omitron",
+        "kind": "employer",
+        "open_count": 31
+      },
+      {
         "slug": "matter-intelligence",
         "name": "Matter Intelligence",
         "kind": "employer",
@@ -903,16 +903,16 @@
         "open_count": 30
       },
       {
-        "slug": "omitron",
-        "name": "Omitron",
-        "kind": "employer",
-        "open_count": 30
-      },
-      {
         "slug": "observable-space",
         "name": "Observable Space",
         "kind": "employer",
         "open_count": 28
+      },
+      {
+        "slug": "boeing",
+        "name": "Boeing",
+        "kind": "employer",
+        "open_count": 27
       },
       {
         "slug": "elveo-mobile",
@@ -939,12 +939,6 @@
         "open_count": 26
       },
       {
-        "slug": "boeing",
-        "name": "Boeing",
-        "kind": "employer",
-        "open_count": 25
-      },
-      {
         "slug": "blue-canyon-technologies",
         "name": "Blue Canyon Technologies",
         "kind": "employer",
@@ -953,6 +947,18 @@
       {
         "slug": "portal-space-systems",
         "name": "Portal Space Systems",
+        "kind": "employer",
+        "open_count": 25
+      },
+      {
+        "slug": "maiaspace",
+        "name": "MaiaSpace",
+        "kind": "employer",
+        "open_count": 25
+      },
+      {
+        "slug": "x-bow-systems",
+        "name": "X-Bow Systems",
         "kind": "employer",
         "open_count": 25
       },
@@ -981,14 +987,20 @@
         "open_count": 24
       },
       {
-        "slug": "maiaspace",
-        "name": "MaiaSpace",
+        "slug": "array-labs",
+        "name": "Array Labs",
         "kind": "employer",
         "open_count": 24
       },
       {
         "slug": "mynaric",
         "name": "Mynaric",
+        "kind": "employer",
+        "open_count": 24
+      },
+      {
+        "slug": "shield-ai",
+        "name": "Shield AI",
         "kind": "employer",
         "open_count": 24
       },
@@ -1011,8 +1023,8 @@
         "open_count": 23
       },
       {
-        "slug": "array-labs",
-        "name": "Array Labs",
+        "slug": "nanoavionics",
+        "name": "NanoAvionics",
         "kind": "employer",
         "open_count": 23
       },
@@ -1025,12 +1037,6 @@
       {
         "slug": "national-air-and-space-museum",
         "name": "Smithsonian National Air and Space Museum",
-        "kind": "employer",
-        "open_count": 23
-      },
-      {
-        "slug": "shield-ai",
-        "name": "Shield AI",
         "kind": "employer",
         "open_count": 23
       },
@@ -1059,12 +1065,6 @@
         "open_count": 22
       },
       {
-        "slug": "nanoavionics",
-        "name": "NanoAvionics",
-        "kind": "employer",
-        "open_count": 22
-      },
-      {
         "slug": "remoexperts",
         "name": "RemoExperts",
         "kind": "ai-program",
@@ -1077,20 +1077,26 @@
         "open_count": 21
       },
       {
+        "slug": "trinzic",
+        "name": "Trinzic",
+        "kind": "employer",
+        "open_count": 21
+      },
+      {
         "slug": "busek",
         "name": "Busek",
         "kind": "employer",
         "open_count": 21
       },
       {
-        "slug": "isispace",
-        "name": "ISISPACE",
-        "kind": "employer",
-        "open_count": 21
-      },
-      {
         "slug": "loft-federal",
         "name": "Loft Federal",
+        "kind": "employer",
+        "open_count": 20
+      },
+      {
+        "slug": "isispace",
+        "name": "ISISPACE",
         "kind": "employer",
         "open_count": 20
       },
@@ -1149,20 +1155,14 @@
         "open_count": 17
       },
       {
-        "slug": "trivector-services",
-        "name": "TriVector Services",
-        "kind": "employer",
-        "open_count": 17
-      },
-      {
-        "slug": "hubble-network",
-        "name": "Hubble Network",
+        "slug": "infleqtion",
+        "name": "Infleqtion",
         "kind": "employer",
         "open_count": 16
       },
       {
-        "slug": "infleqtion",
-        "name": "Infleqtion",
+        "slug": "orbion-space-technology",
+        "name": "Orbion Space Technology",
         "kind": "employer",
         "open_count": 16
       },
@@ -1177,6 +1177,18 @@
         "name": "Tomorrow.io",
         "kind": "employer",
         "open_count": 16
+      },
+      {
+        "slug": "mid-continent-instruments",
+        "name": "Mid-Continent Instruments and Avionics",
+        "kind": "employer",
+        "open_count": 16
+      },
+      {
+        "slug": "hubble-network",
+        "name": "Hubble Network",
+        "kind": "employer",
+        "open_count": 15
       },
       {
         "slug": "quindar",
@@ -1203,26 +1215,14 @@
         "open_count": 15
       },
       {
-        "slug": "trinzic",
-        "name": "Trinzic",
-        "kind": "employer",
-        "open_count": 15
-      },
-      {
-        "slug": "orbion-space-technology",
-        "name": "Orbion Space Technology",
-        "kind": "employer",
-        "open_count": 15
-      },
-      {
         "slug": "simera-sense",
         "name": "Simera Sense",
         "kind": "employer",
         "open_count": 15
       },
       {
-        "slug": "mid-continent-instruments",
-        "name": "Mid-Continent Instruments and Avionics",
+        "slug": "trivector-services",
+        "name": "TriVector Services",
         "kind": "employer",
         "open_count": 15
       },
@@ -1241,6 +1241,12 @@
       {
         "slug": "leonardo-drs",
         "name": "Leonardo DRS",
+        "kind": "employer",
+        "open_count": 14
+      },
+      {
+        "slug": "sidus-space",
+        "name": "Sidus Space",
         "kind": "employer",
         "open_count": 14
       },
@@ -1265,12 +1271,6 @@
       {
         "slug": "albedo",
         "name": "Albedo",
-        "kind": "employer",
-        "open_count": 13
-      },
-      {
-        "slug": "sidus-space",
-        "name": "Sidus Space",
         "kind": "employer",
         "open_count": 13
       },
@@ -1303,6 +1303,12 @@
         "name": "MMA Design",
         "kind": "employer",
         "open_count": 12
+      },
+      {
+        "slug": "revolution-space",
+        "name": "Revolution Space",
+        "kind": "employer",
+        "open_count": 11
       },
       {
         "slug": "spaceium",
@@ -1419,6 +1425,18 @@
         "open_count": 7
       },
       {
+        "slug": "hydrosat",
+        "name": "Hydrosat",
+        "kind": "employer",
+        "open_count": 7
+      },
+      {
+        "slug": "hadrian",
+        "name": "Hadrian",
+        "kind": "employer",
+        "open_count": 6
+      },
+      {
         "slug": "neworbit-space",
         "name": "NewOrbit Space",
         "kind": "employer",
@@ -1427,12 +1445,6 @@
       {
         "slug": "exolaunch",
         "name": "Exolaunch",
-        "kind": "employer",
-        "open_count": 6
-      },
-      {
-        "slug": "hydrosat",
-        "name": "Hydrosat",
         "kind": "employer",
         "open_count": 6
       },
@@ -1455,8 +1467,8 @@
         "open_count": 6
       },
       {
-        "slug": "hadrian",
-        "name": "Hadrian",
+        "slug": "usra",
+        "name": "Universities Space Research Association",
         "kind": "employer",
         "open_count": 5
       },
@@ -1469,12 +1481,6 @@
       {
         "slug": "slingshot-aerospace",
         "name": "Slingshot Aerospace",
-        "kind": "employer",
-        "open_count": 4
-      },
-      {
-        "slug": "spaceworks",
-        "name": "SpaceWorks Enterprises",
         "kind": "employer",
         "open_count": 4
       },
@@ -1509,12 +1515,6 @@
         "open_count": 4
       },
       {
-        "slug": "usra",
-        "name": "Universities Space Research Association",
-        "kind": "employer",
-        "open_count": 4
-      },
-      {
         "slug": "constellation-space",
         "name": "Constellation Space",
         "kind": "employer",
@@ -1541,6 +1541,12 @@
       {
         "slug": "epsilon3",
         "name": "Epsilon3",
+        "kind": "employer",
+        "open_count": 3
+      },
+      {
+        "slug": "spaceworks",
+        "name": "SpaceWorks Enterprises",
         "kind": "employer",
         "open_count": 3
       },
@@ -1805,8 +1811,8 @@
       "No adjustment for location, experience, shift premiums, equity or bonuses",
       "A posted range whose top is over 3.5 times its bottom is a pay scale for many jobs, not one job's pay: the rate the job title states is used instead, else the job counts as posting no pay"
     ],
-    "updated": "2026-12-28T06:05:48.125088+00:00",
-    "temporal_coverage": "2026-12-28",
+    "updated": "2026-12-29T10:55:31.936129+00:00",
+    "temporal_coverage": "2026-12-29",
     "pay_by_work_type": [
       {
         "slug": "propulsion",
@@ -1815,11 +1821,11 @@
         "unit": "per year",
         "median": 150000,
         "typical_low": 120000,
-        "typical_high": 240000,
-        "rate_samples": 227,
-        "platforms": 42,
-        "open_total": 383,
-        "unpriced": 151
+        "typical_high": 239000,
+        "rate_samples": 224,
+        "platforms": 41,
+        "open_total": 376,
+        "unpriced": 150
       },
       {
         "slug": "mechanical-structures",
@@ -1827,12 +1833,12 @@
         "currency": "USD",
         "unit": "per year",
         "median": 146000,
-        "typical_low": 115000,
+        "typical_low": 116000,
         "typical_high": 235000,
-        "rate_samples": 895,
-        "platforms": 103,
-        "open_total": 1550,
-        "unpriced": 573
+        "rate_samples": 887,
+        "platforms": 100,
+        "open_total": 1539,
+        "unpriced": 574
       },
       {
         "slug": "avionics-electrical",
@@ -1840,12 +1846,12 @@
         "currency": "USD",
         "unit": "per year",
         "median": 158000,
-        "typical_low": 126000,
+        "typical_low": 125000,
         "typical_high": 253000,
-        "rate_samples": 805,
-        "platforms": 97,
-        "open_total": 1289,
-        "unpriced": 416
+        "rate_samples": 807,
+        "platforms": 96,
+        "open_total": 1285,
+        "unpriced": 412
       },
       {
         "slug": "rf-communications",
@@ -1853,12 +1859,12 @@
         "currency": "USD",
         "unit": "per year",
         "median": 165000,
-        "typical_low": 140000,
+        "typical_low": 139000,
         "typical_high": 270000,
-        "rate_samples": 386,
-        "platforms": 68,
-        "open_total": 602,
-        "unpriced": 206
+        "rate_samples": 381,
+        "platforms": 67,
+        "open_total": 594,
+        "unpriced": 203
       },
       {
         "slug": "gnc-flight-software",
@@ -1868,9 +1874,9 @@
         "median": 165000,
         "typical_low": 136000,
         "typical_high": 265000,
-        "rate_samples": 641,
-        "platforms": 93,
-        "open_total": 1004,
+        "rate_samples": 638,
+        "platforms": 91,
+        "open_total": 999,
         "unpriced": 286
       },
       {
@@ -1881,23 +1887,23 @@
         "median": 158000,
         "typical_low": 137000,
         "typical_high": 270000,
-        "rate_samples": 1491,
-        "platforms": 103,
-        "open_total": 2540,
-        "unpriced": 726
+        "rate_samples": 1479,
+        "platforms": 101,
+        "open_total": 2527,
+        "unpriced": 723
       },
       {
         "slug": "systems-test",
         "label": "Systems, Integration & Test",
         "currency": "USD",
         "unit": "per year",
-        "median": 149000,
+        "median": 150000,
         "typical_low": 120000,
         "typical_high": 252000,
-        "rate_samples": 1420,
-        "platforms": 118,
-        "open_total": 2361,
-        "unpriced": 665
+        "rate_samples": 1408,
+        "platforms": 116,
+        "open_total": 2349,
+        "unpriced": 666
       },
       {
         "slug": "manufacturing",
@@ -1905,12 +1911,12 @@
         "currency": "USD",
         "unit": "per year",
         "median": 90000,
-        "typical_low": 68100,
+        "typical_low": 67900,
         "typical_high": 187000,
-        "rate_samples": 1311,
-        "platforms": 93,
-        "open_total": 2494,
-        "unpriced": 1069
+        "rate_samples": 1296,
+        "platforms": 92,
+        "open_total": 2477,
+        "unpriced": 1071
       },
       {
         "slug": "launch-mission-ops",
@@ -1920,9 +1926,9 @@
         "median": 132000,
         "typical_low": 110000,
         "typical_high": 225000,
-        "rate_samples": 269,
-        "platforms": 66,
-        "open_total": 484,
+        "rate_samples": 274,
+        "platforms": 65,
+        "open_total": 489,
         "unpriced": 204
       },
       {
@@ -1931,11 +1937,11 @@
         "currency": "USD",
         "unit": "per year",
         "median": 118000,
-        "typical_low": 85400,
+        "typical_low": 85000,
         "typical_high": 219000,
-        "rate_samples": 528,
-        "platforms": 70,
-        "open_total": 1032,
+        "rate_samples": 526,
+        "platforms": 71,
+        "open_total": 1023,
         "unpriced": 448
       },
       {
@@ -1947,7 +1953,7 @@
         "typical_low": 86300,
         "typical_high": 270000,
         "rate_samples": 229,
-        "platforms": 57,
+        "platforms": 56,
         "open_total": 451,
         "unpriced": 202
       },
@@ -1957,12 +1963,12 @@
         "currency": "USD",
         "unit": "per year",
         "median": 106000,
-        "typical_low": 70800,
+        "typical_low": 71100,
         "typical_high": 200000,
-        "rate_samples": 694,
+        "rate_samples": 674,
         "platforms": 83,
-        "open_total": 1475,
-        "unpriced": 738
+        "open_total": 1459,
+        "unpriced": 743
       },
       {
         "slug": "business-programs",
@@ -1972,9 +1978,9 @@
         "median": 149000,
         "typical_low": 111000,
         "typical_high": 265000,
-        "rate_samples": 1797,
-        "platforms": 126,
-        "open_total": 3367,
+        "rate_samples": 1788,
+        "platforms": 125,
+        "open_total": 3356,
         "unpriced": 1175
       },
       {
@@ -1982,12 +1988,12 @@
         "label": "AI Training for Engineers & Scientists",
         "currency": "USD",
         "unit": "per year",
-        "median": 166000,
+        "median": 167000,
         "typical_low": 83200,
-        "typical_high": 326000,
-        "rate_samples": 405,
+        "typical_high": 333000,
+        "rate_samples": 408,
         "platforms": 13,
-        "open_total": 1327,
+        "open_total": 1352,
         "unpriced": 71
       }
     ]

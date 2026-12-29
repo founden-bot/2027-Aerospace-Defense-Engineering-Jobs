@@ -1,0 +1,43 @@
+---
+title: "Software, data and IT jobs in Florida for people with experience"
+description: "30 open jobs at SpaceX, L3Harris, CesiumAstro, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+---
+
+# Software, data and IT jobs in Florida for people with experience
+
+**30 open jobs, most at SpaceX, L3Harris, CesiumAstro, Lockheed Martin. Updated Dec 29, 2026.** [All of Florida](../florida.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+
+[The whole list](../../README.md)
+
+| Company | Job | Where | Pay in the posting | Who may apply | Posted |
+|---|---|---|---|---|---|
+| **L3Harris** | [Specialist, Software Engineering](https://spacejobs.now/jobs/l3harris/specialist-software-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL and 2 more |  | US citizens only | Dec 23 |
+| **L3Harris** | [Senior Manager, Software Engineering (Technical Manager)](https://spacejobs.now/jobs/l3harris/senior-manager-software-engineering-technical-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 22 |
+| **SpaceX** | [IT Systems Administrator, Mission Systems](https://spacejobs.now/jobs/spacex/it-systems-administrator-mission-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 1 more |  | US persons, or an export license | Dec 21 |
+| **SpaceX** | [IT Systems Administrator, Mission Systems - 3rd Shift](https://spacejobs.now/jobs/spacex/it-systems-administrator-mission-systems-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 18 |
+| **CesiumAstro** | [Senior Cybersecurity Analyst](https://spacejobs.now/jobs/cesiumastro/senior-cybersecurity-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Dec 18 |
+| **L3Harris** | [Senior Specialist, Software Engineering 1](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering-1?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 18 |
+| **L3Harris** | [Senior Specialist, Software Engineering (DevOps/IAC)](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering-devops-iac?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 17 |
+| **L3Harris** | [Lead, Software Engineering](https://spacejobs.now/jobs/l3harris/lead-software-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL and 2 more |  | US citizens only | Dec 15 |
+| **United Launch Alliance** | [Ground Fluids Software Systems Engineer - Launch Operations & Integration 4](https://spacejobs.now/jobs/united-launch-alliance/ground-fluids-software-systems-engineer-launch-operations-integration-4?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $137,767–$229,612/yr | US persons, green card included | Dec 12 |
+| **United Launch Alliance** | [Ground Fluids Software Systems Engineer - Launch Operations & Integration - Level 3](https://spacejobs.now/jobs/united-launch-alliance/ground-fluids-software-systems-engineer-launch-operations-integration-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, green card included | Dec 9 |
+| **L3Harris** | [Specialist, Cyber Infrastructure Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-cyber-infrastructure-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US citizens only | Dec 7 |
+| **SpaceX** | [IT Systems Administrator](https://spacejobs.now/jobs/spacex/it-systems-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 3 |
+| **Lockheed Martin** | [Multi Functional Info Systems Analyst Sr - E3](https://spacejobs.now/jobs/lockheed-martin/multi-functional-info-systems-analyst-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $85,300–$158,300/yr | US citizens only | Nov 25 |
+| **L3Harris** | [Lead, Software Engineer - Backend /Integration - Top Secret Clearance 1](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-top-secret-clearance-1?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Nov 23 |
+| **CesiumAstro** | [Senior Network Engineer](https://spacejobs.now/jobs/cesiumastro/senior-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 3 more |  | US persons, or an export license | Nov 20 |
+| **SpaceX** | [IT Systems Engineer, Requirements and Interfaces - Mission Systems](https://spacejobs.now/jobs/spacex/it-systems-engineer-requirements-and-interfaces-mission-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Nov 17 |
+| **SpaceX** | [IT Network Infrastructure Specialist](https://spacejobs.now/jobs/spacex/it-network-infrastructure-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 1 more |  | US persons, or an export license | Nov 17 |
+| **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS/SCI](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Nov 10 |
+| **ASRC Federal** | [GPS Systems Administrator](https://spacejobs.now/jobs/asrc-federal/gps-systems-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral Space Force Station, FL |  | US citizens only | Nov 3 |
+| **L3Harris** | [Specialist, Software Engineer (Cloud Developer)](https://spacejobs.now/jobs/l3harris/specialist-software-engineer-cloud-developer?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Nov 3 |
+| **Star Catcher** | [IT Support Technician](https://spacejobs.now/jobs/star-catcher/it-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, green card included | Oct 7 |
+| **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS Clearance](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Oct 6 |
+| **SpaceX** | [Sr. Data Center Administrator](https://spacejobs.now/jobs/spacex/sr-data-center-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 26 |
+| **Lockheed Martin** | [Software Engineer, Senior](https://spacejobs.now/jobs/lockheed-martin/software-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $98,100–$182,100/yr | US citizens only | Sep 17 |
+| **SpaceX** | [Full Stack Software Engineer, Flight Software](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-flight-software?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 5 |
+| **SpaceX** | [Software Engineer](https://spacejobs.now/jobs/spacex/software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 2 more |  | US persons, or an export license | Aug 30 |
+| **SpaceX** | [Full Stack Software Engineer, Internal Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-internal-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 1 more |  | US persons, or an export license | Aug 24 |
+| **SpaceX** | [Full Stack Engineer (Application Software)](https://spacejobs.now/jobs/spacex/full-stack-engineer-application-software?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 3 more |  | US persons, or an export license | Aug 14 |
+| **SpaceX** | [OT Systems Engineer, Mission Systems](https://spacejobs.now/jobs/spacex/ot-systems-engineer-mission-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Aug 12 |
+| **Relativity Space** | [Infrastructure Engineer II](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $104,000–$156,000/yr | US persons, or an export license | Jun 26 |

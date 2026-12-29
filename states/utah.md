@@ -7,6 +7,10 @@ description: "88 open jobs at Northrop Grumman, Space Dynamics Laboratory, Karma
 
 **88 open jobs, most at Northrop Grumman, Space Dynamics Laboratory, Karman Space & Defense, L3Harris. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Utah](https://spacejobs.now/states/utah?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Manufacturing and technicians](../states/utah/manufacturing.md) (24), [Mechanical, structures and thermal](../states/utah/mechanical-structures.md) (18), [Quality and mission assurance](../states/utah/quality-safety.md) (13), [Systems, integration and test](../states/utah/systems-test.md) (12), [Avionics and electrical](../states/utah/avionics-electrical.md) (5), [Software, data and IT](../states/utah/ground-software.md) (5)
+
+**By city:** [Corinne, UT](../cities/corinne-ut.md) (29), [North Logan, UT](../cities/north-logan-ut.md) (20), [Roy, UT](../cities/roy-ut.md) (11), [Salt Lake City, UT](../cities/salt-lake-city-ut.md) (9), [Clearfield, UT](../cities/clearfield-ut.md) (7), [Magna, UT](../cities/magna-ut.md) (6)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

@@ -1,0 +1,37 @@
+---
+title: "Experienced aerospace and defense engineering jobs in Wallops Island, VA"
+description: "24 open jobs at Rocket Lab, Peraton, Trinzic, ASRC Federal and others, with stated pay and who may apply. Updated every day."
+---
+
+# Experienced aerospace and defense engineering jobs in Wallops Island, VA
+
+**24 open jobs, most at Rocket Lab, Peraton, Trinzic, ASRC Federal. Updated Dec 29, 2026.** [All of Virginia](../states/virginia.md).
+
+[The whole list](../README.md)
+
+| Company | Job | Where | Pay in the posting | Who may apply | Posted |
+|---|---|---|---|---|---|
+| **Rocket Lab** | [Senior Vehicle Integration and Test Technician](https://spacejobs.now/jobs/rocket-lab/senior-vehicle-integration-and-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $30–$40/hr | US persons, or an export license | Dec 23 |
+| **Rocket Lab** | [Senior Mechanical Technician](https://spacejobs.now/jobs/rocket-lab/senior-mechanical-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $38–$45/hr | US persons, or an export license | Dec 17 |
+| **Rocket Lab** | [Manager, Ground Systems Engineering](https://spacejobs.now/jobs/rocket-lab/manager-ground-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $134,000–$236,000/yr | US persons, or an export license | Dec 16 |
+| **ASRC Federal** | [Environmental Health & Safety Specialist (supporting NASA, U.S. Navy)](https://spacejobs.now/jobs/asrc-federal/environmental-health-safety-specialist-supporting-nasa-u-s-navy?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA |  | No citizenship limit stated | Dec 11 |
+| **Trinzic** | [Pressure Vessel System (PVS) Engineer](https://spacejobs.now/jobs/trinzic/pressure-vessel-system-pvs-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $39.68–$109.58/hr | No citizenship limit stated | Dec 11 |
+| **Trinzic** | [Engineering Technician IV](https://spacejobs.now/jobs/trinzic/engineering-technician-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $42.48–$70.43/hr | No citizenship limit stated | Dec 11 |
+| **Rocket Lab** | [Ground Systems Engineer II - Structures & Mechanisms](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineer-ii-structures-mechanisms?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $87,000–$133,000/yr | US persons, or an export license | Dec 4 |
+| **Rocket Lab** | [Senior Ground Systems Engineer - Structures & Mechanisms](https://spacejobs.now/jobs/rocket-lab/senior-ground-systems-engineer-structures-mechanisms?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $100,000–$164,000/yr | US persons, or an export license | Dec 4 |
+| **Rocket Lab** | [Ground Systems Engineer II - Fluids](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineer-ii-fluids?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $87,000–$133,000/yr | US persons, or an export license | Dec 4 |
+| **Rocket Lab** | [Senior Ground Systems Engineer – Fluids](https://spacejobs.now/jobs/rocket-lab/senior-ground-systems-engineer-fluids?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $100,000–$164,000/yr | US persons, or an export license | Dec 4 |
+| **Rocket Lab** | [Test and Launch Operations Engineer II - Vehicle](https://spacejobs.now/jobs/rocket-lab/test-and-launch-operations-engineer-ii-vehicle?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $87,000–$133,000/yr | US persons, or an export license | Dec 4 |
+| **Rocket Lab** | [Senior Test and Launch Operations Engineer I - Avionics](https://spacejobs.now/jobs/rocket-lab/senior-test-and-launch-operations-engineer-i-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $100,000–$164,000/yr | US persons, or an export license | Dec 4 |
+| **Rocket Lab** | [Senior Test and Launch Operations Engineer I - Vehicle](https://spacejobs.now/jobs/rocket-lab/senior-test-and-launch-operations-engineer-i-vehicle?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $100,000–$164,000/yr | US persons, or an export license | Dec 4 |
+| **Peraton** | [Electrical Engineer](https://spacejobs.now/jobs/peraton/electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA |  | US citizens only | Dec 1 |
+| **BAE Systems** | [SPY Radar Technician](https://spacejobs.now/jobs/bae-systems-space/spy-radar-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA |  | US citizens only | Dec 1 |
+| **Rocket Lab** | [Senior Test and Launch Operations Engineer I - Launch Pad](https://spacejobs.now/jobs/rocket-lab/senior-test-and-launch-operations-engineer-i-launch-pad?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $100,000–$152,000/yr | US persons, or an export license | Nov 17 |
+| **Rocket Lab** | [Lead, Test & Launch Operations Engineer - Vehicle](https://spacejobs.now/jobs/rocket-lab/lead-test-launch-operations-engineer-vehicle?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $107,000–$174,000/yr | US persons, or an export license | Nov 3 |
+| **Rocket Lab** | [Lead, Test & Launch Operations Engineer – Avionics](https://spacejobs.now/jobs/rocket-lab/lead-test-launch-operations-engineer-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $107,000–$174,000/yr | US persons, or an export license | Nov 3 |
+| **Rocket Lab** | [Lead, Test & Launch Operations Engineer - Launch Pad](https://spacejobs.now/jobs/rocket-lab/lead-test-launch-operations-engineer-launch-pad?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $107,000–$174,000/yr | US persons, or an export license | Nov 3 |
+| **Rocket Lab** | [Test and Launch Operations Engineer II - Launch Pad](https://spacejobs.now/jobs/rocket-lab/test-and-launch-operations-engineer-ii-launch-pad?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $94,000–$133,000/yr | US persons, or an export license | Oct 30 |
+| **Rocket Lab** | [Test and Launch Operations Engineer II - Avionics](https://spacejobs.now/jobs/rocket-lab/test-and-launch-operations-engineer-ii-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $94,000–$133,000/yr | US persons, or an export license | Oct 21 |
+| **Peraton** | [Senior GNC Engineer (NASA Sounding Rocket Program)](https://spacejobs.now/jobs/peraton/senior-gnc-engineer-nasa-sounding-rocket-program?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA |  | US citizens only | Oct 18 |
+| **Peraton** | [Integration & Test Systems Engineer (Mid-Sr. Level ) - Space Programs](https://spacejobs.now/jobs/peraton/integration-test-systems-engineer-mid-sr-level-space-programs?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA |  | US citizens only | Sep 24 |
+| **Rocket Lab** | [Senior Vehicle Integration Engineer](https://spacejobs.now/jobs/rocket-lab/senior-vehicle-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA and 1 more | $108,800–$224,275/yr | US persons, or an export license | Dec 2025 |

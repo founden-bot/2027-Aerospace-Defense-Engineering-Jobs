@@ -3,7 +3,7 @@
 
 SpaceJobs.Now reads each space and defense company's own careers site nightly and files every open job with its kind of
 work, its level, its stated pay and who may apply. This script reads those files and writes this repository's README.md, its
-pages by state (and by specialty), and data/jobs.csv. Standard library only. Run: python3 scripts/update.py
+pages by state, specialty, city and employer, and data/jobs.csv. Standard library only. Run: python3 scripts/update.py
 
 Which list it writes follows from the repository's name (LISTS). One list a specialty was drawn up and not made (29 Dec 2026):
 assistants open a job because a person asks for it, whatever list on GitHub holds it, and the specialties are pages here.
@@ -68,8 +68,12 @@ STATES = {
     "West Virginia": "WV", "Wisconsin": "WI", "Wyoming": "WY",
 }
 STATE_NAME = {code: name for name, code in STATES.items()}
-# GitHub shows the first 512,000 bytes of a file: a table that is longer is cut in the middle of a row.
-SHOWN_BYTES = 500_000
+# The longest any page here may be. An assistant that opens a page for someone reads its first 100,000 characters, and a
+# front page of 499,000 bytes was left out of the page GitHub sends altogether (0 of its 1,751 jobs were in it, 29 Dec 2026;
+# one of 341,000 still was). So every page is short, a longer list goes on in parts, and smaller pages hold the rest.
+SHOWN_BYTES = 88_000
+# The fewest jobs a page of its own is made for.
+FEWEST = 5
 # ---------------------------------------------------------------------------------------------------------------------
 
 
@@ -121,11 +125,28 @@ def pay_of(job):
     return cell(re.sub(r"\s*•.*$", "", job.get("pay") or ""))
 
 
+def place_of(job):
+    """The first place the posting names, its town and its state, either None ("Burlingame, California", "Austin, TX and 1 more")."""
+    parts = [p.strip() for p in re.sub(r"\s+and \d+ more$", "", job.get("where") or "").split(",")]
+    code = parts[-1] if parts[-1] in STATE_NAME else STATES.get(parts[-1])
+    return (parts[-2] if code and len(parts) > 1 and parts[-2] else None), code
+
+
 def state_of(job):
-    """The state of the first place the posting names, or None ("Burlingame, California", "Austin, TX and 1 more")."""
-    where = re.sub(r"\s+and \d+ more$", "", job.get("where") or "").strip()
-    last = where.split(",")[-1].strip()
-    return last if last in STATE_NAME else STATES.get(last)
+    return place_of(job)[1]
+
+
+def slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def grouped(jobs, key):
+    """The jobs by what `key` says of each, the groups that earn a page of their own, the largest first."""
+    out = {}
+    for j in jobs:
+        if key(j):
+            out.setdefault(key(j), []).append(j)
+    return sorted(((k, own) for k, own in out.items() if len(own) >= FEWEST), key=lambda x: (-len(x[1]), str(x[0])))
 
 
 def row(job, today):
@@ -155,6 +176,15 @@ def share_out(sections, room, today):
     return [own[:n] for own, n in zip(lines, taken)]
 
 
+def in_turn(jobs):
+    """The same jobs with every employer's newest before anyone's second, for a table too short to hold them all."""
+    met, turn = {}, []
+    for j in jobs:
+        met[j["employer"]] = met.get(j["employer"], 0) + 1
+        turn.append(met[j["employer"]])
+    return [j for _, j in sorted(zip(turn, jobs), key=lambda x: x[0])]
+
+
 def employers_of(jobs):
     count = {}
     for j in jobs:
@@ -170,12 +200,38 @@ def write(path, lines, title=None, description=None):
         f.write("\n".join(front + lines) + "\n")
 
 
-def table_page(path, title, jobs, lead, today):
+def listed(entries, here=""):
+    """Links to pages of this list with how many jobs each holds. `here` is the way back to the front from the page they stand on."""
+    return ", ".join(f"[{cell(words)}]({here}{path}.md) ({n:,})" for path, words, n in entries)
+
+
+def table_page(path, title, jobs, lead, today, more=()):
+    """One page of jobs, the newest first, in as many parts as it takes to keep each short enough to be read whole.
+    `more`: the smaller pages the same jobs are shared over, each (heading, entries), named above the table."""
     top = [name for _, name, _ in employers_of(jobs)][:4]
-    head = [f"# {title}", "", f"**{len(jobs):,} open jobs, most at {', '.join(top)}. Updated {today:%b} {today.day}, {today.year}.** {lead}", "", "[The whole list](../README.md)", ""] + HEAD
-    rows = share_out([("", jobs)], SHOWN_BYTES - size(head) - 500, today)[0]
-    write(path, head + rows, title, f"{len(jobs):,} open jobs at {', '.join(top)} and others, with stated pay and who may apply. Updated every day.")
-    return path[:-3]
+    here = "../" * path.count("/")
+    intro = [f"# {title}", "", f"**{len(jobs):,} open jobs, most at {', '.join(top)}. Updated {today:%b} {today.day}, {today.year}.** {lead}", ""]
+    for heading, entries in more:
+        if entries:
+            intro += [f"**{heading}:** " + listed(entries, here), ""]
+    lines = [row(j, today) for j in jobs]
+    parts = [[]]
+    room = SHOWN_BYTES - size(intro) - size(HEAD) - 1500
+    for line in lines:
+        if size(parts[-1]) + len(line.encode()) + 1 > room:
+            parts.append([])
+            room = SHOWN_BYTES - size(HEAD) - 2500
+        parts[-1].append(line)
+    name = lambda i: path if i == 0 else f"{path}-{i + 1}"
+    for i, own in enumerate(parts):
+        way = f"[The whole list]({here}README.md)"
+        if len(parts) > 1:
+            first = sum(map(len, parts[:i])) + 1
+            way += f" | Jobs {first:,} to {first + len(own) - 1:,} of {len(jobs):,} | Part " + ", ".join(str(n + 1) if n == i else f"[{n + 1}]({name(n).split('/')[-1]}.md)" for n in range(len(parts)))
+        head = intro if i == 0 else [f"# {title}, part {i + 1}", "", f"Updated {today:%b} {today.day}, {today.year}.", ""]
+        write(name(i) + ".md", head + [way, ""] + HEAD + own, title if i == 0 else f"{title}, part {i + 1}",
+              f"{len(jobs):,} open jobs at {', '.join(top)} and others, with stated pay and who may apply. Updated every day.")
+    return [name(i) for i in range(len(parts))]
 
 
 def main():
@@ -191,20 +247,33 @@ def main():
     sections = [(name, own) for name, own in sections if own]
     anchor = lambda name: re.sub(r"[^a-z0-9 -]", "", name.lower()).replace(" ", "-")
 
-    pages, by_state = [], {}
-    for j in jobs:
-        if state_of(j):
-            by_state.setdefault(state_of(j), []).append(j)
-    states = sorted(((code, own) for code, own in by_state.items() if len(own) >= 5), key=lambda x: (-len(x[1]), x[0]))
-    slug = lambda code: STATE_NAME[code].lower().replace(" ", "-")
+    # Every way to a job that has enough of them for a page: its state, its specialty, the two together, its town, its employer.
+    what = CONFIG["what"][0].upper() + CONFIG["what"][1:]
+    pages = []
+    kind_of = lambda j: j["kind"]
+    in_state = lambda code, kind=None: f"states/{slug(STATE_NAME[code])}" + (f"/{kind}" if kind else "")
+    states = grouped(jobs, state_of)
+    kinds = grouped(jobs, kind_of)
+    towns = grouped(jobs, lambda j: place_of(j) if all(place_of(j)) else None)
+    hirers = grouped(jobs, lambda j: (j["employer"], j["company"]))
+    of_state = {code: grouped(own, kind_of) for code, own in states}
+    town_entry = lambda t, own: (f"cities/{slug(t[0] + ' ' + t[1])}", f"{t[0]}, {t[1]}", len(own))
     for code, own in states:
         name = STATE_NAME[code]
-        pages.append(table_page(f"states/{slug(code)}.md", f"{CONFIG['what'][0].upper() + CONFIG['what'][1:]} in {name}", own,
-                                f"A job in several places is listed under the first one its posting names. More: [space jobs in {name}]({link('/states/' + slug(code))}).", today))
-    for kind in CONFIG["kinds"]:
-        own = [j for j in jobs if j["kind"] == kind]
-        if own:
-            pages.append(table_page(f"specialties/{kind}.md", f"{FIELDS[kind]} jobs for people with experience", own, f"[The same jobs with filters]({link('/roles/' + kind)}).", today))
+        pages += table_page(in_state(code), f"{what} in {name}", own,
+                            f"A job in several places is listed under the first one its posting names. More: [space jobs in {name}]({link('/states/' + slug(name))}).", today,
+                            [("By specialty", [(in_state(code, k), FIELDS[k], len(v)) for k, v in of_state[code]]), ("By city", [town_entry(t, v) for t, v in towns if t[1] == code][:40])])
+        for kind, some in of_state[code]:
+            pages += table_page(in_state(code, kind), f"{FIELDS[kind]} jobs in {name} for people with experience", some,
+                                f"[All of {name}]({'../' + slug(name)}.md), or [{FIELDS[kind]} in every state](../../specialties/{kind}.md).", today)
+    for kind, own in kinds:
+        pages += table_page(f"specialties/{kind}", f"{FIELDS[kind]} jobs for people with experience", own, f"[The same work with filters]({link('/roles/' + kind)}).", today,
+                            [("By state", [(in_state(code, kind), STATE_NAME[code], len(v)) for code, _ in states for k, v in of_state[code] if k == kind])])
+    for (town, code), own in towns:
+        pages += table_page(f"cities/{slug(town + ' ' + code)}", f"{what} in {cell(town)}, {code}", own, f"[All of {STATE_NAME[code]}](../{in_state(code)}.md).", today)
+    for (key, name), own in hirers:
+        pages += table_page(f"employers/{key}", f"{cell(name)}: open jobs for engineers and technicians with experience", own,
+                            f"More about the employer: [pay, places and all its jobs]({link('/employers/' + key)}).", today)
 
     said = {}
     for j in jobs:
@@ -216,27 +285,31 @@ def main():
         f"**{len(jobs):,} open jobs at {len(companies)} employers, {with_pay:,} with the pay in the posting. Updated {today:%b} {today.day}, {today.year}.**", "",
         f"[SpaceJobs.Now]({link('/')}), a free job board for the space industry, reads each employer's own careers site every night, and this list follows twice a day. A job leaves it when the employer takes it down. Each link opens the job's page: the whole posting, what it asks for and how to apply.", "",
     ]
-    head += ["**Jump to:** " + ", ".join(f"[{name}](#{anchor(name)}) ({len(own):,})" for name, own in sections) + ", [by state](#by-state), [employers](#employers), [who may apply](#who-may-apply)", ""]
+    head += ["**Jump to:** " + ", ".join(f"[{name}](#{anchor(name)}) ({len(own):,})" for name, own in sections) + ", [by state](#by-state), [by city](#by-city), [employers](#employers), [who may apply](#who-may-apply)", ""]
+    head += ["## By state", "", "By the first place each posting names. Each state's page goes on by specialty and by city.", "", listed([(in_state(code), STATE_NAME[code], len(own)) for code, own in states]), "",
+             "## By city", "", listed([town_entry(t, own) for t, own in towns][:120]), "",
+             "## Employers", "", listed([(f"employers/{key}", name, len(own)) for (key, name), own in hirers]), ""]
     head += ["**Go further on SpaceJobs.Now:** " + ", ".join(f"[{words}]({link(path)})" for path, words in CONFIG["pages"]), ""]
 
-    foot = ["", "## By state", "", "By the first place each posting names.", "", ", ".join(f"[{STATE_NAME[code]}](states/{slug(code)}.md) ({len(own):,})" for code, own in states), "",
-            "## Employers", "", "| Employer | Open jobs here |", "|---|---|"]
-    foot += [f"| [{cell(name)}]({link('/employers/' + s)}) | {n:,} |" for s, name, n in companies[:40]]
+    foot = []
     foot += ["", "## Who may apply", "", "What each posting itself states, read line by line. A US person is a US citizen, a green card holder, a refugee or someone with asylum. Where a posting states nothing, many defense employers still limit the job, so ask before you count on it.", "",
              "| Who may apply | Open jobs here |", "|---|---|"]
     foot += [f"| {says} | {n:,} |" for says, n in sorted(said.items(), key=lambda x: -x[1])]
     foot += ["", f"Which jobs a passport and a visa leave open: [check yours]({link('/space-jobs-non-us-citizens')}).", "",
              "## Our other lists", ""] + [f"- [{words}]({url})" for url, words in OTHERS]
-    foot += ["", "## The list as data", "", "[data/jobs.csv](data/jobs.csv) holds every job above and those the tables have no room for. Free to reuse with credit to SpaceJobs.Now (CC BY 4.0).", "",
+    foot += ["", "## The list as data", "", "[data/jobs.csv](data/jobs.csv) holds every job of the list. Free to reuse with credit to SpaceJobs.Now (CC BY 4.0).", "",
              "An employer we should read? Open an issue with its careers page."]
 
-    shell = [line for name, _ in sections for line in ["", f"## {name}", "", "x" * 160, ""] + HEAD]
-    rows = share_out(sections, SHOWN_BYTES - size(head) - size(foot) - size(shell), today)
+    def heading(name, own, shown=0):
+        kind = next(k for k, label in FIELDS.items() if label == name)
+        near = [(in_state(code, kind), STATE_NAME[code], len(v)) for code, _ in states for k, v in of_state[code] if k == kind][:8]
+        return ["", f"## {name}", "", f"{shown:,} of the {len(own):,} open, each employer's newest first. All of them: [{name}](specialties/{kind}.md). By state: {listed(near)}.", ""] + HEAD
+
+    shell = [line for name, own in sections for line in heading(name, own)]
+    rows = share_out([(name, in_turn(own)) for name, own in sections], SHOWN_BYTES - size(head) - size(foot) - size(shell), today)
     body = []
     for (name, own), shown in zip(sections, rows):
-        kind = next(k for k, label in FIELDS.items() if label == name)
-        more = f" All {len(own):,}: [{name}](specialties/{kind}.md)." if len(shown) < len(own) else ""
-        body += ["", f"## {name}", "", (f"{len(own):,} open, the newest first." if len(shown) == len(own) else f"The newest {len(shown):,} of {len(own):,} open." + more), ""] + HEAD + shown
+        body += heading(name, own, len(shown)) + shown
     write("README.md", head + body[1:] + foot)
 
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
@@ -245,10 +318,15 @@ def main():
         out.writerow(["company", "job", "where", "state", "pay", "who_may_apply", "specialty", "level", "posted", "url"])
         for j in sorted(jobs, key=lambda j: j["path"]):  # by address, so a day's change is the lines that changed
             out.writerow([cell(j["company"]), cell(j["title"]), j.get("where") or "", state_of(j) or "", pay_of(j), j.get("says") or "", FIELDS[j["kind"]], LEVEL_WORD[j["level"]], (j.get("postedAt") or "")[:10], SITE + j["path"]])
-    for folder in ("states", "specialties"):  # a page whose jobs are gone goes too
-        for old in os.listdir(os.path.join(ROOT, folder)) if os.path.isdir(os.path.join(ROOT, folder)) else []:
-            if f"{folder}/{old[:-3]}" not in pages:
-                os.remove(os.path.join(ROOT, folder, old))
+    kept = set(pages)
+    for folder in ("states", "specialties", "cities", "employers"):  # a page whose jobs are gone goes too
+        for at, _, files in os.walk(os.path.join(ROOT, folder)):
+            for old in files:
+                if os.path.relpath(os.path.join(at, old), ROOT)[:-3] not in kept:
+                    os.remove(os.path.join(at, old))
+    longest = max(os.path.getsize(os.path.join(ROOT, f)) for f in ["README.md"] + [p + ".md" for p in pages])
+    if longest > SHOWN_BYTES + 4_000:
+        raise SystemExit(f"a page is {longest:,} bytes long: keeping the last list")
     base = f"https://{OWNER}.github.io/{REPO}/"
     write("data/pages.txt", [base] + [base + p for p in pages])
     write("_config.yml", [f"title: \"{CONFIG['title']}\"", f"description: \"{CONFIG['intro']}\"", "theme: jekyll-theme-primer", f"url: https://{OWNER}.github.io", f"baseurl: /{REPO}",

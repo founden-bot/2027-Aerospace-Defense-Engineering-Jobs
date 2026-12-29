@@ -7,6 +7,10 @@ description: "13 open jobs at Lockheed Martin, SpaceX, Voyager Technologies, Bas
 
 **13 open jobs, most at Lockheed Martin, SpaceX, Voyager Technologies, Bastion Technologies. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Louisiana](https://spacejobs.now/states/louisiana?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Manufacturing and technicians](../states/louisiana/manufacturing.md) (6), [Quality and mission assurance](../states/louisiana/quality-safety.md) (6)
+
+**By city:** [New Orleans, LA](../cities/new-orleans-la.md) (6)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

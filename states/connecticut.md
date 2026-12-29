@@ -7,6 +7,10 @@ description: "43 open jobs at Enjet Aero, CACI, SpaceX, RTX and others, with sta
 
 **43 open jobs, most at Enjet Aero, CACI, SpaceX, RTX. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Connecticut](https://spacejobs.now/states/connecticut?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Manufacturing and technicians](../states/connecticut/manufacturing.md) (20), [Quality and mission assurance](../states/connecticut/quality-safety.md) (11), [Mechanical, structures and thermal](../states/connecticut/mechanical-structures.md) (6)
+
+**By city:** [Bloomfield, CT](../cities/bloomfield-ct.md) (16), [Danbury, CT](../cities/danbury-ct.md) (15), [Manchester, CT](../cities/manchester-ct.md) (5)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

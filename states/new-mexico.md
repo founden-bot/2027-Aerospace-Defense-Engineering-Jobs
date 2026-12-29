@@ -7,6 +7,10 @@ description: "70 open jobs at Virgin Galactic, Rocket Lab, Peraton, Sierra Lobo 
 
 **70 open jobs, most at Virgin Galactic, Rocket Lab, Peraton, Sierra Lobo. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in New Mexico](https://spacejobs.now/states/new-mexico?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Manufacturing and technicians](../states/new-mexico/manufacturing.md) (14), [Systems, integration and test](../states/new-mexico/systems-test.md) (12), [Software, data and IT](../states/new-mexico/ground-software.md) (11), [Mechanical, structures and thermal](../states/new-mexico/mechanical-structures.md) (11), [Quality and mission assurance](../states/new-mexico/quality-safety.md) (7), [Launch and mission operations](../states/new-mexico/launch-mission-ops.md) (6)
+
+**By city:** [Albuquerque, NM](../cities/albuquerque-nm.md) (28), [Las Cruces, NM](../cities/las-cruces-nm.md) (19), [Truth or Consequences, NM](../cities/truth-or-consequences-nm.md) (19)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

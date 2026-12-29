@@ -7,6 +7,10 @@ description: "63 open jobs at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grum
 
 **63 open jobs, most at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grumman. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Ohio](https://spacejobs.now/states/ohio?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Manufacturing and technicians](../states/ohio/manufacturing.md) (27), [Software, data and IT](../states/ohio/ground-software.md) (8), [Science, imaging and Earth data](../states/ohio/science-imaging.md) (7), [Systems, integration and test](../states/ohio/systems-test.md) (6), [Avionics and electrical](../states/ohio/avionics-electrical.md) (5), [Quality and mission assurance](../states/ohio/quality-safety.md) (5)
+
+**By city:** [Huber Heights, OH](../cities/huber-heights-oh.md) (15), [Mason, OH](../cities/mason-oh.md) (13), [Cleveland, OH](../cities/cleveland-oh.md) (11), [Dayton, OH](../cities/dayton-oh.md) (7), [Sandusky, OH](../cities/sandusky-oh.md) (6)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

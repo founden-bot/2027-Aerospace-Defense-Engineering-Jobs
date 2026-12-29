@@ -1,0 +1,64 @@
+---
+title: "Enjet Aero: open jobs for engineers and technicians with experience"
+description: "51 open jobs at Enjet Aero and others, with stated pay and who may apply. Updated every day."
+---
+
+# Enjet Aero: open jobs for engineers and technicians with experience
+
+**51 open jobs, most at Enjet Aero. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/enjet-aero?utm_source=github&utm_medium=aerospace-engineering-list).
+
+[The whole list](../README.md)
+
+| Company | Job | Where | Pay in the posting | Who may apply | Posted |
+|---|---|---|---|---|---|
+| **Enjet Aero** | [CNC Machinist - Weekend Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Sullivan, MO |  | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [CNC Machinist - Weekend Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-weekend-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Sullivan, MO |  | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [Quality Inspector - Night Shift](https://spacejobs.now/jobs/enjet-aero/quality-inspector-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH and 2 more |  | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [Quality Inspector](https://spacejobs.now/jobs/enjet-aero/quality-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH and 1 more |  | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [Quality Inspector - Weekend Shift](https://spacejobs.now/jobs/enjet-aero/quality-inspector-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH and 1 more |  | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [CNC Machine Operator](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH and 1 more |  | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [Brazing Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/brazing-operator-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH |  | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [CNC Machinist 3rd Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25–$40/hr | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [CNC Milling Machinist](https://spacejobs.now/jobs/enjet-aero/cnc-milling-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT and 1 more | $25–$40/hr | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [CNC Machinist - Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT and 2 more |  | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [Quality Control Inspector - Night Shift](https://spacejobs.now/jobs/enjet-aero/quality-control-inspector-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25–$35/hr | No citizenship limit stated | Dec 21 |
+| **Enjet Aero** | [CNC Turning Machinist - Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-turning-machinist-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Manchester, CT | $30–$35/hr | No citizenship limit stated | Dec 15 |
+| **Enjet Aero** | [Sheet Metal Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/sheet-metal-operator-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Malden, MA |  | No citizenship limit stated | Dec 15 |
+| **Enjet Aero** | [EDM Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/edm-operator-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH |  | No citizenship limit stated | Dec 15 |
+| **Enjet Aero** | [Tool & Die Maker - Weekend Shift](https://spacejobs.now/jobs/enjet-aero/tool-die-maker-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH |  | US persons, green card included | Dec 15 |
+| **Enjet Aero** | [TIG Welder](https://spacejobs.now/jobs/enjet-aero/tig-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH and 2 more |  | No citizenship limit stated | Dec 15 |
+| **Enjet Aero** | [Laser Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/laser-operator-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH |  | No citizenship limit stated | Dec 15 |
+| **Enjet Aero** | [Manufacturing Engineer](https://spacejobs.now/jobs/enjet-aero/manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH |  | No visa sponsorship | Dec 15 |
+| **Enjet Aero** | [Quality Control Inspector](https://spacejobs.now/jobs/enjet-aero/quality-control-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT and 1 more |  | No citizenship limit stated | Dec 15 |
+| **Enjet Aero** | [Director of QMS & Compliance](https://spacejobs.now/jobs/enjet-aero/director-of-qms-compliance?utm_source=github&utm_medium=aerospace-engineering-list) | Terre Haute, IN and 8 more |  | No citizenship limit stated | Dec 15 |
+| **Enjet Aero** | [CNC Turning Machinist](https://spacejobs.now/jobs/enjet-aero/cnc-turning-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25–$40/hr | No citizenship limit stated | Dec 15 |
+| **Enjet Aero** | [CNC Milling & Turning Machinist](https://spacejobs.now/jobs/enjet-aero/cnc-milling-turning-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Newington, CT | $23–$34/hr | No citizenship limit stated | Dec 15 |
+| **Enjet Aero** | [TIG Welder - Night Shift](https://spacejobs.now/jobs/enjet-aero/tig-welder-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH and 1 more |  | No citizenship limit stated | Dec 7 |
+| **Enjet Aero** | [CNC Machine Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Erie, PA and 1 more |  | No citizenship limit stated | Dec 7 |
+| **Enjet Aero** | [Senior Manufacturing & Process Engineer](https://spacejobs.now/jobs/enjet-aero/senior-manufacturing-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Malden, MA |  | No citizenship limit stated | Dec 7 |
+| **Enjet Aero** | [CNC Machine Operator - Weekend Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-weekend-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Erie, PA |  | No citizenship limit stated | Dec 1 |
+| **Enjet Aero** | [CMM Operator - 3rd Shift](https://spacejobs.now/jobs/enjet-aero/cmm-operator-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $21–$33/hr | US persons, green card included | Dec 1 |
+| **Enjet Aero** | [Assembly Technician](https://spacejobs.now/jobs/enjet-aero/assembly-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25–$35/hr | No citizenship limit stated | Dec 1 |
+| **Enjet Aero** | [CNC Milling Machinist - Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-milling-machinist-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Manchester, CT and 1 more |  | No citizenship limit stated | Dec 1 |
+| **Enjet Aero** | [Sheet Metal Mechanic](https://spacejobs.now/jobs/enjet-aero/sheet-metal-mechanic?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25–$38/hr | No citizenship limit stated | Nov 23 |
+| **Enjet Aero** | [CNC Machine Operator - Weekend Nights Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-weekend-nights-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Terre Haute, IN |  | No citizenship limit stated | Nov 23 |
+| **Enjet Aero** | [Quality Project Specialist](https://spacejobs.now/jobs/enjet-aero/quality-project-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Farmington, CT |  | No citizenship limit stated | Nov 23 |
+| **Enjet Aero** | [Tool & Die Maker/Manual Machinist](https://spacejobs.now/jobs/enjet-aero/tool-die-maker-manual-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $28–$40/hr | No citizenship limit stated | Nov 23 |
+| **Enjet Aero** | [Manual Operator](https://spacejobs.now/jobs/enjet-aero/manual-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH |  | No citizenship limit stated | Nov 23 |
+| **Enjet Aero** | [Welding Inspector](https://spacejobs.now/jobs/enjet-aero/welding-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Malden, MA |  | No citizenship limit stated | Nov 18 |
+| **Enjet Aero** | [Press Operator](https://spacejobs.now/jobs/enjet-aero/press-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Malden, MA and 1 more |  | No citizenship limit stated | Nov 18 |
+| **Enjet Aero** | [Press Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/press-operator-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Manchester, CT |  | No citizenship limit stated | Nov 18 |
+| **Enjet Aero** | [CMM Programmer](https://spacejobs.now/jobs/enjet-aero/cmm-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | New Britain, CT and 3 more |  | US persons, green card included | Nov 17 |
+| **Enjet Aero** | [Manufacturing & Process Engineer - PPAP](https://spacejobs.now/jobs/enjet-aero/manufacturing-process-engineer-ppap?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $80,000–$125,000/yr | No citizenship limit stated | Nov 16 |
+| **Enjet Aero** | [Deburr Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/deburr-operator-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Terre Haute, IN and 1 more |  | No citizenship limit stated | Nov 16 |
+| **Enjet Aero** | [Bench Operator](https://spacejobs.now/jobs/enjet-aero/bench-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH |  | No citizenship limit stated | Nov 16 |
+| **Enjet Aero** | [Manufacturing & Process Engineer](https://spacejobs.now/jobs/enjet-aero/manufacturing-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Malden, MA and 1 more |  | No citizenship limit stated | Nov 16 |
+| **Enjet Aero** | [CNC Milling Supervisor](https://spacejobs.now/jobs/enjet-aero/cnc-milling-supervisor?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT |  | No citizenship limit stated | Nov 12 |
+| **Enjet Aero** | [Bench Operator - Night Shift](https://spacejobs.now/jobs/enjet-aero/bench-operator-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH |  | No citizenship limit stated | Nov 12 |
+| **Enjet Aero** | [CNC Machine Operator (Lathe)](https://spacejobs.now/jobs/enjet-aero/cnc-machine-operator-lathe?utm_source=github&utm_medium=aerospace-engineering-list) | Erie, PA |  | No citizenship limit stated | Nov 11 |
+| **Enjet Aero** | ["Class A" Sheet Metal Mechanic & Hand Qualifier](https://spacejobs.now/jobs/enjet-aero/class-a-sheet-metal-mechanic-hand-qualifier?utm_source=github&utm_medium=aerospace-engineering-list) | Manchester, CT |  | No citizenship limit stated | Nov 11 |
+| **Enjet Aero** | [CNC Set-Up/Programmer](https://spacejobs.now/jobs/enjet-aero/cnc-set-up-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | Manchester, CT | $110,000–$130,000/yr | No citizenship limit stated | Nov 11 |
+| **Enjet Aero** | [Heat Treat Operator - Weekend Shift](https://spacejobs.now/jobs/enjet-aero/heat-treat-operator-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huber Heights, OH |  | No citizenship limit stated | Nov 11 |
+| **Enjet Aero** | [Quality Manager](https://spacejobs.now/jobs/enjet-aero/quality-manager?utm_source=github&utm_medium=aerospace-engineering-list) | New Britain, CT | $100,000–$140,000/yr | No citizenship limit stated | Oct 19 |
+| **Enjet Aero** | [Quality Engineer](https://spacejobs.now/jobs/enjet-aero/quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | New Britain, CT | $80,000–$120,000/yr | No citizenship limit stated | Oct 15 |
+| **Enjet Aero** | [Quality Control Inspector - First Piece Inspector](https://spacejobs.now/jobs/enjet-aero/quality-control-inspector-first-piece-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | New Britain, CT | $25–$42/hr | No citizenship limit stated | Oct 8 |

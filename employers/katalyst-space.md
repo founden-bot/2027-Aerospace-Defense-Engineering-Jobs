@@ -1,0 +1,36 @@
+---
+title: "Katalyst Space Technologies: open jobs for engineers and technicians with experience"
+description: "23 open jobs at Katalyst Space Technologies and others, with stated pay and who may apply. Updated every day."
+---
+
+# Katalyst Space Technologies: open jobs for engineers and technicians with experience
+
+**23 open jobs, most at Katalyst Space Technologies. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/katalyst-space?utm_source=github&utm_medium=aerospace-engineering-list).
+
+[The whole list](../README.md)
+
+| Company | Job | Where | Pay in the posting | Who may apply | Posted |
+|---|---|---|---|---|---|
+| **Katalyst Space Technologies** | [Embedded Systems Engineer II](https://spacejobs.now/jobs/katalyst-space/embedded-systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $115,000–$150,000/yr | Ask about citizenship | Dec 21 |
+| **Katalyst Space Technologies** | [Senior Electrical Harness Engineer](https://spacejobs.now/jobs/katalyst-space/senior-electrical-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $130,000–$180,000/yr | Ask about citizenship | Dec 21 |
+| **Katalyst Space Technologies** | [Senior RF Systems Engineer](https://spacejobs.now/jobs/katalyst-space/senior-rf-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $130,000–$180,000/yr | Ask about citizenship | Dec 21 |
+| **Katalyst Space Technologies** | [Senior Structural Dynamics Engineer](https://spacejobs.now/jobs/katalyst-space/senior-structural-dynamics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $130,000–$170,000/yr | Ask about citizenship | Dec 21 |
+| **Katalyst Space Technologies** | [Mission Operations Manager](https://spacejobs.now/jobs/katalyst-space/mission-operations-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $155,000–$220,000/yr | Ask about citizenship | Dec 21 |
+| **Katalyst Space Technologies** | [Senior Robotics Engineer](https://spacejobs.now/jobs/katalyst-space/senior-robotics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $130,000–$190,000/yr | Ask about citizenship | Dec 21 |
+| **Katalyst Space Technologies** | [Manufacturing Engineer II](https://spacejobs.now/jobs/katalyst-space/manufacturing-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $85,000–$125,000/yr | Ask about citizenship | Dec 21 |
+| **Katalyst Space Technologies** | [AI&T Mechanical Technician II](https://spacejobs.now/jobs/katalyst-space/ai-t-mechanical-technician-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $28/hr | Ask about citizenship | Dec 21 |
+| **Katalyst Space Technologies** | [FPGA Engineer II](https://spacejobs.now/jobs/katalyst-space/fpga-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $105,000–$170,000/yr | Ask about citizenship | Nov 18 |
+| **Katalyst Space Technologies** | [3D Harness Engineer](https://spacejobs.now/jobs/katalyst-space/3d-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $110,000–$135,000/yr | Ask about citizenship | Sep 22 |
+| **Katalyst Space Technologies** | [Flight Software Engineer](https://spacejobs.now/jobs/katalyst-space/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $105,000–$150,000/yr | US persons, green card included | Sep 8 |
+| **Katalyst Space Technologies** | [Senior Electrical Engineer, Avionics](https://spacejobs.now/jobs/katalyst-space/senior-electrical-engineer-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $145,000–$180,000/yr | Ask about citizenship | Aug 17 |
+| **Katalyst Space Technologies** | [Flight Software Engineer II, Space Systems](https://spacejobs.now/jobs/katalyst-space/flight-software-engineer-ii-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $115,000–$155,000/yr | Ask about citizenship | Aug 17 |
+| **Katalyst Space Technologies** | [Avionics Technician](https://spacejobs.now/jobs/katalyst-space/avionics-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $60,000–$90,000/yr | Ask about citizenship | Aug 17 |
+| **Katalyst Space Technologies** | [Principal Guidance, Navigation, and Control Engineer](https://spacejobs.now/jobs/katalyst-space/principal-guidance-navigation-and-control-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $180,000–$280,000/yr | Ask about citizenship | Jul 24 |
+| **Katalyst Space Technologies** | [Senior Guidance, Navigation, and Control Engineer](https://spacejobs.now/jobs/katalyst-space/senior-guidance-navigation-and-control-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $140,000–$240,000/yr | Ask about citizenship | Jul 24 |
+| **Katalyst Space Technologies** | [Mechanical Engineer II, Space Systems](https://spacejobs.now/jobs/katalyst-space/mechanical-engineer-ii-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $110,000–$140,000/yr | Ask about citizenship | Jun 30 |
+| **Katalyst Space Technologies** | [Principal Systems Engineer](https://spacejobs.now/jobs/katalyst-space/principal-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $140,000–$205,000/yr | Ask about citizenship | Jun 30 |
+| **Katalyst Space Technologies** | [Avionics Manager, Spacecraft](https://spacejobs.now/jobs/katalyst-space/avionics-manager-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $177,000–$217,000/yr | Ask about citizenship | Jun 30 |
+| **Katalyst Space Technologies** | [Senior Guidance, Navigation, and Control Engineer, Space Systems](https://spacejobs.now/jobs/katalyst-space/senior-guidance-navigation-and-control-engineer-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $140,000–$240,000/yr | Ask about citizenship | May 6 |
+| **Katalyst Space Technologies** | [Senior/Principal Navigation Engineer, Spacecraft](https://spacejobs.now/jobs/katalyst-space/senior-principal-navigation-engineer-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $150,000–$200,000/yr | Ask about citizenship | May 6 |
+| **Katalyst Space Technologies** | [Quality Engineer](https://spacejobs.now/jobs/katalyst-space/quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $110,000–$145,000/yr | Ask about citizenship | Feb 2026 |
+| **Katalyst Space Technologies** | [Director of Engineering, Spacecraft](https://spacejobs.now/jobs/katalyst-space/director-of-engineering-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $195,000–$260,000/yr | Ask about citizenship | Feb 2026 |

@@ -7,6 +7,10 @@ description: "294 open jobs at Northrop Grumman, Elveo Mobile, Rocket Lab, HawkE
 
 **294 open jobs, most at Northrop Grumman, Elveo Mobile, Rocket Lab, HawkEye 360. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Virginia](https://spacejobs.now/states/virginia?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Systems, integration and test](../states/virginia/systems-test.md) (71), [Software, data and IT](../states/virginia/ground-software.md) (68), [Launch and mission operations](../states/virginia/launch-mission-ops.md) (33), [GNC and flight software](../states/virginia/gnc-flight-software.md) (28), [Mechanical, structures and thermal](../states/virginia/mechanical-structures.md) (24), [RF, antennas and satellite communications](../states/virginia/rf-communications.md) (22), [Avionics and electrical](../states/virginia/avionics-electrical.md) (21), [Manufacturing and technicians](../states/virginia/manufacturing.md) (11), [Science, imaging and Earth data](../states/virginia/science-imaging.md) (8), [Quality and mission assurance](../states/virginia/quality-safety.md) (5)
+
+**By city:** [Dulles, VA](../cities/dulles-va.md) (56), [Chantilly, VA](../cities/chantilly-va.md) (52), [Herndon, VA](../cities/herndon-va.md) (46), [Arlington, VA](../cities/arlington-va.md) (31), [Wallops Island, VA](../cities/wallops-island-va.md) (24), [Reston, VA](../cities/reston-va.md) (22), [McLean, VA](../cities/mclean-va.md) (17), [Springfield, VA](../cities/springfield-va.md) (14), [Sterling, VA](../cities/sterling-va.md) (8), [Alexandria, VA](../cities/alexandria-va.md) (5)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

@@ -7,6 +7,8 @@ description: "19 open jobs at Viasat, Lockheed Martin, SpaceWorks Enterprises, L
 
 **19 open jobs, most at Viasat, Lockheed Martin, SpaceWorks Enterprises, Leidos. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Georgia](https://spacejobs.now/states/georgia?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By city:** [Duluth, GA](../cities/duluth-ga.md) (11)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

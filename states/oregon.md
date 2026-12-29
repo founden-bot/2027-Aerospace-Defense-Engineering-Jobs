@@ -7,6 +7,8 @@ description: "6 open jobs at Karman Space & Defense and others, with stated pay 
 
 **6 open jobs, most at Karman Space & Defense. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Oregon](https://spacejobs.now/states/oregon?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By city:** [Wilsonville, OR](../cities/wilsonville-or.md) (5)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

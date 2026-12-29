@@ -7,6 +7,10 @@ description: "15 open jobs at Orbion Space Technology, CACI, Observable Space an
 
 **15 open jobs, most at Orbion Space Technology, CACI, Observable Space. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Michigan](https://spacejobs.now/states/michigan?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Propulsion](../states/michigan/propulsion.md) (5)
+
+**By city:** [Houghton, MI](../cities/houghton-mi.md) (11)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

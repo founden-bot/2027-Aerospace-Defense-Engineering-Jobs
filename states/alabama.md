@@ -7,6 +7,10 @@ description: "174 open jobs at Lockheed Martin, United Launch Alliance, TriVecto
 
 **174 open jobs, most at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Alabama](https://spacejobs.now/states/alabama?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Manufacturing and technicians](../states/alabama/manufacturing.md) (37), [Quality and mission assurance](../states/alabama/quality-safety.md) (31), [Mechanical, structures and thermal](../states/alabama/mechanical-structures.md) (27), [Systems, integration and test](../states/alabama/systems-test.md) (23), [Avionics and electrical](../states/alabama/avionics-electrical.md) (21), [Propulsion](../states/alabama/propulsion.md) (13), [Software, data and IT](../states/alabama/ground-software.md) (12)
+
+**By city:** [Huntsville, AL](../cities/huntsville-al.md) (111), [Decatur, AL](../cities/decatur-al.md) (32), [Courtland, AL](../cities/courtland-al.md) (27)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

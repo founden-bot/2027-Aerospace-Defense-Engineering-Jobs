@@ -7,6 +7,10 @@ description: "45 open jobs at SpaceX, Bluestaq, Northwood Space, Anduril and oth
 
 **45 open jobs, most at SpaceX, Bluestaq, Northwood Space, Anduril. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in District of Columbia](https://spacejobs.now/states/district-of-columbia?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Software, data and IT](../states/district-of-columbia/ground-software.md) (32)
+
+**By city:** [Washington, DC](../cities/washington-dc.md) (45)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

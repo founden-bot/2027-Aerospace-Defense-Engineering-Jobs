@@ -7,6 +7,10 @@ description: "125 open jobs at Lockheed Martin, Voyager Technologies, Frontgrade
 
 **125 open jobs, most at Lockheed Martin, Voyager Technologies, Frontgrade Technologies, Enjet Aero. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Pennsylvania](https://spacejobs.now/states/pennsylvania?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Software, data and IT](../states/pennsylvania/ground-software.md) (46), [Manufacturing and technicians](../states/pennsylvania/manufacturing.md) (19), [Systems, integration and test](../states/pennsylvania/systems-test.md) (18), [Mechanical, structures and thermal](../states/pennsylvania/mechanical-structures.md) (14), [Avionics and electrical](../states/pennsylvania/avionics-electrical.md) (11), [Science, imaging and Earth data](../states/pennsylvania/science-imaging.md) (5)
+
+**By city:** [King of Prussia, PA](../cities/king-of-prussia-pa.md) (92), [Pittsburgh, PA](../cities/pittsburgh-pa.md) (24)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

@@ -7,6 +7,10 @@ description: "10 open jobs at Quantum Space, Agile Space Industries and others, 
 
 **10 open jobs, most at Quantum Space, Agile Space Industries. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Oklahoma](https://spacejobs.now/states/oklahoma?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Manufacturing and technicians](../states/oklahoma/manufacturing.md) (7)
+
+**By city:** [Tulsa, OK](../cities/tulsa-ok.md) (10)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

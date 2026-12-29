@@ -7,6 +7,8 @@ description: "6 open jobs at Mid-Continent Instruments and Avionics and others, 
 
 **6 open jobs, most at Mid-Continent Instruments and Avionics. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Kansas](https://spacejobs.now/states/kansas?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By city:** [Wichita, KS](../cities/wichita-ks.md) (6)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

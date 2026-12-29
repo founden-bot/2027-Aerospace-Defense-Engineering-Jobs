@@ -7,6 +7,8 @@ description: "7 open jobs at Iridium, York Space Systems, Lockheed Martin, North
 
 **7 open jobs, most at Iridium, York Space Systems, Lockheed Martin, Northrop Grumman. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in North Dakota](https://spacejobs.now/states/north-dakota?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By city:** [Grand Forks AFB, ND](../cities/grand-forks-afb-nd.md) (5)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

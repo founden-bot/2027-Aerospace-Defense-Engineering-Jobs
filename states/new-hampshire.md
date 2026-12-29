@@ -7,6 +7,10 @@ description: "23 open jobs at Frontgrade Technologies, Mercury Systems, BAE Syst
 
 **23 open jobs, most at Frontgrade Technologies, Mercury Systems, BAE Systems. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in New Hampshire](https://spacejobs.now/states/new-hampshire?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Manufacturing and technicians](../states/new-hampshire/manufacturing.md) (18)
+
+**By city:** [Exeter, NH](../cities/exeter-nh.md) (20)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

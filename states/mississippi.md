@@ -7,6 +7,8 @@ description: "47 open jobs at Rocket Lab, L3Harris, Relativity Space, Lockheed M
 
 **47 open jobs, most at Rocket Lab, L3Harris, Relativity Space, Lockheed Martin. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Mississippi](https://spacejobs.now/states/mississippi?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Manufacturing and technicians](../states/mississippi/manufacturing.md) (14), [Quality and mission assurance](../states/mississippi/quality-safety.md) (13), [Systems, integration and test](../states/mississippi/systems-test.md) (9)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

@@ -7,6 +7,10 @@ description: "167 open jobs at AST SpaceMobile, Quantum Space, Rocket Lab, North
 
 **167 open jobs, most at AST SpaceMobile, Quantum Space, Rocket Lab, Northrop Grumman. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Maryland](https://spacejobs.now/states/maryland?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Systems, integration and test](../states/maryland/systems-test.md) (33), [Manufacturing and technicians](../states/maryland/manufacturing.md) (27), [Avionics and electrical](../states/maryland/avionics-electrical.md) (21), [Mechanical, structures and thermal](../states/maryland/mechanical-structures.md) (21), [Software, data and IT](../states/maryland/ground-software.md) (17), [GNC and flight software](../states/maryland/gnc-flight-software.md) (12), [RF, antennas and satellite communications](../states/maryland/rf-communications.md) (10), [Launch and mission operations](../states/maryland/launch-mission-ops.md) (8), [Science, imaging and Earth data](../states/maryland/science-imaging.md) (8), [Quality and mission assurance](../states/maryland/quality-safety.md) (6)
+
+**By city:** [Lanham, MD](../cities/lanham-md.md) (28), [Rockville, MD](../cities/rockville-md.md) (26), [Laurel, MD](../cities/laurel-md.md) (22), [Middle River, MD](../cities/middle-river-md.md) (22), [Linthicum Heights, MD](../cities/linthicum-heights-md.md) (14), [Severn, MD](../cities/severn-md.md) (14), [Baltimore, MD](../cities/baltimore-md.md) (7), [Bethesda, MD](../cities/bethesda-md.md) (7), [Greenbelt, MD](../cities/greenbelt-md.md) (5)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

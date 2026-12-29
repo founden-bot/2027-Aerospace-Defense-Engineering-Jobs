@@ -7,6 +7,10 @@ description: "10 open jobs at Voyager Technologies and others, with stated pay a
 
 **10 open jobs, most at Voyager Technologies. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Nevada](https://spacejobs.now/states/nevada?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**By specialty:** [Systems, integration and test](../states/nevada/systems-test.md) (5)
+
+**By city:** [Reno, NV](../cities/reno-nv.md) (10)
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

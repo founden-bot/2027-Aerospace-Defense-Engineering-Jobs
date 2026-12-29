@@ -5,7 +5,8 @@ SpaceJobs.Now reads each space and defense company's own careers site nightly an
 work, its level, its stated pay and who may apply. This script reads those files and writes this repository's README.md, its
 pages by state (and by specialty), and data/jobs.csv. Standard library only. Run: python3 scripts/update.py
 
-The same script runs in every one of these repositories: which list it writes follows from the repository's name (LISTS).
+Which list it writes follows from the repository's name (LISTS). One list a specialty was drawn up and not made (29 Dec 2026):
+assistants open a job because a person asks for it, whatever list on GitHub holds it, and the specialties are pages here.
 """
 import concurrent.futures
 import csv
@@ -42,57 +43,13 @@ FIELDS = {
 MAIN = "2027-Aerospace-Defense-Engineering-Jobs"
 LISTS = {
     MAIN: {
-        "medium": "aerospace-engineering-list", "kinds": list(FIELDS), "levels": ["experienced", "senior"], "split": "kind",
+        "medium": "aerospace-engineering-list", "kinds": list(FIELDS), "levels": ["experienced", "senior"],
         "title": "Aerospace and Defense Engineering Jobs, 2027",
         "what": "experienced aerospace and defense engineering jobs",
         "intro": "Open jobs in the United States for engineers and technicians with experience: rockets, satellites, spacecraft, missile defense and the ground systems behind them, by specialty, with the pay each posting states and whether it is open to US citizens only, to US persons or to anyone.",
         "pages": [("/aerospace-hiring-2027", "Who is hiring in aerospace in 2027, with pay and clearance by specialty"), ("/disciplines", "Twelve engineering disciplines: what each asks for and pays"), ("/pay", "Posted pay by kind of work"), ("/calculators/aerospace-salary-clearance-calculator", "What a clearance adds to aerospace pay"), ("/clearance", "Pay and hiring by security clearance")],
     },
-    "GNC-and-Flight-Software-Jobs-2027": {
-        "medium": "gnc-list", "kinds": ["gnc-flight-software"], "levels": ["experienced", "senior", "entry"], "split": "level",
-        "title": "GNC and Flight Software Engineer Jobs, 2027",
-        "what": "guidance, navigation and control (GNC) and flight software jobs",
-        "intro": "Open US jobs in guidance, navigation and control (GNC), flight dynamics, state estimation, autonomy and embedded flight software, for spacecraft, launch vehicles and missiles, with the pay each posting states and who may apply.",
-        "pages": [("/roles/gnc-flight-software", "Every GNC and flight software job, with filters"), ("/disciplines/gnc-flight-controls", "What GNC teams ask for, and who is hiring"), ("/disciplines/avionics-embedded-flight-software", "Embedded flight software: the stacks and the employers")],
-    },
-    "Propulsion-Engineer-Jobs-2027": {
-        "medium": "propulsion-list", "kinds": ["propulsion"], "levels": ["experienced", "senior", "entry"], "split": "level",
-        "title": "Propulsion Engineer Jobs, 2027",
-        "what": "rocket and spacecraft propulsion jobs",
-        "intro": "Open US jobs in liquid rocket engines, turbomachinery, combustion, solid rocket motors, electric propulsion and engine test, at launch companies, engine makers and defense contractors, with the pay each posting states and who may apply.",
-        "pages": [("/roles/propulsion", "Every propulsion job, with filters"), ("/disciplines/propulsion-rocket-engines", "What propulsion teams ask for, and who is hiring")],
-    },
-    "Avionics-and-Electrical-Engineer-Aerospace-Jobs-2027": {
-        "medium": "avionics-list", "kinds": ["avionics-electrical"], "levels": ["experienced", "senior", "entry"], "split": "level",
-        "title": "Avionics and Electrical Engineer Jobs in Aerospace, 2027",
-        "what": "avionics and electrical engineering jobs in space and defense",
-        "intro": "Open US jobs in avionics, power electronics, FPGA and digital design, circuit boards, harnesses and electrical ground equipment, for satellites, rockets and defense systems, with the pay each posting states and who may apply.",
-        "pages": [("/roles/avionics-electrical", "Every avionics and electrical job, with filters"), ("/disciplines/avionics-embedded-flight-software", "What avionics teams ask for, and who is hiring")],
-    },
-    "RF-and-Satellite-Communications-Jobs-2027": {
-        "medium": "rf-list", "kinds": ["rf-communications"], "levels": ["experienced", "senior", "entry"], "split": "level",
-        "title": "RF and Satellite Communications Engineer Jobs, 2027",
-        "what": "RF, antenna and satellite communications jobs",
-        "intro": "Open US jobs in RF hardware, phased arrays and antennas, RFIC and MMIC design, modems, link budgets and payload electronics, for satellite networks and defense systems, with the pay each posting states and who may apply.",
-        "pages": [("/roles/rf-communications", "Every RF and communications job, with filters"), ("/disciplines/satcom-rf-payload", "What satcom and payload teams ask for, and who is hiring")],
-    },
-    "Aerospace-Mechanical-Engineer-Jobs-2027": {
-        "medium": "mechanical-list", "kinds": ["mechanical-structures"], "levels": ["experienced", "senior", "entry"], "split": "level",
-        "title": "Aerospace Mechanical and Structural Engineer Jobs, 2027",
-        "what": "mechanical, structures and thermal engineering jobs in aerospace",
-        "intro": "Open US jobs in mechanical design, structures and stress analysis, thermal, mechanisms, composites and fluid systems, for spacecraft, launch vehicles and aircraft, with the pay each posting states and who may apply.",
-        "pages": [("/roles/mechanical-structures", "Every mechanical, structures and thermal job, with filters"), ("/disciplines/thermal-structural-fea", "What structures and thermal teams ask for, and who is hiring")],
-    },
-    "Space-Systems-and-Test-Engineer-Jobs-2027": {
-        "medium": "systems-list", "kinds": ["systems-test"], "levels": ["experienced", "senior", "entry"], "split": "level",
-        "title": "Space Systems and Test Engineer Jobs, 2027",
-        "what": "systems engineering, integration and test jobs in space and defense",
-        "intro": "Open US jobs in systems engineering, model-based systems engineering (MBSE), assembly, integration and test (AIT), and verification, for spacecraft, launch vehicles and defense programs, with the pay each posting states and who may apply.",
-        "pages": [("/roles/systems-test", "Every systems and test job, with filters"), ("/disciplines/systems-engineering-mbse", "What systems teams ask for, and who is hiring")],
-    },
 }
-# The lists of this family that exist: a list links only to these (one is added here once its repository is public).
-PUBLIC = [MAIN]
 # Our lists for people who are not experienced engineers, or who look for something else first.
 OTHERS = [
     ("https://github.com/spacejobsnow/Cleared-Space-Jobs", "Space jobs that name a security clearance"),
@@ -100,8 +57,7 @@ OTHERS = [
     ("https://github.com/spacejobsnow/Summer2027-Space-Internships", "Summer 2027 space internships"),
     ("https://github.com/spacejobsnow/Space-Jobs-for-International-Students", "Space jobs open to people who are not US citizens"),
 ]
-LEVELS = {"experienced": "Engineers with a few years of experience", "senior": "Senior, staff, principal and lead engineers", "entry": "First jobs after a degree"}
-LEVEL_WORD = {"experienced": "Experienced", "senior": "Senior", "entry": "First job"}
+LEVEL_WORD = {"experienced": "Experienced", "senior": "Senior"}
 STATES = {
     "Alabama": "AL", "Alaska": "AK", "Arizona": "AZ", "Arkansas": "AR", "California": "CA", "Colorado": "CO", "Connecticut": "CT", "Delaware": "DE",
     "District of Columbia": "DC", "Florida": "FL", "Georgia": "GA", "Hawaii": "HI", "Idaho": "ID", "Illinois": "IL", "Indiana": "IN", "Iowa": "IA",
@@ -222,22 +178,6 @@ def table_page(path, title, jobs, lead, today):
     return path[:-3]
 
 
-def pay_line(kinds):
-    """What the postings of one kind of work pay, by the site's own reading of them (spacejobs.now/pay)."""
-    if len(kinds) != 1:
-        return None
-    try:
-        found = next((w for w in get(f"{SITE}/pay.json")["pay_by_work_type"] if w["slug"] == kinds[0]), None)
-    except Exception as e:  # the pay page being down never stops the list
-        print("no pay read:", e)
-        return None
-    if not found or not found.get("median"):
-        return None
-    k = lambda n: f"${round(n / 1000):,},000"
-    return (f"**Pay:** the middle posting pays {k(found['median'])} a year; most run from {k(found['typical_low'])} to {k(found['typical_high'])}, over the "
-            f"{found['rate_samples']:,} postings that state it, first jobs and senior ones together ([how it is read]({link('/pay')})).")
-
-
 def main():
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date()
@@ -247,10 +187,7 @@ def main():
     companies = employers_of(jobs)
     with_pay = sum(1 for j in jobs if pay_of(j))
 
-    if CONFIG["split"] == "kind":
-        sections = [(FIELDS[k], [j for j in jobs if j["kind"] == k]) for k in CONFIG["kinds"]]
-    else:
-        sections = [(LEVELS[level], [j for j in jobs if j["level"] == level]) for level in CONFIG["levels"]]
+    sections = [(FIELDS[k], [j for j in jobs if j["kind"] == k]) for k in CONFIG["kinds"]]
     sections = [(name, own) for name, own in sections if own]
     anchor = lambda name: re.sub(r"[^a-z0-9 -]", "", name.lower()).replace(" ", "-")
 
@@ -264,26 +201,21 @@ def main():
         name = STATE_NAME[code]
         pages.append(table_page(f"states/{slug(code)}.md", f"{CONFIG['what'][0].upper() + CONFIG['what'][1:]} in {name}", own,
                                 f"A job in several places is listed under the first one its posting names. More: [space jobs in {name}]({link('/states/' + slug(code))}).", today))
-    if CONFIG["split"] == "kind":
-        for kind in CONFIG["kinds"]:
-            own = [j for j in jobs if j["kind"] == kind]
-            if own:
-                pages.append(table_page(f"specialties/{kind}.md", f"{FIELDS[kind]} jobs for people with experience", own, f"[The same jobs with filters]({link('/roles/' + kind)}).", today))
+    for kind in CONFIG["kinds"]:
+        own = [j for j in jobs if j["kind"] == kind]
+        if own:
+            pages.append(table_page(f"specialties/{kind}.md", f"{FIELDS[kind]} jobs for people with experience", own, f"[The same jobs with filters]({link('/roles/' + kind)}).", today))
 
     said = {}
     for j in jobs:
         if j.get("says"):
             said[j["says"]] = said.get(j["says"], 0) + 1
-    others = [(f"https://github.com/{OWNER}/{r}", LISTS[r]["title"]) for r in PUBLIC if r != REPO] + OTHERS
 
     head = [
         f"# {CONFIG['title']}", "", CONFIG["intro"], "",
         f"**{len(jobs):,} open jobs at {len(companies)} employers, {with_pay:,} with the pay in the posting. Updated {today:%b} {today.day}, {today.year}.**", "",
         f"[SpaceJobs.Now]({link('/')}), a free job board for the space industry, reads each employer's own careers site every night, and this list follows twice a day. A job leaves it when the employer takes it down. Each link opens the job's page: the whole posting, what it asks for and how to apply.", "",
     ]
-    pay = pay_line(CONFIG["kinds"])
-    if pay:
-        head += [pay, ""]
     head += ["**Jump to:** " + ", ".join(f"[{name}](#{anchor(name)}) ({len(own):,})" for name, own in sections) + ", [by state](#by-state), [employers](#employers), [who may apply](#who-may-apply)", ""]
     head += ["**Go further on SpaceJobs.Now:** " + ", ".join(f"[{words}]({link(path)})" for path, words in CONFIG["pages"]), ""]
 
@@ -294,7 +226,7 @@ def main():
              "| Who may apply | Open jobs here |", "|---|---|"]
     foot += [f"| {says} | {n:,} |" for says, n in sorted(said.items(), key=lambda x: -x[1])]
     foot += ["", f"Which jobs a passport and a visa leave open: [check yours]({link('/space-jobs-non-us-citizens')}).", "",
-             "## Our other lists", ""] + [f"- [{words}]({url})" for url, words in others]
+             "## Our other lists", ""] + [f"- [{words}]({url})" for url, words in OTHERS]
     foot += ["", "## The list as data", "", "[data/jobs.csv](data/jobs.csv) holds every job above and those the tables have no room for. Free to reuse with credit to SpaceJobs.Now (CC BY 4.0).", "",
              "An employer we should read? Open an issue with its careers page."]
 
@@ -302,8 +234,8 @@ def main():
     rows = share_out(sections, SHOWN_BYTES - size(head) - size(foot) - size(shell), today)
     body = []
     for (name, own), shown in zip(sections, rows):
-        kind = next((k for k, label in FIELDS.items() if label == name), None)
-        more = f" All {len(own):,}: [{name}](specialties/{kind}.md)." if kind and len(shown) < len(own) else ""
+        kind = next(k for k, label in FIELDS.items() if label == name)
+        more = f" All {len(own):,}: [{name}](specialties/{kind}.md)." if len(shown) < len(own) else ""
         body += ["", f"## {name}", "", (f"{len(own):,} open, the newest first." if len(shown) == len(own) else f"The newest {len(shown):,} of {len(own):,} open." + more), ""] + HEAD + shown
     write("README.md", head + body[1:] + foot)
 

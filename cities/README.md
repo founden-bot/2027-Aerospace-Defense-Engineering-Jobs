@@ -1,8 +1,3 @@
----
-title: "Experienced aerospace and defense engineering jobs, by city"
-description: "Experienced aerospace and defense engineering jobs, by city: every one with a page of its own."
----
-
 # Experienced aerospace and defense engineering jobs, by city
 
 With 5 open jobs or more, the most first. Updated Dec 29, 2026. [The whole list](../README.md)

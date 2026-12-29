@@ -281,7 +281,7 @@ def main():
     for folder, title, entries in (("cities", f"{what}, by city", [town_entry(t, own) for t, own in towns]),
                                    ("employers", f"{what}, by employer", [(f"employers/{key}", name, len(own)) for (key, name), own in hirers])):
         write(f"{folder}/README.md", [f"# {title}", "", f"With {FEWEST} open jobs or more, the most first. Updated {today:%b} {today.day}, {today.year}. [The whole list](../README.md)", ""]
-              + [f"- [{cell(words)}]({path.split('/')[-1]}.md) ({n:,})" for path, words, n in entries], title, f"{title}: every one with a page of its own.")
+              + [f"- [{cell(words)}]({path.split('/')[-1]}.md) ({n:,})" for path, words, n in entries])  # no front matter: with it, the list's web copy serves no page at the folder's address
         pages.append(f"{folder}/README")
 
     said = {}

@@ -11,9 +11,9 @@ description: "138 open jobs at Northrop Grumman, Viasat, General Dynamics Missio
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Northrop Grumman** | [Principal Electrical Engineer 4 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-4-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr |  | Dec 27 |
-| **Northrop Grumman** | [Principal Electrical Engineer 3 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-3-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr |  | Dec 27 |
-| **Northrop Grumman** | [Electrical Engineer 2 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-2-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr |  | Dec 27 |
+| **Northrop Grumman** | [Principal Electrical Engineer 4 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-4-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 27 |
+| **Northrop Grumman** | [Principal Electrical Engineer 3 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-3-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 27 |
+| **Northrop Grumman** | [Electrical Engineer 2 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-2-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 27 |
 | **Rocket Lab** | [Senior Mechanical Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ and 3 more |  | US citizens only | Dec 23 |
 | **Rocket Lab** | [Senior Mechanical Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-mechanical-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ and 3 more |  | US citizens only | Dec 23 |
 | **Northrop Grumman** | [Principal Systems Engineer (AHT#)](https://spacejobs.now/jobs/northrop-grumman/principal-systems-engineer-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 23 |

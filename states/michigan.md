@@ -11,7 +11,7 @@ description: "15 open jobs at Orbion Space Technology, CACI, Observable Space an
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Orbion Space Technology** | [Electrical Test Engineer](https://spacejobs.now/jobs/orbion-space-technology/electrical-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houghton, MI |  |  | Dec 28 |
+| **Orbion Space Technology** | [Electrical Test Engineer](https://spacejobs.now/jobs/orbion-space-technology/electrical-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houghton, MI |  | US persons, green card included | Dec 28 |
 | **Orbion Space Technology** | [Mechanical Test Engineer - Vibration & Environmental Testing](https://spacejobs.now/jobs/orbion-space-technology/mechanical-test-engineer-vibration-environmental-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Houghton, MI |  | US persons, green card included | Dec 22 |
 | **Orbion Space Technology** | [Senior Project Engineer](https://spacejobs.now/jobs/orbion-space-technology/senior-project-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houghton, MI |  | US persons, green card included | Dec 5 |
 | **Orbion Space Technology** | [Project Engineer](https://spacejobs.now/jobs/orbion-space-technology/project-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houghton, MI |  | US persons, green card included | Dec 4 |

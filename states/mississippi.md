@@ -11,8 +11,8 @@ description: "47 open jobs at Rocket Lab, L3Harris, Relativity Space, Lockheed M
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **L3Harris** | [Manufacturing Technician C](https://spacejobs.now/jobs/l3harris/manufacturing-technician-c?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more |  |  | Dec 29 |
-| **L3Harris** | [Manufacturing Technician B](https://spacejobs.now/jobs/l3harris/manufacturing-technician-b?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more |  |  | Dec 29 |
+| **L3Harris** | [Manufacturing Technician C](https://spacejobs.now/jobs/l3harris/manufacturing-technician-c?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more |  | US citizens only | Dec 29 |
+| **L3Harris** | [Manufacturing Technician B](https://spacejobs.now/jobs/l3harris/manufacturing-technician-b?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more |  | US citizens only | Dec 29 |
 | **Lockheed Martin** | [Manufacturing Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 3 more | $70,500–$163,700/yr | US citizens only | Dec 23 |
 | **Rocket Lab** | [Test Operations Electrical Technician II/III](https://spacejobs.now/jobs/rocket-lab/test-operations-electrical-technician-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US persons, or an export license | Dec 23 |
 | **L3Harris** | [Senior Manager, Quality](https://spacejobs.now/jobs/l3harris/senior-manager-quality?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | Ask about citizenship | Dec 23 |
@@ -34,7 +34,7 @@ description: "47 open jobs at Rocket Lab, L3Harris, Relativity Space, Lockheed M
 | **Relativity Space** | [System Administrator II](https://spacejobs.now/jobs/relativity-space/system-administrator-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Mississippi | $86,000–$128,000/yr | US persons, or an export license | Nov 16 |
 | **Lockheed Martin** | [Technician - Quality Control Spec - N3](https://spacejobs.now/jobs/lockheed-martin/technician-quality-control-spec-n3?utm_source=github&utm_medium=aerospace-engineering-list) | MS | $50,300–$93,300/yr | US citizens only | Nov 16 |
 | **Lockheed Martin** | [Industrial Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 4 more | $85,300–$178,100/yr | US citizens only | Nov 16 |
-| **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 2 more |  | US citizens only | Nov 9 |
+| **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Nov 9 |
 | **Lockheed Martin** | [Technician - Calibration Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-calibration-sr-n2?utm_source=github&utm_medium=aerospace-engineering-list) | MS | $41,900–$77,700/yr | US citizens only | Nov 5 |
 | **Relativity Space** | [Quality Engineer II](https://spacejobs.now/jobs/relativity-space/quality-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Mississippi and 1 more | $94,000–$142,000/yr | US persons, or an export license | Nov 2 |
 | **Relativity Space** | [Senior NDE Inspector, Radiography, First Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-radiography-first-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Mississippi | $35.20–$52.80/hr | US persons, or an export license | Oct 29 |

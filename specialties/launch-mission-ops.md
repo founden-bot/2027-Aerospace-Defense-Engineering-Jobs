@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations jobs for people with experience"
-description: "267 open jobs at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "268 open jobs at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Launch and mission operations jobs for people with experience
 
-**267 open jobs, most at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab. Updated Dec 29, 2026.** [The same jobs with filters](https://spacejobs.now/roles/launch-mission-ops?utm_source=github&utm_medium=aerospace-engineering-list).
+**268 open jobs, most at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab. Updated Dec 29, 2026.** [The same jobs with filters](https://spacejobs.now/roles/launch-mission-ops?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -14,7 +14,7 @@ description: "267 open jobs at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab 
 | **Muon Space** | [Ground Segment Operations Engineer](https://spacejobs.now/jobs/muon-space/ground-segment-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA and 1 more | $147,000–$172,000/yr | US persons, or an export license | Dec 29 |
 | **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $130,000–$200,000/yr | Ask about citizenship | Dec 28 |
 | **Amazon Leo** | [Satellite Payload Operations Engineer, Leo Networking Software](https://spacejobs.now/jobs/amazon-leo/satellite-payload-operations-engineer-leo-networking-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $80,200–$174,800/yr | US persons, green card included | Dec 28 |
-| **Amazon Leo** | [Manager - Mobility Support and Operations Center, Amazon Leo CXOP](https://spacejobs.now/jobs/amazon-leo/manager-mobility-support-and-operations-center-amazon-leo-cxop?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $142,800–$193,200/yr |  | Dec 28 |
+| **Amazon Leo** | [Manager - Mobility Support and Operations Center, Amazon Leo CXOP](https://spacejobs.now/jobs/amazon-leo/manager-mobility-support-and-operations-center-amazon-leo-cxop?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $142,800–$193,200/yr | US persons, green card included | Dec 28 |
 | **Parsons** | [Launch Operations Engineer](https://spacejobs.now/jobs/parsons/launch-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $88,400–$154,700/yr | US citizens only | Dec 27 |
 | **Parsons** | [Aerospace Spacecraft Operations Controller](https://spacejobs.now/jobs/parsons/aerospace-spacecraft-operations-controller?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM | $88,400–$154,700/yr | US citizens only | Dec 27 |
 | **Booz Allen Hamilton** | [Space Orbital Operator](https://spacejobs.now/jobs/booz-allen/space-orbital-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Alexandria, VA | $77,600–$176,000/yr | US citizens only | Dec 27 |
@@ -24,7 +24,7 @@ description: "267 open jobs at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab 
 | **Stoke Space** | [Launch Technician - Vehicle Integration](https://spacejobs.now/jobs/stoke-space/launch-technician-vehicle-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $40.13–$60.17/hr | US persons, green card included | Dec 24 |
 | **Blue Canyon Technologies** | [Sr. Mission Operations Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/sr-mission-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lafayette, CO | $108,000–$160,000/yr | US citizens only | Dec 24 |
 | **Rocket Lab** | [Head of Spacecraft Operations](https://spacejobs.now/jobs/rocket-lab/head-of-spacecraft-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $180,000–$230,000/yr | US persons, or an export license | Dec 23 |
-| **Republic Space** | [Mission Operation Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/mission-operation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL and 1 more |  |  | Dec 22 |
+| **Republic Space** | [Mission Operation Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/mission-operation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL and 1 more |  | US citizens only | Dec 22 |
 | **Kymeta** | [Senior NOC Support Engineer](https://spacejobs.now/jobs/kymeta/senior-noc-support-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $40.87–$67.31/hr | US citizens only | Dec 22 |
 | **Rocket Lab** | [Spacecraft Operations Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-operations-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Auckland, New Zealand and 1 more |  | US persons, or an export license | Dec 21 |
 | **Katalyst Space Technologies** | [Mission Operations Manager](https://spacejobs.now/jobs/katalyst-space/mission-operations-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $155,000–$220,000/yr | Ask about citizenship | Dec 21 |
@@ -100,6 +100,7 @@ description: "267 open jobs at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab 
 | **SpaceX** | [Supervisor, Falcon Payloads (Falcon Operations West) - 3rd Shift](https://spacejobs.now/jobs/spacex/supervisor-falcon-payloads-falcon-operations-west-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $115,000–$155,000/yr | US citizens only | Nov 23 |
 | **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $111,000–$165,000/yr | US citizens only | Nov 22 |
 | **Iridium** | [Principal Mission Operations Engineer](https://spacejobs.now/jobs/iridium/principal-mission-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Grand Forks AFB, ND | $140,000–$182,000/yr | US citizens only | Nov 20 |
+| **Starcloud** | [Spacecraft Operations Engineer/Flight Controller](https://spacejobs.now/jobs/starcloud/spacecraft-operations-engineer-flight-controller?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $140,000–$190,000/yr | No citizenship limit stated | Nov 20 |
 | **Planet** | [Space Systems Engineer](https://spacejobs.now/jobs/planet/space-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $114,200–$142,700/yr | Ask about citizenship | Nov 19 |
 | **Northwood Space** | [Forward Deployed Engineer](https://spacejobs.now/jobs/northwood-space/forward-deployed-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $170,000–$225,000/yr | US citizens only | Nov 19 |
 | **ASRC Federal** | [SOCC Operator (supporting the Air Force Research Lab)](https://spacejobs.now/jobs/asrc-federal/socc-operator-supporting-the-air-force-research-lab?utm_source=github&utm_medium=aerospace-engineering-list) | Edwards Air Force Base, CA |  | US citizens only | Nov 19 |

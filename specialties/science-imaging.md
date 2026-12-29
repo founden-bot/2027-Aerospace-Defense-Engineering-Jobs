@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data jobs for people with experience"
-description: "172 open jobs at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Muon Space, SciTec and others, with stated pay and who may apply. Updated every day."
+description: "176 open jobs at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Muon Space, SciTec and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Science, imaging and Earth data jobs for people with experience
 
-**172 open jobs, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Muon Space, SciTec. Updated Dec 29, 2026.** [The same jobs with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
+**176 open jobs, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Muon Space, SciTec. Updated Dec 29, 2026.** [The same jobs with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -97,6 +97,7 @@ description: "172 open jobs at Lockheed Martin, NASA Jet Propulsion Laboratory (
 | **Voyager Technologies** | [Machine Learning Engineer](https://spacejobs.now/jobs/voyager/machine-learning-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $120,000–$280,000/yr | US citizens only | Nov 13 |
 | **SciTec** | [Remote Sensing OPIR Subject Matter Expert](https://spacejobs.now/jobs/scitec/remote-sensing-opir-subject-matter-expert?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, Ohio | $141,000–$212,000/yr | US citizens only | Nov 11 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc - Remote Sensing Data Analytics for Mapping and Modeling Forest Carbon Change and Vulnerability to Climate](https://spacejobs.now/jobs/jpl/jpl-postdoc-remote-sensing-data-analytics-for-mapping-and-modeling-forest-carbon-change?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Nov 11 |
+| **Starpath** | [External Process Development Engineer - Asia](https://spacejobs.now/jobs/starpath/external-process-development-engineer-asia?utm_source=github&utm_medium=aerospace-engineering-list) | Carson, CA | $130,000–$175,000/yr | US persons, or an export license | Nov 10 |
 | **Star Catcher** | [Optical Engineer- EO Payloads & Imaging Optics](https://spacejobs.now/jobs/star-catcher/optical-engineer-eo-payloads-imaging-optics?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Nov 10 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering - E2](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-e2?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 2 more | $91,200–$169,400/yr | No citizenship limit stated | Nov 10 |
 | **L3Harris** | [Scientist, Optical Engineering (Technical Manager)](https://spacejobs.now/jobs/l3harris/scientist-optical-engineering-technical-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Rochester, NY | $140,500–$261,500/yr | US citizens only | Nov 10 |
@@ -122,6 +123,7 @@ description: "172 open jobs at Lockheed Martin, NASA Jet Propulsion Laboratory (
 | **Anduril** | [Systems Engineer - Machine Learning](https://spacejobs.now/jobs/anduril/systems-engineer-machine-learning?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, Colorado and 1 more |  | US citizens only | Oct 23 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Mars Process Geomorphology/Geology](https://spacejobs.now/jobs/jpl/postdoc-mars-process-geomorphology-geology?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Oct 22 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Signal Analysis Engineer III](https://spacejobs.now/jobs/jpl/signal-analysis-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $142,792–$175,760/yr | Most nationalities | Oct 19 |
+| **Vector Atomic** | [Staff Scientist - Quantum](https://spacejobs.now/jobs/vector-atomic/staff-scientist-quantum?utm_source=github&utm_medium=aerospace-engineering-list) | Pleasanton, California | $150,000–$180,000/yr | US persons, green card included | Oct 16 |
 | **RTX** | [Intelligence Analyst](https://spacejobs.now/jobs/rtx/intelligence-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $57,200–$108,800/yr | US citizens only | Oct 16 |
 | **Lockheed Martin** | [Optical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/optical-engineer-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Louisville, CO | $135,700–$251,900/yr | US citizens only | Oct 14 |
 | **RTX** | [Electro-Optics Systems Engineer II (Onsite)](https://spacejobs.now/jobs/rtx/electro-optics-systems-engineer-ii-onsite?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $75,800–$144,200/yr | US citizens only | Oct 14 |
@@ -167,6 +169,8 @@ description: "172 open jobs at Lockheed Martin, NASA Jet Propulsion Laboratory (
 | **Varda Space Industries** | [Manager, Crystallization Science](https://spacejobs.now/jobs/varda/manager-crystallization-science?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $160,000–$190,000/yr | US persons, green card included | Jul 7 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Gravitational-Wave Research Scientist III](https://spacejobs.now/jobs/jpl/gravitational-wave-research-scientist-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $144,664–$180,752/yr | Most nationalities | Jul 2 |
 | **Constellation Space** | [Research Scientist (PhD)](https://spacejobs.now/jobs/constellation-space/research-scientist-phd?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $160,000–$210,000/yr | US persons, green card included | Jun 30 |
+| **Starpath** | [Polymer Chemist - Space Solar](https://spacejobs.now/jobs/starpath/polymer-chemist-space-solar?utm_source=github&utm_medium=aerospace-engineering-list) | Carson, CA | $125,000–$200,000/yr | US persons, or an export license | Jun 23 |
+| **Starpath** | [Thin-Film PV Materials Scientist - Space Solar](https://spacejobs.now/jobs/starpath/thin-film-pv-materials-scientist-space-solar?utm_source=github&utm_medium=aerospace-engineering-list) | Carson, CA | $125,000–$200,000/yr | US persons, or an export license | Jun 23 |
 | **Muon Space** | [Senior Camera Systems Engineer](https://spacejobs.now/jobs/muon-space/senior-camera-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA | $197,000–$218,000/yr | US persons, or an export license | Jun 9 |
 | **Muon Space** | [Senior Optical Engineer](https://spacejobs.now/jobs/muon-space/senior-optical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA and 1 more | $171,000–$218,000/yr | US persons, or an export license | Jun 8 |
 | **True Anomaly** | [Senior Machine Learning Engineer](https://spacejobs.now/jobs/true-anomaly/senior-machine-learning-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $180,000–$360,000/yr | US persons, or an export license | May 15 |

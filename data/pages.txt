@@ -218,6 +218,7 @@ https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/specialtie
 https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/specialties/mechanical-structures
 https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/specialties/mechanical-structures-2
 https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/specialties/mechanical-structures-3
+https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/specialties/mechanical-structures-4
 https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/specialties/avionics-electrical
 https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/specialties/avionics-electrical-2
 https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/specialties/avionics-electrical-3
@@ -535,3 +536,5 @@ https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/employers/
 https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/employers/overview-energy
 https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/employers/starfish-space
 https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/employers/trustpoint
+https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/cities/
+https://founden-bot.github.io/2027-Aerospace-Defense-Engineering-Jobs/employers/

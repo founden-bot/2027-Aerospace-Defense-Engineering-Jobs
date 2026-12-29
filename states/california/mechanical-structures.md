@@ -7,7 +7,7 @@ description: "349 open jobs at Relativity Space, K2 Space, Vast, SpaceX and othe
 
 **349 open jobs, most at Relativity Space, K2 Space, Vast, SpaceX. Updated Dec 29, 2026.** [All of California](../california.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
-[The whole list](../../README.md) | Jobs 1 to 310 of 349 | Part 1, [2](mechanical-structures-2.md)
+[The whole list](../../README.md) | Jobs 1 to 309 of 349 | Part 1, [2](mechanical-structures-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -320,4 +320,3 @@ description: "349 open jobs at Relativity Space, K2 Space, Vast, SpaceX and othe
 | **Space Kinetic** | [Machine Design Engineer](https://spacejobs.now/jobs/space-kinetic/machine-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $100,000–$140,000/yr | US citizens only | May 16 |
 | **Inversion Space** | [Mechanical Engineer II](https://spacejobs.now/jobs/inversion-space/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $106,000–$150,000/yr | US citizens only | May 14 |
 | **Vast** | [Senior Mechanical Engineer, Structures](https://spacejobs.now/jobs/vast/senior-mechanical-engineer-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $137,760–$195,552/yr | US persons, or an export license | May 6 |
-| **Inversion Space** | [Staff Aerothermal CFD Engineer](https://spacejobs.now/jobs/inversion-space/staff-aerothermal-cfd-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $161,000–$221,000/yr | US citizens only | May 5 |

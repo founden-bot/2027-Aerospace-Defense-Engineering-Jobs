@@ -7,10 +7,17 @@ description: "1,024 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Int
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 318 to 645 of 1,024 | Part [1](texas.md), 2, [3](texas-3.md), [4](texas-4.md)
+[The whole list](../README.md) | Jobs 311 to 638 of 1,024 | Part [1](texas.md), 2, [3](texas-3.md), [4](texas-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Test Engineer (Falcon Test)](https://spacejobs.now/jobs/spacex/test-engineer-falcon-test?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Nov 24 |
+| **SpaceX** | [CMM Programmer (Tool & Die) - 2nd Shift](https://spacejobs.now/jobs/spacex/cmm-programmer-tool-die-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 24 |
+| **Firefly Aerospace** | [GSE Welder III](https://spacejobs.now/jobs/firefly-aerospace/gse-welder-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 24 |
+| **SpaceX** | [IT Network Infrastructure Technician](https://spacejobs.now/jobs/spacex/it-network-infrastructure-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 2 more |  | US persons, or an export license | Nov 23 |
+| **SpaceX** | [Electrical Engineer, Power Systems (Starlink)](https://spacejobs.now/jobs/spacex/electrical-engineer-power-systems-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 23 |
+| **Firefly Aerospace** | [Spacecraft Mission Testbed Engineer, Lead](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-mission-testbed-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Nov 23 |
+| **Firefly Aerospace** | [Instrumentation & Controls Engineer, Ground Systems II](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-ground-systems-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Nov 23 |
 | **SpaceX** | [GNC Engineer (Starship)](https://spacejobs.now/jobs/spacex/gnc-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 21 |
 | **SpaceX** | [Supplier Quality Specialist (SpaceXSI)](https://spacejobs.now/jobs/spacex/supplier-quality-specialist-spacexsi?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 21 |
 | **SpaceX** | [SPMT Operator - Transport (Starship)](https://spacejobs.now/jobs/spacex/spmt-operator-transport-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 21 |
@@ -332,10 +339,3 @@ Updated Dec 29, 2026.
 | **Oceaneering** | [Spacesuit Project Engineer P1 – Space Systems](https://spacejobs.now/jobs/oceaneering/spacesuit-project-engineer-p1-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [RF Systems Engineering Lead, Direct-to-Device](https://spacejobs.now/jobs/amazon-leo/rf-systems-engineering-lead-direct-to-device?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $151,200–$204,600/yr | US persons, green card included | Oct 16 |
 | **SpaceX** | [Full Stack Software Engineer, Launch Software](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-launch-software?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Oct 15 |
-| **SpaceX** | [Sr. Materials Engineer, Corrosion Control and Fluid Compatibility (Starmind)](https://spacejobs.now/jobs/spacex/sr-materials-engineer-corrosion-control-and-fluid-compatibility-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 14 |
-| **AST SpaceMobile** | [Environmental Test Technician II 3rd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-ii-3rd-shift-site-2?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 14 |
-| **AST SpaceMobile** | [Environmental Test Technician II 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-ii-2nd-shift-site-2?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 14 |
-| **SpaceX** | [PCB Designer (Starmind)](https://spacejobs.now/jobs/spacex/pcb-designer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 14 |
-| **E-Space** | [Senior Mechanical Systems Designer](https://spacejobs.now/jobs/e-space/senior-mechanical-systems-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Oct 14 |
-| **CACI** | [NASA Space Reactor-1 (SR-1) Space Vehicle Modeling and Simulation Engineer](https://spacejobs.now/jobs/caci/nasa-space-reactor-1-sr-1-space-vehicle-modeling-and-simulation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Oct 14 |
-| **SpaceX** | [Manufacturing Specialist (Starlink)](https://spacejobs.now/jobs/spacex/manufacturing-specialist-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 13 |

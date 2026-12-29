@@ -7,10 +7,16 @@ description: "1,310 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, 
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 920 to 1,227 of 1,310 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), 4, [5](systems-test-5.md)
+[The whole list](../README.md) | Jobs 914 to 1,221 of 1,310 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), 4, [5](systems-test-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Firefly Aerospace** | [Test Engineer, IV Propulsion](https://spacejobs.now/jobs/firefly-aerospace/test-engineer-iv-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
+| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
+| **Viasat** | [System Test Engineering Lead](https://spacejobs.now/jobs/viasat/system-test-engineering-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $153,000–$242,000/yr | US citizens only | Oct 19 |
+| **SciTec** | [Integration Lead (Clearance Required)](https://spacejobs.now/jobs/scitec/integration-lead-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, Colorado | $160,000–$200,000/yr | US citizens only | Oct 19 |
+| **Oceaneering** | [Project Engineer P2 – Space Systems](https://spacejobs.now/jobs/oceaneering/project-engineer-p2-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 19 |
+| **Amazon Leo** | [Systems Development Engineer, OISL Test Automation](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-oisl-test-automation?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $129,200–$174,800/yr | US persons, green card included | Oct 17 |
 | **Lockheed Martin** | [System Engineer - Pre-Production & Deployment](https://spacejobs.now/jobs/lockheed-martin/system-engineer-pre-production-deployment?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $79,300–$147,300/yr | US citizens only | Oct 16 |
 | **Relativity Space** | [Senior Structures Test Engineer](https://spacejobs.now/jobs/relativity-space/senior-structures-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Oct 16 |
 | **Lockheed Martin** | [Systems Engineering Ground Test - Pre-Production & Deployment System Test Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-ground-test-pre-production-deployment-system-test-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $145,100–$269,500/yr | US citizens only | Oct 16 |
@@ -313,9 +319,3 @@ Updated Dec 29, 2026.
 | **True Anomaly** | [Radiation Engineer II](https://spacejobs.now/jobs/true-anomaly/radiation-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $90,000–$125,000/yr | US persons, or an export license | Jun 25 |
 | **SpaceX** | [Optical Test Engineer (Integration & Test)](https://spacejobs.now/jobs/spacex/optical-test-engineer-integration-test?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $100,000–$117,500/yr | US persons, or an export license | Jun 25 |
 | **E-Space** | [5G Core System Engineering Lead](https://spacejobs.now/jobs/e-space/5g-core-system-engineering-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $180,000–$220,000/yr | No visa sponsorship | Jun 25 |
-| **Amazon Leo** | [Sr. Optical Engineer](https://spacejobs.now/jobs/amazon-leo/sr-optical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Jun 25 |
-| **Frontgrade Technologies** | [Systems Design Engineer IV - Missions Processing](https://spacejobs.now/jobs/frontgrade/systems-design-engineer-iv-missions-processing?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $125,000–$160,000/yr | US citizens only | Jun 24 |
-| **Rendezvous Robotics** | [Test Engineer](https://spacejobs.now/jobs/rendezvous-robotics/test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $80,000–$150,000/yr | US persons, or an export license | Jun 23 |
-| **Northrop Grumman** | [Military Skillbridge Space Network Systems Engineer - TS SCI Poly](https://spacejobs.now/jobs/northrop-grumman/military-skillbridge-space-network-systems-engineer-ts-sci-poly?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $103,600–$155,400/yr | US citizens only | Jun 23 |
-| **LeoLabs** | [Radar Systems Engineer](https://spacejobs.now/jobs/leolabs/radar-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington DC Metro |  | US citizens only | Jun 22 |
-| **CesiumAstro** | [Product Test Engineer II](https://spacejobs.now/jobs/cesiumastro/product-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Jun 18 |

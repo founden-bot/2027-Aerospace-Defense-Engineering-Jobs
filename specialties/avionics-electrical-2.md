@@ -7,10 +7,14 @@ description: "770 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo 
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 312 to 621 of 770 | Part [1](avionics-electrical.md), 2, [3](avionics-electrical-3.md)
+[The whole list](../README.md) | Jobs 308 to 617 of 770 | Part [1](avionics-electrical.md), 2, [3](avionics-electrical-3.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Electrical Design Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-electrical-design-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$230,000/yr | US persons, or an export license | Nov 12 |
+| **Redwire** | [Electrical Design Engineer (Electrical Engineer, Willing to Consider all Sr. Levels) - Littleton, CO](https://spacejobs.now/jobs/redwire/electrical-design-engineer-electrical-engineer-willing-to-consider-all-sr-levels?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO |  | US persons, or an export license | Nov 12 |
+| **Lockheed Martin** | [Electronics Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-asc-mgr-l4?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | No citizenship limit stated | Nov 12 |
+| **Interlune** | [Electrical Engineer](https://spacejobs.now/jobs/interlune/electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA and 1 more | $110,000–$195,000/yr | US persons, green card included | Nov 12 |
 | **K2 Space** | [Senior ASIC Physical Design Engineer](https://spacejobs.now/jobs/k2-space/senior-asic-physical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $170,000–$250,000/yr | US persons, or an export license | Nov 12 |
 | **Northwood Space** | [PCB Designer](https://spacejobs.now/jobs/northwood-space/pcb-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $95,000–$130,000/yr | US persons, or an export license | Nov 12 |
 | **Karman Space & Defense** | [Electrical Engineer III](https://spacejobs.now/jobs/karman-space-defense/electrical-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $120,000–$150,000/yr | US persons, green card included | Nov 12 |
@@ -317,7 +321,3 @@ Updated Dec 29, 2026.
 | **K2 Space** | [Radiation Effects Engineer](https://spacejobs.now/jobs/k2-space/radiation-effects-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$150,000/yr | US persons, or an export license | Aug 25 |
 | **Amazon Leo** | [Sr. Harness Design Engineer, Harness Design](https://spacejobs.now/jobs/amazon-leo/sr-harness-design-engineer-harness-design?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Aug 25 |
 | **Amazon Leo** | [Sr. Engineer, Electronics Packaging, , Configuration Management](https://spacejobs.now/jobs/amazon-leo/sr-engineer-electronics-packaging-configuration-management?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
-| **Amazon Leo** | [Senior Electrical Engineer, Satellite Avionics](https://spacejobs.now/jobs/amazon-leo/senior-electrical-engineer-satellite-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
-| **Amazon Leo** | [Power Electronics Engineer, Amazon Leo Power Team](https://spacejobs.now/jobs/amazon-leo/power-electronics-engineer-amazon-leo-power-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Aug 24 |
-| **Voyager Technologies** | [Senior Components Engineer](https://spacejobs.now/jobs/voyager/senior-components-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $145,000–$185,000/yr | US citizens only | Aug 21 |
-| **Starcloud** | [Senior Harness Engineer](https://spacejobs.now/jobs/starcloud/senior-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $130,000–$160,000/yr | No citizenship limit stated | Aug 21 |

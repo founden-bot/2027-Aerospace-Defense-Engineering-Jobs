@@ -7,10 +7,15 @@ description: "1,298 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop G
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 914 to 1,220 of 1,298 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), 4, [5](ground-software-5.md)
+[The whole list](../README.md) | Jobs 909 to 1,214 of 1,298 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), 4, [5](ground-software-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [IT Infrastructure Engineer, Virtualization & Storage](https://spacejobs.now/jobs/spacex/it-infrastructure-engineer-virtualization-storage?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $130,000–$175,000/yr | US persons, or an export license | Oct 7 |
+| **Bluestaq** | [Senior Staff Software Engineer](https://spacejobs.now/jobs/bluestaq/senior-staff-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $150,000–$260,000/yr | US citizens only | Oct 7 |
+| **True Anomaly** | [Software Engineer, Missile Defense Simulation (II - Principal)](https://spacejobs.now/jobs/true-anomaly/software-engineer-missile-defense-simulation-ii-principal?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more |  | US citizens only | Oct 7 |
+| **Lockheed Martin** | [Space Test Software Engineer TS/SCI Required](https://spacejobs.now/jobs/lockheed-martin/space-test-software-engineer-ts-sci-required?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $150,800–$280,000/yr | US citizens only | Oct 7 |
+| **York Space Systems** | [Senior Frontend Software Engineer](https://spacejobs.now/jobs/york-space-systems/senior-frontend-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO and 1 more | $175,000–$220,000/yr | US citizens only | Oct 7 |
 | **York Space Systems** | [Ground Software Engineer Senior - Security Clearance; Field-Based)](https://spacejobs.now/jobs/york-space-systems/ground-software-engineer-senior-security-clearance-field-based?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $145,000–$220,000/yr | US citizens only | Oct 7 |
 | **York Space Systems** | [Ground Software Engineer Senior](https://spacejobs.now/jobs/york-space-systems/ground-software-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO and 1 more | $145,000–$220,000/yr | US citizens only | Oct 7 |
 | **SpaceX** | [Application Software Engineer, Employee Experience](https://spacejobs.now/jobs/spacex/application-software-engineer-employee-experience?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Oct 7 |
@@ -312,9 +317,3 @@ Updated Dec 29, 2026.
 | **Relativity Space** | [Infrastructure Engineer II](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $104,000–$156,000/yr | US persons, or an export license | Jun 26 |
 | **SpaceX** | [Sr. Network Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-network-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 1 more | $165,000–$265,000/yr | US citizens only | Jun 26 |
 | **Umbra** | [Senior Software Engineer (Remote Sensing)](https://spacejobs.now/jobs/umbra/senior-software-engineer-remote-sensing?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $155,000–$185,000/yr | US persons, or an export license | Jun 25 |
-| **K2 Space** | [Senior Data Analyst](https://spacejobs.now/jobs/k2-space/senior-data-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$180,000/yr | US persons, or an export license | Jun 24 |
-| **SpaceX** | [Site Reliability Engineer (Top Secret Clearance)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $145,000–$195,000/yr | US citizens only | Jun 19 |
-| **SpaceX** | [Sr. Site Reliability Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 2 more | $165,000–$270,000/yr | US citizens only | Jun 17 |
-| **True Anomaly** | [Platform Engineer, AI (Levels I, II, III)](https://spacejobs.now/jobs/true-anomaly/platform-engineer-ai-levels-i-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $120,000–$225,000/yr | US citizens only | Jun 17 |
-| **True Anomaly** | [Senior Platform Engineer, AI](https://spacejobs.now/jobs/true-anomaly/senior-platform-engineer-ai?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $190,000–$270,000/yr | US citizens only | Jun 17 |
-| **True Anomaly** | [Staff Platform Engineer, AI](https://spacejobs.now/jobs/true-anomaly/staff-platform-engineer-ai?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $225,000–$310,000/yr | US citizens only | Jun 17 |

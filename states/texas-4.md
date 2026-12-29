@@ -7,10 +7,17 @@ description: "1,024 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Int
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 973 to 1,024 of 1,024 | Part [1](texas.md), [2](texas-2.md), [3](texas-3.md), 4
+[The whole list](../README.md) | Jobs 966 to 1,024 of 1,024 | Part [1](texas.md), [2](texas-2.md), [3](texas-3.md), 4
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Industrial Controls Technician](https://spacejobs.now/jobs/spacex/industrial-controls-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |
+| **SpaceX** | [Automation & Controls Specialist (Starlink Development)](https://spacejobs.now/jobs/spacex/automation-controls-specialist-starlink-development?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |
+| **SpaceX** | [Industrial Designer (Starlink)](https://spacejobs.now/jobs/spacex/industrial-designer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |
+| **SpaceX** | [Maintenance Supervisor (Starlink) - Night Shift](https://spacejobs.now/jobs/spacex/maintenance-supervisor-starlink-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 28 |
+| **SpaceX** | [Maintenance Supervisor (Starlink)](https://spacejobs.now/jobs/spacex/maintenance-supervisor-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 28 |
+| **SpaceX** | [Equipment Maintenance Technician (Starship)](https://spacejobs.now/jobs/spacex/equipment-maintenance-technician-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | May 28 |
+| **SpaceX** | [Mechanical Specialist, PCB (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/mechanical-specialist-pcb-starlink-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 28 |
 | **SpaceX** | [Automation & Controls Specialist, PCB Manufacturing (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/automation-controls-specialist-pcb-manufacturing-starlink-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 28 |
 | **Intuitive Machines** | [Composites Technician - SkillBridge](https://spacejobs.now/jobs/intuitive-machines/composites-technician-skillbridge?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | May 27 |
 | **Intuitive Machines** | [Bus Manager Console Operator](https://spacejobs.now/jobs/intuitive-machines/bus-manager-console-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | May 14 |

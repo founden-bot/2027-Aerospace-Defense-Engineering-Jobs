@@ -7,10 +7,17 @@ description: "1,024 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Int
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 646 to 972 of 1,024 | Part [1](texas.md), [2](texas-2.md), 3, [4](texas-4.md)
+[The whole list](../README.md) | Jobs 639 to 965 of 1,024 | Part [1](texas.md), [2](texas-2.md), 3, [4](texas-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Materials Engineer, Corrosion Control and Fluid Compatibility (Starmind)](https://spacejobs.now/jobs/spacex/sr-materials-engineer-corrosion-control-and-fluid-compatibility-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 14 |
+| **AST SpaceMobile** | [Environmental Test Technician II 3rd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-ii-3rd-shift-site-2?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 14 |
+| **AST SpaceMobile** | [Environmental Test Technician II 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-ii-2nd-shift-site-2?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 14 |
+| **SpaceX** | [PCB Designer (Starmind)](https://spacejobs.now/jobs/spacex/pcb-designer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 14 |
+| **E-Space** | [Senior Mechanical Systems Designer](https://spacejobs.now/jobs/e-space/senior-mechanical-systems-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Oct 14 |
+| **CACI** | [NASA Space Reactor-1 (SR-1) Space Vehicle Modeling and Simulation Engineer](https://spacejobs.now/jobs/caci/nasa-space-reactor-1-sr-1-space-vehicle-modeling-and-simulation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Oct 14 |
+| **SpaceX** | [Manufacturing Specialist (Starlink)](https://spacejobs.now/jobs/spacex/manufacturing-specialist-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 13 |
 | **SpaceX** | [Manufacturing Engineering Specialist (Starlink)](https://spacejobs.now/jobs/spacex/manufacturing-engineering-specialist-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 13 |
 | **SpaceX** | [Assembly Engineering Specialist (Starlink)](https://spacejobs.now/jobs/spacex/assembly-engineering-specialist-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 13 |
 | **AST SpaceMobile** | [Test Technician, Electrical and Electronics, 4th shift, Site 4](https://spacejobs.now/jobs/ast-spacemobile/test-technician-electrical-and-electronics-4th-shift-site-4?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 13 |
@@ -331,10 +338,3 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Water Treatment Engineer, Solar Cell Factory (Starlink)](https://spacejobs.now/jobs/spacex/water-treatment-engineer-solar-cell-factory-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Principal Water Treatment Engineer, Solar Cell Factory](https://spacejobs.now/jobs/spacex/principal-water-treatment-engineer-solar-cell-factory?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Equipment Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/equipment-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |
-| **SpaceX** | [Industrial Controls Technician](https://spacejobs.now/jobs/spacex/industrial-controls-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |
-| **SpaceX** | [Automation & Controls Specialist (Starlink Development)](https://spacejobs.now/jobs/spacex/automation-controls-specialist-starlink-development?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |
-| **SpaceX** | [Industrial Designer (Starlink)](https://spacejobs.now/jobs/spacex/industrial-designer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |
-| **SpaceX** | [Maintenance Supervisor (Starlink) - Night Shift](https://spacejobs.now/jobs/spacex/maintenance-supervisor-starlink-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 28 |
-| **SpaceX** | [Maintenance Supervisor (Starlink)](https://spacejobs.now/jobs/spacex/maintenance-supervisor-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 28 |
-| **SpaceX** | [Equipment Maintenance Technician (Starship)](https://spacejobs.now/jobs/spacex/equipment-maintenance-technician-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | May 28 |
-| **SpaceX** | [Mechanical Specialist, PCB (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/mechanical-specialist-pcb-starlink-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 28 |

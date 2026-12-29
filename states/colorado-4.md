@@ -7,10 +7,19 @@ description: "1,208 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Urs
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 910 to 1,208 of 1,208 | Part [1](colorado.md), [2](colorado-2.md), [3](colorado-3.md), 4
+[The whole list](../README.md) | Jobs 901 to 1,208 of 1,208 | Part [1](colorado.md), [2](colorado-2.md), [3](colorado-3.md), 4
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Peraton** | [Mid-level Full Stack Software Engineer - SATCOM](https://spacejobs.now/jobs/peraton/mid-level-full-stack-software-engineer-satcom?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Oct 5 |
+| **SciTec** | [System Security Architect (Clearance Required)](https://spacejobs.now/jobs/scitec/system-security-architect-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $174,000–$219,000/yr | US citizens only | Oct 5 |
+| **Northrop Grumman** | [Construction Design Engineer 2 (AHT)](https://spacejobs.now/jobs/northrop-grumman/construction-design-engineer-2-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $75,800–$113,800/yr | US citizens only | Oct 5 |
+| **Muon Space** | [Senior Remote Sensing Data Scientist, Cal/Val](https://spacejobs.now/jobs/muon-space/senior-remote-sensing-data-scientist-cal-val?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $192,000–$213,000/yr | US persons, or an export license | Oct 2 |
+| **Muon Space** | [Remote Sensing Data Scientist](https://spacejobs.now/jobs/muon-space/remote-sensing-data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $171,000–$191,000/yr | US persons, or an export license | Oct 2 |
+| **Redwire** | [Temporary - Test Engineering Technician, Level IV (Test Technician, 4) - Littleton, CO](https://spacejobs.now/jobs/redwire/temporary-test-engineering-technician-level-iv-test-technician-4-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $35.00–$50.00/hr | US persons, or an export license | Oct 2 |
+| **CesiumAstro** | [Senior Staff Electrical Engineer - Payload](https://spacejobs.now/jobs/cesiumastro/senior-staff-electrical-engineer-payload?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $184,000–$225,000/yr | US persons, or an export license | Oct 2 |
+| **True Anomaly** | [Mission Architect, Rendezvous and Proximity Operations](https://spacejobs.now/jobs/true-anomaly/mission-architect-rendezvous-and-proximity-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $175,000–$270,000/yr | US citizens only | Oct 2 |
+| **York Space Systems** | [RF Engineer Senior](https://spacejobs.now/jobs/york-space-systems/rf-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $130,000–$180,000/yr | US citizens only | Oct 2 |
 | **York Space Systems** | [RF Engineer](https://spacejobs.now/jobs/york-space-systems/rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $95,000–$135,000/yr | US citizens only | Oct 2 |
 | **York Space Systems** | [Electro-Optical Engineer](https://spacejobs.now/jobs/york-space-systems/electro-optical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $95,000–$135,000/yr | US citizens only | Oct 2 |
 | **SciTec** | [Platform Software Engineer](https://spacejobs.now/jobs/scitec/platform-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $102,000–$157,000/yr | US citizens only | Oct 2 |

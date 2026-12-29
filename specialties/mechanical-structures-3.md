@@ -7,10 +7,14 @@ description: "932 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relati
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 621 to 932 of 932 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), 3
+[The whole list](../README.md) | Jobs 617 to 929 of 932 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), 3, [4](mechanical-structures-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **General Astronautics** | [Mechanical Engineer](https://spacejobs.now/jobs/general-astronautics/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $140,000–$200,000/yr | US persons, or an export license | Oct 13 |
+| **Relativity Space** | [Vehicle Fluids Engineer II](https://spacejobs.now/jobs/relativity-space/vehicle-fluids-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Oct 13 |
+| **Stoke Space** | [Mechanisms Engineer - Separation Systems](https://spacejobs.now/jobs/stoke-space/mechanisms-engineer-separation-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $109,725–$252,105/yr | US persons, green card included | Oct 13 |
+| **Vast** | [Fluid Systems Engineering](https://spacejobs.now/jobs/vast/fluid-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California |  | US persons, or an export license | Oct 13 |
 | **Northrop Grumman** | [Principal/Sr. Principal Structural Design Engineer (Active Secret)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-structural-design-engineer-active-secret?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $114,000–$171,000/yr | US citizens only | Oct 13 |
 | **Gravitics** | [Tooling Engineer](https://spacejobs.now/jobs/gravitics/tooling-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $110,000–$140,000/yr | US persons, or an export license | Oct 12 |
 | **Vast** | [Mechanical Engineering, Thermal Control Systems](https://spacejobs.now/jobs/vast/mechanical-engineering-thermal-control-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$122,220/yr | US persons, or an export license | Oct 12 |
@@ -320,6 +324,3 @@ Updated Dec 29, 2026.
 | **Relativity Space** | [Senior Thermal Engineer](https://spacejobs.now/jobs/relativity-space/senior-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $132,000–$198,000/yr | US persons, or an export license | Feb 2024 |
 | **E-Space** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/e-space/senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $120,000–$210,000/yr | No visa sponsorship | Nov 2023 |
 | **Astranis** | [Mechanical Engineer, Electronics Packaging & RF Components](https://spacejobs.now/jobs/astranis/mechanical-engineer-electronics-packaging-rf-components?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $100,000–$160,000/yr | US persons, green card included | Oct 2023 |
-| **Astranis** | [Senior Mechanical Engineer, Electronics Packaging & RF Components](https://spacejobs.now/jobs/astranis/senior-mechanical-engineer-electronics-packaging-rf-components?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$235,000/yr | US persons, green card included | Apr 2023 |
-| **E-Space** | [Mechanical Engineer, Structures](https://spacejobs.now/jobs/e-space/mechanical-engineer-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $90,000–$150,000/yr | No visa sponsorship | Jan 2023 |
-| **Astranis** | [Senior Thermal Engineer](https://spacejobs.now/jobs/astranis/senior-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $165,000–$245,000/yr | US persons, green card included | Jan 2023 |

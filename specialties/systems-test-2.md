@@ -7,10 +7,15 @@ description: "1,310 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, 
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 305 to 612 of 1,310 | Part [1](systems-test.md), 2, [3](systems-test-3.md), [4](systems-test-4.md), [5](systems-test-5.md)
+[The whole list](../README.md) | Jobs 300 to 606 of 1,310 | Part [1](systems-test.md), 2, [3](systems-test-3.md), [4](systems-test-4.md), [5](systems-test-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **York Space Systems** | [Senior Software Systems Engineer](https://spacejobs.now/jobs/york-space-systems/senior-software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $175,000–$235,000/yr | US citizens only | Dec 8 |
+| **Lockheed Martin** | [Systems Engineering Associate Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-associate-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $104,900–$194,700/yr | US citizens only | Dec 8 |
+| **Stellar Solutions** | [Mission Modeling & Simulation Engineer (OPIR / Mission Engineering)](https://spacejobs.now/jobs/stellar-solutions/mission-modeling-simulation-engineer-opir-mission-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$150,000/yr | US citizens only | Dec 8 |
+| **Barrios Technology** | [PLSS Technologist](https://spacejobs.now/jobs/barrios-technology/plss-technologist?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Dec 8 |
+| **SpaceX** | [Integration & Test Engineer (Falcon)](https://spacejobs.now/jobs/spacex/integration-test-engineer-falcon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 1 more | $100,000–$130,000/yr | US persons, or an export license | Dec 8 |
 | **BAE Systems** | [Systems Engineer Principal – Payload CONOPS](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-principal-payload-conops?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $115,779–$196,825/yr | US citizens only | Dec 8 |
 | **SpaceX** | [Avionics Test Specialist (Avionics Test Lab)](https://spacejobs.now/jobs/spacex/avionics-test-specialist-avionics-test-lab?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $33.00–$39.00/hr | US persons, or an export license | Dec 8 |
 | **Space Dynamics Laboratory** | [Technical Advisor](https://spacejobs.now/jobs/space-dynamics-laboratory/technical-advisor?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL and 1 more | $147,000–$219,000/yr | US citizens only | Dec 8 |
@@ -313,9 +318,3 @@ Updated Dec 29, 2026.
 | **Lockheed Martin** | [Systems Engineer IV (Staff)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-iv-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $104,900–$194,700/yr | US citizens only | Nov 10 |
 | **SpaceX** | [Sr. Electrical Test Engineer, AI Satellites (Starmind)](https://spacejobs.now/jobs/spacex/sr-electrical-test-engineer-ai-satellites-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 10 |
 | **Star Catcher** | [Optical Test Engineer - Test, Alignment & Integration](https://spacejobs.now/jobs/star-catcher/optical-test-engineer-test-alignment-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Nov 10 |
-| **Lockheed Martin** | [Systems Engineer - MBSE](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-mbse?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $79,300–$147,300/yr | US citizens only | Nov 10 |
-| **Lunar Outpost** | [Senior Test Integration Engineer](https://spacejobs.now/jobs/lunar-outpost/senior-test-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $120/hr | US persons, green card included | Nov 10 |
-| **Barrios Technology** | [SE&I Engineer](https://spacejobs.now/jobs/barrios-technology/se-i-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 10 |
-| **Vast** | [Integration Engineer, Avionics Test](https://spacejobs.now/jobs/vast/integration-engineer-avionics-test?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$159,468/yr | US persons, or an export license | Nov 10 |
-| **Vast** | [Integration Engineer, Fluid Systems Test](https://spacejobs.now/jobs/vast/integration-engineer-fluid-systems-test?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$159,468/yr | US persons, or an export license | Nov 10 |
-| **Vast** | [Senior Test Engineer, Lunar](https://spacejobs.now/jobs/vast/senior-test-engineer-lunar?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $137,000–$230,000/yr | US persons, or an export license | Nov 10 |

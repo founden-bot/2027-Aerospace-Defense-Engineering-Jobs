@@ -9,7 +9,7 @@ description: "344 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems 
 
 **By state:** [California](../states/california/rf-communications.md) (133), [Colorado](../states/colorado/rf-communications.md) (63), [Texas](../states/texas/rf-communications.md) (21), [Washington](../states/washington/rf-communications.md) (46), [Florida](../states/florida/rf-communications.md) (12), [Virginia](../states/virginia/rf-communications.md) (22), [Maryland](../states/maryland/rf-communications.md) (10), [Arizona](../states/arizona/rf-communications.md) (7), [Massachusetts](../states/massachusetts/rf-communications.md) (6)
 
-[The whole list](../README.md) | Jobs 1 to 308 of 344 | Part 1, [2](rf-communications-2.md)
+[The whole list](../README.md) | Jobs 1 to 305 of 344 | Part 1, [2](rf-communications-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -318,6 +318,3 @@ description: "344 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems 
 | **Umbra** | [Senior Cryptographic Systems Engineer](https://spacejobs.now/jobs/umbra/senior-cryptographic-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $190,000–$220,000/yr | US citizens only | Jul 21 |
 | **Xona Space Systems** | [RF Electrical Engineer](https://spacejobs.now/jobs/xona-space/rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $130,000–$180,000/yr | US persons, green card included | Jul 17 |
 | **SpaceX** | [Sr. 3GPP RAN Standardization Engineer (Starlink Mobile)](https://spacejobs.now/jobs/spacex/sr-3gpp-ran-standardization-engineer-starlink-mobile?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $170,000–$230,000/yr | US persons, or an export license | Jul 15 |
-| **Inversion Space** | [Senior Antenna Engineer](https://spacejobs.now/jobs/inversion-space/senior-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $161,000–$221,000/yr | US citizens only | Jul 13 |
-| **HawkEye 360** | [Senior RF Electrical Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $130,000–$175,000/yr | US persons, green card included | Jul 10 |
-| **SpaceX** | [Sr. RF Software Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-rf-software-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 10 |

@@ -7,10 +7,15 @@ description: "594 open jobs at SpaceX, Lockheed Martin, Relativity Space, Northr
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 319 to 594 of 594 | Part [1](quality-safety.md), 2
+[The whole list](../README.md) | Jobs 314 to 594 of 594 | Part [1](quality-safety.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Barrios Technology** | [Quality Engineer II](https://spacejobs.now/jobs/barrios-technology/quality-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
+| **Aerodyne Industries** | [Flight Safety System Engineer (R0174912) (A)](https://spacejobs.now/jobs/aerodyne-industries/flight-safety-system-engineer-r0174912-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500+/yr | Ask about citizenship | Nov 9 |
+| **SpaceX** | [Lead Electrical Hardware Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/lead-electrical-hardware-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
+| **SpaceX** | [Sr. Electrical Engineer, Hardware Reliability (Starlink)](https://spacejobs.now/jobs/spacex/sr-electrical-engineer-hardware-reliability-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
+| **SpaceX** | [Hardware Reliability Specialist (Starlink)](https://spacejobs.now/jobs/spacex/hardware-reliability-specialist-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **Impulse Space** | [Precision Inspector (2nd Shift)](https://spacejobs.now/jobs/impulse-space/precision-inspector-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $35–$45/hr | US persons, or an export license | Nov 8 |
 | **United Launch Alliance** | [Quality Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/quality-engineer-2?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL and 1 more |  | US persons, green card included | Nov 8 |
 | **United Launch Alliance** | [Precision Measurement Support 2](https://spacejobs.now/jobs/united-launch-alliance/precision-measurement-support-2?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL |  | US persons, green card included | Nov 8 |

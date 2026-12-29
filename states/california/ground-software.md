@@ -7,7 +7,7 @@ description: "443 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and ot
 
 **443 open jobs, most at SpaceX, Northrop Grumman, Viasat, K2 Space. Updated Dec 29, 2026.** [All of California](../california.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
-[The whole list](../../README.md) | Jobs 1 to 313 of 443 | Part 1, [2](ground-software-2.md)
+[The whole list](../../README.md) | Jobs 1 to 312 of 443 | Part 1, [2](ground-software-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -323,4 +323,3 @@ description: "443 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and ot
 | **SpaceX** | [Sr. Software Engineer, Platform](https://spacejobs.now/jobs/spacex/sr-software-engineer-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Oct 1 |
 | **Viasat** | [Senior Business Systems Analyst - Global Time & Attendance](https://spacejobs.now/jobs/viasat/senior-business-systems-analyst-global-time-attendance?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $110,500–$174,500/yr | US citizens only | Oct 1 |
 | **SpaceX** | [Full Stack Software Engineer, Platform](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Oct 1 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Advanced Command and Control AI Systems](https://spacejobs.now/jobs/jpl/postdoc-advanced-command-and-control-ai-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Oct 1 |

@@ -7,10 +7,15 @@ description: "1,298 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop G
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 605 to 913 of 1,298 | Part [1](ground-software.md), [2](ground-software-2.md), 3, [4](ground-software-4.md), [5](ground-software-5.md)
+[The whole list](../README.md) | Jobs 600 to 908 of 1,298 | Part [1](ground-software.md), [2](ground-software-2.md), 3, [4](ground-software-4.md), [5](ground-software-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Manager, Production Network Performance](https://spacejobs.now/jobs/amazon-leo/manager-production-network-performance?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $175,100–$236,900/yr | US persons, green card included | Nov 12 |
+| **Karman Space & Defense** | [Information Systems Security Manager (Secret Clearance)](https://spacejobs.now/jobs/karman-space-defense/information-systems-security-manager-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Huntington Beach, California | $90,000–$120,000/yr | US persons, green card included | Nov 11 |
+| **SpaceX** | [Data Engineer (Starship)](https://spacejobs.now/jobs/spacex/data-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 11 |
+| **Voyager Technologies** | [System Administrator](https://spacejobs.now/jobs/voyager/system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Denver Area, CO | $120,000–$150,000/yr | US persons, green card included | Nov 11 |
+| **Relativity Space** | [Sr CAD Administrator, Engineering Applications](https://spacejobs.now/jobs/relativity-space/sr-cad-administrator-engineering-applications?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Nov 11 |
 | **Northwood Space** | [Senior Embedded Software Engineer](https://spacejobs.now/jobs/northwood-space/senior-embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $142,000–$240,000/yr | US persons, or an export license | Nov 11 |
 | **General Dynamics Mission Systems** | [Space Force - Systems Network Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-systems-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Scottsdale, AZ | $139,662–$154,938/yr | US citizens only | Nov 11 |
 | **BAE Systems** | [Senior Principal Engineer - ESTE Systems - Software](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-este-systems-software?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $132,962–$226,035/yr | US citizens only | Nov 11 |
@@ -315,8 +320,3 @@ Updated Dec 29, 2026.
 | **Viasat** | [Systems Engineer - Information Assurance (IA)](https://spacejobs.now/jobs/viasat/systems-engineer-information-assurance-ia?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $120,500–$190,000/yr | US citizens only | Oct 7 |
 | **Lockheed Martin** | [Network Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/network-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $79,300–$147,300/yr | US citizens only | Oct 7 |
 | **Star Catcher** | [IT Support Technician](https://spacejobs.now/jobs/star-catcher/it-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, green card included | Oct 7 |
-| **SpaceX** | [IT Infrastructure Engineer, Virtualization & Storage](https://spacejobs.now/jobs/spacex/it-infrastructure-engineer-virtualization-storage?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $130,000–$175,000/yr | US persons, or an export license | Oct 7 |
-| **Bluestaq** | [Senior Staff Software Engineer](https://spacejobs.now/jobs/bluestaq/senior-staff-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $150,000–$260,000/yr | US citizens only | Oct 7 |
-| **True Anomaly** | [Software Engineer, Missile Defense Simulation (II - Principal)](https://spacejobs.now/jobs/true-anomaly/software-engineer-missile-defense-simulation-ii-principal?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more |  | US citizens only | Oct 7 |
-| **Lockheed Martin** | [Space Test Software Engineer TS/SCI Required](https://spacejobs.now/jobs/lockheed-martin/space-test-software-engineer-ts-sci-required?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $150,800–$280,000/yr | US citizens only | Oct 7 |
-| **York Space Systems** | [Senior Frontend Software Engineer](https://spacejobs.now/jobs/york-space-systems/senior-frontend-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO and 1 more | $175,000–$220,000/yr | US citizens only | Oct 7 |

@@ -11,7 +11,7 @@ description: "402 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher a
 
 **By city:** [Cape Canaveral, FL](../cities/cape-canaveral-fl.md) (153), [Palm Bay, FL](../cities/palm-bay-fl.md) (53), [Merritt Island, FL](../cities/merritt-island-fl.md) (46), [Jacksonville, FL](../cities/jacksonville-fl.md) (36), [Melbourne, FL](../cities/melbourne-fl.md) (21), [Homestead, FL](../cities/homestead-fl.md) (11), [Titusville, FL](../cities/titusville-fl.md) (10), [Orlando, FL](../cities/orlando-fl.md) (9), [Jupiter, FL](../cities/jupiter-fl.md) (6), [Patrick AFB, FL](../cities/patrick-afb-fl.md) (6)
 
-[The whole list](../README.md) | Jobs 1 to 314 of 402 | Part 1, [2](florida-2.md)
+[The whole list](../README.md) | Jobs 1 to 308 of 402 | Part 1, [2](florida-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -323,9 +323,3 @@ description: "402 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher a
 | **Star Catcher** | [IT Support Technician](https://spacejobs.now/jobs/star-catcher/it-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, green card included | Oct 7 |
 | **Lockheed Martin** | [Test Missile Integrator](https://spacejobs.now/jobs/lockheed-martin/test-missile-integrator?utm_source=github&utm_medium=aerospace-engineering-list) | Titusville, FL and 1 more | $79,300–$147,300/yr | US citizens only | Oct 7 |
 | **Rocketdyne** | [Machinist](https://spacejobs.now/jobs/rocketdyne/machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Jupiter, FL |  | US citizens only | Oct 7 |
-| **L3Harris** | [Senior Specialist, Systems Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Oct 7 |
-| **CACI** | [Quality Engineer](https://spacejobs.now/jobs/caci/quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $65,000–$136,500/yr | US citizens only | Oct 7 |
-| **SpaceX** | [Sr. Materials Engineer, Vehicle Refurbishment](https://spacejobs.now/jobs/spacex/sr-materials-engineer-vehicle-refurbishment?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Oct 6 |
-| **Relativity Space** | [Launch Integration Technician II](https://spacejobs.now/jobs/relativity-space/launch-integration-technician-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $27.20–$40.80/hr | US persons, or an export license | Oct 6 |
-| **Relativity Space** | [Senior Power Systems Engineer](https://spacejobs.now/jobs/relativity-space/senior-power-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $130,000–$194,000/yr | US persons, or an export license | Oct 6 |
-| **Relativity Space** | [Senior High Power Electrical Engineer](https://spacejobs.now/jobs/relativity-space/senior-high-power-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $130,000–$194,000/yr | US persons, or an export license | Oct 6 |

@@ -9,7 +9,7 @@ description: "567 open jobs at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Ma
 
 **By state:** [California](../states/california/gnc-flight-software.md) (219), [Colorado](../states/colorado/gnc-flight-software.md) (91), [Texas](../states/texas/gnc-flight-software.md) (44), [Washington](../states/washington/gnc-flight-software.md) (91), [Florida](../states/florida/gnc-flight-software.md) (23), [Virginia](../states/virginia/gnc-flight-software.md) (28), [Maryland](../states/maryland/gnc-flight-software.md) (12), [Arizona](../states/arizona/gnc-flight-software.md) (12), [Massachusetts](../states/massachusetts/gnc-flight-software.md) (8)
 
-[The whole list](../README.md) | Jobs 1 to 298 of 567 | Part 1, [2](gnc-flight-software-2.md)
+[The whole list](../README.md) | Jobs 1 to 296 of 567 | Part 1, [2](gnc-flight-software-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -309,5 +309,3 @@ description: "567 open jobs at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Ma
 | **Apex** | [Senior Flight Software Engineer (TS Cleared)](https://spacejobs.now/jobs/apex/senior-flight-software-engineer-ts-cleared?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $205,000–$300,000/yr | US citizens only | Oct 29 |
 | **Apex** | [Principal Spacecraft GNC Engineer](https://spacejobs.now/jobs/apex/principal-spacecraft-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $200,000–$260,000/yr | US persons, or an export license | Oct 29 |
 | **Apex** | [Flight Software Engineer](https://spacejobs.now/jobs/apex/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $140,000–$200,000/yr | US persons, green card included | Oct 29 |
-| **L3Harris** | [Specialist, Systems Engineering (Space Operations Astrodynamics)](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering-space-operations-astrodynamics?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $80,500–$149,500/yr | US citizens only | Oct 29 |
-| **Kymeta** | [Senior Software Engineer](https://spacejobs.now/jobs/kymeta/senior-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$190,000/yr | Ask about citizenship | Oct 29 |

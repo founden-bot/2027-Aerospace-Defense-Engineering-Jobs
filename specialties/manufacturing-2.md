@@ -7,10 +7,17 @@ description: "1,604 open jobs at SpaceX, Relativity Space, Rocket Lab, Lockheed 
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 319 to 637 of 1,604 | Part [1](manufacturing.md), 2, [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md), [6](manufacturing-6.md)
+[The whole list](../README.md) | Jobs 312 to 631 of 1,604 | Part [1](manufacturing.md), 2, [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md), [6](manufacturing-6.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $49,900–$83,100/yr | US citizens only | Dec 9 |
+| **L3Harris** | [Specialist, Manufacturing Engineer](https://spacejobs.now/jobs/l3harris/specialist-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 2 more |  | US citizens only | Dec 9 |
+| **Amazon Leo** | [Space Simulation Tech II](https://spacejobs.now/jobs/amazon-leo/space-simulation-tech-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $33.50–$37.50/hr | No citizenship limit stated | Dec 9 |
+| **E-Space** | [Senior Back-End Equipment Development Engineer](https://spacejobs.now/jobs/e-space/senior-back-end-equipment-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | US persons, green card included | Dec 8 |
+| **Lockheed Martin** | [Machinist - Experimental Sr](https://spacejobs.now/jobs/lockheed-martin/machinist-experimental-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $47,100–$87,500/yr | US citizens only | Dec 8 |
+| **SpaceX** | [Telecommunications Technician (Nights)](https://spacejobs.now/jobs/spacex/telecommunications-technician-nights?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 8 |
+| **Lockheed Martin** | [SMT Technician](https://spacejobs.now/jobs/lockheed-martin/smt-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Severn, MD | $41,000–$76,100/yr | US citizens only | Dec 8 |
 | **Voyager Technologies** | [Energetics Technician II](https://spacejobs.now/jobs/voyager/energetics-technician-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $31.50/hr | US persons, or an export license | Dec 8 |
 | **Vast** | [CNC Programmer](https://spacejobs.now/jobs/vast/cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, California | $40.13–$56.97/hr | US persons, or an export license | Dec 8 |
 | **SpaceX** | [Foreman, Welding (Starship) - Multiple Shifts](https://spacejobs.now/jobs/spacex/foreman-welding-starship-multiple-shifts?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 8 |
@@ -324,9 +331,3 @@ Updated Dec 29, 2026.
 | **Voyager Technologies** | [Electronic Test Technician III - 1st Shift](https://spacejobs.now/jobs/voyager/electronic-test-technician-iii-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $60,000–$85,000/yr | US citizens only | Nov 12 |
 | **Voyager Technologies** | [Electronic Test Technician III - 2nd Shift](https://spacejobs.now/jobs/voyager/electronic-test-technician-iii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $60,000–$85,000/yr | US citizens only | Nov 12 |
 | **SpaceX** | [Sr. Manufacturing Engineer, Machining (Starship)](https://spacejobs.now/jobs/spacex/sr-manufacturing-engineer-machining-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $135,000–$215,000/yr | US persons, or an export license | Nov 12 |
-| **Karman Space & Defense** | [Composites Project Engineer III](https://spacejobs.now/jobs/karman-space-defense/composites-project-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $130,000–$145,000/yr | US citizens only | Nov 12 |
-| **Karman Space & Defense** | [Press Brake Operator](https://spacejobs.now/jobs/karman-space-defense/press-brake-operator?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $25–$35/hr | US persons, green card included | Nov 12 |
-| **Karman Space & Defense** | [Senior Manufacturing Engineer](https://spacejobs.now/jobs/karman-space-defense/senior-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, Alabama and 1 more |  | US persons, green card included | Nov 12 |
-| **Relativity Space** | [Senior Integration Technician, Thrust Structure Manufacturing, Second Shift](https://spacejobs.now/jobs/relativity-space/senior-integration-technician-thrust-structure-manufacturing-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $34.42–$51.63/hr | US persons, or an export license | Nov 12 |
-| **Relativity Space** | [Integration Technician II, Thrust Structure Manufacturing, Second Shift](https://spacejobs.now/jobs/relativity-space/integration-technician-ii-thrust-structure-manufacturing-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$42.40/hr | US persons, or an export license | Nov 12 |
-| **SpaceX** | [CNC Programmer (Starship Components) - Level 4/5](https://spacejobs.now/jobs/spacex/cnc-programmer-starship-components-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $45.50–$56.00/hr | US persons, or an export license | Nov 12 |

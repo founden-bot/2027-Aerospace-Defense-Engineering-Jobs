@@ -9,7 +9,7 @@ description: "594 open jobs at SpaceX, Lockheed Martin, Relativity Space, Northr
 
 **By state:** [California](../states/california/quality-safety.md) (215), [Colorado](../states/colorado/quality-safety.md) (52), [Texas](../states/texas/quality-safety.md) (81), [Washington](../states/washington/quality-safety.md) (43), [Florida](../states/florida/quality-safety.md) (53), [Virginia](../states/virginia/quality-safety.md) (5), [Alabama](../states/alabama/quality-safety.md) (31), [Maryland](../states/maryland/quality-safety.md) (6), [Arizona](../states/arizona/quality-safety.md) (6), [Utah](../states/utah/quality-safety.md) (13), [Massachusetts](../states/massachusetts/quality-safety.md) (7), [New Mexico](../states/new-mexico/quality-safety.md) (7), [Ohio](../states/ohio/quality-safety.md) (5), [Tennessee](../states/tennessee/quality-safety.md) (12), [Mississippi](../states/mississippi/quality-safety.md) (13), [Connecticut](../states/connecticut/quality-safety.md) (11), [Louisiana](../states/louisiana/quality-safety.md) (6)
 
-[The whole list](../README.md) | Jobs 1 to 318 of 594 | Part 1, [2](quality-safety-2.md)
+[The whole list](../README.md) | Jobs 1 to 313 of 594 | Part 1, [2](quality-safety-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -326,8 +326,3 @@ description: "594 open jobs at SpaceX, Lockheed Martin, Relativity Space, Northr
 | **Barrios Technology** | [Receiving Inspection Quality Technician](https://spacejobs.now/jobs/barrios-technology/receiving-inspection-quality-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **Barrios Technology** | [Quality Engineer IV](https://spacejobs.now/jobs/barrios-technology/quality-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **Barrios Technology** | [Quality Engineer III](https://spacejobs.now/jobs/barrios-technology/quality-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
-| **Barrios Technology** | [Quality Engineer II](https://spacejobs.now/jobs/barrios-technology/quality-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
-| **Aerodyne Industries** | [Flight Safety System Engineer (R0174912) (A)](https://spacejobs.now/jobs/aerodyne-industries/flight-safety-system-engineer-r0174912-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500+/yr | Ask about citizenship | Nov 9 |
-| **SpaceX** | [Lead Electrical Hardware Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/lead-electrical-hardware-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
-| **SpaceX** | [Sr. Electrical Engineer, Hardware Reliability (Starlink)](https://spacejobs.now/jobs/spacex/sr-electrical-engineer-hardware-reliability-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
-| **SpaceX** | [Hardware Reliability Specialist (Starlink)](https://spacejobs.now/jobs/spacex/hardware-reliability-specialist-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |

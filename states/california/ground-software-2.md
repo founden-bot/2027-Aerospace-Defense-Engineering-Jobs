@@ -7,10 +7,11 @@ description: "443 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and ot
 
 Updated Dec 29, 2026.
 
-[The whole list](../../README.md) | Jobs 314 to 443 of 443 | Part [1](ground-software.md), 2
+[The whole list](../../README.md) | Jobs 313 to 443 of 443 | Part [1](ground-software.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Advanced Command and Control AI Systems](https://spacejobs.now/jobs/jpl/postdoc-advanced-command-and-control-ai-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Oct 1 |
 | **SpaceX** | [Sr. IT Systems Engineer, DevOps](https://spacejobs.now/jobs/spacex/sr-it-systems-engineer-devops?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $155,000–$215,000/yr | US persons, or an export license | Sep 26 |
 | **SpaceX** | [Sr. Software Engineer, Additive Manufacturing (Raptor)](https://spacejobs.now/jobs/spacex/sr-software-engineer-additive-manufacturing-raptor?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$265,000/yr | US persons, or an export license | Sep 25 |
 | **SpaceX** | [Sr. IT Systems Administrator, Mission Systems](https://spacejobs.now/jobs/spacex/sr-it-systems-administrator-mission-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $95,000–$120,000/yr | US persons, or an export license | Sep 25 |

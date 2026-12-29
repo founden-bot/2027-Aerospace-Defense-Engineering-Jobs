@@ -7,10 +7,14 @@ description: "932 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relati
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 307 to 620 of 932 | Part [1](mechanical-structures.md), 2, [3](mechanical-structures-3.md)
+[The whole list](../README.md) | Jobs 303 to 616 of 932 | Part [1](mechanical-structures.md), 2, [3](mechanical-structures-3.md), [4](mechanical-structures-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **United Launch Alliance** | [Vehicle Development Mechanical Engineering Leader 5](https://spacejobs.now/jobs/united-launch-alliance/vehicle-development-mechanical-engineering-leader-5?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $140,737–$261,369/yr | US persons, green card included | Nov 25 |
+| **Bastion Technologies** | [Rarefied Gas Dynamics Engineer (BT-26230)](https://spacejobs.now/jobs/bastion-technologies/rarefied-gas-dynamics-engineer-bt-26230?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Nov 25 |
+| **Lunar Outpost** | [Senior Staff Mobility Systems Analysis Engineer](https://spacejobs.now/jobs/lunar-outpost/senior-staff-mobility-systems-analysis-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $150/hr | US persons, green card included | Nov 25 |
+| **L3Harris** | [Senior Specialist, Mechanical Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Fort Wayne, IN |  | Ask about citizenship | Nov 25 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Nov 24 |
 | **Lockheed Martin** | [Mechanical Engineer](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $79,300–$147,300/yr | US citizens only | Nov 24 |
 | **Rocket Lab** | [Panel Program Engineer II](https://spacejobs.now/jobs/rocket-lab/panel-program-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Nov 24 |
@@ -321,7 +325,3 @@ Updated Dec 29, 2026.
 | **Gravitics** | [Senior Mechanisms Engineer](https://spacejobs.now/jobs/gravitics/senior-mechanisms-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $130,000–$165,000/yr | US persons, or an export license | Oct 13 |
 | **Gravitics** | [Staff Thermal Engineer](https://spacejobs.now/jobs/gravitics/staff-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $145,000–$195,000/yr | US persons, or an export license | Oct 13 |
 | **Inversion Space** | [Senior Avionics Mechanical Engineer](https://spacejobs.now/jobs/inversion-space/senior-avionics-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $137,000–$193,000/yr | US citizens only | Oct 13 |
-| **General Astronautics** | [Mechanical Engineer](https://spacejobs.now/jobs/general-astronautics/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $140,000–$200,000/yr | US persons, or an export license | Oct 13 |
-| **Relativity Space** | [Vehicle Fluids Engineer II](https://spacejobs.now/jobs/relativity-space/vehicle-fluids-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Oct 13 |
-| **Stoke Space** | [Mechanisms Engineer - Separation Systems](https://spacejobs.now/jobs/stoke-space/mechanisms-engineer-separation-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $109,725–$252,105/yr | US persons, green card included | Oct 13 |
-| **Vast** | [Fluid Systems Engineering](https://spacejobs.now/jobs/vast/fluid-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California |  | US persons, or an export license | Oct 13 |

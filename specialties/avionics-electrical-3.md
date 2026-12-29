@@ -7,10 +7,14 @@ description: "770 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo 
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 622 to 770 of 770 | Part [1](avionics-electrical.md), [2](avionics-electrical-2.md), 3
+[The whole list](../README.md) | Jobs 618 to 770 of 770 | Part [1](avionics-electrical.md), [2](avionics-electrical-2.md), 3
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Senior Electrical Engineer, Satellite Avionics](https://spacejobs.now/jobs/amazon-leo/senior-electrical-engineer-satellite-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
+| **Amazon Leo** | [Power Electronics Engineer, Amazon Leo Power Team](https://spacejobs.now/jobs/amazon-leo/power-electronics-engineer-amazon-leo-power-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Aug 24 |
+| **Voyager Technologies** | [Senior Components Engineer](https://spacejobs.now/jobs/voyager/senior-components-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $145,000–$185,000/yr | US citizens only | Aug 21 |
+| **Starcloud** | [Senior Harness Engineer](https://spacejobs.now/jobs/starcloud/senior-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $130,000–$160,000/yr | No citizenship limit stated | Aug 21 |
 | **Frontgrade Technologies** | [Digital Hardware Engineer II](https://spacejobs.now/jobs/frontgrade/digital-hardware-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $84,000–$105,000/yr | Ask about citizenship | Aug 20 |
 | **Mercury Systems** | [Sr. Principal Hardware Engineer (Space Electronics)](https://spacejobs.now/jobs/mercury-systems/sr-principal-hardware-engineer-space-electronics?utm_source=github&utm_medium=aerospace-engineering-list) | Hudson, NH and 1 more |  | US citizens only | Aug 19 |
 | **Amazon Leo** | [Senior FPGA Engineer, Payload Hardware Development, Leo PAA Hardware](https://spacejobs.now/jobs/amazon-leo/senior-fpga-engineer-payload-hardware-development-leo-paa-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 19 |

@@ -7,10 +7,16 @@ description: "1,298 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop G
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 1,221 to 1,298 of 1,298 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), [4](ground-software-4.md), 5
+[The whole list](../README.md) | Jobs 1,215 to 1,298 of 1,298 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), [4](ground-software-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **K2 Space** | [Senior Data Analyst](https://spacejobs.now/jobs/k2-space/senior-data-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$180,000/yr | US persons, or an export license | Jun 24 |
+| **SpaceX** | [Site Reliability Engineer (Top Secret Clearance)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $145,000–$195,000/yr | US citizens only | Jun 19 |
+| **SpaceX** | [Sr. Site Reliability Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 2 more | $165,000–$270,000/yr | US citizens only | Jun 17 |
+| **True Anomaly** | [Platform Engineer, AI (Levels I, II, III)](https://spacejobs.now/jobs/true-anomaly/platform-engineer-ai-levels-i-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $120,000–$225,000/yr | US citizens only | Jun 17 |
+| **True Anomaly** | [Senior Platform Engineer, AI](https://spacejobs.now/jobs/true-anomaly/senior-platform-engineer-ai?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $190,000–$270,000/yr | US citizens only | Jun 17 |
+| **True Anomaly** | [Staff Platform Engineer, AI](https://spacejobs.now/jobs/true-anomaly/staff-platform-engineer-ai?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $225,000–$310,000/yr | US citizens only | Jun 17 |
 | **True Anomaly** | [Staff Mission Cloud Engineer](https://spacejobs.now/jobs/true-anomaly/staff-mission-cloud-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $205,000–$295,000/yr | US citizens only | Jun 15 |
 | **Relativity Space** | [Staff Software Engineer, Storage Platform](https://spacejobs.now/jobs/relativity-space/staff-software-engineer-storage-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $181,000–$271,000/yr | US persons, or an export license | Jun 10 |
 | **Relativity Space** | [Staff High Performance Compute Responsible Engineer](https://spacejobs.now/jobs/relativity-space/staff-high-performance-compute-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $175,000–$263,000/yr | US persons, or an export license | Jun 10 |

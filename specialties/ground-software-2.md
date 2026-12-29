@@ -7,10 +7,15 @@ description: "1,298 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop G
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 301 to 604 of 1,298 | Part [1](ground-software.md), 2, [3](ground-software-3.md), [4](ground-software-4.md), [5](ground-software-5.md)
+[The whole list](../README.md) | Jobs 296 to 599 of 1,298 | Part [1](ground-software.md), 2, [3](ground-software-3.md), [4](ground-software-4.md), [5](ground-software-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Software Development Engineer, Amazon Leo Network Services](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-network-services?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 4 |
+| **Elveo Mobile** | [IT Support Engineer](https://spacejobs.now/jobs/elveo-mobile/it-support-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | United States and 1 more |  | US persons, or an export license | Dec 3 |
+| **Elveo Mobile** | [Network Engineer](https://spacejobs.now/jobs/elveo-mobile/network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA and 1 more |  | US persons, or an export license | Dec 3 |
+| **LeoLabs** | [Senior Software Engineer](https://spacejobs.now/jobs/leolabs/senior-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $156,000–$177,000/yr | US citizens only | Dec 3 |
+| **Lockheed Martin** | [Dev Sec Engineering Sr - Level 3 (TS/SCI w/ Poly)](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-level-3-ts-sci-w-poly?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $110,300–$204,900/yr | US citizens only | Dec 3 |
 | **Lockheed Martin** | [Dev Sec Engineering Sr - Level 3 (TS/SCI)](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-level-3-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 1 more | $110,300–$204,900/yr | US citizens only | Dec 3 |
 | **SpaceX** | [IT Systems Administrator](https://spacejobs.now/jobs/spacex/it-systems-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 3 |
 | **Viasat** | [Frontend Software Engineer](https://spacejobs.now/jobs/viasat/frontend-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $117,000–$185,000/yr | US citizens only | Dec 3 |
@@ -310,8 +315,3 @@ Updated Dec 29, 2026.
 | **Amazon Leo** | [Sr. Software Development Engineer](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Nov 12 |
 | **Amazon Leo** | [Software Development Manager, Operations and Debug Tools, Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/software-development-manager-operations-and-debug-tools-amazon-leo-d2d-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $184,900–$250,200/yr | US persons, green card included | Nov 12 |
 | **Amazon Leo** | [Senior Manager, AI Engineering, Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-manager-ai-engineering-amazon-leo-d2d-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $220,100–$297,700/yr | US persons, green card included | Nov 12 |
-| **Amazon Leo** | [Manager, Production Network Performance](https://spacejobs.now/jobs/amazon-leo/manager-production-network-performance?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $175,100–$236,900/yr | US persons, green card included | Nov 12 |
-| **Karman Space & Defense** | [Information Systems Security Manager (Secret Clearance)](https://spacejobs.now/jobs/karman-space-defense/information-systems-security-manager-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Huntington Beach, California | $90,000–$120,000/yr | US persons, green card included | Nov 11 |
-| **SpaceX** | [Data Engineer (Starship)](https://spacejobs.now/jobs/spacex/data-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 11 |
-| **Voyager Technologies** | [System Administrator](https://spacejobs.now/jobs/voyager/system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Denver Area, CO | $120,000–$150,000/yr | US persons, green card included | Nov 11 |
-| **Relativity Space** | [Sr CAD Administrator, Engineering Applications](https://spacejobs.now/jobs/relativity-space/sr-cad-administrator-engineering-applications?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Nov 11 |

@@ -7,10 +7,11 @@ description: "349 open jobs at Relativity Space, K2 Space, Vast, SpaceX and othe
 
 Updated Dec 29, 2026.
 
-[The whole list](../../README.md) | Jobs 311 to 349 of 349 | Part [1](mechanical-structures.md), 2
+[The whole list](../../README.md) | Jobs 310 to 349 of 349 | Part [1](mechanical-structures.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Inversion Space** | [Staff Aerothermal CFD Engineer](https://spacejobs.now/jobs/inversion-space/staff-aerothermal-cfd-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $161,000–$221,000/yr | US citizens only | May 5 |
 | **K2 Space** | [Principal Solar Design Engineer](https://spacejobs.now/jobs/k2-space/principal-solar-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | May 4 |
 | **Apex** | [Thermal Engineer (Mid)](https://spacejobs.now/jobs/apex/thermal-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $125,000–$155,000/yr | US persons, or an export license | Apr 30 |
 | **K2 Space** | [Solar Design Engineer](https://spacejobs.now/jobs/k2-space/solar-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$140,000/yr | US persons, or an export license | Apr 29 |

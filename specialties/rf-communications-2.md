@@ -7,10 +7,13 @@ description: "344 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems 
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 309 to 344 of 344 | Part [1](rf-communications.md), 2
+[The whole list](../README.md) | Jobs 306 to 344 of 344 | Part [1](rf-communications.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Inversion Space** | [Senior Antenna Engineer](https://spacejobs.now/jobs/inversion-space/senior-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $161,000–$221,000/yr | US citizens only | Jul 13 |
+| **HawkEye 360** | [Senior RF Electrical Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $130,000–$175,000/yr | US persons, green card included | Jul 10 |
+| **SpaceX** | [Sr. RF Software Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-rf-software-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 10 |
 | **SpaceX** | [Sr. RF Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-rf-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 10 |
 | **Logos Space** | [Lead Phased Array Antenna Engineer](https://spacejobs.now/jobs/logos-space/lead-phased-array-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View and 2 more | $180,000–$260,000/yr | Ask about citizenship | Jul 8 |
 | **Logos Space** | [Lead RF Engineer, Reflector Antenna](https://spacejobs.now/jobs/logos-space/lead-rf-engineer-reflector-antenna?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA and 2 more | $180,000–$260,000/yr | Ask about citizenship | Jul 8 |

@@ -11,7 +11,7 @@ description: "1,024 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Int
 
 **By city:** [Bastrop, TX](../cities/bastrop-tx.md) (286), [Starbase, TX](../cities/starbase-tx.md) (227), [Houston, TX](../cities/houston-tx.md) (181), [Midland, TX](../cities/midland-tx.md) (74), [Austin, TX](../cities/austin-tx.md) (56), [Briggs, TX](../cities/briggs-tx.md) (54), [Cedar Park, TX](../cities/cedar-park-tx.md) (53), [McGregor, TX](../cities/mcgregor-tx.md) (32), [Arlington, TX](../cities/arlington-tx.md) (24), [Dallas, TX](../cities/dallas-tx.md) (19), [San Antonio, TX](../cities/san-antonio-tx.md) (7), [College Station, TX](../cities/college-station-tx.md) (6)
 
-[The whole list](../README.md) | Jobs 1 to 317 of 1,024 | Part 1, [2](texas-2.md), [3](texas-3.md), [4](texas-4.md)
+[The whole list](../README.md) | Jobs 1 to 310 of 1,024 | Part 1, [2](texas-2.md), [3](texas-3.md), [4](texas-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -325,10 +325,3 @@ description: "1,024 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Int
 | **SpaceX** | [Network Security Engineer](https://spacejobs.now/jobs/spacex/network-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 2 more |  | US persons, or an export license | Nov 24 |
 | **SpaceX** | [Network Security Administrator](https://spacejobs.now/jobs/spacex/network-security-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Nov 24 |
 | **Paragon Space Development** | [Thermal Engineer III](https://spacejobs.now/jobs/paragon-space-development/thermal-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $115,000–$140,000/yr | US persons, green card included | Nov 24 |
-| **SpaceX** | [Test Engineer (Falcon Test)](https://spacejobs.now/jobs/spacex/test-engineer-falcon-test?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Nov 24 |
-| **SpaceX** | [CMM Programmer (Tool & Die) - 2nd Shift](https://spacejobs.now/jobs/spacex/cmm-programmer-tool-die-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 24 |
-| **Firefly Aerospace** | [GSE Welder III](https://spacejobs.now/jobs/firefly-aerospace/gse-welder-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 24 |
-| **SpaceX** | [IT Network Infrastructure Technician](https://spacejobs.now/jobs/spacex/it-network-infrastructure-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 2 more |  | US persons, or an export license | Nov 23 |
-| **SpaceX** | [Electrical Engineer, Power Systems (Starlink)](https://spacejobs.now/jobs/spacex/electrical-engineer-power-systems-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 23 |
-| **Firefly Aerospace** | [Spacecraft Mission Testbed Engineer, Lead](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-mission-testbed-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Nov 23 |
-| **Firefly Aerospace** | [Instrumentation & Controls Engineer, Ground Systems II](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-ground-systems-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Nov 23 |

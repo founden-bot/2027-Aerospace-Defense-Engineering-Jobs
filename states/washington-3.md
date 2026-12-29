@@ -7,10 +7,15 @@ description: "812 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 582 to 812 of 812 | Part [1](washington.md), [2](washington-2.md), 3
+[The whole list](../README.md) | Jobs 577 to 812 of 812 | Part [1](washington.md), [2](washington-2.md), 3
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Materials Engineer, Metals (Starlink)](https://spacejobs.now/jobs/spacex/sr-materials-engineer-metals-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $135,000–$220,000/yr | US persons, or an export license | Sep 11 |
+| **SpaceX** | [Data Engineer, Ground Network Engineering (Gateway)](https://spacejobs.now/jobs/spacex/data-engineer-ground-network-engineering-gateway?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Sep 11 |
+| **Amazon Leo** | [Sr. RF Ground Systems Engineer, Leo Ground Systems](https://spacejobs.now/jobs/amazon-leo/sr-rf-ground-systems-engineer-leo-ground-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Sep 11 |
+| **Amazon Leo** | [Lead Electric Propulsion Engineer, Amazon Leo, GNC](https://spacejobs.now/jobs/amazon-leo/lead-electric-propulsion-engineer-amazon-leo-gnc?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Sep 11 |
+| **Hubble Network** | [Engineering Manager, RF Hardware](https://spacejobs.now/jobs/hubble-network/engineering-manager-rf-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $200,000–$258,000/yr | US persons, green card included | Sep 10 |
 | **SpaceX** | [Sr. Network Edge Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-network-edge-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $165,000–$270,000/yr | US persons, or an export license | Sep 10 |
 | **SpaceX** | [Sr. Optical Network Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-optical-network-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $165,000–$270,000/yr | US persons, or an export license | Sep 10 |
 | **SpaceX** | [Network Engineer (Starlink)](https://spacejobs.now/jobs/spacex/network-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Sep 10 |

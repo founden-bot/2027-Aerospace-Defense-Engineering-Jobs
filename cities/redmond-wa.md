@@ -7,7 +7,7 @@ description: "472 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and o
 
 **472 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Kapta Space. Updated Dec 29, 2026.** [All of Washington](../states/washington.md).
 
-[The whole list](../README.md) | Jobs 1 to 283 of 472 | Part 1, [2](redmond-wa-2.md)
+[The whole list](../README.md) | Jobs 1 to 282 of 472 | Part 1, [2](redmond-wa-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -293,4 +293,3 @@ description: "472 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and o
 | **Amazon Leo** | [Propulsion Lab Engineer, Amazon Leo GNC & Propulsion](https://spacejobs.now/jobs/amazon-leo/propulsion-lab-engineer-amazon-leo-gnc-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $39.47–$69.09/hr | US persons, green card included | Oct 14 |
 | **Amazon Leo** | [Systems Development Engineer, Lab Operations Platform, Amazon Leo DevOps](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-lab-operations-platform-amazon-leo-devops?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $151,200–$204,600/yr | US persons, green card included | Oct 13 |
 | **Amazon Leo** | [Sensor & Robotics Test Engineer, Leo Ground Systems](https://spacejobs.now/jobs/amazon-leo/sensor-robotics-test-engineer-leo-ground-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $129,200–$174,800/yr | US persons, green card included | Oct 13 |
-| **Amazon Leo** | [Environmental, Health and Safety (EHS) Manager](https://spacejobs.now/jobs/amazon-leo/environmental-health-and-safety-ehs-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $111,300–$186,100/yr | US persons, green card included | Oct 13 |

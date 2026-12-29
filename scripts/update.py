@@ -71,6 +71,7 @@ STATE_NAME = {code: name for name, code in STATES.items()}
 # The longest any page here may be. An assistant that opens a page for someone reads its first 100,000 characters, and a
 # front page of 499,000 bytes was left out of the page GitHub sends altogether (0 of its 1,751 jobs were in it, 29 Dec 2026;
 # one of 341,000 still was). So every page is short, a longer list goes on in parts, and smaller pages hold the rest.
+# What it reads is GitHub's page around ours, about 9,000 characters, with every link of ours written out in full (size).
 SHOWN_BYTES = 88_000
 # The fewest jobs a page of its own is made for.
 FEWEST = 5
@@ -158,7 +159,9 @@ HEAD = ["| Company | Job | Where | Pay in the posting | Who may apply | Posted |
 
 
 def size(lines):
-    return sum(len(line.encode()) + 1 for line in lines)
+    """How long lines are once GitHub has written each link to a page of this list out in full."""
+    full = len(f"https://github.com/{OWNER}/{REPO}/blob/main/")
+    return sum(len(line.encode()) + 1 + full * len(re.findall(r"\]\((?!http|#)", line)) for line in lines)
 
 
 def share_out(sections, room, today):
@@ -275,6 +278,12 @@ def main():
         pages += table_page(f"employers/{key}", f"{cell(name)}: open jobs for engineers and technicians with experience", own,
                             f"More about the employer: [pay, places and all its jobs]({link('/employers/' + key)}).", today)
 
+    for folder, title, entries in (("cities", f"{what}, by city", [town_entry(t, own) for t, own in towns]),
+                                   ("employers", f"{what}, by employer", [(f"employers/{key}", name, len(own)) for (key, name), own in hirers])):
+        write(f"{folder}/README.md", [f"# {title}", "", f"With {FEWEST} open jobs or more, the most first. Updated {today:%b} {today.day}, {today.year}. [The whole list](../README.md)", ""]
+              + [f"- [{cell(words)}]({path.split('/')[-1]}.md) ({n:,})" for path, words, n in entries], title, f"{title}: every one with a page of its own.")
+        pages.append(f"{folder}/README")
+
     said = {}
     for j in jobs:
         if j.get("says"):
@@ -287,8 +296,8 @@ def main():
     ]
     head += ["**Jump to:** " + ", ".join(f"[{name}](#{anchor(name)}) ({len(own):,})" for name, own in sections) + ", [by state](#by-state), [by city](#by-city), [employers](#employers), [who may apply](#who-may-apply)", ""]
     head += ["## By state", "", "By the first place each posting names. Each state's page goes on by specialty and by city.", "", listed([(in_state(code), STATE_NAME[code], len(own)) for code, own in states]), "",
-             "## By city", "", listed([town_entry(t, own) for t, own in towns][:120]), "",
-             "## Employers", "", listed([(f"employers/{key}", name, len(own)) for (key, name), own in hirers]), ""]
+             "## By city", "", listed([town_entry(t, own) for t, own in towns][:40]) + f", and [every city](cities/README.md) ({len(towns):,}).", "",
+             "## Employers", "", listed([(f"employers/{key}", name, len(own)) for (key, name), own in hirers][:40]) + f", and [every employer](employers/README.md) ({len(hirers):,}).", ""]
     head += ["**Go further on SpaceJobs.Now:** " + ", ".join(f"[{words}]({link(path)})" for path, words in CONFIG["pages"]), ""]
 
     foot = []
@@ -302,7 +311,7 @@ def main():
 
     def heading(name, own, shown=0):
         kind = next(k for k, label in FIELDS.items() if label == name)
-        near = [(in_state(code, kind), STATE_NAME[code], len(v)) for code, _ in states for k, v in of_state[code] if k == kind][:8]
+        near = [(in_state(code, kind), STATE_NAME[code], len(v)) for code, _ in states for k, v in of_state[code] if k == kind][:5]
         return ["", f"## {name}", "", f"{shown:,} of the {len(own):,} open, each employer's newest first. All of them: [{name}](specialties/{kind}.md). By state: {listed(near)}.", ""] + HEAD
 
     shell = [line for name, own in sections for line in heading(name, own)]
@@ -324,14 +333,14 @@ def main():
             for old in files:
                 if os.path.relpath(os.path.join(at, old), ROOT)[:-3] not in kept:
                     os.remove(os.path.join(at, old))
-    longest = max(os.path.getsize(os.path.join(ROOT, f)) for f in ["README.md"] + [p + ".md" for p in pages])
+    longest = max(size(open(os.path.join(ROOT, f), encoding="utf-8").read().split("\n")) for f in ["README.md"] + [p + ".md" for p in pages])
     if longest > SHOWN_BYTES + 4_000:
-        raise SystemExit(f"a page is {longest:,} bytes long: keeping the last list")
+        raise SystemExit(f"a page is {longest:,} characters long as it is read: keeping the last list")
     base = f"https://{OWNER}.github.io/{REPO}/"
-    write("data/pages.txt", [base] + [base + p for p in pages])
+    write("data/pages.txt", [base] + [base + re.sub(r"README$", "", p) for p in pages])
     write("_config.yml", [f"title: \"{CONFIG['title']}\"", f"description: \"{CONFIG['intro']}\"", "theme: jekyll-theme-primer", f"url: https://{OWNER}.github.io", f"baseurl: /{REPO}",
                           "plugins:", "  - jekyll-seo-tag", "  - jekyll-sitemap", "  - jekyll-relative-links", "exclude:", "  - scripts", "  - data/pages.txt"])
-    print(f"{REPO}: {len(jobs):,} jobs, {len(companies)} employers, {sum(map(len, rows)):,} rows in README ({os.path.getsize(os.path.join(ROOT, 'README.md')):,} bytes), {len(pages)} pages")
+    print(f"{REPO}: {len(jobs):,} jobs, {len(companies)} employers, {sum(map(len, rows)):,} rows in README, the longest page {longest:,} characters as it is read, {len(pages)} pages")
 
 
 if __name__ == "__main__":

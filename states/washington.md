@@ -11,7 +11,7 @@ description: "812 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and
 
 **By city:** [Redmond, WA](../cities/redmond-wa.md) (472), [Kent, WA](../cities/kent-wa.md) (88), [Seattle, WA](../cities/seattle-wa.md) (83), [Bellevue, WA](../cities/bellevue-wa.md) (54), [Woodinville, WA](../cities/woodinville-wa.md) (46), [Kirkland, WA](../cities/kirkland-wa.md) (23), [Bothell, WA](../cities/bothell-wa.md) (22), [Tukwila, WA](../cities/tukwila-wa.md) (18)
 
-[The whole list](../README.md) | Jobs 1 to 286 of 812 | Part 1, [2](washington-2.md), [3](washington-3.md)
+[The whole list](../README.md) | Jobs 1 to 281 of 812 | Part 1, [2](washington-2.md), [3](washington-3.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -296,8 +296,3 @@ description: "812 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and
 | **Cowboy Space** | [Manufacturing Engineer II/III](https://spacejobs.now/jobs/cowboy-space/manufacturing-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $125,000–$170,000/yr | US persons, or an export license | Nov 24 |
 | **Cowboy Space** | [CFD Analyst](https://spacejobs.now/jobs/cowboy-space/cfd-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $207,000–$264,000/yr | US persons, or an export license | Nov 24 |
 | **SpaceX** | [Machinist (Starlink Development) 2nd Shift](https://spacejobs.now/jobs/spacex/machinist-starlink-development-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $23.00–$29.00/hr | US persons, or an export license | Nov 24 |
-| **Amazon Leo** | [Software Development Engineer, VirtSat Team](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-virtsat-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Nov 24 |
-| **Amazon Leo** | [Senior AI Solutions Architect, Leo Intelligence Technologies](https://spacejobs.now/jobs/amazon-leo/senior-ai-solutions-architect-leo-intelligence-technologies?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $153,600–$207,800/yr | US persons, green card included | Nov 24 |
-| **SpaceX** | [Software Engineer, Ground Network (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-ground-network-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Nov 23 |
-| **Amazon Leo** | [Systems Development Engineer - Ground Infrastructure](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-ground-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $99,100–$160,000/yr | US persons, green card included | Nov 23 |
-| **Amazon Leo** | [Sr. Software Development Engineer, ACE](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-ace?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Nov 23 |

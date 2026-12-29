@@ -7,10 +7,16 @@ description: "1,310 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, 
 
 Updated Dec 29, 2026.
 
-[The whole list](../README.md) | Jobs 613 to 919 of 1,310 | Part [1](systems-test.md), [2](systems-test-2.md), 3, [4](systems-test-4.md), [5](systems-test-5.md)
+[The whole list](../README.md) | Jobs 607 to 913 of 1,310 | Part [1](systems-test.md), [2](systems-test-2.md), 3, [4](systems-test-4.md), [5](systems-test-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lockheed Martin** | [Systems Engineer - MBSE](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-mbse?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $79,300–$147,300/yr | US citizens only | Nov 10 |
+| **Lunar Outpost** | [Senior Test Integration Engineer](https://spacejobs.now/jobs/lunar-outpost/senior-test-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $120/hr | US persons, green card included | Nov 10 |
+| **Barrios Technology** | [SE&I Engineer](https://spacejobs.now/jobs/barrios-technology/se-i-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 10 |
+| **Vast** | [Integration Engineer, Avionics Test](https://spacejobs.now/jobs/vast/integration-engineer-avionics-test?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$159,468/yr | US persons, or an export license | Nov 10 |
+| **Vast** | [Integration Engineer, Fluid Systems Test](https://spacejobs.now/jobs/vast/integration-engineer-fluid-systems-test?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$159,468/yr | US persons, or an export license | Nov 10 |
+| **Vast** | [Senior Test Engineer, Lunar](https://spacejobs.now/jobs/vast/senior-test-engineer-lunar?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $137,000–$230,000/yr | US persons, or an export license | Nov 10 |
 | **L3Harris** | [Senior Associate, Integration and Test Engineer (Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/senior-associate-integration-and-test-engineer-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Nov 10 |
 | **L3Harris** | [Lead, Systems Engineer (Deputy CSE) - Space Optical Payloads : Sign-on bonus ($30K max)](https://spacejobs.now/jobs/l3harris/lead-systems-engineer-deputy-cse-space-optical-payloads-sign-on-bonus-30k-max?utm_source=github&utm_medium=aerospace-engineering-list) | Wilmington, MA | $127,500–$236,500/yr | US citizens only | Nov 10 |
 | **L3Harris** | [Lead, Integration and Test Engineering: Sign-On Bonus ($50K Max)](https://spacejobs.now/jobs/l3harris/lead-integration-and-test-engineering-sign-on-bonus-50k-max?utm_source=github&utm_medium=aerospace-engineering-list) | Fort Wayne, IN |  | US citizens only | Nov 10 |
@@ -312,9 +318,3 @@ Updated Dec 29, 2026.
 | **AST SpaceMobile** | [Mid-Level Systems Engineer](https://spacejobs.now/jobs/ast-spacemobile/mid-level-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Oct 20 |
 | **RTX** | [Senior Systems Engineer](https://spacejobs.now/jobs/rtx/senior-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $95,500–$181,700/yr | US citizens only | Oct 20 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer – Level 5](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer-level-5?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $177,000–$265,600/yr | US citizens only | Oct 20 |
-| **Firefly Aerospace** | [Test Engineer, IV Propulsion](https://spacejobs.now/jobs/firefly-aerospace/test-engineer-iv-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
-| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
-| **Viasat** | [System Test Engineering Lead](https://spacejobs.now/jobs/viasat/system-test-engineering-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $153,000–$242,000/yr | US citizens only | Oct 19 |
-| **SciTec** | [Integration Lead (Clearance Required)](https://spacejobs.now/jobs/scitec/integration-lead-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, Colorado | $160,000–$200,000/yr | US citizens only | Oct 19 |
-| **Oceaneering** | [Project Engineer P2 – Space Systems](https://spacejobs.now/jobs/oceaneering/project-engineer-p2-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 19 |
-| **Amazon Leo** | [Systems Development Engineer, OISL Test Automation](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-oisl-test-automation?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $129,200–$174,800/yr | US persons, green card included | Oct 17 |

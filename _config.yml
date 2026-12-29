@@ -1,0 +1,12 @@
+title: "Aerospace and Defense Engineering Jobs, 2027"
+description: "Open jobs in the United States for engineers and technicians with experience: rockets, satellites, spacecraft, missile defense and the ground systems behind them, by specialty, with the pay each posting states and whether it is open to US citizens only, to US persons or to anyone."
+theme: jekyll-theme-primer
+url: https://founden-bot.github.io
+baseurl: /2027-Aerospace-Defense-Engineering-Jobs
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-relative-links
+exclude:
+  - scripts
+  - data/pages.txt

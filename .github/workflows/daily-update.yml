@@ -1,29 +1,25 @@
-name: Daily Aerospace Jobs Update
-
+name: Update the list
 on:
   schedule:
-    - cron: "30 7 * * *"
+    - cron: "12 9 * * *"
+    # A second chance the same day: GitHub now and then skips a scheduled run.
+    - cron: "12 19 * * *"
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Refresh live SpaceJobs.Now aerospace data
-        run: python3 scripts/update.py
-      - name: Commit updated snapshot if changed
+      - uses: actions/checkout@v7
+      - run: python3 scripts/update.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Jobs of $(date -u +'%b %d, %Y')"
+          git push
+      - name: Tell search engines which pages changed (IndexNow)
         run: |
-          git config user.name "founden-bot"
-          git config user.email "bot@founden.ai"
-          git add README.md data/latest.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Update live aerospace jobs snapshot ($(date -u +%Y-%m-%d))"
-            git push
-          fi
+          python3 -c "import json;u=[l.strip() for l in open('data/pages.txt') if l.strip()];print(json.dumps({'host':'founden-bot.github.io','key':'7894b6905e8cf1606ef5ac7b20ae28c4','keyLocation':u[0]+'7894b6905e8cf1606ef5ac7b20ae28c4.txt','urlList':u}))" > /tmp/indexnow.json
+          curl -s -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json; charset=utf-8" --data @/tmp/indexnow.json -o /dev/null -w "IndexNow %{http_code}\n" || true

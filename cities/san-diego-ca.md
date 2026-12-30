@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in San Diego, CA"
-description: "55 open jobs at Amazon Leo, Voyager Technologies, Northrop Grumman, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "54 open jobs at Amazon Leo, Voyager Technologies, Northrop Grumman, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in San Diego, CA
 
-**55 open jobs, most at Amazon Leo, Voyager Technologies, Northrop Grumman, L3Harris. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**54 open jobs, most at Amazon Leo, Voyager Technologies, Northrop Grumman, L3Harris. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
@@ -38,7 +38,6 @@ description: "55 open jobs at Amazon Leo, Voyager Technologies, Northrop Grumman
 | **Amazon Leo** | [Lead ASIC Modem Design Engineer, Satellite Communication](https://spacejobs.now/jobs/amazon-leo/lead-asic-modem-design-engineer-satellite-communication?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $185,200–$250,000/yr | US persons, green card included | Nov 2 |
 | **Amazon Leo** | [Senior Modem Engineer, Satellite Communication](https://spacejobs.now/jobs/amazon-leo/senior-modem-engineer-satellite-communication?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $185,200–$250,000/yr | US persons, green card included | Oct 29 |
 | **L3Harris** | [Senior Specialist, Electrical Engineer- Mixed-Signal DSP Hardware Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-electrical-engineer-mixed-signal-dsp-hardware-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $106,500–$197,500/yr | US citizens only | Oct 19 |
-| **Voyager Technologies** | [Components Engineer II](https://spacejobs.now/jobs/voyager/components-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $125,000–$160,000/yr | US citizens only | Oct 15 |
 | **Voyager Technologies** | [Electronic Optical Technician](https://spacejobs.now/jobs/voyager/electronic-optical-technician?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $75,000–$110,000/yr | US citizens only | Oct 12 |
 | **Amazon Leo** | [ASIC Design Verification Engineer](https://spacejobs.now/jobs/amazon-leo/asic-design-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $153,600–$215,000/yr | US persons, green card included | Oct 7 |
 | **Amazon Leo** | [ASIC Design Engineer, Satellite Communication](https://spacejobs.now/jobs/amazon-leo/asic-design-engineer-satellite-communication?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $122,600–$170,000/yr | US persons, green card included | Oct 6 |

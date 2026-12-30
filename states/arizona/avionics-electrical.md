@@ -1,21 +1,25 @@
 ---
 title: "Avionics and electrical jobs in Arizona for people with experience"
-description: "18 open jobs at Viasat, Northrop Grumman, Comtech, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "22 open jobs at Viasat, Northrop Grumman, Rocket Lab, Comtech and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Arizona for people with experience
 
-**18 open jobs, most at Viasat, Northrop Grumman, Comtech, Rocket Lab. Updated Dec 29, 2026.** [All of Arizona](../arizona.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**22 open jobs, most at Viasat, Northrop Grumman, Rocket Lab, Comtech. Updated Dec 30, 2026.** [All of Arizona](../arizona.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Senior Electrical Engineer I - Sustaining Engineer](https://spacejobs.now/jobs/rocket-lab/senior-electrical-engineer-i-sustaining-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Electrical Engineer I - Responsible Engineer](https://spacejobs.now/jobs/rocket-lab/senior-electrical-engineer-i-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Electrical Engineer II - Responsible Engineer](https://spacejobs.now/jobs/rocket-lab/senior-electrical-engineer-ii-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Electrical Engineer II](https://spacejobs.now/jobs/rocket-lab/electrical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 2 more |  | US citizens only | Dec 29 |
 | **Northrop Grumman** | [Principal Electrical Engineer 4 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-4-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 27 |
 | **Northrop Grumman** | [Principal Electrical Engineer 3 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-3-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 27 |
 | **Northrop Grumman** | [Electrical Engineer 2 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-2-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 27 |
-| **Rocket Lab** | [Electrical Engineer II - Sustaining Engineer](https://spacejobs.now/jobs/rocket-lab/electrical-engineer-ii-sustaining-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ and 1 more |  | US citizens only | Dec 22 |
-| **Rocket Lab** | [Electrical Engineer II - Responsible Engineer](https://spacejobs.now/jobs/rocket-lab/electrical-engineer-ii-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ and 1 more |  | US citizens only | Dec 22 |
+| **Rocket Lab** | [Electrical Engineer II - Sustaining Engineer](https://spacejobs.now/jobs/rocket-lab/electrical-engineer-ii-sustaining-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 22 |
+| **Rocket Lab** | [Electrical Engineer II - Responsible Engineer](https://spacejobs.now/jobs/rocket-lab/electrical-engineer-ii-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 22 |
 | **Comtech** | [Staff Hardware Engineer - SATCOM Modems](https://spacejobs.now/jobs/comtech/staff-hardware-engineer-satcom-modems?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ |  | Ask about citizenship | Dec 10 |
 | **Comtech** | [Staff FPGA Engineer](https://spacejobs.now/jobs/comtech/staff-fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ |  | Ask about citizenship | Dec 10 |
 | **Northrop Grumman** | [Sr. Principal Electrical Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $118,600–$178,000/yr | US citizens only | Dec 7 |

@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in McLean, VA"
-description: "17 open jobs at Iridium, Northrop Grumman, SES, Booz Allen Hamilton and others, with stated pay and who may apply. Updated every day."
+description: "18 open jobs at Iridium, Northrop Grumman, Booz Allen Hamilton, SES and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in McLean, VA
 
-**17 open jobs, most at Iridium, Northrop Grumman, SES, Booz Allen Hamilton. Updated Dec 29, 2026.** [All of Virginia](../states/virginia.md).
+**18 open jobs, most at Iridium, Northrop Grumman, Booz Allen Hamilton, SES. Updated Dec 30, 2026.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Overhead Systems Integration SME](https://spacejobs.now/jobs/booz-allen/overhead-systems-integration-sme?utm_source=github&utm_medium=aerospace-engineering-list) | McLean, VA | $86,800–$198,000/yr | US citizens only | Dec 30 |
 | **Iridium** | [Senior Government Solutions Engineer](https://spacejobs.now/jobs/iridium/senior-government-solutions-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | McLean, VA | $136,000–$176,000/yr | US citizens only | Dec 17 |
 | **Iridium** | [Government Solutions Engineer](https://spacejobs.now/jobs/iridium/government-solutions-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | McLean, VA | $108,000–$140,000/yr | US citizens only | Dec 17 |
 | **Northrop Grumman** | [Staff Ground Software Engineer – Mission Planning & Astrodynamics](https://spacejobs.now/jobs/northrop-grumman/staff-ground-software-engineer-mission-planning-astrodynamics?utm_source=github&utm_medium=aerospace-engineering-list) | McLean, VA | $183,500–$275,000/yr | US citizens only | Dec 16 |

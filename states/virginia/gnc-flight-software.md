@@ -1,16 +1,17 @@
 ---
 title: "GNC and flight software jobs in Virginia for people with experience"
-description: "28 open jobs at Northrop Grumman, Shield AI, Elveo Mobile, Redwire and others, with stated pay and who may apply. Updated every day."
+description: "29 open jobs at Northrop Grumman, Shield AI, Elveo Mobile, Booz Allen Hamilton and others, with stated pay and who may apply. Updated every day."
 ---
 
 # GNC and flight software jobs in Virginia for people with experience
 
-**28 open jobs, most at Northrop Grumman, Shield AI, Elveo Mobile, Redwire. Updated Dec 29, 2026.** [All of Virginia](../virginia.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**29 open jobs, most at Northrop Grumman, Shield AI, Elveo Mobile, Booz Allen Hamilton. Updated Dec 30, 2026.** [All of Virginia](../virginia.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Astrodynamics Aerospace Engineer, Lead](https://spacejobs.now/jobs/booz-allen/astrodynamics-aerospace-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $112,800–$257,000/yr | US citizens only | Dec 30 |
 | **Shield AI** | [Senior Software Engineer, Autonomy Capabilities - Space](https://spacejobs.now/jobs/shield-ai/senior-software-engineer-autonomy-capabilities-space?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA and 2 more | $167,680–$251,520/yr | US citizens only | Dec 28 |
 | **Rocket Lab** | [Principal Embedded Software Engineer](https://spacejobs.now/jobs/rocket-lab/principal-embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA and 1 more |  | US citizens only | Dec 22 |
 | **Shield AI** | [Manager of Engineering - Autonomous Pilot Integration - Emerging Domains](https://spacejobs.now/jobs/shield-ai/manager-of-engineering-autonomous-pilot-integration-emerging-domains?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA | $225,000–$335,000/yr | US citizens only | Dec 18 |

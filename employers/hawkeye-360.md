@@ -5,7 +5,7 @@ description: "17 open jobs at HawkEye 360 and others, with stated pay and who ma
 
 # HawkEye 360: open jobs for engineers and technicians with experience
 
-**17 open jobs, most at HawkEye 360. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/hawkeye-360?utm_source=github&utm_medium=aerospace-engineering-list).
+**17 open jobs, most at HawkEye 360. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/hawkeye-360?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

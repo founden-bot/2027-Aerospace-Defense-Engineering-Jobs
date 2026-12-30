@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Kirkland, WA"
-description: "23 open jobs at Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "22 open jobs at Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Kirkland, WA
 
-**23 open jobs, most at Amazon Leo. Updated Dec 29, 2026.** [All of Washington](../states/washington.md).
+**22 open jobs, most at Amazon Leo. Updated Dec 30, 2026.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 
@@ -14,7 +14,6 @@ description: "23 open jobs at Amazon Leo and others, with stated pay and who may
 | **Amazon Leo** | [Manufacturing FLS Engineer 2nd Shift, Leo Decks](https://spacejobs.now/jobs/amazon-leo/manufacturing-fls-engineer-2nd-shift-leo-decks?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $117,300–$160,000/yr | US persons, green card included | Dec 17 |
 | **Amazon Leo** | [Integration and Test Tech III (2nd shift)](https://spacejobs.now/jobs/amazon-leo/integration-and-test-tech-iii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $41.25–$45.25/hr | US persons, green card included | Dec 17 |
 | **Amazon Leo** | [FLS Manufacturing Engineers](https://spacejobs.now/jobs/amazon-leo/fls-manufacturing-engineers?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $117,300–$160,000/yr | US persons, green card included | Dec 16 |
-| **Amazon Leo** | [MFG Engineering Manager](https://spacejobs.now/jobs/amazon-leo/mfg-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $151,000–$204,300/yr | No citizenship limit stated | Dec 12 |
 | **Amazon Leo** | [Manufacturing Engineer, Amazon Leo, Solar Manufacturing Engineering](https://spacejobs.now/jobs/amazon-leo/manufacturing-engineer-amazon-leo-solar-manufacturing-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $117,300–$160,000/yr | US persons, green card included | Dec 3 |
 | **Amazon Leo** | [Production Operations Manager, Environmental Test](https://spacejobs.now/jobs/amazon-leo/production-operations-manager-environmental-test?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $131,900–$178,100/yr | US persons, green card included | Dec 2 |
 | **Amazon Leo** | [Front Line Manager, 1st shift](https://spacejobs.now/jobs/amazon-leo/front-line-manager-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $104,300–$140,800/yr | US persons, green card included | Nov 28 |

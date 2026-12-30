@@ -1,16 +1,17 @@
 ---
 title: "Avionics and electrical jobs in Washington for people with experience"
-description: "59 open jobs at Amazon Leo, SpaceX, K2 Space, BlackSky and others, with stated pay and who may apply. Updated every day."
+description: "60 open jobs at Amazon Leo, SpaceX, K2 Space, BlackSky and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Washington for people with experience
 
-**59 open jobs, most at Amazon Leo, SpaceX, K2 Space, BlackSky. Updated Dec 29, 2026.** [All of Washington](../washington.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**60 open jobs, most at Amazon Leo, SpaceX, K2 Space, BlackSky. Updated Dec 30, 2026.** [All of Washington](../washington.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Senior Hardware Development Engineer, Satellite Gateway: Analog and Power Design](https://spacejobs.now/jobs/amazon-leo/senior-hardware-development-engineer-satellite-gateway-analog-and-power-design?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Dec 29 |
 | **K2 Space** | [Senior ASIC Package Design Engineer](https://spacejobs.now/jobs/k2-space/senior-asic-package-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $180,000–$260,000/yr | US persons, or an export license | Dec 24 |
 | **K2 Space** | [Senior FPGA Prototyping Engineer](https://spacejobs.now/jobs/k2-space/senior-fpga-prototyping-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $120,000–$225,000/yr | US persons, or an export license | Dec 24 |
 | **K2 Space** | [Principal ASIC Physical Design Engineer](https://spacejobs.now/jobs/k2-space/principal-asic-physical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $190,000–$280,000/yr | US persons, or an export license | Dec 24 |

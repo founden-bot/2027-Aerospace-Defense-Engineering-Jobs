@@ -1,18 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Tucson, AZ"
-description: "13 open jobs at Rocket Lab, Planet, RTX and others, with stated pay and who may apply. Updated every day."
+description: "12 open jobs at Rocket Lab, Planet, RTX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Tucson, AZ
 
-**13 open jobs, most at Rocket Lab, Planet, RTX. Updated Dec 29, 2026.** [All of Arizona](../states/arizona.md).
+**12 open jobs, most at Rocket Lab, Planet, RTX. Updated Dec 30, 2026.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **Rocket Lab** | [Senior Quality Technician](https://spacejobs.now/jobs/rocket-lab/senior-quality-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ and 1 more |  | US persons, or an export license | Dec 17 |
-| **Rocket Lab** | [Senior Integration & Test Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-integration-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ and 1 more |  | US citizens only | Dec 11 |
 | **Planet** | [Senior Manufacturing Production Manager, Optical Payloads](https://spacejobs.now/jobs/planet/senior-manufacturing-production-manager-optical-payloads?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ | $142,800–$178,500/yr | Ask about citizenship | Dec 10 |
 | **Rocket Lab** | [Chief Engineer, Space Payloads](https://spacejobs.now/jobs/rocket-lab/chief-engineer-space-payloads?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ |  | US citizens only | Dec 8 |
 | **Rocket Lab** | [Senior Systems Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ and 2 more |  | US persons, or an export license | Dec 7 |

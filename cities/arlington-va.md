@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Arlington, VA"
-description: "31 open jobs at Amazon Leo, Sedaro, Shield AI, Planet and others, with stated pay and who may apply. Updated every day."
+description: "29 open jobs at Amazon Leo, Sedaro, Shield AI, Planet and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Arlington, VA
 
-**31 open jobs, most at Amazon Leo, Sedaro, Shield AI, Planet. Updated Dec 29, 2026.** [All of Virginia](../states/virginia.md).
+**29 open jobs, most at Amazon Leo, Sedaro, Shield AI, Planet. Updated Dec 30, 2026.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 
@@ -25,7 +25,6 @@ description: "31 open jobs at Amazon Leo, Sedaro, Shield AI, Planet and others, 
 | **Amazon Leo** | [Security Compliance Specialist, Amazon Leo Security Assurance](https://spacejobs.now/jobs/amazon-leo/security-compliance-specialist-amazon-leo-security-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia and 2 more | $102,000–$178,400/yr | US persons, green card included | Nov 17 |
 | **Amazon Leo** | [SAP Procure to Pay Functional , ALEET Procure to Pay](https://spacejobs.now/jobs/amazon-leo/sap-procure-to-pay-functional-aleet-procure-to-pay?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $153,600–$207,800/yr | No citizenship limit stated | Nov 16 |
 | **Amazon Leo** | [SysDev Engineer](https://spacejobs.now/jobs/amazon-leo/sysdev-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $151,200–$204,600/yr | US persons, green card included | Nov 4 |
-| **Planet** | [Senior Data Engineer, GMS Data Team](https://spacejobs.now/jobs/planet/senior-data-engineer-gms-data-team?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA | $142,800–$178,500/yr | Ask about citizenship | Oct 16 |
 | **Amazon Leo** | [Information Systems Security Manager , Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/information-systems-security-manager-amazon-leo-government?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $102,000–$178,400/yr | US citizens only | Oct 5 |
 | **Shield AI** | [Chief Engineer, Autonomy - Space Domain (R5150)](https://spacejobs.now/jobs/shield-ai/chief-engineer-autonomy-space-domain-r5150?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA and 3 more | $210,880–$316,320/yr | Ask about citizenship | Oct 2 |
 | **Amazon Leo** | [Network Dev Engineer, Amazon Leo Enterprise Network Infrastructure](https://spacejobs.now/jobs/amazon-leo/network-dev-engineer-amazon-leo-enterprise-network-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $136,000–$184,000/yr | US citizens only | Sep 29 |
@@ -33,7 +32,6 @@ description: "31 open jobs at Amazon Leo, Sedaro, Shield AI, Planet and others, 
 | **Amazon Leo** | [Sr. Customer Delivery Engineer (CDE), Global Enterprise Services (GES)](https://spacejobs.now/jobs/amazon-leo/sr-customer-delivery-engineer-cde-global-enterprise-services-ges?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $153,600–$207,800/yr | US persons, green card included | Sep 22 |
 | **Shield AI** | [Senior Software Engineer, Autonomy Capabilities – Space (R5338)](https://spacejobs.now/jobs/shield-ai/senior-software-engineer-autonomy-capabilities-space-r5338?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA |  | US citizens only | Sep 17 |
 | **Amazon Leo** | [SAP Production Planning(PP) / Manufacturing Functional](https://spacejobs.now/jobs/amazon-leo/sap-production-planning-pp-manufacturing-functional?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $153,600–$207,800/yr | US persons, green card included | Aug 17 |
-| **Amazon Leo** | [Sr Atlassian Admin Engineer, Amazon Leo Productivity Engineering Application Services (ALPEAS)](https://spacejobs.now/jobs/amazon-leo/sr-atlassian-admin-engineer-amazon-leo-productivity-engineering-application-services?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $135,500–$183,300/yr | US citizens only | Aug 5 |
 | **Amazon Leo** | [Systems Development Engineer](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $129,200–$174,800/yr | US persons, green card included | Jun 30 |
 | **Sedaro** | [Lead Software Engineer, Frontend](https://spacejobs.now/jobs/sedaro/lead-software-engineer-frontend?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA | $115/hr | US persons, green card included | May 19 |
 | **Amazon Leo** | [Security Compliance Specialist, Leo Security](https://spacejobs.now/jobs/amazon-leo/security-compliance-specialist-leo-security?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $102,000–$178,400/yr | US persons, green card included | Apr 10 |

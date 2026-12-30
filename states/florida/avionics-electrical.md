@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical jobs in Florida for people with experience"
-description: "35 open jobs at Lockheed Martin, Star Catcher, CesiumAstro, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "34 open jobs at Lockheed Martin, Star Catcher, CesiumAstro, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Florida for people with experience
 
-**35 open jobs, most at Lockheed Martin, Star Catcher, CesiumAstro, L3Harris. Updated Dec 29, 2026.** [All of Florida](../florida.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**34 open jobs, most at Lockheed Martin, Star Catcher, CesiumAstro, L3Harris. Updated Dec 30, 2026.** [All of Florida](../florida.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
@@ -45,4 +45,3 @@ description: "35 open jobs at Lockheed Martin, Star Catcher, CesiumAstro, L3Harr
 | **CesiumAstro** | [Staff EMC/EMI Engineer](https://spacejobs.now/jobs/cesiumastro/staff-emc-emi-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
 | **CesiumAstro** | [Senior Staff Component Engineer](https://spacejobs.now/jobs/cesiumastro/senior-staff-component-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
 | **CesiumAstro** | [Staff Component Engineer](https://spacejobs.now/jobs/cesiumastro/staff-component-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
-| **CesiumAstro** | [Senior PCB Designer](https://spacejobs.now/jobs/cesiumastro/senior-pcb-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |

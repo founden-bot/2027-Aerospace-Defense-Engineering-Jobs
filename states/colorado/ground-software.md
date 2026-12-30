@@ -1,16 +1,20 @@
 ---
 title: "Software, data and IT jobs in Colorado for people with experience"
-description: "228 open jobs at True Anomaly, Lockheed Martin, Northrop Grumman, United Launch Alliance and others, with stated pay and who may apply. Updated every day."
+description: "231 open jobs at True Anomaly, Lockheed Martin, Northrop Grumman, United Launch Alliance and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in Colorado for people with experience
 
-**228 open jobs, most at True Anomaly, Lockheed Martin, Northrop Grumman, United Launch Alliance. Updated Dec 29, 2026.** [All of Colorado](../colorado.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**231 open jobs, most at True Anomaly, Lockheed Martin, Northrop Grumman, United Launch Alliance. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Solution Architect, Lead](https://spacejobs.now/jobs/booz-allen/solution-architect-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Software Lead and Integration Manager](https://spacejobs.now/jobs/booz-allen/software-lead-and-integration-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $86,800–$198,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Network Architect and Integration Lead](https://spacejobs.now/jobs/booz-allen/network-architect-and-integration-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
+| **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado |  |  | Dec 29 |
 | **Parsons** | [System Administrator](https://spacejobs.now/jobs/parsons/system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $103,500–$181,100/yr | US citizens only | Dec 27 |
 | **Parsons** | [Service Desk Technician](https://spacejobs.now/jobs/parsons/service-desk-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $88,400–$154,700/yr | US citizens only | Dec 27 |
 | **Parsons** | [Senior Systems Administrator/Technical Lead](https://spacejobs.now/jobs/parsons/senior-systems-administrator-technical-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $125,100–$225,200/yr | US citizens only | Dec 27 |
@@ -123,7 +127,6 @@ description: "228 open jobs at True Anomaly, Lockheed Martin, Northrop Grumman, 
 | **SciTec** | [Sr Staff / Senior Front End Software Engineer](https://spacejobs.now/jobs/scitec/sr-staff-senior-front-end-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $127,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [Senior Staff / Senior Cybersecurity Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/senior-staff-senior-cybersecurity-engineer-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $125,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [PKI and Certificate Lifecycle Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/pki-and-certificate-lifecycle-engineer-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $98,000–$135,000/yr | US citizens only | Nov 9 |
-| **SciTec** | [Infrastructure Architect](https://spacejobs.now/jobs/scitec/infrastructure-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $157,000–$193,000/yr | US citizens only | Nov 9 |
 | **Quindar** | [Cleared Forward Deployed Engineer](https://spacejobs.now/jobs/quindar/cleared-forward-deployed-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $155,000–$175,000/yr | US citizens only | Nov 8 |
 | **Bluestaq** | [Senior Database Engineer](https://spacejobs.now/jobs/bluestaq/senior-database-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $115,000–$140,000/yr | US citizens only | Nov 6 |
 | **United Launch Alliance** | [Network Administrator 3](https://spacejobs.now/jobs/united-launch-alliance/network-administrator-3?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $99,604–$166,007/yr | US persons, green card included | Nov 6 |

@@ -1,11 +1,11 @@
 ---
 title: "GNC and flight software jobs in Texas for people with experience"
-description: "44 open jobs at CACI, SpaceX, Firefly Aerospace, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
+description: "45 open jobs at CACI, Firefly Aerospace, SpaceX, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
 ---
 
 # GNC and flight software jobs in Texas for people with experience
 
-**44 open jobs, most at CACI, SpaceX, Firefly Aerospace, Intuitive Machines. Updated Dec 29, 2026.** [All of Texas](../texas.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**45 open jobs, most at CACI, Firefly Aerospace, SpaceX, Intuitive Machines. Updated Dec 30, 2026.** [All of Texas](../texas.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 
@@ -14,6 +14,7 @@ description: "44 open jobs at CACI, SpaceX, Firefly Aerospace, Intuitive Machine
 | **METECS** | [Flight Software Engineer](https://spacejobs.now/jobs/metecs/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 29 |
 | **Southwest Research Institute** | [Lead Engineer - Sr. Research Engineer - ADCS/GNC](https://spacejobs.now/jobs/southwest-research-institute/lead-engineer-sr-research-engineer-adcs-gnc?utm_source=github&utm_medium=aerospace-engineering-list) | San Antonio, TX |  | US citizens only | Dec 27 |
 | **Firefly Aerospace** | [Spacecraft GNC Engineer III](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-gnc-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
+| **Firefly Aerospace** | [GNC Manager, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/gnc-manager-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **CACI** | [NASA Moon Base Flight Software Systems Engineer](https://spacejobs.now/jobs/caci/nasa-moon-base-flight-software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Dec 22 |
 | **CACI** | [NASA Spacecraft Guidance, Navigation, and Control (GNC) Systems Engineer](https://spacejobs.now/jobs/caci/nasa-spacecraft-guidance-navigation-and-control-gnc-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Dec 21 |
 | **CACI** | [NASA Spacecraft Guidance, Navigation, and Control (GNC) Modeling & Simulation Development and Systems Engineer](https://spacejobs.now/jobs/caci/nasa-spacecraft-guidance-navigation-and-control-gnc-modeling-simulation-development-and?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Dec 21 |
@@ -23,6 +24,7 @@ description: "44 open jobs at CACI, SpaceX, Firefly Aerospace, Intuitive Machine
 | **Bastion Technologies** | [Rendezvous & Proximity Operations Software Engineer (BT-26242)](https://spacejobs.now/jobs/bastion-technologies/rendezvous-proximity-operations-software-engineer-bt-26242?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 15 |
 | **Bastion Technologies** | [Flight Software Engineer (BT-26243)](https://spacejobs.now/jobs/bastion-technologies/flight-software-engineer-bt-26243?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 15 |
 | **METECS** | [Simulation Software Engineer](https://spacejobs.now/jobs/metecs/simulation-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 14 |
+| **Firefly Aerospace** | [Flight Software Manager](https://spacejobs.now/jobs/firefly-aerospace/flight-software-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 9 |
 | **Barrios Technology** | [GNC Flight Control Engineer](https://spacejobs.now/jobs/barrios-technology/gnc-flight-control-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Dec 9 |
 | **Oceaneering** | [Flight Software Engineer P2 – Space Systems](https://spacejobs.now/jobs/oceaneering/flight-software-engineer-p2-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Dec 9 |
 | **Firefly Aerospace** | [Flight Software Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/flight-software-engineer-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 9 |
@@ -30,7 +32,6 @@ description: "44 open jobs at CACI, SpaceX, Firefly Aerospace, Intuitive Machine
 | **York Space Systems** | [Advanced Development and Autonomy Software Lead](https://spacejobs.now/jobs/york-space-systems/advanced-development-and-autonomy-software-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 2 more | $160,000–$210,000/yr | US citizens only | Dec 4 |
 | **SpaceX** | [Sr. GNC Software Engineer (Starship)](https://spacejobs.now/jobs/spacex/sr-gnc-software-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 2 |
 | **Firefly Aerospace** | [Senior Flight Software Engineer](https://spacejobs.now/jobs/firefly-aerospace/senior-flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 2 |
-| **Firefly Aerospace** | [Flight Software Manager](https://spacejobs.now/jobs/firefly-aerospace/flight-software-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 2 |
 | **Firefly Aerospace** | [Firmware Engineer III](https://spacejobs.now/jobs/firefly-aerospace/firmware-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 2 |
 | **Intuitive Machines** | [GN&C Engineer – Rendezvous & Proximity Operations (RPO)](https://spacejobs.now/jobs/intuitive-machines/gn-c-engineer-rendezvous-proximity-operations-rpo?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 30 |
 | **SpaceX** | [Sr. GNC Engineer (Starship)](https://spacejobs.now/jobs/spacex/sr-gnc-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 25 |

@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Pasadena, CA"
-description: "126 open jobs at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo and others, with stated pay and who may apply. Updated every day."
+description: "125 open jobs at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Pasadena, CA
 
-**126 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**125 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
@@ -51,7 +51,6 @@ description: "126 open jobs at NASA Jet Propulsion Laboratory (JPL), Rocket Lab,
 | **Rocket Lab** | [Senior Assembly, Integration and Test Technician - Optomechanical](https://spacejobs.now/jobs/rocket-lab/senior-assembly-integration-and-test-technician-optomechanical?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $32–$40/hr | US persons, or an export license | Dec 10 |
 | **Rocket Lab** | [Lead Assembly, Integration and Test Technician - Optomechanical](https://spacejobs.now/jobs/rocket-lab/lead-assembly-integration-and-test-technician-optomechanical?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $40–$50/hr | US persons, or an export license | Dec 10 |
 | **Bastion Technologies** | [System Security Assurance Engineer (BT-26238)](https://spacejobs.now/jobs/bastion-technologies/system-security-assurance-engineer-bt-26238?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $100,000–$125,000/yr | US citizens only | Dec 10 |
-| **Rocket Lab** | [Electrical Engineer II](https://spacejobs.now/jobs/rocket-lab/electrical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA and 1 more | $108,000–$162,000/yr | US citizens only | Dec 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer IV (Support Equipment Hardware Group)](https://spacejobs.now/jobs/jpl/systems-engineer-iv-support-equipment-hardware-group?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $170,144–$215,800/yr | Most nationalities | Dec 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Fellow - Quantum Communications and Sensing](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-quantum-communications-and-sensing?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $86,320/yr | Most nationalities | Dec 8 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Software Assurance Engineer II](https://spacejobs.now/jobs/jpl/software-assurance-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $127,109–$134,992/yr | US citizens only | Dec 7 |

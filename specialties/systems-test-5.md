@@ -1,21 +1,16 @@
 ---
 title: "Systems, integration and test jobs for people with experience, part 5"
-description: "1,310 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "1,306 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs for people with experience, part 5
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 1,222 to 1,310 of 1,310 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), [4](systems-test-4.md), 5
+[The whole list](../README.md) | Jobs 1,224 to 1,306 of 1,306 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), [4](systems-test-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Amazon Leo** | [Sr. Optical Engineer](https://spacejobs.now/jobs/amazon-leo/sr-optical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Jun 25 |
-| **Frontgrade Technologies** | [Systems Design Engineer IV - Missions Processing](https://spacejobs.now/jobs/frontgrade/systems-design-engineer-iv-missions-processing?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $125,000–$160,000/yr | US citizens only | Jun 24 |
-| **Rendezvous Robotics** | [Test Engineer](https://spacejobs.now/jobs/rendezvous-robotics/test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $80,000–$150,000/yr | US persons, or an export license | Jun 23 |
-| **Northrop Grumman** | [Military Skillbridge Space Network Systems Engineer - TS SCI Poly](https://spacejobs.now/jobs/northrop-grumman/military-skillbridge-space-network-systems-engineer-ts-sci-poly?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $103,600–$155,400/yr | US citizens only | Jun 23 |
-| **LeoLabs** | [Radar Systems Engineer](https://spacejobs.now/jobs/leolabs/radar-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington DC Metro |  | US citizens only | Jun 22 |
 | **CesiumAstro** | [Product Test Engineer II](https://spacejobs.now/jobs/cesiumastro/product-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Jun 18 |
 | **Muon Space** | [Senior Software Engineer, Test Infrastructure](https://spacejobs.now/jobs/muon-space/senior-software-engineer-test-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $213,000–$237,000/yr | US persons, or an export license | Jun 17 |
 | **E-Space** | [Systems Engineer](https://spacejobs.now/jobs/e-space/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $190,000–$225,000/yr | US persons, green card included | Jun 15 |
@@ -79,7 +74,6 @@ Updated Dec 29, 2026.
 | **Relativity Space** | [Senior Instrumentation & Controls Engineer, Test Systems](https://spacejobs.now/jobs/relativity-space/senior-instrumentation-controls-engineer-test-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $154,000–$230,000/yr | US persons, or an export license | Jan 2026 |
 | **Elveo Mobile** | [Test Engineer - Satellite Hardware](https://spacejobs.now/jobs/elveo-mobile/test-engineer-satellite-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | Jan 2026 |
 | **Astranis** | [Senior Mechatronics Test Engineer](https://spacejobs.now/jobs/astranis/senior-mechatronics-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$235,000/yr | US persons, green card included | Jan 2026 |
-| **E-Space** | [ASIC Verification Engineer](https://spacejobs.now/jobs/e-space/asic-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $140,000–$210,000/yr | No visa sponsorship | Jan 2026 |
 | **Space Kinetic** | [Chief Engineer](https://spacejobs.now/jobs/space-kinetic/chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $220,000–$280,000/yr | US citizens only | Jan 2026 |
 | **True Anomaly** | [Test Engineer (I or II)](https://spacejobs.now/jobs/true-anomaly/test-engineer-i-or-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $70,000–$110,000/yr | US citizens only | Jan 2026 |
 | **Rocket Lab** | [Senior Vehicle Integration Engineer](https://spacejobs.now/jobs/rocket-lab/senior-vehicle-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA and 1 more | $108,800–$224,275/yr | US persons, or an export license | Dec 2025 |

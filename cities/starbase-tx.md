@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Starbase, TX"
-description: "227 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "225 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Starbase, TX
 
-**227 open jobs, most at SpaceX. Updated Dec 29, 2026.** [All of Texas](../states/texas.md).
+**225 open jobs, most at SpaceX. Updated Dec 30, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Operations Systems and Controls Analyst](https://spacejobs.now/jobs/spacex/operations-systems-and-controls-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Sr. Network Security Engineer](https://spacejobs.now/jobs/spacex/sr-network-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 4 more |  | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Sr. Manager, Environmental Health & Safety](https://spacejobs.now/jobs/spacex/sr-manager-environmental-health-safety?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 2 more |  | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Sr. Telecommunications Engineer, Data Centers](https://spacejobs.now/jobs/spacex/sr-telecommunications-engineer-data-centers?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 23 |
@@ -53,7 +54,6 @@ description: "227 open jobs at SpaceX and others, with stated pay and who may ap
 | **SpaceX** | [Sr. Automation & Controls Engineer (Starship)](https://spacejobs.now/jobs/spacex/sr-automation-controls-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Dec 8 |
 | **SpaceX** | [Supervisor, Tooling Operations (Starship)](https://spacejobs.now/jobs/spacex/supervisor-tooling-operations-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 8 |
 | **SpaceX** | [Manager, Power Systems (Power Generation)](https://spacejobs.now/jobs/spacex/manager-power-systems-power-generation?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 7 |
-| **SpaceX** | [Fiber Foreman](https://spacejobs.now/jobs/spacex/fiber-foreman?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 7 |
 | **SpaceX** | [Data Center Fiber Technician](https://spacejobs.now/jobs/spacex/data-center-fiber-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 7 |
 | **SpaceX** | [Data Center Hardware Technician](https://spacejobs.now/jobs/spacex/data-center-hardware-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 5 |
 | **SpaceX** | [Director, Environmental Health & Safety](https://spacejobs.now/jobs/spacex/director-environmental-health-safety?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 4 |
@@ -71,7 +71,6 @@ description: "227 open jobs at SpaceX and others, with stated pay and who may ap
 | **SpaceX** | [Sr. Aerodynamics Engineer (Starship)](https://spacejobs.now/jobs/spacex/sr-aerodynamics-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 25 |
 | **SpaceX** | [Propulsion Engineer, Thermal & Fluid Analysis (Starship)](https://spacejobs.now/jobs/spacex/propulsion-engineer-thermal-fluid-analysis-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 25 |
 | **SpaceX** | [Principal Propulsion Software Engineer](https://spacejobs.now/jobs/spacex/principal-propulsion-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 25 |
-| **SpaceX** | [IT Network Infrastructure Technician](https://spacejobs.now/jobs/spacex/it-network-infrastructure-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 2 more |  | US persons, or an export license | Nov 23 |
 | **SpaceX** | [GNC Engineer (Starship)](https://spacejobs.now/jobs/spacex/gnc-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 21 |
 | **SpaceX** | [SPMT Operator - Transport (Starship)](https://spacejobs.now/jobs/spacex/spmt-operator-transport-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 21 |
 | **SpaceX** | [Critical Lift Technician - Transport (Starship)](https://spacejobs.now/jobs/spacex/critical-lift-technician-transport-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 21 |
@@ -160,7 +159,6 @@ description: "227 open jobs at SpaceX and others, with stated pay and who may ap
 | **SpaceX** | [Launch Pad Technician (Fabrication)](https://spacejobs.now/jobs/spacex/launch-pad-technician-fabrication?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 21 |
 | **SpaceX** | [Fueling Facilities Technician (Starship)](https://spacejobs.now/jobs/spacex/fueling-facilities-technician-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 21 |
 | **SpaceX** | [Supervisor, IT Network Infrastructure - 2nd Shift](https://spacejobs.now/jobs/spacex/supervisor-it-network-infrastructure-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 18 |
-| **SpaceX** | [Supervisor, IT Network Infrastructure - 1st Shift](https://spacejobs.now/jobs/spacex/supervisor-it-network-infrastructure-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 18 |
 | **SpaceX** | [Electrician (Starship) - Temporary](https://spacejobs.now/jobs/spacex/electrician-starship-temporary?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 18 |
 | **SpaceX** | [Technical Trainer, Electrical (Starship)](https://spacejobs.now/jobs/spacex/technical-trainer-electrical-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 18 |
 | **SpaceX** | [Supervisor, Power Generation Fluid Systems](https://spacejobs.now/jobs/spacex/supervisor-power-generation-fluid-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 18 |

@@ -1,17 +1,21 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in El Segundo, CA"
-description: "265 open jobs at Varda Space Industries, CesiumAstro, Space Kinetic, Millennium Space Systems and others, with stated pay and who may apply. Updated every day."
+description: "268 open jobs at Varda Space Industries, CesiumAstro, Millennium Space Systems, Space Kinetic and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in El Segundo, CA
 
-**265 open jobs, most at Varda Space Industries, CesiumAstro, Space Kinetic, Millennium Space Systems. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**268 open jobs, most at Varda Space Industries, CesiumAstro, Millennium Space Systems, Space Kinetic. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Booz Allen Hamilton** | [Systems Engineer](https://spacejobs.now/jobs/booz-allen/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $62,000–$198,000/yr | US citizens only | Dec 28 |
+| **Booz Allen Hamilton** | [Technical Baseline Systems Engineer](https://spacejobs.now/jobs/booz-allen/technical-baseline-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Systems Test Engineer](https://spacejobs.now/jobs/booz-allen/systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Systems Integration Engineer, Lead](https://spacejobs.now/jobs/booz-allen/systems-integration-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $99,000–$225,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Systems Engineer](https://spacejobs.now/jobs/booz-allen/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $62,000–$198,000/yr | US citizens only | Dec 30 |
+| **Millennium Space Systems** | [Senior Spacecraft Avionics Security Engineer](https://spacejobs.now/jobs/millennium-space-systems/senior-spacecraft-avionics-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $146,200–$215,000/yr | US citizens only | Dec 29 |
 | **Booz Allen Hamilton** | [Mission Engineer](https://spacejobs.now/jobs/booz-allen/mission-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 28 |
 | **Booz Allen Hamilton** | [Missile Tracking & Missile Warning Mission Engineer](https://spacejobs.now/jobs/booz-allen/missile-tracking-missile-warning-mission-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 28 |
 | **Booz Allen Hamilton** | [Cyber Engineering Lead](https://spacejobs.now/jobs/booz-allen/cyber-engineering-lead?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $99,000–$225,000/yr | US citizens only | Dec 28 |
@@ -92,6 +96,7 @@ description: "265 open jobs at Varda Space Industries, CesiumAstro, Space Kineti
 | **Boeing** | [Mechanical Design and Analysis Engineer (Solar Array and Battery)– Satellites Systems](https://spacejobs.now/jobs/boeing/mechanical-design-and-analysis-engineer-solar-array-and-battery-satellites-systems?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $111,350–$150,650/yr | US citizens only | Dec 3 |
 | **Millennium Space Systems** | [Production Operations Specialist (ATLO) 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/production-operations-specialist-atlo-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $80,000–$143,000/yr | US citizens only | Dec 2 |
 | **Boeing** | [Mid-Level, Lead or Senior Satellite Systems Ground Systems Engineer](https://spacejobs.now/jobs/boeing/mid-level-lead-or-senior-satellite-systems-ground-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$162,150/yr | US citizens only | Nov 30 |
+| **Millennium Space Systems** | [Spacecraft Systems Engineer (Mid-Career), Second shift](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-systems-engineer-mid-career-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$176,250/yr | US citizens only | Nov 27 |
 | **Millennium Space Systems** | [Mechanical and Propulsion Engineer, Second Shift](https://spacejobs.now/jobs/millennium-space-systems/mechanical-and-propulsion-engineer-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$176,250/yr | US citizens only | Nov 27 |
 | **CesiumAstro** | [Senior Spacecraft Systems Engineer – Flight Software - $25K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/senior-spacecraft-systems-engineer-flight-software-25k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 1 more | $133,000–$168,000/yr | US persons, or an export license | Nov 25 |
 | **CesiumAstro** | [Staff Systems Engineer – Mission Analyst](https://spacejobs.now/jobs/cesiumastro/staff-systems-engineer-mission-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 1 more | $158,000–$199,000/yr | US persons, or an export license | Nov 25 |
@@ -136,7 +141,6 @@ description: "265 open jobs at Varda Space Industries, CesiumAstro, Space Kineti
 | **Amazon Leo** | [Sr Electrical Engineer, ALG, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/sr-electrical-engineer-alg-amazon-leo-government?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $137,300–$185,700/yr | US citizens only | Nov 6 |
 | **Varda Space Industries** | [Senior Materials and Process Engineer](https://spacejobs.now/jobs/varda/senior-materials-and-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$202,703/yr | US persons, green card included | Nov 5 |
 | **Varda Space Industries** | [Principal Materials and Process Engineer](https://spacejobs.now/jobs/varda/principal-materials-and-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $181,913–$262,763/yr | US persons, green card included | Nov 5 |
-| **CesiumAstro** | [Staff RF Engineer](https://spacejobs.now/jobs/cesiumastro/staff-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more |  | US persons, or an export license | Nov 4 |
 | **CesiumAstro** | [Director, Solutions/Conceptual Design](https://spacejobs.now/jobs/cesiumastro/director-solutions-conceptual-design?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more |  | US persons, or an export license | Nov 4 |
 | **Varda Space Industries** | [Senior Applications Engineer](https://spacejobs.now/jobs/varda/senior-applications-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$179,314/yr | US persons, green card included | Nov 3 |
 | **CesiumAstro** | [Staff Electrical Engineer – Satellite C&DH Subsystem - $25K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/staff-electrical-engineer-satellite-c-dh-subsystem-25k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more |  | US persons, or an export license | Nov 3 |
@@ -145,7 +149,6 @@ description: "265 open jobs at Varda Space Industries, CesiumAstro, Space Kineti
 | **Booz Allen Hamilton** | [Digital Engineer](https://spacejobs.now/jobs/booz-allen/digital-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $62,000–$141,000/yr | US citizens only | Oct 30 |
 | **CesiumAstro** | [Senior Staff Thermal Analyst](https://spacejobs.now/jobs/cesiumastro/senior-staff-thermal-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $193,000–$236,000/yr | US persons, or an export license | Oct 30 |
 | **Booz Allen Hamilton** | [Network Architect](https://spacejobs.now/jobs/booz-allen/network-architect?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $77,600–$176,000/yr | US citizens only | Oct 30 |
-| **Booz Allen Hamilton** | [Systems Test Engineer](https://spacejobs.now/jobs/booz-allen/systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Systems Engineer, Lead](https://spacejobs.now/jobs/booz-allen/systems-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $99,000–$225,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Software Systems Engineer](https://spacejobs.now/jobs/booz-allen/software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [PNT Chief Engineer](https://spacejobs.now/jobs/booz-allen/pnt-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Oct 30 |

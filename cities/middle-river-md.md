@@ -5,7 +5,7 @@ description: "22 open jobs at Rocket Lab and others, with stated pay and who may
 
 # Experienced aerospace and defense engineering jobs in Middle River, MD
 
-**22 open jobs, most at Rocket Lab. Updated Dec 29, 2026.** [All of Maryland](../states/maryland.md).
+**22 open jobs, most at Rocket Lab. Updated Dec 30, 2026.** [All of Maryland](../states/maryland.md).
 
 [The whole list](../README.md)
 

@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Pueblo, CO"
-description: "16 open jobs at Voyager Technologies, United Launch Alliance and others, with stated pay and who may apply. Updated every day."
+description: "15 open jobs at Voyager Technologies, United Launch Alliance and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Pueblo, CO
 
-**16 open jobs, most at Voyager Technologies, United Launch Alliance. Updated Dec 29, 2026.** [All of Colorado](../states/colorado.md).
+**15 open jobs, most at Voyager Technologies, United Launch Alliance. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
@@ -25,5 +25,4 @@ description: "16 open jobs at Voyager Technologies, United Launch Alliance and o
 | **United Launch Alliance** | [Technical Support Rep 1](https://spacejobs.now/jobs/united-launch-alliance/technical-support-rep-1?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $40,506–$67,510/yr | US persons, green card included | Oct 30 |
 | **Voyager Technologies** | [Process Engineer](https://spacejobs.now/jobs/voyager/process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $90,000–$115,000/yr | US persons, or an export license | Oct 27 |
 | **Voyager Technologies** | [Production Technology Development Engineering Manager](https://spacejobs.now/jobs/voyager/production-technology-development-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $145,000–$170,000/yr | US persons, or an export license | Sep 22 |
-| **Voyager Technologies** | [Manufacturing Engineer](https://spacejobs.now/jobs/voyager/manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $90,000–$115,000/yr | US persons, or an export license | Sep 18 |
 | **Voyager Technologies** | [Environmental, Health & Safety Trainer](https://spacejobs.now/jobs/voyager/environmental-health-safety-trainer?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, Colorado | $70,000–$100,000/yr | US persons, or an export license | Sep 11 |

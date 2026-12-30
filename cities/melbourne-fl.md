@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Melbourne, FL"
-description: "21 open jobs at CesiumAstro, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "19 open jobs at CesiumAstro, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Melbourne, FL
 
-**21 open jobs, most at CesiumAstro, L3Harris. Updated Dec 29, 2026.** [All of Florida](../states/florida.md).
+**19 open jobs, most at CesiumAstro, L3Harris. Updated Dec 30, 2026.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 
@@ -27,8 +27,6 @@ description: "21 open jobs at CesiumAstro, L3Harris and others, with stated pay 
 | **L3Harris** | [Specialist, Cyber Infrastructure Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-cyber-infrastructure-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US citizens only | Dec 7 |
 | **CesiumAstro** | [Quality Assurance Associate II](https://spacejobs.now/jobs/cesiumastro/quality-assurance-associate-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 1 more |  | US persons, or an export license | Dec 3 |
 | **CesiumAstro** | [Senior Network Engineer](https://spacejobs.now/jobs/cesiumastro/senior-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 3 more |  | US persons, or an export license | Nov 20 |
-| **CesiumAstro** | [Senior RF Engineer](https://spacejobs.now/jobs/cesiumastro/senior-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Sep 23 |
 | **CesiumAstro** | [Staff EMC/EMI Engineer](https://spacejobs.now/jobs/cesiumastro/staff-emc-emi-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
 | **CesiumAstro** | [Senior Staff Component Engineer](https://spacejobs.now/jobs/cesiumastro/senior-staff-component-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
 | **CesiumAstro** | [Staff Component Engineer](https://spacejobs.now/jobs/cesiumastro/staff-component-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
-| **CesiumAstro** | [Senior PCB Designer](https://spacejobs.now/jobs/cesiumastro/senior-pcb-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |

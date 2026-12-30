@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Woodinville, WA"
-description: "46 open jobs at SpaceX, Starcloud, Kymeta and others, with stated pay and who may apply. Updated every day."
+description: "47 open jobs at SpaceX, Starcloud, Kymeta and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Woodinville, WA
 
-**46 open jobs, most at SpaceX, Starcloud, Kymeta. Updated Dec 29, 2026.** [All of Washington](../states/washington.md).
+**47 open jobs, most at SpaceX, Starcloud, Kymeta. Updated Dec 30, 2026.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Manufacturing Engineer - Supplier Development (Starlink Aviation)](https://spacejobs.now/jobs/spacex/manufacturing-engineer-supplier-development-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $115,000–$135,000/yr | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Reliability Technician](https://spacejobs.now/jobs/spacex/reliability-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $22.00–$26.50/hr | US persons, or an export license | Dec 28 |
 | **Kymeta** | [Senior NOC Support Engineer](https://spacejobs.now/jobs/kymeta/senior-noc-support-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $40.87–$67.31/hr | US citizens only | Dec 22 |
 | **Starcloud** | [Manufacturing Engineer (All Levels)](https://spacejobs.now/jobs/starcloud/manufacturing-engineer-all-levels?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $140,000–$180,000/yr | US persons, or an export license | Dec 15 |
@@ -18,14 +19,14 @@ description: "46 open jobs at SpaceX, Starcloud, Kymeta and others, with stated 
 | **SpaceX** | [Supplier Quality Specialist (Starlink Aviation)](https://spacejobs.now/jobs/spacex/supplier-quality-specialist-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $85,000–$115,000/yr | US persons, or an export license | Dec 8 |
 | **Starcloud** | [Head of IT Infrastructure](https://spacejobs.now/jobs/starcloud/head-of-it-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $160,000–$200,000/yr | No citizenship limit stated | Dec 8 |
 | **SpaceX** | [Diamond Turning Technician (Starlink)](https://spacejobs.now/jobs/spacex/diamond-turning-technician-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $22.00–$26.50/hr | US persons, or an export license | Dec 3 |
-| **SpaceX** | [Production Supervisor (Starlink Aviation) - 2nd Shift](https://spacejobs.now/jobs/spacex/production-supervisor-starlink-aviation-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $115,000–$160,000/yr | US persons, or an export license | Dec 2 |
+| **SpaceX** | [Production Supervisor (Starlink Aviation) - 2nd Shift](https://spacejobs.now/jobs/spacex/production-supervisor-starlink-aviation-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $125,000–$160,000/yr | US persons, or an export license | Dec 2 |
 | **SpaceX** | [Sr. Vehicle Engineer, Aviation (Starlink)](https://spacejobs.now/jobs/spacex/sr-vehicle-engineer-aviation-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $135,000–$220,000/yr | US persons, or an export license | Dec 1 |
-| **SpaceX** | [Production Supervisor (Starlink Aviation)](https://spacejobs.now/jobs/spacex/production-supervisor-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $115,000–$160,000/yr | US persons, or an export license | Nov 20 |
+| **SpaceX** | [Production Supervisor (Starlink Aviation)](https://spacejobs.now/jobs/spacex/production-supervisor-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $125,000–$160,000/yr | US persons, or an export license | Nov 20 |
 | **Starcloud** | [Spacecraft Operations Engineer/Flight Controller](https://spacejobs.now/jobs/starcloud/spacecraft-operations-engineer-flight-controller?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $140,000–$190,000/yr | No citizenship limit stated | Nov 20 |
 | **Starcloud** | [Satellite Test Engineer (All Levels)](https://spacejobs.now/jobs/starcloud/satellite-test-engineer-all-levels?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $130,000–$170,000/yr | No citizenship limit stated | Nov 20 |
 | **SpaceX** | [Production Development Technician (Starlink Aviation)](https://spacejobs.now/jobs/spacex/production-development-technician-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $23.00–$29.00/hr | US persons, or an export license | Nov 19 |
 | **SpaceX** | [Integration Specialist (Starlink Aviation)](https://spacejobs.now/jobs/spacex/integration-specialist-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $34.00–$40.00/hr | US persons, or an export license | Nov 17 |
-| **SpaceX** | [Quality Inspector - Starlink Aviation](https://spacejobs.now/jobs/spacex/quality-inspector-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $27.00–$33.00/hr | US persons, or an export license | Nov 16 |
+| **SpaceX** | [Quality Inspector - Starlink Aviation](https://spacejobs.now/jobs/spacex/quality-inspector-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $30.00–$36.00/hr | US persons, or an export license | Nov 16 |
 | **Starcloud** | [Technician](https://spacejobs.now/jobs/starcloud/technician?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $30–$45/hr | US persons, or an export license | Nov 16 |
 | **SpaceX** | [Integration Specialist (Starlink Aviation) - 2nd Shift](https://spacejobs.now/jobs/spacex/integration-specialist-starlink-aviation-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $34.00–$40.00/hr | US persons, or an export license | Nov 13 |
 | **SpaceX** | [Production Machinist (Starlink) - 2nd Shift - Level 4/5](https://spacejobs.now/jobs/spacex/production-machinist-starlink-2nd-shift-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $38.00–$45.00/hr | US persons, or an export license | Nov 5 |

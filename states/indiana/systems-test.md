@@ -5,7 +5,7 @@ description: "6 open jobs at L3Harris and others, with stated pay and who may ap
 
 # Systems, integration and test jobs in Indiana for people with experience
 
-**6 open jobs, most at L3Harris. Updated Dec 29, 2026.** [All of Indiana](../indiana.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**6 open jobs, most at L3Harris. Updated Dec 30, 2026.** [All of Indiana](../indiana.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

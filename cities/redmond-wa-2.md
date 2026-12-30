@@ -5,12 +5,14 @@ description: "472 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and o
 
 # Experienced aerospace and defense engineering jobs in Redmond, WA, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
 [The whole list](../README.md) | Jobs 283 to 472 of 472 | Part [1](redmond-wa.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Systems Development Engineer, Lab Operations Platform, Amazon Leo DevOps](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-lab-operations-platform-amazon-leo-devops?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $151,200–$204,600/yr | US persons, green card included | Oct 13 |
+| **Amazon Leo** | [Sensor & Robotics Test Engineer, Leo Ground Systems](https://spacejobs.now/jobs/amazon-leo/sensor-robotics-test-engineer-leo-ground-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $129,200–$174,800/yr | US persons, green card included | Oct 13 |
 | **Amazon Leo** | [Environmental, Health and Safety (EHS) Manager](https://spacejobs.now/jobs/amazon-leo/environmental-health-and-safety-ehs-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $111,300–$186,100/yr | US persons, green card included | Oct 13 |
 | **Amazon Leo** | [Test Development Engineer, Mechanical Dev Test & Integration](https://spacejobs.now/jobs/amazon-leo/test-development-engineer-mechanical-dev-test-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $96,600–$160,000/yr | US persons, green card included | Oct 12 |
 | **Amazon Leo** | [Hardware Development Engineer II, Development Integration and Test](https://spacejobs.now/jobs/amazon-leo/hardware-development-engineer-ii-development-integration-and-test?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $117,300–$160,000/yr | US persons, green card included | Oct 8 |
@@ -164,8 +166,6 @@ Updated Dec 29, 2026.
 | **Amazon Leo** | [System Dev Mgr, Leo Network Ops Ctr, Amazon Leo Customer Terminal](https://spacejobs.now/jobs/amazon-leo/system-dev-mgr-leo-network-ops-ctr-amazon-leo-customer-terminal?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $197,900–$267,800/yr | US persons, green card included | Jul 16 |
 | **Amazon Leo** | [Senior Systems Engineer, Satellite Avionics](https://spacejobs.now/jobs/amazon-leo/senior-systems-engineer-satellite-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $151,200–$204,600/yr | US persons, green card included | Jul 16 |
 | **Amazon Leo** | [Equipment Engineer](https://spacejobs.now/jobs/amazon-leo/equipment-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $117,300–$160,000/yr | No citizenship limit stated | Jul 15 |
-| **SpaceX** | [Machine Maintenance Technician](https://spacejobs.now/jobs/spacex/machine-maintenance-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $31.00–$36.00/hr | US persons, or an export license | Jul 14 |
-| **SpaceX** | [Maintenance Technician (Starlink) - Level 4/5](https://spacejobs.now/jobs/spacex/maintenance-technician-starlink-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $46.00–$54.00/hr | US persons, or an export license | Jul 14 |
 | **Amazon Leo** | [Software Development Engineer II, Leo AI Foundations](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ii-leo-ai-foundations?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Jul 14 |
 | **Amazon Leo** | [Embedded Software Dev Engineer III, Amazon Leo for Government - Leo Modem Module Software Team](https://spacejobs.now/jobs/amazon-leo/embedded-software-dev-engineer-iii-amazon-leo-for-government-leo-modem-module-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US citizens only | Jul 2 |
 | **SpaceX** | [Optical Test Engineer (Integration & Test)](https://spacejobs.now/jobs/spacex/optical-test-engineer-integration-test?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $100,000–$117,500/yr | US persons, or an export license | Jun 25 |

@@ -1,11 +1,11 @@
 ---
 title: "RF, antennas and satellite communications jobs in Colorado for people with experience"
-description: "63 open jobs at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "62 open jobs at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs in Colorado for people with experience
 
-**63 open jobs, most at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman. Updated Dec 29, 2026.** [All of Colorado](../colorado.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**62 open jobs, most at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 
@@ -59,7 +59,6 @@ description: "63 open jobs at BAE Systems, Lockheed Martin, CesiumAstro, Northro
 | **Lockheed Martin** | [Senior RF Engineer (Level III) - Top Secret clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-level-iii-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Oct 6 |
 | **Lockheed Martin** | [Hardware and Payload Architect](https://spacejobs.now/jobs/lockheed-martin/hardware-and-payload-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Highlands Ranch, CO | $166,900–$309,900/yr | US citizens only | Oct 6 |
 | **Northrop Grumman** | [Sr. Principal Software Signal Processing Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-software-signal-processing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $129,300–$193,900/yr | US citizens only | Oct 6 |
-| **True Anomaly** | [Senior Space RF Engineer, Antenna & Full-Wave EM Modeling](https://spacejobs.now/jobs/true-anomaly/senior-space-rf-engineer-antenna-full-wave-em-modeling?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $150,000–$210,000/yr | US persons, or an export license | Oct 5 |
 | **CesiumAstro** | [Senior Staff Electrical Engineer - Payload](https://spacejobs.now/jobs/cesiumastro/senior-staff-electrical-engineer-payload?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $184,000–$225,000/yr | US persons, or an export license | Oct 2 |
 | **York Space Systems** | [RF Engineer Senior](https://spacejobs.now/jobs/york-space-systems/rf-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $130,000–$180,000/yr | US citizens only | Oct 2 |
 | **York Space Systems** | [RF Engineer](https://spacejobs.now/jobs/york-space-systems/rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $95,000–$135,000/yr | US citizens only | Oct 2 |

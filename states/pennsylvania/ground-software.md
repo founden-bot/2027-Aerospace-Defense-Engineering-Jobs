@@ -5,7 +5,7 @@ description: "46 open jobs at Lockheed Martin, Voyager Technologies and others, 
 
 # Software, data and IT jobs in Pennsylvania for people with experience
 
-**46 open jobs, most at Lockheed Martin, Voyager Technologies. Updated Dec 29, 2026.** [All of Pennsylvania](../pennsylvania.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**46 open jobs, most at Lockheed Martin, Voyager Technologies. Updated Dec 30, 2026.** [All of Pennsylvania](../pennsylvania.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

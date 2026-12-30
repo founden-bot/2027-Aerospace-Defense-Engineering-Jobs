@@ -1,11 +1,11 @@
 ---
 title: "Planet: open jobs for engineers and technicians with experience"
-description: "24 open jobs at Planet and others, with stated pay and who may apply. Updated every day."
+description: "22 open jobs at Planet and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Planet: open jobs for engineers and technicians with experience
 
-**24 open jobs, most at Planet. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/planet?utm_source=github&utm_medium=aerospace-engineering-list).
+**22 open jobs, most at Planet. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/planet?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -28,8 +28,6 @@ description: "24 open jobs at Planet and others, with stated pay and who may app
 | **Planet** | [Manufacturing Engineer](https://spacejobs.now/jobs/planet/manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $114,200–$142,700/yr | Ask about citizenship | Nov 14 |
 | **Planet** | [Senior Flight Software Engineer](https://spacejobs.now/jobs/planet/senior-flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $162,600–$203,200/yr | Ask about citizenship | Nov 2 |
 | **Planet** | [Senior Forward Deployment Engineer, Strategic Customer Engagements U.S.](https://spacejobs.now/jobs/planet/senior-forward-deployment-engineer-strategic-customer-engagements-u-s?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC | $160,600–$200,800/yr | US citizens only | Oct 23 |
-| **Planet** | [Senior Data Engineer, GMS Data Team](https://spacejobs.now/jobs/planet/senior-data-engineer-gms-data-team?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA | $142,800–$178,500/yr | Ask about citizenship | Oct 16 |
-| **Planet** | [Tech Lead, System Validation](https://spacejobs.now/jobs/planet/tech-lead-system-validation?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $144,500–$180,600/yr | Ask about citizenship | Oct 5 |
 | **Planet** | [Electrical Engineer](https://spacejobs.now/jobs/planet/electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $114,200–$180,600/yr | Ask about citizenship | Sep 29 |
 | **Planet** | [Senior Site Reliability Engineer](https://spacejobs.now/jobs/planet/senior-site-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Remote (United States, Canada) | $153,000–$191,300/yr | Ask about citizenship | Aug 26 |
 | **Planet** | [Senior Spacecraft Systems Engineer](https://spacejobs.now/jobs/planet/senior-spacecraft-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $162,600–$203,200/yr | Ask about citizenship | Apr 8 |

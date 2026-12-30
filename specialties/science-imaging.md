@@ -1,18 +1,25 @@
 ---
 title: "Science, imaging and Earth data jobs for people with experience"
-description: "176 open jobs at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Muon Space, SciTec and others, with stated pay and who may apply. Updated every day."
+description: "182 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Science, imaging and Earth data jobs for people with experience
 
-**176 open jobs, most at Lockheed Martin, NASA Jet Propulsion Laboratory (JPL), Muon Space, SciTec. Updated Dec 29, 2026.** [The same work with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
+**182 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space. Updated Dec 30, 2026.** [The same work with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By state:** [California](../states/california/science-imaging.md) (70), [Colorado](../states/colorado/science-imaging.md) (41), [Virginia](../states/virginia/science-imaging.md) (8), [Maryland](../states/maryland/science-imaging.md) (8), [Pennsylvania](../states/pennsylvania/science-imaging.md) (5), [Ohio](../states/ohio/science-imaging.md) (7)
+**By state:** [California](../states/california/science-imaging.md) (70), [Colorado](../states/colorado/science-imaging.md) (44), [Virginia](../states/virginia/science-imaging.md) (12), [Maryland](../states/maryland/science-imaging.md) (8), [Ohio](../states/ohio/science-imaging.md) (7)
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [GEOINT Source Throughput Analyst](https://spacejobs.now/jobs/booz-allen/geoint-source-throughput-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Data Scientist](https://spacejobs.now/jobs/booz-allen/data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Data Analyst, Lead](https://spacejobs.now/jobs/booz-allen/data-analyst-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Analytic Methodologist, Senior](https://spacejobs.now/jobs/booz-allen/analytic-methodologist-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Analytic Methodologist](https://spacejobs.now/jobs/booz-allen/analytic-methodologist?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
 | **Universities Space Research Association** | [Postdoc Researcher, Science, Visiting](https://spacejobs.now/jobs/usra/postdoc-researcher-science-visiting?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $53,130–$79,695/yr | No citizenship limit stated | Dec 28 |
 | **Booz Allen Hamilton** | [MASINT Analyst, Senior](https://spacejobs.now/jobs/booz-allen/masint-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, OH | $77,500–$176,000/yr | US citizens only | Dec 28 |
 | **Leonardo DRS** | [Senior Principal Algorithm Software Systems Engineer-Target Tracking](https://spacejobs.now/jobs/leonardo-drs/senior-principal-algorithm-software-systems-engineer-target-tracking?utm_source=github&utm_medium=aerospace-engineering-list) | Cypress, CA | $150,452–$233,578/yr | US citizens only | Dec 27 |
@@ -134,7 +141,6 @@ description: "176 open jobs at Lockheed Martin, NASA Jet Propulsion Laboratory (
 | **Rocket Lab** | [Scientist (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/scientist-eo-ir-image-analysis?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ |  | US citizens only | Oct 11 |
 | **Rocket Lab** | [Principal Algorithm Engineer (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/principal-algorithm-engineer-eo-ir-image-analysis?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ and 2 more |  | US citizens only | Oct 11 |
 | **Rocket Lab** | [Senior Algorithm Engineer II (EO/IR Image Analysis)](https://spacejobs.now/jobs/rocket-lab/senior-algorithm-engineer-ii-eo-ir-image-analysis?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ and 2 more |  | US citizens only | Oct 11 |
-| **Lockheed Martin** | [Data Scientist Sr - E3](https://spacejobs.now/jobs/lockheed-martin/data-scientist-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $110,300–$204,900/yr | Ask about citizenship | Oct 9 |
 | **SpaceX** | [Software Engineer (AI Data Engineering)](https://spacejobs.now/jobs/spacex/software-engineer-ai-data-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Oct 9 |
 | **Lockheed Martin** | [Laser Electro-Optical Eng Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/laser-electro-optical-eng-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Louisville, CO | $166,900–$309,900/yr | US citizens only | Oct 8 |
 | **Johns Hopkins APL** | [Space All-Source Intelligence Analyst](https://spacejobs.now/jobs/johns-hopkins-apl/space-all-source-intelligence-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $100,000/yr | US citizens only | Oct 8 |

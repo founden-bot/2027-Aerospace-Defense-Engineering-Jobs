@@ -5,14 +5,15 @@ description: "268 open jobs at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab 
 
 # Launch and mission operations jobs for people with experience
 
-**268 open jobs, most at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab. Updated Dec 29, 2026.** [The same work with filters](https://spacejobs.now/roles/launch-mission-ops?utm_source=github&utm_medium=aerospace-engineering-list).
+**268 open jobs, most at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab. Updated Dec 30, 2026.** [The same work with filters](https://spacejobs.now/roles/launch-mission-ops?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By state:** [California](../states/california/launch-mission-ops.md) (80), [Colorado](../states/colorado/launch-mission-ops.md) (40), [Texas](../states/texas/launch-mission-ops.md) (28), [Washington](../states/washington/launch-mission-ops.md) (27), [Florida](../states/florida/launch-mission-ops.md) (21), [Virginia](../states/virginia/launch-mission-ops.md) (33), [Maryland](../states/maryland/launch-mission-ops.md) (8), [Arizona](../states/arizona/launch-mission-ops.md) (5), [New Mexico](../states/new-mexico/launch-mission-ops.md) (6)
+**By state:** [California](../states/california/launch-mission-ops.md) (80), [Colorado](../states/colorado/launch-mission-ops.md) (41), [Texas](../states/texas/launch-mission-ops.md) (27), [Washington](../states/washington/launch-mission-ops.md) (27), [Florida](../states/florida/launch-mission-ops.md) (21), [Virginia](../states/virginia/launch-mission-ops.md) (33), [Maryland](../states/maryland/launch-mission-ops.md) (8), [Arizona](../states/arizona/launch-mission-ops.md) (5), [New Mexico](../states/new-mexico/launch-mission-ops.md) (6)
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
 | **Muon Space** | [Ground Segment Operations Engineer](https://spacejobs.now/jobs/muon-space/ground-segment-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA and 1 more | $147,000–$172,000/yr | US persons, or an export license | Dec 29 |
 | **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $130,000–$200,000/yr | Ask about citizenship | Dec 28 |
 | **Amazon Leo** | [Satellite Payload Operations Engineer, Leo Networking Software](https://spacejobs.now/jobs/amazon-leo/satellite-payload-operations-engineer-leo-networking-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $80,200–$174,800/yr | US persons, green card included | Dec 28 |
@@ -134,7 +135,6 @@ description: "268 open jobs at SpaceX, Northrop Grumman, Amazon Leo, Rocket Lab 
 | **EnduroSat** | [Flight Operations Engineer](https://spacejobs.now/jobs/endurosat/flight-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Sofia, Bulgaria and 1 more |  | No citizenship limit stated | Nov 6 |
 | **Vast** | [Senior Manager, Spacecraft Systems](https://spacejobs.now/jobs/vast/senior-manager-spacecraft-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $170,000–$242,000/yr | US persons, green card included | Nov 5 |
 | **Iridium** | [Manager, Network Control Specialist](https://spacejobs.now/jobs/iridium/manager-network-control-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $105,000–$135,000/yr | US citizens only | Nov 4 |
-| **AST SpaceMobile** | [Incident Management](https://spacejobs.now/jobs/ast-spacemobile/incident-management?utm_source=github&utm_medium=aerospace-engineering-list) | Dallas, Texas |  | No citizenship limit stated | Nov 4 |
 | **L3Harris** | [Senior Associate, Systems Engineer - Spacecraft Operator](https://spacejobs.now/jobs/l3harris/senior-associate-systems-engineer-spacecraft-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Nov 4 |
 | **Firefly Aerospace** | [Launch Engineer IV, Test and Launch Operations](https://spacejobs.now/jobs/firefly-aerospace/launch-engineer-iv-test-and-launch-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 3 |
 | **Rocket Lab** | [Lead, Test & Launch Operations Engineer - Vehicle](https://spacejobs.now/jobs/rocket-lab/lead-test-launch-operations-engineer-vehicle?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $107,000–$174,000/yr | US persons, or an export license | Nov 3 |

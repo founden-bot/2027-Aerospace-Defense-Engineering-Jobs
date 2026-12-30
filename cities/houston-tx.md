@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Houston, TX"
-description: "181 open jobs at Intuitive Machines, Barrios Technology, CACI, Oceaneering and others, with stated pay and who may apply. Updated every day."
+description: "182 open jobs at Intuitive Machines, Barrios Technology, CACI, Oceaneering and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Houston, TX
 
-**181 open jobs, most at Intuitive Machines, Barrios Technology, CACI, Oceaneering. Updated Dec 29, 2026.** [All of Texas](../states/texas.md).
+**182 open jobs, most at Intuitive Machines, Barrios Technology, CACI, Oceaneering. Updated Dec 30, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Test & Integration Engineer](https://spacejobs.now/jobs/booz-allen/test-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $61,900–$141,000/yr | US citizens only | Dec 30 |
 | **METECS** | [Terramechanics Engineer](https://spacejobs.now/jobs/metecs/terramechanics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 29 |
 | **METECS** | [Moon Base Avionics Engineer](https://spacejobs.now/jobs/metecs/moon-base-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 29 |
 | **METECS** | [Flight Software Engineer](https://spacejobs.now/jobs/metecs/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 29 |

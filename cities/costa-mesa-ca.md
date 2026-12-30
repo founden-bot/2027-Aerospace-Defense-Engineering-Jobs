@@ -5,7 +5,7 @@ description: "42 open jobs at Anduril and others, with stated pay and who may ap
 
 # Experienced aerospace and defense engineering jobs in Costa Mesa, CA
 
-**42 open jobs, most at Anduril. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**42 open jobs, most at Anduril. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

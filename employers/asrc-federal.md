@@ -5,12 +5,13 @@ description: "41 open jobs at ASRC Federal and others, with stated pay and who m
 
 # ASRC Federal: open jobs for engineers and technicians with experience
 
-**41 open jobs, most at ASRC Federal. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/asrc-federal?utm_source=github&utm_medium=aerospace-engineering-list).
+**41 open jobs, most at ASRC Federal. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/asrc-federal?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **ASRC Federal** | [Solution Architect](https://spacejobs.now/jobs/asrc-federal/solution-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Suitland-Silver Hill, MD |  | US citizens only | Dec 29 |
 | **ASRC Federal** | [Network Engineer Senior II](https://spacejobs.now/jobs/asrc-federal/network-engineer-senior-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Aberdeen Proving Ground, MD |  | US citizens only | Dec 23 |
 | **ASRC Federal** | [ORION Quality Inspector, Senior](https://spacejobs.now/jobs/asrc-federal/orion-quality-inspector-senior?utm_source=github&utm_medium=aerospace-engineering-list) | FL and 1 more |  | US citizens only | Dec 22 |
 | **ASRC Federal** | [ORION Quality Inspector, Associate](https://spacejobs.now/jobs/asrc-federal/orion-quality-inspector-associate?utm_source=github&utm_medium=aerospace-engineering-list) | FL |  | US citizens only | Dec 22 |
@@ -42,7 +43,6 @@ description: "41 open jobs at ASRC Federal and others, with stated pay and who m
 | **ASRC Federal** | [ORION Spacecraft Technician Mechanical, Senior, 2nd Shift](https://spacejobs.now/jobs/asrc-federal/orion-spacecraft-technician-mechanical-senior-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | FL |  | US citizens only | Oct 5 |
 | **ASRC Federal** | [ORION Spacecraft Technician Electrical, Senior, 2nd Shift](https://spacejobs.now/jobs/asrc-federal/orion-spacecraft-technician-electrical-senior-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | FL |  | US citizens only | Oct 5 |
 | **ASRC Federal** | [Civil Engineering Technician](https://spacejobs.now/jobs/asrc-federal/civil-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | US citizens only | Oct 5 |
-| **ASRC Federal** | [Software Systems Engineer](https://spacejobs.now/jobs/asrc-federal/software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Suitland-Silver Hill, MD |  | US citizens only | Sep 25 |
 | **ASRC Federal** | [ORION Spacecraft Technician Mechanical, Senior](https://spacejobs.now/jobs/asrc-federal/orion-spacecraft-technician-mechanical-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | US citizens only | Sep 14 |
 | **ASRC Federal** | [ORION Optic/Laser Alignment Spacecraft Technician 2nd shift, Senior](https://spacejobs.now/jobs/asrc-federal/orion-optic-laser-alignment-spacecraft-technician-2nd-shift-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | US citizens only | Sep 4 |
 | **ASRC Federal** | [ORION Stress Analyst Engineer](https://spacejobs.now/jobs/asrc-federal/orion-stress-analyst-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | No citizenship limit stated | Sep 1 |

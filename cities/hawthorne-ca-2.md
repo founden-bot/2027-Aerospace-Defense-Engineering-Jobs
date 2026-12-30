@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Hawthorne, CA, part 2"
-description: "390 open jobs at SpaceX, Astrolab, Reflect Orbital, Vast and others, with stated pay and who may apply. Updated every day."
+description: "391 open jobs at SpaceX, Astrolab, Reflect Orbital, Vast and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Hawthorne, CA, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 315 to 390 of 390 | Part [1](hawthorne-ca.md), 2
+[The whole list](../README.md) | Jobs 315 to 391 of 391 | Part [1](hawthorne-ca.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Propulsion Technician (Falcon)](https://spacejobs.now/jobs/spacex/propulsion-technician-falcon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Aug 5 |
 | **SpaceX** | [Mechanical Design Engineer (Falcon)](https://spacejobs.now/jobs/spacex/mechanical-design-engineer-falcon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $100,000–$130,000/yr | US persons, or an export license | Aug 5 |
 | **SpaceX** | [CNC Lathe Machinist (Starship)](https://spacejobs.now/jobs/spacex/cnc-lathe-machinist-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Aug 4 |
 | **SpaceX** | [CNC Machinist (Raptor) - 2nd Shift](https://spacejobs.now/jobs/spacex/cnc-machinist-raptor-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Aug 4 |

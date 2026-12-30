@@ -1,16 +1,17 @@
 ---
 title: "Launch and mission operations jobs in Colorado for people with experience"
-description: "40 open jobs at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "41 open jobs at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Launch and mission operations jobs in Colorado for people with experience
 
-**40 open jobs, most at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin. Updated Dec 29, 2026.** [All of Colorado](../colorado.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**41 open jobs, most at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
 | **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $130,000–$200,000/yr | Ask about citizenship | Dec 28 |
 | **Blue Canyon Technologies** | [Sr. Mission Operations Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/sr-mission-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lafayette, CO | $108,000–$160,000/yr | US citizens only | Dec 24 |
 | **Katalyst Space Technologies** | [Mission Operations Manager](https://spacejobs.now/jobs/katalyst-space/mission-operations-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $155,000–$220,000/yr | Ask about citizenship | Dec 21 |

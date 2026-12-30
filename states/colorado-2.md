@@ -1,16 +1,23 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Colorado, part 2"
-description: "1,208 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major and others, with stated pay and who may apply. Updated every day."
+description: "1,209 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Colorado, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 295 to 597 of 1,208 | Part [1](colorado.md), 2, [3](colorado-3.md), [4](colorado-4.md)
+[The whole list](../README.md) | Jobs 296 to 598 of 1,209 | Part [1](colorado.md), 2, [3](colorado-3.md), [4](colorado-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems** | [Systems Engineer Principal – Payload CONOPS](https://spacejobs.now/jobs/bae-systems-space/systems-engineer-principal-payload-conops?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $115,779–$196,825/yr | US citizens only | Dec 8 |
+| **Space Dynamics Laboratory** | [Requirements Management Lead](https://spacejobs.now/jobs/space-dynamics-laboratory/requirements-management-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $131,000–$159,000/yr | US citizens only | Dec 8 |
+| **Space Dynamics Laboratory** | [Mission Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/mission-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $131,000–$159,000/yr | US citizens only | Dec 8 |
+| **L3Harris** | [Sr. Associate, Integration and Test Engineer](https://spacejobs.now/jobs/l3harris/sr-associate-integration-and-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $67,000–$124,000/yr | US citizens only | Dec 8 |
+| **L3Harris** | [Specialist, Technical Support Engineer (Wideband Watch Office) Analyst](https://spacejobs.now/jobs/l3harris/specialist-technical-support-engineer-wideband-watch-office-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $63,500–$117,500/yr | US citizens only | Dec 8 |
+| **L3Harris** | [Specialist, Technical Support Engineer (COMSAT Analyst / Planner)](https://spacejobs.now/jobs/l3harris/specialist-technical-support-engineer-comsat-analyst-planner?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $63,500–$117,500/yr | US citizens only | Dec 8 |
+| **L3Harris** | [Lead, Technical Support Engineer (Wideband Global SATCOM)](https://spacejobs.now/jobs/l3harris/lead-technical-support-engineer-wideband-global-satcom?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $87,500–$162,500/yr | US citizens only | Dec 8 |
 | **Barber-Nichols** | [Senior Staff Turbomachinery Engineer](https://spacejobs.now/jobs/barber-nichols/senior-staff-turbomachinery-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | CO |  | No citizenship limit stated | Dec 7 |
 | **Ursa Major** | [Manager, Cryogenic Engines](https://spacejobs.now/jobs/ursa-major/manager-cryogenic-engines?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $152,000–$189,700/yr | US citizens only | Dec 7 |
 | **Ursa Major** | [Principal Vehicle Structures Engineer](https://spacejobs.now/jobs/ursa-major/principal-vehicle-structures-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $184,000–$230,000/yr | US citizens only | Dec 7 |
@@ -77,7 +84,6 @@ Updated Dec 29, 2026.
 | **BAE Systems** | [Engineer Senior Principal – RF Payload – $10K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-rf-payload-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $132,962–$226,035/yr | US citizens only | Dec 2 |
 | **BAE Systems** | [Engineer Senior Principal II – RF Payload Chief Engineer – $10K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-rf-payload-chief-engineer-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $149,603–$254,317/yr | US citizens only | Dec 2 |
 | **BAE Systems** | [Cleared Senior RF Communications Engineer - Space Subsystems - $30K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/cleared-senior-rf-communications-engineer-space-subsystems-30k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $97,008–$164,914/yr | US citizens only | Dec 2 |
-| **BAE Systems** | [Chief Systems Engineer – Sr Principal SE No Clearance to Start](https://spacejobs.now/jobs/bae-systems-space/chief-systems-engineer-sr-principal-se-no-clearance-to-start?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $132,962–$226,035/yr | US citizens only | Dec 2 |
 | **BAE Systems** | [Chief Systems Engineer - Sr Principal II SE – $15K Sign-on Bonus](https://spacejobs.now/jobs/bae-systems-space/chief-systems-engineer-sr-principal-ii-se-15k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $149,603–$254,317/yr | US citizens only | Dec 2 |
 | **United Launch Alliance** | [Thermodynamics Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/thermodynamics-engineer-2?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $85,372–$142,287/yr | US persons, green card included | Dec 2 |
 | **United Launch Alliance** | [System Safety Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/system-safety-engineer-2?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $81,695–$136,159/yr | US persons, green card included | Dec 2 |
@@ -283,7 +289,6 @@ Updated Dec 29, 2026.
 | **SciTec** | [Senior Staff / Senior Systems Integration Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/senior-staff-senior-systems-integration-engineer-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, Colorado | $127,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [Senior Staff / Senior Cybersecurity Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/senior-staff-senior-cybersecurity-engineer-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $125,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [PKI and Certificate Lifecycle Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/pki-and-certificate-lifecycle-engineer-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $98,000–$135,000/yr | US citizens only | Nov 9 |
-| **SciTec** | [Infrastructure Architect](https://spacejobs.now/jobs/scitec/infrastructure-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $157,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [Associate / Staff Digital Systems Engineer (EOS)](https://spacejobs.now/jobs/scitec/associate-staff-digital-systems-engineer-eos?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $88,000–$124,000/yr | US citizens only | Nov 9 |
 | **Omitron** | [Conjunction Assessment Analyst](https://spacejobs.now/jobs/omitron/conjunction-assessment-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $100,000–$125,000/yr | US citizens only | Nov 9 |
 | **Quindar** | [Cleared Forward Deployed Engineer](https://spacejobs.now/jobs/quindar/cleared-forward-deployed-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $155,000–$175,000/yr | US citizens only | Nov 8 |
@@ -309,8 +314,3 @@ Updated Dec 29, 2026.
 | **BAE Systems** | [Engineer Senior Principal II - Mission Chief Engineer](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-mission-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $149,603–$254,317/yr | US citizens only | Nov 6 |
 | **Infleqtion** | [Senior Materials and Process Engineer](https://spacejobs.now/jobs/infleqtion/senior-materials-and-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Louisville, Colorado | $130,000–$170,000/yr | Ask about citizenship | Nov 6 |
 | **Lockheed Martin** | [Sr. Satellite Test Engineer](https://spacejobs.now/jobs/lockheed-martin/sr-satellite-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 5 |
-| **Lockheed Martin** | [Systems Integration/Test Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 5 |
-| **Lockheed Martin** | [Systems Integration/Test Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-staff-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | US citizens only | Nov 5 |
-| **Redwire** | [Chief Engineer, Space Missions - Littleton, CO](https://spacejobs.now/jobs/redwire/chief-engineer-space-missions-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $222,000–$265,000/yr | US persons, or an export license | Nov 5 |
-| **Lockheed Martin** | [Electronics Engineer III, Avionics Testing](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-avionics-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 5 |
-| **Lockheed Martin** | [Circuit Design Engineer III, Avionics](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $110,300–$227,600/yr | US citizens only | Nov 5 |

@@ -1,16 +1,19 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Colorado Springs, CO"
-description: "121 open jobs at Northrop Grumman, L3Harris, Lockheed Martin, Parsons and others, with stated pay and who may apply. Updated every day."
+description: "123 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Colorado Springs, CO
 
-**121 open jobs, most at Northrop Grumman, L3Harris, Lockheed Martin, Parsons. Updated Dec 29, 2026.** [All of Colorado](../states/colorado.md).
+**123 open jobs, most at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Software Lead and Integration Manager](https://spacejobs.now/jobs/booz-allen/software-lead-and-integration-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $86,800–$198,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Network Architect and Integration Lead](https://spacejobs.now/jobs/booz-allen/network-architect-and-integration-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
 | **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $130,000–$200,000/yr | Ask about citizenship | Dec 28 |
 | **Parsons** | [Systems Engineer](https://spacejobs.now/jobs/parsons/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $112,200–$196,400/yr | US citizens only | Dec 27 |
 | **Parsons** | [System Administrator](https://spacejobs.now/jobs/parsons/system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $103,500–$181,100/yr | US citizens only | Dec 27 |
@@ -117,7 +120,6 @@ description: "121 open jobs at Northrop Grumman, L3Harris, Lockheed Martin, Pars
 | **True Anomaly** | [Mission Architect, Rendezvous and Proximity Operations](https://spacejobs.now/jobs/true-anomaly/mission-architect-rendezvous-and-proximity-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $175,000–$270,000/yr | US citizens only | Oct 2 |
 | **True Anomaly** | [Mission Systems Engineer](https://spacejobs.now/jobs/true-anomaly/mission-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $150,000–$225,000/yr | US citizens only | Oct 1 |
 | **True Anomaly** | [Mission Architect, Missile Defense](https://spacejobs.now/jobs/true-anomaly/mission-architect-missile-defense?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $175,000–$270,000/yr | US citizens only | Oct 1 |
-| **Space Dynamics Laboratory** | [Enterprise Architecture Mission Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/enterprise-architecture-mission-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $128,000–$170,000/yr | US citizens only | Oct 1 |
 | **Peraton** | [Open Source Analyst](https://spacejobs.now/jobs/peraton/open-source-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Sep 16 |
 | **Peraton** | [Cyber Operations/Offensive Cyber Planning](https://spacejobs.now/jobs/peraton/cyber-operations-offensive-cyber-planning?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Sep 16 |
 | **Anduril** | [Senior Software Engineer, Satellite Command and Control](https://spacejobs.now/jobs/anduril/senior-software-engineer-satellite-command-and-control?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, Colorado and 1 more | $165,000–$253,000/yr | US citizens only | Aug 28 |

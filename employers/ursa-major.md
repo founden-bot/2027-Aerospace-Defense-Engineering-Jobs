@@ -5,7 +5,7 @@ description: "84 open jobs at Ursa Major and others, with stated pay and who may
 
 # Ursa Major: open jobs for engineers and technicians with experience
 
-**84 open jobs, most at Ursa Major. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/ursa-major?utm_source=github&utm_medium=aerospace-engineering-list).
+**84 open jobs, most at Ursa Major. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/ursa-major?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

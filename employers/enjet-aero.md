@@ -5,7 +5,7 @@ description: "51 open jobs at Enjet Aero and others, with stated pay and who may
 
 # Enjet Aero: open jobs for engineers and technicians with experience
 
-**51 open jobs, most at Enjet Aero. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/enjet-aero?utm_source=github&utm_medium=aerospace-engineering-list).
+**51 open jobs, most at Enjet Aero. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/enjet-aero?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

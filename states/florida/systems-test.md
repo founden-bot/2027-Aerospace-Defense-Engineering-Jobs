@@ -1,16 +1,17 @@
 ---
 title: "Systems, integration and test jobs in Florida for people with experience"
-description: "66 open jobs at L3Harris, Lockheed Martin, Sidus Space, Star Catcher and others, with stated pay and who may apply. Updated every day."
+description: "67 open jobs at L3Harris, Lockheed Martin, Sidus Space, Star Catcher and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Florida for people with experience
 
-**66 open jobs, most at L3Harris, Lockheed Martin, Sidus Space, Star Catcher. Updated Dec 29, 2026.** [All of Florida](../florida.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**67 open jobs, most at L3Harris, Lockheed Martin, Sidus Space, Star Catcher. Updated Dec 30, 2026.** [All of Florida](../florida.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Lead, Systems Engineering](https://spacejobs.now/jobs/l3harris/lead-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL and 1 more |  | US citizens only | Dec 23 |
 | **Republic Space** | [Sr. Systems Test Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | US citizens only | Dec 22 |
 | **Republic Space** | [Sr. Systems Engineer (Modeling & Analysis)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-systems-engineer-modeling-analysis?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL and 1 more |  | US citizens only | Dec 22 |

@@ -1,11 +1,11 @@
 ---
 title: "Muon Space: open jobs for engineers and technicians with experience"
-description: "79 open jobs at Muon Space and others, with stated pay and who may apply. Updated every day."
+description: "77 open jobs at Muon Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Muon Space: open jobs for engineers and technicians with experience
 
-**79 open jobs, most at Muon Space. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/muon-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**77 open jobs, most at Muon Space. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/muon-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -18,7 +18,7 @@ description: "79 open jobs at Muon Space and others, with stated pay and who may
 | **Muon Space** | [Senior Software Engineer, Hardware Test](https://spacejobs.now/jobs/muon-space/senior-software-engineer-hardware-test?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $184,000–$208,000/yr | US persons, or an export license | Dec 18 |
 | **Muon Space** | [Software Engineering Manager, Ground Stations Platform](https://spacejobs.now/jobs/muon-space/software-engineering-manager-ground-stations-platform?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $241,000–$266,000/yr | US persons, or an export license | Dec 16 |
 | **Muon Space** | [Senior Security Program Manager](https://spacejobs.now/jobs/muon-space/senior-security-program-manager?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $193,000–$218,000/yr | US persons, or an export license | Dec 15 |
-| **Muon Space** | [Senior Mission Lead Systems Engineer](https://spacejobs.now/jobs/muon-space/senior-mission-lead-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $159,000–$232,000/yr | US persons, or an export license | Dec 13 |
+| **Muon Space** | [Senior Mission Lead Systems Engineer](https://spacejobs.now/jobs/muon-space/senior-mission-lead-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $212,000–$232,000/yr | US persons, or an export license | Dec 13 |
 | **Muon Space** | [Senior Electrical Design Engineer](https://spacejobs.now/jobs/muon-space/senior-electrical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $192,000–$212,000/yr | US persons, or an export license | Dec 8 |
 | **Muon Space** | [RF Engineer II](https://spacejobs.now/jobs/muon-space/rf-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $170,000–$193,000/yr | US persons, or an export license | Dec 7 |
 | **Muon Space** | [Harness Designer - Electrical](https://spacejobs.now/jobs/muon-space/harness-designer-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA |  | US persons, or an export license | Dec 7 |
@@ -64,7 +64,6 @@ description: "79 open jobs at Muon Space and others, with stated pay and who may
 | **Muon Space** | [Senior Thermal Engineer](https://spacejobs.now/jobs/muon-space/senior-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $186,000–$232,000/yr | US persons, or an export license | Aug 18 |
 | **Muon Space** | [Engineering Manager, Compute Components](https://spacejobs.now/jobs/muon-space/engineering-manager-compute-components?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $240,000–$265,000/yr | US persons, or an export license | Aug 17 |
 | **Muon Space** | [FPGA RF Signal Processing Engineer](https://spacejobs.now/jobs/muon-space/fpga-rf-signal-processing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $190,000–$212,000/yr | US citizens only | Aug 17 |
-| **Muon Space** | [Senior FPGA Engineer, Networking & Security](https://spacejobs.now/jobs/muon-space/senior-fpga-engineer-networking-security?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $213,000–$237,000/yr | US citizens only | Aug 17 |
 | **Muon Space** | [​​Platform Engineer, Onboard Compute](https://spacejobs.now/jobs/muon-space/platform-engineer-onboard-compute?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $190,000–$212,000/yr | US persons, or an export license | Aug 17 |
 | **Muon Space** | [Director of Spacecraft Components](https://spacejobs.now/jobs/muon-space/director-of-spacecraft-components?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $242,000–$271,000/yr | US persons, or an export license | Aug 15 |
 | **Muon Space** | [Technical Lead- Spacecraft Mechanical Design](https://spacejobs.now/jobs/muon-space/technical-lead-spacecraft-mechanical-design?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $204,000–$232,000/yr | US persons, or an export license | Aug 14 |
@@ -78,7 +77,6 @@ description: "79 open jobs at Muon Space and others, with stated pay and who may
 | **Muon Space** | [Software Engineer, Simulation Infrastructure](https://spacejobs.now/jobs/muon-space/software-engineer-simulation-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $190,000–$212,000/yr | US persons, or an export license | Aug 5 |
 | **Muon Space** | [Senior Security Engineer - General](https://spacejobs.now/jobs/muon-space/senior-security-engineer-general?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $145,000–$218,000/yr | US persons, or an export license | Jul 31 |
 | **Muon Space** | [Staff Mechanical Engineer - Solar Mechanisms & Deployables](https://spacejobs.now/jobs/muon-space/staff-mechanical-engineer-solar-mechanisms-deployables?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $204,000–$232,000/yr | US persons, or an export license | Jul 31 |
-| **Muon Space** | [Staff Mission Lead Systems Engineer - General](https://spacejobs.now/jobs/muon-space/staff-mission-lead-systems-engineer-general?utm_source=github&utm_medium=aerospace-engineering-list) | Northern, VA | $177,000–$246,000/yr | US persons, or an export license | Jul 24 |
 | **Muon Space** | [Electrical Hardware Test Engineer](https://spacejobs.now/jobs/muon-space/electrical-hardware-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA |  | US persons, or an export license | Jul 22 |
 | **Muon Space** | [Senior Instrument Systems Engineer](https://spacejobs.now/jobs/muon-space/senior-instrument-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA and 1 more | $166,000–$223,000/yr | US citizens only | Jul 6 |
 | **Muon Space** | [Senior Software Engineer, Test Infrastructure](https://spacejobs.now/jobs/muon-space/senior-software-engineer-test-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $213,000–$237,000/yr | US persons, or an export license | Jun 17 |

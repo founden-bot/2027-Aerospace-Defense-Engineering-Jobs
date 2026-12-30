@@ -5,7 +5,7 @@ description: "12 open jobs at Northrop Grumman, Viasat and others, with stated p
 
 # GNC and flight software jobs in Arizona for people with experience
 
-**12 open jobs, most at Northrop Grumman, Viasat. Updated Dec 29, 2026.** [All of Arizona](../arizona.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**12 open jobs, most at Northrop Grumman, Viasat. Updated Dec 30, 2026.** [All of Arizona](../arizona.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 

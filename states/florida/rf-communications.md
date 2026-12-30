@@ -1,11 +1,11 @@
 ---
 title: "RF, antennas and satellite communications jobs in Florida for people with experience"
-description: "12 open jobs at L3Harris, Star Catcher, Lockheed Martin, CesiumAstro and others, with stated pay and who may apply. Updated every day."
+description: "11 open jobs at L3Harris, Star Catcher, Lockheed Martin, Sidus Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs in Florida for people with experience
 
-**12 open jobs, most at L3Harris, Star Catcher, Lockheed Martin, CesiumAstro. Updated Dec 29, 2026.** [All of Florida](../florida.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**11 open jobs, most at L3Harris, Star Catcher, Lockheed Martin, Sidus Space. Updated Dec 30, 2026.** [All of Florida](../florida.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 
@@ -22,4 +22,3 @@ description: "12 open jobs at L3Harris, Star Catcher, Lockheed Martin, CesiumAst
 | **Star Catcher** | [Optical Engineer - Beam Expander & Optical Systems Design](https://spacejobs.now/jobs/star-catcher/optical-engineer-beam-expander-optical-systems-design?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Nov 10 |
 | **Star Catcher** | [Optical Engineer - Pointing, Acquisition & Tracking (PAT) Optics](https://spacejobs.now/jobs/star-catcher/optical-engineer-pointing-acquisition-tracking-pat-optics?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Nov 10 |
 | **Star Catcher** | [Senior Electrical Engineer - RF & Communications Systems](https://spacejobs.now/jobs/star-catcher/senior-electrical-engineer-rf-communications-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
-| **CesiumAstro** | [Senior RF Engineer](https://spacejobs.now/jobs/cesiumastro/senior-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Sep 23 |

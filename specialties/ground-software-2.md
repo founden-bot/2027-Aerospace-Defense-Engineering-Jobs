@@ -1,16 +1,25 @@
 ---
 title: "Software, data and IT jobs for people with experience, part 2"
-description: "1,298 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "1,303 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs for people with experience, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 296 to 599 of 1,298 | Part [1](ground-software.md), 2, [3](ground-software-3.md), [4](ground-software-4.md), [5](ground-software-5.md)
+[The whole list](../README.md) | Jobs 297 to 600 of 1,303 | Part [1](ground-software.md), 2, [3](ground-software-3.md), [4](ground-software-4.md), [5](ground-software-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Loft Federal** | [Cybersecurity Engineer](https://spacejobs.now/jobs/loft-federal/cybersecurity-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arvada, Colorado | $150,000–$230,000/yr | US citizens only | Dec 4 |
+| **York Space Systems** | [Advanced Development and Autonomy Software Engineer - Laurel](https://spacejobs.now/jobs/york-space-systems/advanced-development-and-autonomy-software-engineer-laurel?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $110,000–$190,000/yr | US citizens only | Dec 4 |
+| **York Space Systems** | [Advanced Development and Autonomy Software Engineer](https://spacejobs.now/jobs/york-space-systems/advanced-development-and-autonomy-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more | $110,000–$190,000/yr | US citizens only | Dec 4 |
+| **Iridium** | [Principal Systems Engineer, Network](https://spacejobs.now/jobs/iridium/principal-systems-engineer-network?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, VA | $147,000–$192,000/yr | US citizens only | Dec 4 |
+| **York Space Systems** | [Senior Full Stack Software Engineer](https://spacejobs.now/jobs/york-space-systems/senior-full-stack-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO and 1 more | $185,000–$220,000/yr | US persons, green card included | Dec 4 |
+| **SpaceX** | [IT Services Technician](https://spacejobs.now/jobs/spacex/it-services-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more | $34.00–$55.00/hr | US persons, or an export license | Dec 4 |
+| **True Anomaly** | [Principal IT Engineer, Microsoft 365](https://spacejobs.now/jobs/true-anomaly/principal-it-engineer-microsoft-365?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $175,000–$235,000/yr | US persons, or an export license | Dec 4 |
+| **Amazon Leo** | [System Development Engineer II, Sustaining Engineering](https://spacejobs.now/jobs/amazon-leo/system-development-engineer-ii-sustaining-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $129,200–$174,800/yr | No citizenship limit stated | Dec 4 |
+| **Amazon Leo** | [Sr. Software Development Engineer, Leo Network Services](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-leo-network-services?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Dec 4 |
 | **Amazon Leo** | [Software Development Engineer, Amazon Leo Network Services](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-network-services?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 4 |
 | **Elveo Mobile** | [IT Support Engineer](https://spacejobs.now/jobs/elveo-mobile/it-support-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | United States and 1 more |  | US persons, or an export license | Dec 3 |
 | **Elveo Mobile** | [Network Engineer](https://spacejobs.now/jobs/elveo-mobile/network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA and 1 more |  | US persons, or an export license | Dec 3 |
@@ -48,7 +57,6 @@ Updated Dec 29, 2026.
 | **Inversion Space** | [Senior Platform Engineer](https://spacejobs.now/jobs/inversion-space/senior-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $139,000–$201,000/yr | US citizens only | Dec 2 |
 | **Lockheed Martin** | [Software Engineer IV (Staff) - TS/SCI](https://spacejobs.now/jobs/lockheed-martin/software-engineer-iv-staff-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $150,800–$280,000/yr | US citizens only | Dec 2 |
 | **SpaceX** | [Sr. Engineer, GTM Systems](https://spacejobs.now/jobs/spacex/sr-engineer-gtm-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 4 more | $220,000–$300,000/yr | US persons, or an export license | Dec 2 |
-| **Rocket Lab** | [Senior IT Support Analyst](https://spacejobs.now/jobs/rocket-lab/senior-it-support-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 2 |
 | **Lockheed Martin** | [Cyber Systems Security Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $135,700–$251,900/yr | US citizens only | Dec 2 |
 | **Lockheed Martin** | [Cyber Systems Security Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 2 more | $110,300–$227,600/yr | US citizens only | Dec 2 |
 | **Revolution Space** | [Senior Software Test Engineer](https://spacejobs.now/jobs/revolution-space/senior-software-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California and 1 more | $170,000–$190,000/yr | US persons, green card included | Dec 2 |
@@ -307,11 +315,3 @@ Updated Dec 29, 2026.
 | **Loft Orbital** | [IT Platform Engineer](https://spacejobs.now/jobs/loft-orbital/it-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $108,000–$162,000/yr | No citizenship limit stated | Nov 13 |
 | **SpaceX** | [OT Systems Engineer](https://spacejobs.now/jobs/spacex/ot-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Nov 13 |
 | **Voyager Technologies** | [Senior DataOps Engineer](https://spacejobs.now/jobs/voyager/senior-dataops-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Remote (United States) | $140,000–$180,000/yr | US citizens only | Nov 12 |
-| **SpaceX** | [Principal Software Engineer, CDN (Starlink)](https://spacejobs.now/jobs/spacex/principal-software-engineer-cdn-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 2 more | $255,000–$355,000/yr | US persons, or an export license | Nov 12 |
-| **SpaceX** | [Sr. Software Engineer, CDN (Starlink)](https://spacejobs.now/jobs/spacex/sr-software-engineer-cdn-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 2 more | $185,000–$280,000/yr | US persons, or an export license | Nov 12 |
-| **Bluestaq** | [Senior Solutions Engineer](https://spacejobs.now/jobs/bluestaq/senior-solutions-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $140,000–$180,000/yr | US citizens only | Nov 12 |
-| **Rocket Lab** | [Senior Software Engineer II - Digital Engineering](https://spacejobs.now/jobs/rocket-lab/senior-software-engineer-ii-digital-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $131,000–$196,000/yr | US citizens only | Nov 12 |
-| **Rocket Lab** | [Senior Software Engineer I - Digital Engineering](https://spacejobs.now/jobs/rocket-lab/senior-software-engineer-i-digital-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $114,000–$172,000/yr | US citizens only | Nov 12 |
-| **Amazon Leo** | [Sr. Software Development Engineer](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Nov 12 |
-| **Amazon Leo** | [Software Development Manager, Operations and Debug Tools, Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/software-development-manager-operations-and-debug-tools-amazon-leo-d2d-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $184,900–$250,200/yr | US persons, green card included | Nov 12 |
-| **Amazon Leo** | [Senior Manager, AI Engineering, Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/senior-manager-ai-engineering-amazon-leo-d2d-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $220,100–$297,700/yr | US persons, green card included | Nov 12 |

@@ -5,7 +5,7 @@ description: "6 open jobs at General Atomics and others, with stated pay and who
 
 # Experienced aerospace and defense engineering jobs in Acton, MA
 
-**6 open jobs, most at General Atomics. Updated Dec 29, 2026.** [All of Massachusetts](../states/massachusetts.md).
+**6 open jobs, most at General Atomics. Updated Dec 30, 2026.** [All of Massachusetts](../states/massachusetts.md).
 
 [The whole list](../README.md)
 

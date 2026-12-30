@@ -1,18 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Huntsville, AL"
-description: "111 open jobs at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
+description: "110 open jobs at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Huntsville, AL
 
-**111 open jobs, most at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries. Updated Dec 29, 2026.** [All of Alabama](../states/alabama.md).
+**110 open jobs, most at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries. Updated Dec 30, 2026.** [All of Alabama](../states/alabama.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **Universities Space Research Association** | [Postdoc Researcher, Science, Visiting](https://spacejobs.now/jobs/usra/postdoc-researcher-science-visiting?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $53,130–$79,695/yr | No citizenship limit stated | Dec 28 |
-| **CesiumAstro** | [Staff Mechanical Engineer](https://spacejobs.now/jobs/cesiumastro/staff-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 2 more |  | US persons, or an export license | Dec 23 |
 | **CesiumAstro** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/cesiumastro/senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 5 more |  | US persons, or an export license | Dec 23 |
 | **CesiumAstro** | [Staff Avionics Engineer](https://spacejobs.now/jobs/cesiumastro/staff-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, or an export license | Dec 23 |
 | **CesiumAstro** | [Senior Avionics Engineer](https://spacejobs.now/jobs/cesiumastro/senior-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, or an export license | Dec 23 |
@@ -74,13 +73,13 @@ description: "111 open jobs at Lockheed Martin, TriVector Services, L3Harris, Ae
 | **Aerodyne Industries** | [Radio Frequency Engineer R0169636-40 (J)](https://spacejobs.now/jobs/aerodyne-industries/radio-frequency-engineer-r0169636-40-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $83,000–$98,000/yr | US citizens only | Nov 18 |
 | **Lockheed Martin** | [Manufacturing Engineering Associate Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-associate-mgr-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $104,900–$194,700/yr | US citizens only | Nov 16 |
 | **L3Harris** | [Specialist, Mechanical Engineer](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Nov 16 |
+| **Aerodyne Industries** | [Materials Test Engineer (R0175202-3) A](https://spacejobs.now/jobs/aerodyne-industries/materials-test-engineer-r0175202-3-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$100,000/yr | US citizens only | Nov 14 |
 | **X-Bow Systems** | [Concept Development Engineer - Solid Rocket Motors and Launch Vehicles](https://spacejobs.now/jobs/x-bow-systems/concept-development-engineer-solid-rocket-motors-and-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 1 more |  | US citizens only | Nov 14 |
 | **Aerodyne Industries** | [Mechanical Design Engineer (Welding/Manufacturing) (R0175373) A](https://spacejobs.now/jobs/aerodyne-industries/mechanical-design-engineer-welding-manufacturing-r0175373-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$80,000/yr | No citizenship limit stated | Nov 13 |
 | **Lockheed Martin** | [Guidance/Navigation/Control Engineering Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $185,400–$344,400/yr | No citizenship limit stated | Nov 12 |
 | **Lockheed Martin** | [Technician Senior](https://spacejobs.now/jobs/lockheed-martin/technician-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $41,900–$77,700/yr | US citizens only | Nov 11 |
 | **X-Bow Systems** | [Lead Systems Engineer - Solid Rocket Motors (SRM)](https://spacejobs.now/jobs/x-bow-systems/lead-systems-engineer-solid-rocket-motors-srm?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 1 more |  | US citizens only | Nov 11 |
 | **Bastion Technologies** | [Quality Engineering Supervisor (BT-26218)](https://spacejobs.now/jobs/bastion-technologies/quality-engineering-supervisor-bt-26218?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, green card included | Nov 11 |
-| **Aerodyne Industries** | [CNC Turning Center Programmer/Machinist (R0174672) (J)](https://spacejobs.now/jobs/aerodyne-industries/cnc-turning-center-programmer-machinist-r0174672-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $50/hr | US citizens only | Nov 10 |
 | **Stellar Solutions** | [Systems Engineer - Huntsville, AL](https://spacejobs.now/jobs/stellar-solutions/systems-engineer-huntsville-al?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | No citizenship limit stated | Nov 9 |
 | **X-Bow Systems** | [Launch Vehicle Chief Engineer](https://spacejobs.now/jobs/x-bow-systems/launch-vehicle-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, green card included | Nov 9 |
 | **X-Bow Systems** | [Launch Vehicle Avionics Engineer](https://spacejobs.now/jobs/x-bow-systems/launch-vehicle-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, green card included | Nov 9 |

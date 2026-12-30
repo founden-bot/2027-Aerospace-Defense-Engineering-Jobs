@@ -5,7 +5,7 @@ description: "19 open jobs at Lockheed Martin, Enjet Aero, Agile Space Industrie
 
 # Manufacturing and technicians jobs in Pennsylvania for people with experience
 
-**19 open jobs, most at Lockheed Martin, Enjet Aero, Agile Space Industries, Frontgrade Technologies. Updated Dec 29, 2026.** [All of Pennsylvania](../pennsylvania.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**19 open jobs, most at Lockheed Martin, Enjet Aero, Agile Space Industries, Frontgrade Technologies. Updated Dec 30, 2026.** [All of Pennsylvania](../pennsylvania.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

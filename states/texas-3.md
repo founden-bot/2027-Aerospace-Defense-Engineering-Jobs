@@ -1,16 +1,19 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Texas, part 3"
-description: "1,024 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
+description: "1,025 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Texas, part 3
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 639 to 965 of 1,024 | Part [1](texas.md), [2](texas-2.md), 3, [4](texas-4.md)
+[The whole list](../README.md) | Jobs 640 to 966 of 1,025 | Part [1](texas.md), [2](texas-2.md), 3, [4](texas-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Oceaneering** | [Spacesuit Project Engineer P1 – Space Systems](https://spacejobs.now/jobs/oceaneering/spacesuit-project-engineer-p1-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 16 |
+| **Amazon Leo** | [RF Systems Engineering Lead, Direct-to-Device](https://spacejobs.now/jobs/amazon-leo/rf-systems-engineering-lead-direct-to-device?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $151,200–$204,600/yr | US persons, green card included | Oct 16 |
+| **SpaceX** | [Full Stack Software Engineer, Launch Software](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-launch-software?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Oct 15 |
 | **SpaceX** | [Sr. Materials Engineer, Corrosion Control and Fluid Compatibility (Starmind)](https://spacejobs.now/jobs/spacex/sr-materials-engineer-corrosion-control-and-fluid-compatibility-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 14 |
 | **AST SpaceMobile** | [Environmental Test Technician II 3rd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-ii-3rd-shift-site-2?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 14 |
 | **AST SpaceMobile** | [Environmental Test Technician II 2nd Shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/environmental-test-technician-ii-2nd-shift-site-2?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 14 |
@@ -112,7 +115,6 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Fueling Facilities Technician (Starship)](https://spacejobs.now/jobs/spacex/fueling-facilities-technician-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 21 |
 | **SpaceX** | [Sr. Construction Safety Engineer (Terafab)](https://spacejobs.now/jobs/spacex/sr-construction-safety-engineer-terafab?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX |  | US persons, or an export license | Sep 19 |
 | **SpaceX** | [Supervisor, IT Network Infrastructure - 2nd Shift](https://spacejobs.now/jobs/spacex/supervisor-it-network-infrastructure-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 18 |
-| **SpaceX** | [Supervisor, IT Network Infrastructure - 1st Shift](https://spacejobs.now/jobs/spacex/supervisor-it-network-infrastructure-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 18 |
 | **SpaceX** | [Automation and Controls Engineer, Gateways (Starlink)](https://spacejobs.now/jobs/spacex/automation-and-controls-engineer-gateways-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Sep 18 |
 | **SpaceX** | [Manager, Starlink Engineering (Starlink PCBA SMT)](https://spacejobs.now/jobs/spacex/manager-starlink-engineering-starlink-pcba-smt?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Sep 18 |
 | **Venus Aerospace** | [IT Business Application Analyst](https://spacejobs.now/jobs/venus-aerospace/it-business-application-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Sep 18 |
@@ -181,7 +183,6 @@ Updated Dec 29, 2026.
 | **SpaceX** | [New Build Tooling Specialist - 2nd Shift](https://spacejobs.now/jobs/spacex/new-build-tooling-specialist-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 24 |
 | **CACI** | [NASA Software Project Lead Engineer: Space Vehicle Simulation + Software Development](https://spacejobs.now/jobs/caci/nasa-software-project-lead-engineer-space-vehicle-simulation-software-development?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $90,300–$189,600/yr | US persons, green card included | Aug 24 |
 | **SpaceX** | [Thermal Development Technician (Starship) - Temporary](https://spacejobs.now/jobs/spacex/thermal-development-technician-starship-temporary?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Aug 21 |
-| **SpaceX** | [Electronics Technician (Falcon Test)](https://spacejobs.now/jobs/spacex/electronics-technician-falcon-test?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Aug 21 |
 | **SpaceX** | [Sr. BAW Device Engineer (Starlink/Akoustis)](https://spacejobs.now/jobs/spacex/sr-baw-device-engineer-starlink-akoustis?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 20 |
 | **SpaceX** | [Sr. PDK Engineer (Starlink/Akoustis)](https://spacejobs.now/jobs/spacex/sr-pdk-engineer-starlink-akoustis?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 20 |
 | **SpaceX** | [EMC/EMI Test Technician](https://spacejobs.now/jobs/spacex/emc-emi-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 20 |
@@ -335,6 +336,5 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Industrial Hygienist](https://spacejobs.now/jobs/spacex/industrial-hygienist?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jun 1 |
 | **E-Space** | [PV Design Engineer](https://spacejobs.now/jobs/e-space/pv-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Jun 1 |
 | **SpaceX** | [Product Development Engineer (Starlink)](https://spacejobs.now/jobs/spacex/product-development-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
-| **SpaceX** | [Water Treatment Engineer, Solar Cell Factory (Starlink)](https://spacejobs.now/jobs/spacex/water-treatment-engineer-solar-cell-factory-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Principal Water Treatment Engineer, Solar Cell Factory](https://spacejobs.now/jobs/spacex/principal-water-treatment-engineer-solar-cell-factory?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Equipment Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/equipment-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |

@@ -5,7 +5,7 @@ description: "7 open jobs at Northrop Grumman and others, with stated pay and wh
 
 # Software, data and IT jobs in North Carolina for people with experience
 
-**7 open jobs, most at Northrop Grumman. Updated Dec 29, 2026.** [All of North Carolina](../north-carolina.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**7 open jobs, most at Northrop Grumman. Updated Dec 30, 2026.** [All of North Carolina](../north-carolina.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

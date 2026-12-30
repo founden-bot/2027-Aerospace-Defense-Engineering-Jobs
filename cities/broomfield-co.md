@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Broomfield, CO"
-description: "79 open jobs at BAE Systems, Katalyst Space Technologies, MMA Design, Albedo and others, with stated pay and who may apply. Updated every day."
+description: "78 open jobs at BAE Systems, Katalyst Space Technologies, MMA Design, Albedo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Broomfield, CO
 
-**79 open jobs, most at BAE Systems, Katalyst Space Technologies, MMA Design, Albedo. Updated Dec 29, 2026.** [All of Colorado](../states/colorado.md).
+**78 open jobs, most at BAE Systems, Katalyst Space Technologies, MMA Design, Albedo. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
@@ -38,7 +38,6 @@ description: "79 open jobs at BAE Systems, Katalyst Space Technologies, MMA Desi
 | **BAE Systems** | [Manager II – Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/manager-ii-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $149,603–$254,317/yr | US citizens only | Dec 2 |
 | **BAE Systems** | [Engineer Senior Principal – RF Payload – $10K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-rf-payload-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $132,962–$226,035/yr | US citizens only | Dec 2 |
 | **BAE Systems** | [Engineer Senior Principal II – RF Payload Chief Engineer – $10K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-rf-payload-chief-engineer-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $149,603–$254,317/yr | US citizens only | Dec 2 |
-| **BAE Systems** | [Chief Systems Engineer – Sr Principal SE No Clearance to Start](https://spacejobs.now/jobs/bae-systems-space/chief-systems-engineer-sr-principal-se-no-clearance-to-start?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $132,962–$226,035/yr | US citizens only | Dec 2 |
 | **Albedo** | [Senior Manager, Production Operations](https://spacejobs.now/jobs/albedo/senior-manager-production-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $168,197–$190,000/yr | US persons, green card included | Nov 19 |
 | **Katalyst Space Technologies** | [FPGA Engineer II](https://spacejobs.now/jobs/katalyst-space/fpga-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $105,000–$170,000/yr | Ask about citizenship | Nov 18 |
 | **BAE Systems** | [Linux Systems Administrator Principal](https://spacejobs.now/jobs/bae-systems-space/linux-systems-administrator-principal?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $118,095–$200,762/yr | US citizens only | Nov 15 |

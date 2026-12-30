@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Bellevue, WA"
-description: "54 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stated pay and who may apply. Updated every day."
+description: "57 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Bellevue, WA
 
-**54 open jobs, most at Amazon Leo, SpaceX, K2 Space. Updated Dec 29, 2026.** [All of Washington](../states/washington.md).
+**57 open jobs, most at Amazon Leo, SpaceX, K2 Space. Updated Dec 30, 2026.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Business Intelligence Engineer, Amazon Leo ProdOps](https://spacejobs.now/jobs/amazon-leo/business-intelligence-engineer-amazon-leo-prodops?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $99,500–$160,000/yr | US persons, green card included | Dec 29 |
 | **Amazon Leo** | [Sr. Supplier Quality Engineer, Amazon Leo Supplier Quality Assurance](https://spacejobs.now/jobs/amazon-leo/sr-supplier-quality-engineer-amazon-leo-supplier-quality-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Dec 23 |
 | **Amazon Leo** | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington and 1 more | $176,600–$287,500/yr | No citizenship limit stated | Dec 23 |
 | **Amazon Leo** | [PCBA Manufacturing Test Engineer, PCBA Manufacturing and Test Engineering](https://spacejobs.now/jobs/amazon-leo/pcba-manufacturing-test-engineer-pcba-manufacturing-and-test-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $117,300–$160,000/yr | US persons, green card included | Dec 21 |
@@ -19,6 +20,7 @@ description: "54 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stat
 | **Amazon Leo** | [ERP Test Automation Engineer, Amazon Leo SAP Enterprise Technology and Infrastructure](https://spacejobs.now/jobs/amazon-leo/erp-test-automation-engineer-amazon-leo-sap-enterprise-technology-and-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $115,800–$160,000/yr | US citizens only | Dec 14 |
 | **Amazon Leo** | [Sr. Supplier Mfg Engineer, Amazon Leo Hardware Supply Chain](https://spacejobs.now/jobs/amazon-leo/sr-supplier-mfg-engineer-amazon-leo-hardware-supply-chain?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Dec 11 |
 | **Amazon Leo** | [Manager - PCBA Manufacturing Test](https://spacejobs.now/jobs/amazon-leo/manager-pcba-manufacturing-test?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $151,000–$204,300/yr | US persons, green card included | Dec 11 |
+| **Amazon Leo** | [Senior Data Engineer, Amazon Leo ProdOps](https://spacejobs.now/jobs/amazon-leo/senior-data-engineer-amazon-leo-prodops?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $154,600–$209,100/yr | US persons, green card included | Dec 9 |
 | **K2 Space** | [Senior Embedded Security Engineer, Spacecraft (Flight & Ground)](https://spacejobs.now/jobs/k2-space/senior-embedded-security-engineer-spacecraft-flight-ground?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, WA and 1 more | $160,000–$200,000/yr | US persons, or an export license | Dec 8 |
 | **Amazon Leo** | [Manager, Manufacturing Test Process Engineering, Manufacturing Systems Engineering](https://spacejobs.now/jobs/amazon-leo/manager-manufacturing-test-process-engineering-manufacturing-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $184,900–$250,200/yr | No citizenship limit stated | Dec 8 |
 | **Amazon Leo** | [Test Process Engineer](https://spacejobs.now/jobs/amazon-leo/test-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $117,300–$160,000/yr | US persons, green card included | Dec 7 |
@@ -46,6 +48,7 @@ description: "54 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stat
 | **Amazon Leo** | [Sr. PCBA Manufacturing Engineer](https://spacejobs.now/jobs/amazon-leo/sr-pcba-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Oct 21 |
 | **Amazon Leo** | [Principal PCB Manufacturing Engineer](https://spacejobs.now/jobs/amazon-leo/principal-pcb-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $163,400–$221,000/yr | US persons, green card included | Oct 21 |
 | **Amazon Leo** | [Tech Infra Program Manager, Leo Ground Infrastructure Operations](https://spacejobs.now/jobs/amazon-leo/tech-infra-program-manager-leo-ground-infrastructure-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $127,100–$171,900/yr | US persons, green card included | Oct 13 |
+| **Amazon Leo** | [Principal Supplier Quality Engineer, Leo Quality](https://spacejobs.now/jobs/amazon-leo/principal-supplier-quality-engineer-leo-quality?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $163,400–$221,000/yr | US persons, green card included | Oct 6 |
 | **Amazon Leo** | [Senior Software Development Engineer, Leo Manufacturing Software Systems](https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-leo-manufacturing-software-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $168,100–$227,400/yr | US citizens only | Sep 25 |
 | **Amazon Leo** | [Supplier Mfg Engineer](https://spacejobs.now/jobs/amazon-leo/supplier-mfg-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $117,300–$160,000/yr | US persons, green card included | Sep 15 |
 | **Amazon Leo** | [Sr. Test Process Engineer](https://spacejobs.now/jobs/amazon-leo/sr-test-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Sep 9 |

@@ -5,7 +5,7 @@ description: "27 open jobs at Rocket Lab, AST SpaceMobile, Lockheed Martin, Quan
 
 # Manufacturing and technicians jobs in Maryland for people with experience
 
-**27 open jobs, most at Rocket Lab, AST SpaceMobile, Lockheed Martin, Quantum Space. Updated Dec 29, 2026.** [All of Maryland](../maryland.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**27 open jobs, most at Rocket Lab, AST SpaceMobile, Lockheed Martin, Quantum Space. Updated Dec 30, 2026.** [All of Maryland](../maryland.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

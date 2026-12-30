@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in McGregor, TX"
-description: "32 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "31 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in McGregor, TX
 
-**32 open jobs, most at SpaceX. Updated Dec 29, 2026.** [All of Texas](../states/texas.md).
+**31 open jobs, most at SpaceX. Updated Dec 30, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
@@ -36,7 +36,6 @@ description: "32 open jobs at SpaceX and others, with stated pay and who may app
 | **SpaceX** | [Test Stand Design & Build Engineer (Structures/Fluid Systems)](https://spacejobs.now/jobs/spacex/test-stand-design-build-engineer-structures-fluid-systems?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Sep 17 |
 | **SpaceX** | [Test Stand Maintenance Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/test-stand-maintenance-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Aug 27 |
 | **SpaceX** | [Test Engineer (Starship Development)](https://spacejobs.now/jobs/spacex/test-engineer-starship-development?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Aug 25 |
-| **SpaceX** | [Electronics Technician (Falcon Test)](https://spacejobs.now/jobs/spacex/electronics-technician-falcon-test?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Aug 21 |
 | **SpaceX** | [Welder - 2nd Shift](https://spacejobs.now/jobs/spacex/welder-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Aug 19 |
 | **SpaceX** | [Weld Support Technician](https://spacejobs.now/jobs/spacex/weld-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Aug 19 |
 | **SpaceX** | [Lead Mechanical Engineer, MEP](https://spacejobs.now/jobs/spacex/lead-mechanical-engineer-mep?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Jul 30 |

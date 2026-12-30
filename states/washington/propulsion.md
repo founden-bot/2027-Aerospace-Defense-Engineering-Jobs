@@ -5,7 +5,7 @@ description: "19 open jobs at Amazon Leo, Portal Space Systems, Cowboy Space, Ro
 
 # Propulsion jobs in Washington for people with experience
 
-**19 open jobs, most at Amazon Leo, Portal Space Systems, Cowboy Space, Rocketdyne. Updated Dec 29, 2026.** [All of Washington](../washington.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**19 open jobs, most at Amazon Leo, Portal Space Systems, Cowboy Space, Rocketdyne. Updated Dec 30, 2026.** [All of Washington](../washington.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 

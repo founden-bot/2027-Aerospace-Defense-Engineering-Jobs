@@ -1,11 +1,11 @@
 ---
 title: "Space Dynamics Laboratory: open jobs for engineers and technicians with experience"
-description: "34 open jobs at Space Dynamics Laboratory and others, with stated pay and who may apply. Updated every day."
+description: "33 open jobs at Space Dynamics Laboratory and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Space Dynamics Laboratory: open jobs for engineers and technicians with experience
 
-**34 open jobs, most at Space Dynamics Laboratory. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/space-dynamics-laboratory?utm_source=github&utm_medium=aerospace-engineering-list).
+**33 open jobs, most at Space Dynamics Laboratory. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/space-dynamics-laboratory?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -44,4 +44,3 @@ description: "34 open jobs at Space Dynamics Laboratory and others, with stated 
 | **Space Dynamics Laboratory** | [Senior-Level Multidisciplinary Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-level-multidisciplinary-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $115,000–$180,000/yr | US citizens only | Nov 13 |
 | **Space Dynamics Laboratory** | [Electro-Optical Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/electro-optical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | North Logan, UT | $126,000–$200,000/yr | US citizens only | Nov 9 |
 | **Space Dynamics Laboratory** | [GNC Controls Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/gnc-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | North Logan, UT | $105,000–$180,000/yr | US citizens only | Oct 14 |
-| **Space Dynamics Laboratory** | [Enterprise Architecture Mission Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/enterprise-architecture-mission-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $128,000–$170,000/yr | US citizens only | Oct 1 |

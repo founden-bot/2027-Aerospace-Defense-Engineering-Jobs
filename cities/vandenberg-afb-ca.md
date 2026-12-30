@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Vandenberg AFB, CA"
-description: "38 open jobs at SpaceX, Northrop Grumman, Firefly Aerospace, Omitron and others, with stated pay and who may apply. Updated every day."
+description: "39 open jobs at SpaceX, Northrop Grumman, Firefly Aerospace, Omitron and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Vandenberg AFB, CA
 
-**38 open jobs, most at SpaceX, Northrop Grumman, Firefly Aerospace, Omitron. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**39 open jobs, most at SpaceX, Northrop Grumman, Firefly Aerospace, Omitron. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [IT Network Infrastructure Technician](https://spacejobs.now/jobs/spacex/it-network-infrastructure-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA and 3 more |  | US persons, or an export license | Dec 30 |
 | **SpaceX** | [NDE Level II Inspector](https://spacejobs.now/jobs/spacex/nde-level-ii-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $30.00–$36.00/hr | US persons, or an export license | Dec 23 |
 | **SpaceX** | [Certified Welding Inspector, NDE (Launch)](https://spacejobs.now/jobs/spacex/certified-welding-inspector-nde-launch?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA and 1 more |  | US persons, or an export license | Dec 23 |
 | **Omitron** | [Space Situational Awareness (SSA) Engineer](https://spacejobs.now/jobs/omitron/space-situational-awareness-ssa-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | US citizens only | Dec 22 |
@@ -20,7 +21,6 @@ description: "38 open jobs at SpaceX, Northrop Grumman, Firefly Aerospace, Omitr
 | **SpaceX** | [Environmental Health & Safety Technician](https://spacejobs.now/jobs/spacex/environmental-health-safety-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA and 4 more |  | US persons, or an export license | Dec 21 |
 | **Northrop Grumman** | [EH&S Engineer – Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/eh-s-engineer-level-3-or-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA and 1 more | $92,500–$160,500/yr | US citizens only | Dec 21 |
 | **Firefly Aerospace** | [Vehicle Final Integration Engineer III](https://spacejobs.now/jobs/firefly-aerospace/vehicle-final-integration-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA |  | US persons, or an export license | Dec 16 |
-| **US Space Force** | [Heavy Mobile Equipment Mechanic](https://spacejobs.now/jobs/us-space-force/heavy-mobile-equipment-mechanic?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $70,812–$82,500/yr | US citizens only | Dec 15 |
 | **SpaceX** | [Falcon Operations Specialist - Multiple Shifts](https://spacejobs.now/jobs/spacex/falcon-operations-specialist-multiple-shifts?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $33.00–$41.75/hr | US persons, or an export license | Dec 9 |
 | **US Space Force** | [Launch Weather Officer, SLD 30 OSS](https://spacejobs.now/jobs/us-space-force/launch-weather-officer-sld-30-oss?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | US citizens only | Dec 9 |
 | **Northrop Grumman** | [Principal/Engineer Aeronautical (Level 2 or 3)](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-aeronautical-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $94,000–$141,500/yr | US citizens only | Dec 9 |
@@ -41,6 +41,7 @@ description: "38 open jobs at SpaceX, Northrop Grumman, Firefly Aerospace, Omitr
 | **SpaceX** | [Test Specialist (Falcon Operations) - Multiple Shifts](https://spacejobs.now/jobs/spacex/test-specialist-falcon-operations-multiple-shifts?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $33.00–$41.75/hr | US persons, or an export license | Nov 2 |
 | **Booz Allen Hamilton** | [Environmental Analyst](https://spacejobs.now/jobs/booz-allen/environmental-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $77,600–$176,000/yr | US citizens only | Oct 30 |
 | **Firefly Aerospace** | [Launch Site Engineering Manager](https://spacejobs.now/jobs/firefly-aerospace/launch-site-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $145,000–$175,000/yr | US persons, or an export license | Oct 29 |
+| **Firefly Aerospace** | [Launch Integration Technician III](https://spacejobs.now/jobs/firefly-aerospace/launch-integration-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA |  | US persons, or an export license | Oct 29 |
 | **Lockheed Martin** | [Electrical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/electrical-engineer-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $95,900–$178,100/yr | US citizens only | Oct 26 |
 | **SpaceX** | [Critical Lift & Transport Technician (Launch)](https://spacejobs.now/jobs/spacex/critical-lift-transport-technician-launch?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $33.00–$41.75/hr | US persons, or an export license | Oct 15 |
 | **Peraton** | [Senior Space Enterprise Coordinator](https://spacejobs.now/jobs/peraton/senior-space-enterprise-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA |  | US citizens only | Oct 15 |

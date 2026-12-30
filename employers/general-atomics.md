@@ -1,11 +1,11 @@
 ---
 title: "General Atomics: open jobs for engineers and technicians with experience"
-description: "27 open jobs at General Atomics and others, with stated pay and who may apply. Updated every day."
+description: "26 open jobs at General Atomics and others, with stated pay and who may apply. Updated every day."
 ---
 
 # General Atomics: open jobs for engineers and technicians with experience
 
-**27 open jobs, most at General Atomics. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/general-atomics?utm_source=github&utm_medium=aerospace-engineering-list).
+**26 open jobs, most at General Atomics. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/general-atomics?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -17,7 +17,6 @@ description: "27 open jobs at General Atomics and others, with stated pay and wh
 | **General Atomics** | [Spacecraft Mechanical Design Engineer](https://spacejobs.now/jobs/general-atomics/spacecraft-mechanical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $118,500–$207,750/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Spacecraft Manufacturng Engineer](https://spacejobs.now/jobs/general-atomics/spacecraft-manufacturng-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $90,500–$155,375/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Space Mission Design Systems Engineer](https://spacejobs.now/jobs/general-atomics/space-mission-design-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $118,500–$207,750/yr | US citizens only | Dec 27 |
-| **General Atomics** | [Space Mechanical Chief Engineer](https://spacejobs.now/jobs/general-atomics/space-mechanical-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $158,000–$276,500/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Space Electrical Chief Engineer](https://spacejobs.now/jobs/general-atomics/space-electrical-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $158,000–$276,500/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Space Communications & Electromagnetic Systems Manager](https://spacejobs.now/jobs/general-atomics/space-communications-electromagnetic-systems-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $130,500–$228,375/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Space Avionics Manager](https://spacejobs.now/jobs/general-atomics/space-avionics-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $130,500–$228,375/yr | US citizens only | Dec 27 |

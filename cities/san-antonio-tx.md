@@ -5,7 +5,7 @@ description: "7 open jobs at Southwest Research Institute, US Space Force and ot
 
 # Experienced aerospace and defense engineering jobs in San Antonio, TX
 
-**7 open jobs, most at Southwest Research Institute, US Space Force. Updated Dec 29, 2026.** [All of Texas](../states/texas.md).
+**7 open jobs, most at Southwest Research Institute, US Space Force. Updated Dec 30, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 

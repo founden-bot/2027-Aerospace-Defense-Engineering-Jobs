@@ -5,7 +5,7 @@ description: "167 open jobs at AST SpaceMobile, Quantum Space, Rocket Lab, North
 
 # Experienced aerospace and defense engineering jobs in Maryland
 
-**167 open jobs, most at AST SpaceMobile, Quantum Space, Rocket Lab, Northrop Grumman. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Maryland](https://spacejobs.now/states/maryland?utm_source=github&utm_medium=aerospace-engineering-list).
+**167 open jobs, most at AST SpaceMobile, Quantum Space, Rocket Lab, Northrop Grumman. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Maryland](https://spacejobs.now/states/maryland?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Systems, integration and test](../states/maryland/systems-test.md) (33), [Manufacturing and technicians](../states/maryland/manufacturing.md) (27), [Avionics and electrical](../states/maryland/avionics-electrical.md) (21), [Mechanical, structures and thermal](../states/maryland/mechanical-structures.md) (21), [Software, data and IT](../states/maryland/ground-software.md) (17), [GNC and flight software](../states/maryland/gnc-flight-software.md) (12), [RF, antennas and satellite communications](../states/maryland/rf-communications.md) (10), [Launch and mission operations](../states/maryland/launch-mission-ops.md) (8), [Science, imaging and Earth data](../states/maryland/science-imaging.md) (8), [Quality and mission assurance](../states/maryland/quality-safety.md) (6)
 
@@ -15,6 +15,7 @@ description: "167 open jobs at AST SpaceMobile, Quantum Space, Rocket Lab, North
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **ASRC Federal** | [Solution Architect](https://spacejobs.now/jobs/asrc-federal/solution-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Suitland-Silver Hill, MD |  | US citizens only | Dec 29 |
 | **Quantum Space** | [Valve Engineer III/IV](https://spacejobs.now/jobs/quantum-space/valve-engineer-iii-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Rockville, MD | $110,000–$160,000/yr | US persons, or an export license | Dec 23 |
 | **AST SpaceMobile** | [GNC Lead](https://spacejobs.now/jobs/ast-spacemobile/gnc-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Dec 23 |
 | **Rocket Lab** | [Quality Inspector III](https://spacejobs.now/jobs/rocket-lab/quality-inspector-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Middle River, MD and 1 more | $26–$34/hr | US persons, or an export license | Dec 23 |
@@ -135,7 +136,6 @@ description: "167 open jobs at AST SpaceMobile, Quantum Space, Rocket Lab, North
 | **AST SpaceMobile** | [Spacecraft Power Systems Engineer (Mid/Senior)](https://spacejobs.now/jobs/ast-spacemobile/spacecraft-power-systems-engineer-mid-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | US persons, green card included | Sep 28 |
 | **Rocket Lab** | [Mechanical Engineer II](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Silver Spring, MD and 1 more | $87,000–$126,000/yr | US persons, or an export license | Sep 28 |
 | **Rocket Lab** | [Senior Technical Trainer](https://spacejobs.now/jobs/rocket-lab/senior-technical-trainer?utm_source=github&utm_medium=aerospace-engineering-list) | Middle River, MD | $30–$40/hr | US persons, or an export license | Sep 28 |
-| **ASRC Federal** | [Software Systems Engineer](https://spacejobs.now/jobs/asrc-federal/software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Suitland-Silver Hill, MD |  | US citizens only | Sep 25 |
 | **Johns Hopkins APL** | [Radiation Survivability Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/radiation-survivability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $100,000/yr | US citizens only | Sep 24 |
 | **Johns Hopkins APL** | [Space Science Instrumentation – Senior Opto-Mechanical Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/space-science-instrumentation-senior-opto-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $105,000/yr | US citizens only | Sep 24 |
 | **Intuitive Machines** | [Senior Optical Navigation Engineer](https://spacejobs.now/jobs/intuitive-machines/senior-optical-navigation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Glen Burnie, MD and 11 more | $107,000–$157,000/yr | Ask about citizenship | Sep 23 |

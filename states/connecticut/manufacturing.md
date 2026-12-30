@@ -1,16 +1,18 @@
 ---
 title: "Manufacturing and technicians jobs in Connecticut for people with experience"
-description: "20 open jobs at Enjet Aero, SpaceX, CACI and others, with stated pay and who may apply. Updated every day."
+description: "22 open jobs at Enjet Aero, CACI, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in Connecticut for people with experience
 
-**20 open jobs, most at Enjet Aero, SpaceX, CACI. Updated Dec 29, 2026.** [All of Connecticut](../connecticut.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**22 open jobs, most at Enjet Aero, CACI, SpaceX. Updated Dec 30, 2026.** [All of Connecticut](../connecticut.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **CACI** | [Optician](https://spacejobs.now/jobs/caci/optician?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,800–$83,500/yr | No citizenship limit stated | Dec 29 |
+| **CACI** | [CNC Machinist](https://spacejobs.now/jobs/caci/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,400–$82,600/yr |  | Dec 29 |
 | **Enjet Aero** | [CNC Machinist 3rd Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25–$40/hr | No citizenship limit stated | Dec 21 |
 | **Enjet Aero** | [CNC Milling Machinist](https://spacejobs.now/jobs/enjet-aero/cnc-milling-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT and 1 more | $25–$40/hr | No citizenship limit stated | Dec 21 |
 | **Enjet Aero** | [CNC Machinist - Night Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT and 2 more |  | No citizenship limit stated | Dec 21 |

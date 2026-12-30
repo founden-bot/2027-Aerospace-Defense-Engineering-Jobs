@@ -5,7 +5,7 @@ description: "21 open jobs at Northrop Grumman, General Atomics, Elveo Mobile, H
 
 # Avionics and electrical jobs in Virginia for people with experience
 
-**21 open jobs, most at Northrop Grumman, General Atomics, Elveo Mobile, HawkEye 360. Updated Dec 29, 2026.** [All of Virginia](../virginia.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**21 open jobs, most at Northrop Grumman, General Atomics, Elveo Mobile, HawkEye 360. Updated Dec 30, 2026.** [All of Virginia](../virginia.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

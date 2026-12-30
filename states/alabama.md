@@ -1,22 +1,21 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Alabama"
-description: "174 open jobs at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "173 open jobs at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Alabama
 
-**174 open jobs, most at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Alabama](https://spacejobs.now/states/alabama?utm_source=github&utm_medium=aerospace-engineering-list).
+**173 open jobs, most at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Alabama](https://spacejobs.now/states/alabama?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Manufacturing and technicians](../states/alabama/manufacturing.md) (37), [Quality and mission assurance](../states/alabama/quality-safety.md) (31), [Mechanical, structures and thermal](../states/alabama/mechanical-structures.md) (27), [Systems, integration and test](../states/alabama/systems-test.md) (23), [Avionics and electrical](../states/alabama/avionics-electrical.md) (21), [Propulsion](../states/alabama/propulsion.md) (13), [Software, data and IT](../states/alabama/ground-software.md) (12)
+**By specialty:** [Manufacturing and technicians](../states/alabama/manufacturing.md) (36), [Quality and mission assurance](../states/alabama/quality-safety.md) (31), [Mechanical, structures and thermal](../states/alabama/mechanical-structures.md) (27), [Systems, integration and test](../states/alabama/systems-test.md) (23), [Avionics and electrical](../states/alabama/avionics-electrical.md) (21), [Propulsion](../states/alabama/propulsion.md) (13), [Software, data and IT](../states/alabama/ground-software.md) (12)
 
-**By city:** [Huntsville, AL](../cities/huntsville-al.md) (111), [Decatur, AL](../cities/decatur-al.md) (32), [Courtland, AL](../cities/courtland-al.md) (27)
+**By city:** [Huntsville, AL](../cities/huntsville-al.md) (110), [Decatur, AL](../cities/decatur-al.md) (32), [Courtland, AL](../cities/courtland-al.md) (27)
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **Universities Space Research Association** | [Postdoc Researcher, Science, Visiting](https://spacejobs.now/jobs/usra/postdoc-researcher-science-visiting?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $53,130–$79,695/yr | No citizenship limit stated | Dec 28 |
-| **CesiumAstro** | [Staff Mechanical Engineer](https://spacejobs.now/jobs/cesiumastro/staff-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 2 more |  | US persons, or an export license | Dec 23 |
 | **CesiumAstro** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/cesiumastro/senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 5 more |  | US persons, or an export license | Dec 23 |
 | **CesiumAstro** | [Staff Avionics Engineer](https://spacejobs.now/jobs/cesiumastro/staff-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, or an export license | Dec 23 |
 | **CesiumAstro** | [Senior Avionics Engineer](https://spacejobs.now/jobs/cesiumastro/senior-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, or an export license | Dec 23 |
@@ -110,6 +109,7 @@ description: "174 open jobs at Lockheed Martin, United Launch Alliance, TriVecto
 | **Lockheed Martin** | [Electro Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $70,500–$130,900/yr | US citizens only | Nov 17 |
 | **Lockheed Martin** | [Manufacturing Engineering Associate Mgr - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-associate-mgr-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $104,900–$194,700/yr | US citizens only | Nov 16 |
 | **L3Harris** | [Specialist, Mechanical Engineer](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Nov 16 |
+| **Aerodyne Industries** | [Materials Test Engineer (R0175202-3) A](https://spacejobs.now/jobs/aerodyne-industries/materials-test-engineer-r0175202-3-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$100,000/yr | US citizens only | Nov 14 |
 | **X-Bow Systems** | [Concept Development Engineer - Solid Rocket Motors and Launch Vehicles](https://spacejobs.now/jobs/x-bow-systems/concept-development-engineer-solid-rocket-motors-and-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 1 more |  | US citizens only | Nov 14 |
 | **Aerodyne Industries** | [Mechanical Design Engineer (Welding/Manufacturing) (R0175373) A](https://spacejobs.now/jobs/aerodyne-industries/mechanical-design-engineer-welding-manufacturing-r0175373-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$80,000/yr | No citizenship limit stated | Nov 13 |
 | **Lockheed Martin** | [Manufacturing Engineering Mgr - Level 5](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineering-mgr-level-5?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $129,000–$239,600/yr | US citizens only | Nov 12 |
@@ -120,7 +120,6 @@ description: "174 open jobs at Lockheed Martin, United Launch Alliance, TriVecto
 | **X-Bow Systems** | [Lead Systems Engineer - Solid Rocket Motors (SRM)](https://spacejobs.now/jobs/x-bow-systems/lead-systems-engineer-solid-rocket-motors-srm?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 1 more |  | US citizens only | Nov 11 |
 | **Bastion Technologies** | [Quality Engineering Supervisor (BT-26218)](https://spacejobs.now/jobs/bastion-technologies/quality-engineering-supervisor-bt-26218?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, green card included | Nov 11 |
 | **Lockheed Martin** | [Manufacturing Support Team Member/Manufacturing Planner - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-manufacturing-planner-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $89,100–$165,500/yr | US citizens only | Nov 10 |
-| **Aerodyne Industries** | [CNC Turning Center Programmer/Machinist (R0174672) (J)](https://spacejobs.now/jobs/aerodyne-industries/cnc-turning-center-programmer-machinist-r0174672-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $50/hr | US citizens only | Nov 10 |
 | **United Launch Alliance** | [Mechanical Design Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/mechanical-design-engineer-2?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL and 1 more |  | US persons, green card included | Nov 10 |
 | **Lockheed Martin** | [Manufacturing Support/Production Scheduler - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-production-scheduler-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $89,100–$165,500/yr | US citizens only | Nov 9 |
 | **Lockheed Martin** | [Quality Engineering Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/quality-engineering-sr-mgr-l6?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $158,700–$294,700/yr | US citizens only | Nov 9 |

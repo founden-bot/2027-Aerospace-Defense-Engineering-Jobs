@@ -1,16 +1,18 @@
 ---
 title: "Redwire: open jobs for engineers and technicians with experience"
-description: "42 open jobs at Redwire and others, with stated pay and who may apply. Updated every day."
+description: "44 open jobs at Redwire and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Redwire: open jobs for engineers and technicians with experience
 
-**42 open jobs, most at Redwire. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/redwire?utm_source=github&utm_medium=aerospace-engineering-list).
+**44 open jobs, most at Redwire. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/redwire?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Contractor, Structural Engineer (Multi-Level) - Goleta, CA](https://spacejobs.now/jobs/redwire/contractor-structural-engineer-multi-level-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $55.00–$85.00/hr | US persons, or an export license | Dec 29 |
+| **Redwire** | [Quality Assurance Engineer (Engineer, Quality Control) - Littleton, CO](https://spacejobs.now/jobs/redwire/quality-assurance-engineer-engineer-quality-control-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $83,000–$115,000/yr |  | Dec 29 |
 | **Redwire** | [Senior RF Engineer - Longmont, CO](https://spacejobs.now/jobs/redwire/senior-rf-engineer-longmont-co?utm_source=github&utm_medium=aerospace-engineering-list) | Longmont, CO | $112,000–$140,000/yr | US persons, or an export license | Dec 22 |
 | **Redwire** | [Staff Structural Engineer - Goleta, CA](https://spacejobs.now/jobs/redwire/staff-structural-engineer-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $147,000–$180,000/yr | US persons, or an export license | Dec 22 |
 | **Redwire** | [Contractor- Systems Engineer, Staff - Goleta, CA](https://spacejobs.now/jobs/redwire/contractor-systems-engineer-staff-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $62.00–$84.00/hr | US persons, or an export license | Dec 21 |

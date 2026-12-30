@@ -5,7 +5,7 @@ description: "7 open jobs at L3Harris, Busek, General Atomics, MIT Lincoln Labor
 
 # Mechanical, structures and thermal jobs in Massachusetts for people with experience
 
-**7 open jobs, most at L3Harris, Busek, General Atomics, MIT Lincoln Laboratory. Updated Dec 29, 2026.** [All of Massachusetts](../massachusetts.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**7 open jobs, most at L3Harris, Busek, General Atomics, MIT Lincoln Laboratory. Updated Dec 30, 2026.** [All of Massachusetts](../massachusetts.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

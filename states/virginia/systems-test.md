@@ -5,12 +5,13 @@ description: "71 open jobs at Northrop Grumman, Iridium, Elveo Mobile, Lockheed 
 
 # Systems, integration and test jobs in Virginia for people with experience
 
-**71 open jobs, most at Northrop Grumman, Iridium, Elveo Mobile, Lockheed Martin. Updated Dec 29, 2026.** [All of Virginia](../virginia.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**71 open jobs, most at Northrop Grumman, Iridium, Elveo Mobile, Lockheed Martin. Updated Dec 30, 2026.** [All of Virginia](../virginia.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Overhead Systems Integration SME](https://spacejobs.now/jobs/booz-allen/overhead-systems-integration-sme?utm_source=github&utm_medium=aerospace-engineering-list) | McLean, VA | $86,800–$198,000/yr | US citizens only | Dec 30 |
 | **L3Harris** | [Lead, Systems Engineer - Flight Safety Test Coordinator](https://spacejobs.now/jobs/l3harris/lead-systems-engineer-flight-safety-test-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $127,500–$236,500/yr | US citizens only | Dec 28 |
 | **General Atomics** | [Systems Engineering Manager](https://spacejobs.now/jobs/general-atomics/systems-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $158,000–$276,500/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Systems Engineer, Space Systems](https://spacejobs.now/jobs/general-atomics/systems-engineer-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $76,000–$127,750/yr | US citizens only | Dec 27 |
@@ -75,7 +76,6 @@ description: "71 open jobs at Northrop Grumman, Iridium, Elveo Mobile, Lockheed 
 | **Peraton** | [Integration & Test Systems Engineer (Mid-Sr. Level ) - Space Programs](https://spacejobs.now/jobs/peraton/integration-test-systems-engineer-mid-sr-level-space-programs?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA |  | US citizens only | Sep 24 |
 | **MITRE** | [Space Systems Engineer (Intelligence Center)](https://spacejobs.now/jobs/mitre/space-systems-engineer-intelligence-center?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $203,000–$243,600/yr | US citizens only | Aug 28 |
 | **Vantor** | [Sr. Mission Analysis Engineer – Aerospace Systems (TS/SCI)](https://spacejobs.now/jobs/vantor/sr-mission-analysis-engineer-aerospace-systems-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $187,000–$205,700/yr | US citizens only | Aug 26 |
-| **Muon Space** | [Staff Mission Lead Systems Engineer - General](https://spacejobs.now/jobs/muon-space/staff-mission-lead-systems-engineer-general?utm_source=github&utm_medium=aerospace-engineering-list) | Northern, VA | $177,000–$246,000/yr | US persons, or an export license | Jul 24 |
 | **Umbra** | [Systems Engineering Manager](https://spacejobs.now/jobs/umbra/systems-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $185,000–$225,000/yr | US citizens only | Jul 9 |
 | **Elveo Mobile** | [RF Systems Test Engineer](https://spacejobs.now/jobs/elveo-mobile/rf-systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | May 29 |
 | **Scout Space** | [Director of Engineering](https://spacejobs.now/jobs/scout-space/director-of-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, VA | $175,000–$230,000/yr | US citizens only | May 5 |

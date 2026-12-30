@@ -5,7 +5,7 @@ description: "10 open jobs at L3Harris, Beyond Reach Labs, Frontgrade Technologi
 
 # Systems, integration and test jobs in New York for people with experience
 
-**10 open jobs, most at L3Harris, Beyond Reach Labs, Frontgrade Technologies. Updated Dec 29, 2026.** [All of New York](../new-york.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**10 open jobs, most at L3Harris, Beyond Reach Labs, Frontgrade Technologies. Updated Dec 30, 2026.** [All of New York](../new-york.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

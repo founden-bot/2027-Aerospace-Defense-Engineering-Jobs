@@ -1,18 +1,16 @@
 ---
 title: "Manufacturing and technicians jobs in Texas for people with experience, part 2"
-description: "394 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Space and others, with stated pay and who may apply. Updated every day."
+description: "391 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in Texas for people with experience, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../../README.md) | Jobs 332 to 394 of 394 | Part [1](manufacturing.md), 2
+[The whole list](../../README.md) | Jobs 332 to 391 of 391 | Part [1](manufacturing.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **SpaceX** | [Sr. Supplier Development Engineer, Mechanical Metrology (Starlink)](https://spacejobs.now/jobs/spacex/sr-supplier-development-engineer-mechanical-metrology-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 8 |
-| **SpaceX** | [Maintenance Technician](https://spacejobs.now/jobs/spacex/maintenance-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jul 8 |
 | **SpaceX** | [CNC Machinist, Tool & Die (Starlink)](https://spacejobs.now/jobs/spacex/cnc-machinist-tool-die-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 7 |
 | **SpaceX** | [Silicon Packaging Technician, Silicon Assembly (Starlink)](https://spacejobs.now/jobs/spacex/silicon-packaging-technician-silicon-assembly-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 7 |
 | **AST SpaceMobile** | [Test Technician, Electrical and Electronics](https://spacejobs.now/jobs/ast-spacemobile/test-technician-electrical-and-electronics?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Jul 1 |
@@ -38,7 +36,6 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Manager, Starship Build](https://spacejobs.now/jobs/spacex/manager-starship-build?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jun 2 |
 | **SpaceX** | [Chemical Process Specialist, PCB (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/chemical-process-specialist-pcb-starlink-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 2 |
 | **SpaceX** | [Chemical Engineer, PCB (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/chemical-engineer-pcb-starlink-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
-| **SpaceX** | [Water Treatment Engineer, Solar Cell Factory (Starlink)](https://spacejobs.now/jobs/spacex/water-treatment-engineer-solar-cell-factory-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Principal Water Treatment Engineer, Solar Cell Factory](https://spacejobs.now/jobs/spacex/principal-water-treatment-engineer-solar-cell-factory?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Equipment Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/equipment-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |
 | **SpaceX** | [Industrial Controls Technician](https://spacejobs.now/jobs/spacex/industrial-controls-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |
@@ -59,7 +56,7 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Industrial HVAC Technician](https://spacejobs.now/jobs/spacex/industrial-hvac-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Mar 12 |
 | **AST SpaceMobile** | [Lead Spacecraft Mechanisms Engineering Technician](https://spacejobs.now/jobs/ast-spacemobile/lead-spacecraft-mechanisms-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 9 |
 | **AST SpaceMobile** | [Electronics Soldering Technician / PCBA Rework Specialist](https://spacejobs.now/jobs/ast-spacemobile/electronics-soldering-technician-pcba-rework-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 8 |
-| **AST SpaceMobile** | [Shift Structures Mechanic Lead](https://spacejobs.now/jobs/ast-spacemobile/shift-structures-mechanic-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 5 |
+| **AST SpaceMobile** | [Shift Structures Mechanic Lead](https://spacejobs.now/jobs/ast-spacemobile/shift-structures-mechanic-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
 | **AST SpaceMobile** | [Machinist- Satellite Components](https://spacejobs.now/jobs/ast-spacemobile/machinist-satellite-components?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
 | **AST SpaceMobile** | [Senior CNC Programmer](https://spacejobs.now/jobs/ast-spacemobile/senior-cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
 | **AST SpaceMobile** | [Satellite Manufacturing Engineer](https://spacejobs.now/jobs/ast-spacemobile/satellite-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Feb 2026 |

@@ -1,13 +1,13 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Massachusetts"
-description: "72 open jobs at MIT Lincoln Laboratory, L3Harris, Busek, General Atomics and others, with stated pay and who may apply. Updated every day."
+description: "73 open jobs at MIT Lincoln Laboratory, L3Harris, Busek, General Atomics and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Massachusetts
 
-**72 open jobs, most at MIT Lincoln Laboratory, L3Harris, Busek, General Atomics. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Massachusetts](https://spacejobs.now/states/massachusetts?utm_source=github&utm_medium=aerospace-engineering-list).
+**73 open jobs, most at MIT Lincoln Laboratory, L3Harris, Busek, General Atomics. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Massachusetts](https://spacejobs.now/states/massachusetts?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Systems, integration and test](../states/massachusetts/systems-test.md) (20), [Manufacturing and technicians](../states/massachusetts/manufacturing.md) (15), [GNC and flight software](../states/massachusetts/gnc-flight-software.md) (8), [Mechanical, structures and thermal](../states/massachusetts/mechanical-structures.md) (7), [Quality and mission assurance](../states/massachusetts/quality-safety.md) (7), [Avionics and electrical](../states/massachusetts/avionics-electrical.md) (6), [RF, antennas and satellite communications](../states/massachusetts/rf-communications.md) (6)
+**By specialty:** [Systems, integration and test](../states/massachusetts/systems-test.md) (21), [Manufacturing and technicians](../states/massachusetts/manufacturing.md) (15), [GNC and flight software](../states/massachusetts/gnc-flight-software.md) (8), [Mechanical, structures and thermal](../states/massachusetts/mechanical-structures.md) (7), [Quality and mission assurance](../states/massachusetts/quality-safety.md) (7), [Avionics and electrical](../states/massachusetts/avionics-electrical.md) (6), [RF, antennas and satellite communications](../states/massachusetts/rf-communications.md) (6)
 
 **By city:** [Lexington, MA](../cities/lexington-ma.md) (25), [Wilmington, MA](../cities/wilmington-ma.md) (14), [Natick, MA](../cities/natick-ma.md) (10), [Acton, MA](../cities/acton-ma.md) (6), [Marlborough, MA](../cities/marlborough-ma.md) (6), [Malden, MA](../cities/malden-ma.md) (5)
 
@@ -15,6 +15,7 @@ description: "72 open jobs at MIT Lincoln Laboratory, L3Harris, Busek, General A
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Tomorrow.io** | [Verification & Validation Senior Engineer](https://spacejobs.now/jobs/tomorrow-io/verification-validation-senior-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boston, Massachusetts | $160,000–$180,000/yr |  | Dec 29 |
 | **General Atomics** | [Spacecraft Payload Harness Design Engineer](https://spacejobs.now/jobs/general-atomics/spacecraft-payload-harness-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Acton, MA | $118,500–$207,750/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Senior Project Engineer](https://spacejobs.now/jobs/general-atomics/senior-project-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Acton, MA | $130,500–$228,375/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Mechanical Engineer, Thermal Design](https://spacejobs.now/jobs/general-atomics/mechanical-engineer-thermal-design?utm_source=github&utm_medium=aerospace-engineering-list) | Acton, MA | $90,500–$155,375/yr | US citizens only | Dec 27 |

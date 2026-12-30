@@ -5,7 +5,7 @@ description: "19 open jobs at Agile Space Industries and others, with stated pay
 
 # Agile Space Industries: open jobs for engineers and technicians with experience
 
-**19 open jobs, most at Agile Space Industries. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/agile-space-industries?utm_source=github&utm_medium=aerospace-engineering-list).
+**19 open jobs, most at Agile Space Industries. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/agile-space-industries?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

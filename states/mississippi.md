@@ -5,14 +5,17 @@ description: "47 open jobs at Rocket Lab, L3Harris, Relativity Space, Lockheed M
 
 # Experienced aerospace and defense engineering jobs in Mississippi
 
-**47 open jobs, most at Rocket Lab, L3Harris, Relativity Space, Lockheed Martin. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Mississippi](https://spacejobs.now/states/mississippi?utm_source=github&utm_medium=aerospace-engineering-list).
+**47 open jobs, most at Rocket Lab, L3Harris, Relativity Space, Lockheed Martin. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Mississippi](https://spacejobs.now/states/mississippi?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Manufacturing and technicians](../states/mississippi/manufacturing.md) (14), [Quality and mission assurance](../states/mississippi/quality-safety.md) (13), [Systems, integration and test](../states/mississippi/systems-test.md) (9)
+**By specialty:** [Manufacturing and technicians](../states/mississippi/manufacturing.md) (14), [Quality and mission assurance](../states/mississippi/quality-safety.md) (13), [Systems, integration and test](../states/mississippi/systems-test.md) (8)
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Senior Associate, Test Engineer - Instrumentation](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer-instrumentation?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Dec 30 |
+| **L3Harris** | [Senior Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Dec 30 |
+| **L3Harris** | [Senior Associate, Facilities Engineer - Ground Support Equipment (GSE)](https://spacejobs.now/jobs/l3harris/senior-associate-facilities-engineer-ground-support-equipment-gse?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | Ask about citizenship | Dec 30 |
 | **L3Harris** | [Manufacturing Technician C](https://spacejobs.now/jobs/l3harris/manufacturing-technician-c?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more |  | US citizens only | Dec 29 |
 | **L3Harris** | [Manufacturing Technician B](https://spacejobs.now/jobs/l3harris/manufacturing-technician-b?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more |  | US citizens only | Dec 29 |
 | **Lockheed Martin** | [Manufacturing Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 3 more | $70,500–$163,700/yr | US citizens only | Dec 23 |
@@ -45,9 +48,6 @@ description: "47 open jobs at Rocket Lab, L3Harris, Relativity Space, Lockheed M
 | **L3Harris** | [Specialist, Systems Engineering - Rocket Engines](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering-rocket-engines?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Oct 27 |
 | **Lockheed Martin** | [Technician - Quality Control Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-quality-control-sr-n2?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more | $41,900–$77,700/yr | US citizens only | Oct 26 |
 | **Rocket Lab** | [Ground Systems Engineer II, Mechanical](https://spacejobs.now/jobs/rocket-lab/ground-systems-engineer-ii-mechanical?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US persons, or an export license | Oct 23 |
-| **L3Harris** | [Sr. Associate, Test Engineer - Instrumentation](https://spacejobs.now/jobs/l3harris/sr-associate-test-engineer-instrumentation?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Oct 23 |
-| **L3Harris** | [Sr. Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/sr-associate-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Oct 22 |
-| **L3Harris** | [Sr. Associate, Facilities Engineer - Ground Support Equipment (GSE)](https://spacejobs.now/jobs/l3harris/sr-associate-facilities-engineer-ground-support-equipment-gse?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Oct 8 |
 | **Rocket Lab** | [Senior IT Support Analyst I](https://spacejobs.now/jobs/rocket-lab/senior-it-support-analyst-i?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US persons, or an export license | Sep 28 |
 | **Rocket Lab** | [Build Engineer II](https://spacejobs.now/jobs/rocket-lab/build-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US persons, or an export license | Sep 28 |
 | **Rocket Lab** | [Lead, Propulsion Test Engineer](https://spacejobs.now/jobs/rocket-lab/lead-propulsion-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US persons, or an export license | Sep 8 |

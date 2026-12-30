@@ -5,7 +5,7 @@ description: "22 open jobs at HawkEye 360, Elveo Mobile, Booz Allen Hamilton, Ir
 
 # RF, antennas and satellite communications jobs in Virginia for people with experience
 
-**22 open jobs, most at HawkEye 360, Elveo Mobile, Booz Allen Hamilton, Iridium. Updated Dec 29, 2026.** [All of Virginia](../virginia.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**22 open jobs, most at HawkEye 360, Elveo Mobile, Booz Allen Hamilton, Iridium. Updated Dec 30, 2026.** [All of Virginia](../virginia.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

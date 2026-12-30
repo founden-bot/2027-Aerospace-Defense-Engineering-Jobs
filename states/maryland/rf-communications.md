@@ -5,7 +5,7 @@ description: "10 open jobs at AST SpaceMobile, Northrop Grumman, Lockheed Martin
 
 # RF, antennas and satellite communications jobs in Maryland for people with experience
 
-**10 open jobs, most at AST SpaceMobile, Northrop Grumman, Lockheed Martin, Johns Hopkins APL. Updated Dec 29, 2026.** [All of Maryland](../maryland.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**10 open jobs, most at AST SpaceMobile, Northrop Grumman, Lockheed Martin, Johns Hopkins APL. Updated Dec 30, 2026.** [All of Maryland](../maryland.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "7 open jobs at L3Harris and others, with stated pay and who may ap
 
 # Mechanical, structures and thermal jobs in Indiana for people with experience
 
-**7 open jobs, most at L3Harris. Updated Dec 29, 2026.** [All of Indiana](../indiana.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**7 open jobs, most at L3Harris. Updated Dec 30, 2026.** [All of Indiana](../indiana.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

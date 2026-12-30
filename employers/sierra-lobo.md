@@ -5,7 +5,7 @@ description: "30 open jobs at Sierra Lobo and others, with stated pay and who ma
 
 # Sierra Lobo: open jobs for engineers and technicians with experience
 
-**30 open jobs, most at Sierra Lobo. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/sierra-lobo?utm_source=github&utm_medium=aerospace-engineering-list).
+**30 open jobs, most at Sierra Lobo. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/sierra-lobo?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

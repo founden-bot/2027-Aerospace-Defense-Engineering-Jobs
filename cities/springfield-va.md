@@ -1,16 +1,19 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Springfield, VA"
-description: "14 open jobs at L3Harris, RTX, Lockheed Martin, Booz Allen Hamilton and others, with stated pay and who may apply. Updated every day."
+description: "17 open jobs at L3Harris, Booz Allen Hamilton, RTX, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Springfield, VA
 
-**14 open jobs, most at L3Harris, RTX, Lockheed Martin, Booz Allen Hamilton. Updated Dec 29, 2026.** [All of Virginia](../states/virginia.md).
+**17 open jobs, most at L3Harris, Booz Allen Hamilton, RTX, Lockheed Martin. Updated Dec 30, 2026.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [GEOINT Source Throughput Analyst](https://spacejobs.now/jobs/booz-allen/geoint-source-throughput-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Analytic Methodologist, Senior](https://spacejobs.now/jobs/booz-allen/analytic-methodologist-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Analytic Methodologist](https://spacejobs.now/jobs/booz-allen/analytic-methodologist?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
 | **L3Harris** | [Lead, Systems Engineer - Flight Safety Test Coordinator](https://spacejobs.now/jobs/l3harris/lead-systems-engineer-flight-safety-test-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $127,500–$236,500/yr | US citizens only | Dec 28 |
 | **L3Harris** | [Senior Specialist, Systems Engineer - Tactical Planner - Current Plans](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-tactical-planner-current-plans?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $106,500–$197,500/yr | US citizens only | Dec 18 |
 | **L3Harris** | [Specialist, Systems Engineer - Integrated Protection Strategy Analyst](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-integrated-protection-strategy-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $92,500–$171,500/yr | US citizens only | Dec 11 |

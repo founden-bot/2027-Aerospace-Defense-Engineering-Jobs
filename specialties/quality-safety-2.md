@@ -1,16 +1,22 @@
 ---
 title: "Quality and mission assurance jobs for people with experience, part 2"
-description: "594 open jobs at SpaceX, Lockheed Martin, Relativity Space, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "600 open jobs at SpaceX, Lockheed Martin, Relativity Space, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs for people with experience, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 314 to 594 of 594 | Part [1](quality-safety.md), 2
+[The whole list](../README.md) | Jobs 313 to 600 of 600 | Part [1](quality-safety.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Bastion Technologies** | [Health Physicist (BT-26208)](https://spacejobs.now/jobs/bastion-technologies/health-physicist-bt-26208?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA | $160,000–$180,000/yr | US persons, green card included | Nov 9 |
+| **Bastion Technologies** | [Electrical Engineer - OSPO (BT-26211)](https://spacejobs.now/jobs/bastion-technologies/electrical-engineer-ospo-bt-26211?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $135,000–$160,000/yr | US persons, green card included | Nov 9 |
+| **Barrios Technology** | [Receiving Inspection Quality Technician III](https://spacejobs.now/jobs/barrios-technology/receiving-inspection-quality-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
+| **Barrios Technology** | [Receiving Inspection Quality Technician](https://spacejobs.now/jobs/barrios-technology/receiving-inspection-quality-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
+| **Barrios Technology** | [Quality Engineer IV](https://spacejobs.now/jobs/barrios-technology/quality-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
+| **Barrios Technology** | [Quality Engineer III](https://spacejobs.now/jobs/barrios-technology/quality-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **Barrios Technology** | [Quality Engineer II](https://spacejobs.now/jobs/barrios-technology/quality-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **Aerodyne Industries** | [Flight Safety System Engineer (R0174912) (A)](https://spacejobs.now/jobs/aerodyne-industries/flight-safety-system-engineer-r0174912-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500+/yr | Ask about citizenship | Nov 9 |
 | **SpaceX** | [Lead Electrical Hardware Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/lead-electrical-hardware-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
@@ -50,6 +56,7 @@ Updated Dec 29, 2026.
 | **Impulse Space** | [Senior Flight Reliability Engineer](https://spacejobs.now/jobs/impulse-space/senior-flight-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $140,000–$200,000/yr | US citizens only | Oct 30 |
 | **Impulse Space** | [Senior Build Reliability Engineer (Propulsion)](https://spacejobs.now/jobs/impulse-space/senior-build-reliability-engineer-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $140,000–$170,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Senior Build Reliability Engineer (Machine Shop)](https://spacejobs.now/jobs/impulse-space/senior-build-reliability-engineer-machine-shop?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $140,000–$170,000/yr | US persons, or an export license | Oct 30 |
+| **Impulse Space** | [NDT Engineer, Computed Tomography (CT Level III)](https://spacejobs.now/jobs/impulse-space/ndt-engineer-computed-tomography-ct-level-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $140,000–$190,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Manager, Non-Destructive Testing (NDT)](https://spacejobs.now/jobs/impulse-space/manager-non-destructive-testing-ndt?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $175,000–$195,000/yr | US persons, or an export license | Oct 30 |
 | **Iridium** | [Quality Assurance Manager, Commercial Services](https://spacejobs.now/jobs/iridium/quality-assurance-manager-commercial-services?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $105,000–$140,000/yr | US citizens only | Oct 30 |
 | **Virgin Galactic** | [Sr. Inspector, Quality (A&P)](https://spacejobs.now/jobs/virgin-galactic/sr-inspector-quality-a-p?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $61,526–$87,516/yr | US persons, or an export license | Oct 30 |
@@ -139,6 +146,7 @@ Updated Dec 29, 2026.
 | **Firefly Aerospace** | [Quality Specialist III - CMM Programming](https://spacejobs.now/jobs/firefly-aerospace/quality-specialist-iii-cmm-programming?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 6 |
 | **CACI** | [Reliability Engineer](https://spacejobs.now/jobs/caci/reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $94,400–$198,200/yr | US citizens only | Oct 6 |
 | **CACI** | [Program Quality Manager](https://spacejobs.now/jobs/caci/program-quality-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $90,800–$199,700/yr | No citizenship limit stated | Oct 6 |
+| **Amazon Leo** | [Principal Supplier Quality Engineer, Leo Quality](https://spacejobs.now/jobs/amazon-leo/principal-supplier-quality-engineer-leo-quality?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $163,400–$221,000/yr | US persons, green card included | Oct 6 |
 | **Northrop Grumman** | [NDT Engineer – Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/ndt-engineer-level-3-or-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $89,400–$134,200/yr | US citizens only | Oct 4 |
 | **SpaceX** | [Environmental Health & Safety Specialist](https://spacejobs.now/jobs/spacex/environmental-health-safety-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 2 |
 | **SpaceX** | [Environmental Health & Safety Engineer (AI Supercomputer)](https://spacejobs.now/jobs/spacex/environmental-health-safety-engineer-ai-supercomputer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US citizens only | Oct 2 |
@@ -245,7 +253,6 @@ Updated Dec 29, 2026.
 | **Vast** | [Mission Assurance Engineer](https://spacejobs.now/jobs/vast/mission-assurance-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $159,900–$226,980/yr | US persons, or an export license | Jul 22 |
 | **Vast** | [Design Reliability Engineer](https://spacejobs.now/jobs/vast/design-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $188,000–$267,000/yr | US persons, or an export license | Jul 22 |
 | **Relativity Space** | [Senior NDE Inspector, ET, Second Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-et-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $35.20–$52.80/hr | US persons, or an export license | Jul 22 |
-| **SpaceX** | [Environmental Engineer (AI Supercomputer)](https://spacejobs.now/jobs/spacex/environmental-engineer-ai-supercomputer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Jul 21 |
 | **E-Space** | [VP of Mission Assurance & Quality (MA&Q)](https://spacejobs.now/jobs/e-space/vp-of-mission-assurance-quality-ma-q?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $190,000–$225,000/yr | US persons, green card included | Jul 21 |
 | **SpaceX** | [Dimensional Inspector - Supply Chain (Starship)](https://spacejobs.now/jobs/spacex/dimensional-inspector-supply-chain-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jul 15 |
 | **Vast** | [Reliability Engineer](https://spacejobs.now/jobs/vast/reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,000–$195,000/yr | US persons, or an export license | Jul 14 |

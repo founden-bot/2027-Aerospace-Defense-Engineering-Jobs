@@ -5,7 +5,7 @@ description: "14 open jobs at Voyager Technologies and others, with stated pay a
 
 # Experienced aerospace and defense engineering jobs in Folsom, CA
 
-**14 open jobs, most at Voyager Technologies. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**14 open jobs, most at Voyager Technologies. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

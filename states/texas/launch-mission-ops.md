@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations jobs in Texas for people with experience"
-description: "28 open jobs at SpaceX, Intuitive Machines, Firefly Aerospace, Barrios Technology and others, with stated pay and who may apply. Updated every day."
+description: "27 open jobs at SpaceX, Intuitive Machines, Firefly Aerospace, Barrios Technology and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Launch and mission operations jobs in Texas for people with experience
 
-**28 open jobs, most at SpaceX, Intuitive Machines, Firefly Aerospace, Barrios Technology. Updated Dec 29, 2026.** [All of Texas](../texas.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**27 open jobs, most at SpaceX, Intuitive Machines, Firefly Aerospace, Barrios Technology. Updated Dec 30, 2026.** [All of Texas](../texas.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 
@@ -23,7 +23,6 @@ description: "28 open jobs at SpaceX, Intuitive Machines, Firefly Aerospace, Bar
 | **SpaceX** | [Controls Technician (Starship) - Level 4/5](https://spacejobs.now/jobs/spacex/controls-technician-starship-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 13 |
 | **Barrios Technology** | [Network Operations Engineer](https://spacejobs.now/jobs/barrios-technology/network-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **Barrios Technology** | [Mission Operations Integrator](https://spacejobs.now/jobs/barrios-technology/mission-operations-integrator?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
-| **AST SpaceMobile** | [Incident Management](https://spacejobs.now/jobs/ast-spacemobile/incident-management?utm_source=github&utm_medium=aerospace-engineering-list) | Dallas, Texas |  | No citizenship limit stated | Nov 4 |
 | **Firefly Aerospace** | [Launch Engineer IV, Test and Launch Operations](https://spacejobs.now/jobs/firefly-aerospace/launch-engineer-iv-test-and-launch-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 3 |
 | **Firefly Aerospace** | [Spacecraft Mission Manager II / III](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-mission-manager-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 29 |
 | **SpaceX** | [Automation & Controls Specialist, Launch Pad (Starship)](https://spacejobs.now/jobs/spacex/automation-controls-specialist-launch-pad-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 26 |

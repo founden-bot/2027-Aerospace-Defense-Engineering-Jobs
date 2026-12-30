@@ -5,7 +5,7 @@ description: "8 open jobs at Johns Hopkins APL, AST SpaceMobile, Northrop Grumma
 
 # Science, imaging and Earth data jobs in Maryland for people with experience
 
-**8 open jobs, most at Johns Hopkins APL, AST SpaceMobile, Northrop Grumman. Updated Dec 29, 2026.** [All of Maryland](../maryland.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**8 open jobs, most at Johns Hopkins APL, AST SpaceMobile, Northrop Grumman. Updated Dec 30, 2026.** [All of Maryland](../maryland.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 

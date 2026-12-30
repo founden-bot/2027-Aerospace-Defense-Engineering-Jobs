@@ -5,7 +5,7 @@ description: "8 open jobs at Red Canyon Engineering & Software and others, with 
 
 # Red Canyon Engineering & Software: open jobs for engineers and technicians with experience
 
-**8 open jobs, most at Red Canyon Engineering & Software. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/red-canyon-software?utm_source=github&utm_medium=aerospace-engineering-list).
+**8 open jobs, most at Red Canyon Engineering & Software. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/red-canyon-software?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

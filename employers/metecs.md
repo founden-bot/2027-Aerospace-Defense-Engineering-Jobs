@@ -5,7 +5,7 @@ description: "12 open jobs at METECS and others, with stated pay and who may app
 
 # METECS: open jobs for engineers and technicians with experience
 
-**12 open jobs, most at METECS. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/metecs?utm_source=github&utm_medium=aerospace-engineering-list).
+**12 open jobs, most at METECS. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/metecs?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

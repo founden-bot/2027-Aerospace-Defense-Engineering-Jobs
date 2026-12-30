@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in King of Prussia, PA"
-description: "92 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "90 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in King of Prussia, PA
 
-**92 open jobs, most at Lockheed Martin. Updated Dec 29, 2026.** [All of Pennsylvania](../states/pennsylvania.md).
+**90 open jobs, most at Lockheed Martin. Updated Dec 30, 2026.** [All of Pennsylvania](../states/pennsylvania.md).
 
 [The whole list](../README.md)
 
@@ -26,7 +26,6 @@ description: "92 open jobs at Lockheed Martin and others, with stated pay and wh
 | **Lockheed Martin** | [Mechanical Engineer - Loads and Dynamics](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-loads-and-dynamics?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $79,300–$147,300/yr | US citizens only | Dec 14 |
 | **Lockheed Martin** | [Electro-Mechanical Test Technician - Level 2 (3rd Shift)](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-test-technician-level-2-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $47,100–$87,500/yr | US citizens only | Dec 11 |
 | **Lockheed Martin** | [Manufacturing Project Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-project-engineer-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $79,300–$147,300/yr | US citizens only | Dec 11 |
-| **Lockheed Martin** | [Aeronautical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/aeronautical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $79,300–$147,300/yr | US citizens only | Dec 9 |
 | **Lockheed Martin** | [Manufacturing Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-engineer-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $79,300–$147,300/yr | US citizens only | Dec 7 |
 | **Lockheed Martin** | [Electronics Engineer III, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 1 more | $95,900–$178,100/yr | US citizens only | Dec 7 |
 | **Lockheed Martin** | [Non-linear Structural Analyst (Experienced)](https://spacejobs.now/jobs/lockheed-martin/non-linear-structural-analyst-experienced?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $95,900–$178,100/yr | US citizens only | Dec 7 |
@@ -80,7 +79,6 @@ description: "92 open jobs at Lockheed Martin and others, with stated pay and wh
 | **Lockheed Martin** | [Senior Cyber Systems Administrator - TS/SCI with Poly Required](https://spacejobs.now/jobs/lockheed-martin/senior-cyber-systems-administrator-ts-sci-with-poly-required?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 1 more | $95,900–$178,100/yr | US citizens only | Oct 19 |
 | **Lockheed Martin** | [Engineering Aide Sr-Entry Level Hourly](https://spacejobs.now/jobs/lockheed-martin/engineering-aide-sr-entry-level-hourly?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $54,200–$100,600/yr | US citizens only | Oct 15 |
 | **Lockheed Martin** | [Technician - Process Sr - Level 2](https://spacejobs.now/jobs/lockheed-martin/technician-process-sr-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $47,100–$87,500/yr | No citizenship limit stated | Oct 12 |
-| **Lockheed Martin** | [Data Scientist Sr - E3](https://spacejobs.now/jobs/lockheed-martin/data-scientist-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $110,300–$204,900/yr | Ask about citizenship | Oct 9 |
 | **Lockheed Martin** | [Systems Engineer-IT Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 1 more | $118,000–$219,100/yr | No citizenship limit stated | Oct 8 |
 | **Lockheed Martin** | [Software Configuration Analyst Sr - Level 3 (Secret)](https://spacejobs.now/jobs/lockheed-martin/software-configuration-analyst-sr-level-3-secret?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 2 more | $95,900–$178,100/yr | US citizens only | Oct 7 |
 | **Lockheed Martin** | [Software Engineer Sr Stf - Level 5 (Secret)](https://spacejobs.now/jobs/lockheed-martin/software-engineer-sr-stf-level-5-secret?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 2 more | $166,900–$309,900/yr | US citizens only | Oct 7 |

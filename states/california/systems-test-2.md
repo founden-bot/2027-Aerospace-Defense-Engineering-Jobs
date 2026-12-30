@@ -1,16 +1,17 @@
 ---
 title: "Systems, integration and test jobs in California for people with experience, part 2"
-description: "433 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "430 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in California for people with experience, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../../README.md) | Jobs 310 to 433 of 433 | Part [1](systems-test.md), 2
+[The whole list](../../README.md) | Jobs 309 to 430 of 430 | Part [1](systems-test.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **EnduroSat** | [Manager of Environmental Testing](https://spacejobs.now/jobs/endurosat/manager-of-environmental-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $150,000–$200,000/yr | US persons, or an export license | Sep 29 |
 | **Amazon Leo** | [5G NTN Payload Verification Architect, Payload Architecture Team](https://spacejobs.now/jobs/amazon-leo/5g-ntn-payload-verification-architect-payload-architecture-team?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $159,200–$215,300/yr | US persons, green card included | Sep 29 |
 | **Varda Space Industries** | [Director, Payload Systems Integration & Test](https://spacejobs.now/jobs/varda/director-payload-systems-integration-test?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $192,500–$278,056/yr | US persons, green card included | Sep 26 |
 | **Amazon Leo** | [ATE Test Engineer](https://spacejobs.now/jobs/amazon-leo/ate-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $153,600–$215,000/yr | US persons, green card included | Sep 25 |
@@ -78,14 +79,12 @@ Updated Dec 29, 2026.
 | **K2 Space** | [Senior Avionics Test Engineer, Optical](https://spacejobs.now/jobs/k2-space/senior-avionics-test-engineer-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $150,000–$200,000/yr | US persons, or an export license | Jul 20 |
 | **True Anomaly** | [Data and Controls Systems Test Engineer](https://spacejobs.now/jobs/true-anomaly/data-and-controls-systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $125,000–$155,000/yr | US citizens only | Jul 20 |
 | **Vast** | [Propulsion Test Engineer](https://spacejobs.now/jobs/vast/propulsion-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, California | $86,000–$122,000/yr | US persons, or an export license | Jul 15 |
-| **SpaceX** | [Sr. ASIC Design Verification Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-asic-design-verification-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA and 1 more | $165,000–$260,000/yr | US persons, or an export license | Jul 14 |
 | **Relativity Space** | [Staff Stage Development Engineer, Vehicle Systems and Test](https://spacejobs.now/jobs/relativity-space/staff-stage-development-engineer-vehicle-systems-and-test?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $164,000–$246,000/yr | US persons, or an export license | Jul 13 |
 | **True Anomaly** | [Mechanical Test Engineer (II-Senior)](https://spacejobs.now/jobs/true-anomaly/mechanical-test-engineer-ii-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,000–$120,000/yr | US citizens only | Jul 8 |
 | **K2 Space** | [RF Test Engineer](https://spacejobs.now/jobs/k2-space/rf-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$150,000/yr | US persons, or an export license | Jul 7 |
 | **Muon Space** | [Senior Instrument Systems Engineer](https://spacejobs.now/jobs/muon-space/senior-instrument-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA and 1 more | $166,000–$223,000/yr | US citizens only | Jul 6 |
 | **Momentus** | [Chief Engineer](https://spacejobs.now/jobs/momentus/chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $275,000–$325,000/yr | US persons, green card included | Jul 6 |
 | **SpaceX** | [Sr. Design Criteria Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-design-criteria-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $135,000–$190,000/yr | US persons, or an export license | Jun 30 |
-| **Relativity Space** | [Stage Development Engineer II, Vehicle Build](https://spacejobs.now/jobs/relativity-space/stage-development-engineer-ii-vehicle-build?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $109,000–$163,000/yr | US persons, or an export license | Jun 30 |
 | **E-Space** | [5G Core System Engineering Lead](https://spacejobs.now/jobs/e-space/5g-core-system-engineering-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $180,000–$220,000/yr | No visa sponsorship | Jun 25 |
 | **Muon Space** | [Senior Software Engineer, Test Infrastructure](https://spacejobs.now/jobs/muon-space/senior-software-engineer-test-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $213,000–$237,000/yr | US persons, or an export license | Jun 17 |
 | **E-Space** | [Systems Engineer](https://spacejobs.now/jobs/e-space/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $190,000–$225,000/yr | US persons, green card included | Jun 15 |
@@ -120,7 +119,6 @@ Updated Dec 29, 2026.
 | **Vast** | [Fluids Test Engineer](https://spacejobs.now/jobs/vast/fluids-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,340–$159,468/yr | US persons, or an export license | Feb 2026 |
 | **Relativity Space** | [Senior Instrumentation & Controls Engineer, Test Systems](https://spacejobs.now/jobs/relativity-space/senior-instrumentation-controls-engineer-test-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $154,000–$230,000/yr | US persons, or an export license | Jan 2026 |
 | **Astranis** | [Senior Mechatronics Test Engineer](https://spacejobs.now/jobs/astranis/senior-mechatronics-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$235,000/yr | US persons, green card included | Jan 2026 |
-| **E-Space** | [ASIC Verification Engineer](https://spacejobs.now/jobs/e-space/asic-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $140,000–$210,000/yr | No visa sponsorship | Jan 2026 |
 | **Space Kinetic** | [Chief Engineer](https://spacejobs.now/jobs/space-kinetic/chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $220,000–$280,000/yr | US citizens only | Jan 2026 |
 | **K2 Space** | [Senior Development Test Engineer](https://spacejobs.now/jobs/k2-space/senior-development-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$175,000/yr | US persons, or an export license | Dec 2025 |
 | **K2 Space** | [Development Test Engineer](https://spacejobs.now/jobs/k2-space/development-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$140,000/yr | US persons, or an export license | Dec 2025 |

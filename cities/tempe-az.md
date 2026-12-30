@@ -1,16 +1,30 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Tempe, AZ"
-description: "43 open jobs at Viasat, Iridium, Solestial, Qwaltec and others, with stated pay and who may apply. Updated every day."
+description: "57 open jobs at Viasat, Rocket Lab, Iridium, Solestial and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Tempe, AZ
 
-**43 open jobs, most at Viasat, Iridium, Solestial, Qwaltec. Updated Dec 29, 2026.** [All of Arizona](../states/arizona.md).
+**57 open jobs, most at Viasat, Rocket Lab, Iridium, Solestial. Updated Dec 30, 2026.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Systems Engineer II](https://spacejobs.now/jobs/rocket-lab/systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 30 |
+| **Rocket Lab** | [Senior Integration & Test Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-integration-test-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 2 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Integration & Test Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-integration-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 2 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Avionics Test Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-avionics-test-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Mechanical Development & Test Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-mechanical-development-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US persons, or an export license | Dec 29 |
+| **Rocket Lab** | [Senior Mechanical Development & Test Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-mechanical-development-test-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US persons, or an export license | Dec 29 |
+| **Rocket Lab** | [Senior Electrical Engineer I - Sustaining Engineer](https://spacejobs.now/jobs/rocket-lab/senior-electrical-engineer-i-sustaining-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Electrical Engineer I - Responsible Engineer](https://spacejobs.now/jobs/rocket-lab/senior-electrical-engineer-i-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Electrical Engineer II - Responsible Engineer](https://spacejobs.now/jobs/rocket-lab/senior-electrical-engineer-ii-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Electrical Engineer II](https://spacejobs.now/jobs/rocket-lab/electrical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 2 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Mechanical Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 3 more |  | US citizens only | Dec 23 |
+| **Rocket Lab** | [Senior Mechanical Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-mechanical-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 3 more |  | US citizens only | Dec 23 |
+| **Rocket Lab** | [Electrical Engineer II - Sustaining Engineer](https://spacejobs.now/jobs/rocket-lab/electrical-engineer-ii-sustaining-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 22 |
+| **Rocket Lab** | [Electrical Engineer II - Responsible Engineer](https://spacejobs.now/jobs/rocket-lab/electrical-engineer-ii-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 22 |
 | **Solestial** | [Fabrication Technician – Wet Process Equipment](https://spacejobs.now/jobs/solestial/fabrication-technician-wet-process-equipment?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ |  | No citizenship limit stated | Dec 16 |
 | **Viasat** | [Engineering Technician](https://spacejobs.now/jobs/viasat/engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $23.80–$50.96/hr | No citizenship limit stated | Dec 7 |
 | **Viasat** | [Space Vehicle Test Lead](https://spacejobs.now/jobs/viasat/space-vehicle-test-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $180,500–$285,000/yr | US citizens only | Dec 7 |

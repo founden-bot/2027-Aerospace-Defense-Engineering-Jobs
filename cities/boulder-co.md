@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Boulder, CO"
-description: "123 open jobs at BAE Systems, SciTec, Lockheed Martin, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "124 open jobs at BAE Systems, SciTec, Lockheed Martin, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Boulder, CO
 
-**123 open jobs, most at BAE Systems, SciTec, Lockheed Martin, Impulse Space. Updated Dec 29, 2026.** [All of Colorado](../states/colorado.md).
+**124 open jobs, most at BAE Systems, SciTec, Lockheed Martin, Impulse Space. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado |  |  | Dec 29 |
 | **BAE Systems** | [Senior Principal Engineer – Fault Management Lead - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-fault-management-lead-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $130,355–$221,603/yr | US citizens only | Dec 28 |
 | **SciTec** | [Staff Integration & Test Engineer](https://spacejobs.now/jobs/scitec/staff-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $102,000–$124,000/yr | US citizens only | Dec 28 |
 | **Southwest Research Institute** | [Lead Engineer - Principal Engineer - Laser Development Engineer - Boulder, CO](https://spacejobs.now/jobs/southwest-research-institute/lead-engineer-principal-engineer-laser-development-engineer-boulder-co?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO |  | No citizenship limit stated | Dec 27 |
@@ -78,7 +79,6 @@ description: "123 open jobs at BAE Systems, SciTec, Lockheed Martin, Impulse Spa
 | **SciTec** | [Sr Staff / Senior Front End Software Engineer](https://spacejobs.now/jobs/scitec/sr-staff-senior-front-end-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $127,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [Senior Staff / Senior Cybersecurity Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/senior-staff-senior-cybersecurity-engineer-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $125,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [PKI and Certificate Lifecycle Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/pki-and-certificate-lifecycle-engineer-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $98,000–$135,000/yr | US citizens only | Nov 9 |
-| **SciTec** | [Infrastructure Architect](https://spacejobs.now/jobs/scitec/infrastructure-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $157,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [Associate / Staff Digital Systems Engineer (EOS)](https://spacejobs.now/jobs/scitec/associate-staff-digital-systems-engineer-eos?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $88,000–$124,000/yr | US citizens only | Nov 9 |
 | **BAE Systems** | [Engineer Senior Principal – Space Vehicle Systems / Simulators](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-space-vehicle-systems-simulators?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $132,962–$226,035/yr | US citizens only | Nov 7 |
 | **BAE Systems** | [Senior System Test Engineer - Mechanisms and Test Scripts - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-system-test-engineer-mechanisms-and-test-scripts-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $97,008–$164,914/yr | US citizens only | Nov 6 |
@@ -96,6 +96,7 @@ description: "123 open jobs at BAE Systems, SciTec, Lockheed Martin, Impulse Spa
 | **BAE Systems** | [Engineer Principal – Systems – Space Vehicle](https://spacejobs.now/jobs/bae-systems-space/engineer-principal-systems-space-vehicle?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $118,095–$200,762/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer Principal – Systems – Guidance, Navigation, and Controls (GN&C)](https://spacejobs.now/jobs/bae-systems-space/engineer-principal-systems-guidance-navigation-and-controls-gn-c?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $118,095–$200,762/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Prototype Machinist](https://spacejobs.now/jobs/bae-systems-space/prototype-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $66,017–$105,628/yr | US citizens only | Oct 30 |
+| **BAE Systems** | [Engineer Senior – Structural](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-structural?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO and 1 more | $97,008–$164,914/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Machinist IV – Prototype](https://spacejobs.now/jobs/bae-systems-space/machinist-iv-prototype?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $66,017–$105,628/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal II - Mission Modeling and Simulation Software Architect - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-mission-modeling-and-simulation-software-architect-30k-sign?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $149,603–$254,317/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer Principal – Space Vehicle Propulsion](https://spacejobs.now/jobs/bae-systems-space/engineer-principal-space-vehicle-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $118,095–$200,762/yr | US citizens only | Oct 30 |

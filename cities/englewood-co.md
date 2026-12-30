@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Englewood, CO"
-description: "27 open jobs at General Atomics, Lockheed Martin, ispace, SEAKR Engineering and others, with stated pay and who may apply. Updated every day."
+description: "25 open jobs at Lockheed Martin, General Atomics, ispace, SEAKR Engineering and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Englewood, CO
 
-**27 open jobs, most at General Atomics, Lockheed Martin, ispace, SEAKR Engineering. Updated Dec 29, 2026.** [All of Colorado](../states/colorado.md).
+**25 open jobs, most at Lockheed Martin, General Atomics, ispace, SEAKR Engineering. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
@@ -13,7 +13,6 @@ description: "27 open jobs at General Atomics, Lockheed Martin, ispace, SEAKR En
 |---|---|---|---|---|---|
 | **General Atomics** | [Spacecraft Mechanical Design Engineer](https://spacejobs.now/jobs/general-atomics/spacecraft-mechanical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $118,500–$207,750/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Space Mission Design Systems Engineer](https://spacejobs.now/jobs/general-atomics/space-mission-design-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $118,500–$207,750/yr | US citizens only | Dec 27 |
-| **General Atomics** | [Space Mechanical Chief Engineer](https://spacejobs.now/jobs/general-atomics/space-mechanical-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $158,000–$276,500/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Space Electrical Chief Engineer](https://spacejobs.now/jobs/general-atomics/space-electrical-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $158,000–$276,500/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Space Communications & Electromagnetic Systems Manager](https://spacejobs.now/jobs/general-atomics/space-communications-electromagnetic-systems-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $130,500–$228,375/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Satellite RF Systems Engineer](https://spacejobs.now/jobs/general-atomics/satellite-rf-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $99,500–$207,750/yr | US citizens only | Dec 27 |
@@ -31,7 +30,6 @@ description: "27 open jobs at General Atomics, Lockheed Martin, ispace, SEAKR En
 | **ispace** | [Manager, Spacecraft Manufacturing](https://spacejobs.now/jobs/ispace/manager-spacecraft-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, Colorado | $133,000–$200,000/yr | US persons, or an export license | Oct 23 |
 | **ispace** | [Senior Mission Assurance Engineer](https://spacejobs.now/jobs/ispace/senior-mission-assurance-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, Colorado | $101,000–$152,000/yr | US persons, or an export license | Oct 22 |
 | **Lockheed Martin** | [Materials Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/materials-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $95,900–$178,100/yr | US citizens only | Oct 16 |
-| **York Space Systems** | [Test Equipment Maintenance Technician](https://spacejobs.now/jobs/york-space-systems/test-equipment-maintenance-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $32–$45/hr | US citizens only | Oct 15 |
 | **ispace** | [Flight Software Engineer](https://spacejobs.now/jobs/ispace/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, Colorado | $101,000–$152,000/yr | US persons, or an export license | Oct 8 |
 | **Lockheed Martin** | [Component Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/component-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO and 1 more | $95,900–$178,100/yr | US citizens only | Oct 8 |
 | **Lockheed Martin** | [Senior Stress Analyst](https://spacejobs.now/jobs/lockheed-martin/senior-stress-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $95,900–$219,100/yr | No citizenship limit stated | Aug 27 |

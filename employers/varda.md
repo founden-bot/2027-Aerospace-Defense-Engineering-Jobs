@@ -5,7 +5,7 @@ description: "73 open jobs at Varda Space Industries and others, with stated pay
 
 # Varda Space Industries: open jobs for engineers and technicians with experience
 
-**73 open jobs, most at Varda Space Industries. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/varda?utm_source=github&utm_medium=aerospace-engineering-list).
+**73 open jobs, most at Varda Space Industries. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/varda?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

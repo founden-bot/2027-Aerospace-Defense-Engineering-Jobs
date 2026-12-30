@@ -1,16 +1,18 @@
 ---
 title: "CACI: open jobs for engineers and technicians with experience"
-description: "63 open jobs at CACI and others, with stated pay and who may apply. Updated every day."
+description: "65 open jobs at CACI and others, with stated pay and who may apply. Updated every day."
 ---
 
 # CACI: open jobs for engineers and technicians with experience
 
-**63 open jobs, most at CACI. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/caci?utm_source=github&utm_medium=aerospace-engineering-list).
+**65 open jobs, most at CACI. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/caci?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **CACI** | [Optician](https://spacejobs.now/jobs/caci/optician?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,800–$83,500/yr | No citizenship limit stated | Dec 29 |
+| **CACI** | [CNC Machinist](https://spacejobs.now/jobs/caci/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,400–$82,600/yr |  | Dec 29 |
 | **CACI** | [Space Systems Cyber Security Engineer](https://spacejobs.now/jobs/caci/space-systems-cyber-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $75,200–$158,100/yr | US citizens only | Dec 23 |
 | **CACI** | [CAD Drafter / Designer](https://spacejobs.now/jobs/caci/cad-drafter-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $94,400–$198,200/yr | No citizenship limit stated | Dec 23 |
 | **CACI** | [NASA Moon Base Flight Software Systems Engineer](https://spacejobs.now/jobs/caci/nasa-moon-base-flight-software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Dec 22 |

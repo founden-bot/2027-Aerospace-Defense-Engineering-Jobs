@@ -1,11 +1,11 @@
 ---
 title: "GNC and flight software jobs in California for people with experience"
-description: "219 open jobs at SpaceX, Amazon Leo, E-Space, Apex and others, with stated pay and who may apply. Updated every day."
+description: "218 open jobs at SpaceX, Amazon Leo, E-Space, Apex and others, with stated pay and who may apply. Updated every day."
 ---
 
 # GNC and flight software jobs in California for people with experience
 
-**219 open jobs, most at SpaceX, Amazon Leo, E-Space, Apex. Updated Dec 29, 2026.** [All of California](../california.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**218 open jobs, most at SpaceX, Amazon Leo, E-Space, Apex. Updated Dec 30, 2026.** [All of California](../california.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 
@@ -46,7 +46,6 @@ description: "219 open jobs at SpaceX, Amazon Leo, E-Space, Apex and others, wit
 | **Millennium Space Systems** | [Autonomy Engineering Manager](https://spacejobs.now/jobs/millennium-space-systems/autonomy-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $151,300–$222,500/yr | US citizens only | Dec 17 |
 | **Millennium Space Systems** | [Autonomy Engineer](https://spacejobs.now/jobs/millennium-space-systems/autonomy-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $98,600–$145,000/yr | US citizens only | Dec 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Navigation Engineer II](https://spacejobs.now/jobs/jpl/navigation-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $118,248–$144,144/yr | Most nationalities | Dec 17 |
-| **Amazon Leo** | [Sr. Software Development Engineer, Embedded Networking](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-embedded-networking?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $193,300–$261,500/yr | US persons, green card included | Dec 17 |
 | **Amazon Leo** | [Software Development Engineer II, Embedded Networking](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ii-embedded-networking?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $165,200–$223,600/yr | US persons, green card included | Dec 17 |
 | **Amazon Leo** | [Senior Software Development Engineer, Embedded Networking](https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-embedded-networking?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $193,300–$261,500/yr | US persons, green card included | Dec 17 |
 | **Observable Space** | [Embedded Controls Engineer](https://spacejobs.now/jobs/observable-space/embedded-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$160,000/yr | No citizenship limit stated | Dec 15 |
@@ -102,7 +101,7 @@ description: "219 open jobs at SpaceX, Amazon Leo, E-Space, Apex and others, wit
 | **Planet** | [Senior Flight Software Engineer](https://spacejobs.now/jobs/planet/senior-flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $162,600–$203,200/yr | Ask about citizenship | Nov 2 |
 | **RTX** | [Senior Embedded Software Engineer, Onsite](https://spacejobs.now/jobs/rtx/senior-embedded-software-engineer-onsite?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $95,500–$181,700/yr | US citizens only | Nov 2 |
 | **Impulse Space** | [Senior Simulation Engineer](https://spacejobs.now/jobs/impulse-space/senior-simulation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California and 1 more | $150,000–$200,000/yr | US persons, or an export license | Oct 31 |
-| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 2 more | $135,700–$280,000/yr | US citizens only | Oct 30 |
+| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 2 more | $150,800–$280,000/yr | US citizens only | Oct 30 |
 | **Rocket Lab** | [Senior Flight Software Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-flight-software-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $151,000–$227,000/yr | US citizens only | Oct 30 |
 | **Rocket Lab** | [Principal Spacecraft GNC Engineer - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/principal-spacecraft-gnc-engineer-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $198,000–$270,000/yr | US citizens only | Oct 30 |
 | **Rocket Lab** | [Senior Flight Software Engineer I - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-flight-software-engineer-i-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Oct 30 |

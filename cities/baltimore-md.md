@@ -5,7 +5,7 @@ description: "7 open jobs at Northrop Grumman and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Baltimore, MD
 
-**7 open jobs, most at Northrop Grumman. Updated Dec 29, 2026.** [All of Maryland](../states/maryland.md).
+**7 open jobs, most at Northrop Grumman. Updated Dec 30, 2026.** [All of Maryland](../states/maryland.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "6 open jobs at MIT Lincoln Laboratory and others, with stated pay 
 
 # RF, antennas and satellite communications jobs in Massachusetts for people with experience
 
-**6 open jobs, most at MIT Lincoln Laboratory. Updated Dec 29, 2026.** [All of Massachusetts](../massachusetts.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**6 open jobs, most at MIT Lincoln Laboratory. Updated Dec 30, 2026.** [All of Massachusetts](../massachusetts.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

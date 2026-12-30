@@ -5,12 +5,13 @@ description: "133 open jobs at Amazon Leo, SpaceX, K2 Space, Rocket Lab and othe
 
 # RF, antennas and satellite communications jobs in California for people with experience
 
-**133 open jobs, most at Amazon Leo, SpaceX, K2 Space, Rocket Lab. Updated Dec 29, 2026.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**133 open jobs, most at Amazon Leo, SpaceX, K2 Space, Rocket Lab. Updated Dec 30, 2026.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Relativity Space** | [Sr Avionics RF Test Systems Engineer](https://spacejobs.now/jobs/relativity-space/sr-avionics-rf-test-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $148,000–$222,000/yr | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Sr. RFIC Design Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/sr-rfic-design-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 2 more | $185,000–$280,000/yr | US persons, or an export license | Dec 23 |
 | **SpaceX** | [RFIC Design Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/rfic-design-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 2 more | $135,000–$165,000/yr | US persons, or an export license | Dec 22 |
 | **TrustPoint** | [Principal GNSS System Architect](https://spacejobs.now/jobs/trustpoint/principal-gnss-system-architect?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco Bay area, CA and 1 more |  | US persons, green card included | Dec 21 |
@@ -50,7 +51,6 @@ description: "133 open jobs at Amazon Leo, SpaceX, K2 Space, Rocket Lab and othe
 | **Amazon Leo** | [RF Engineer, Amazon Leo Government, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/rf-engineer-amazon-leo-government-amazon-leo-government?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $126,300–$164,800/yr | US citizens only | Nov 9 |
 | **Northwood Space** | [Senior RF Electrical Engineer, Amplifiers (Prism)](https://spacejobs.now/jobs/northwood-space/senior-rf-electrical-engineer-amplifiers-prism?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $140,000–$226,000/yr | US persons, or an export license | Nov 8 |
 | **Amazon Leo** | [RF Test Engineer](https://spacejobs.now/jobs/amazon-leo/rf-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $126,300–$174,800/yr | US persons, green card included | Nov 6 |
-| **CesiumAstro** | [Staff RF Engineer](https://spacejobs.now/jobs/cesiumastro/staff-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more |  | US persons, or an export license | Nov 4 |
 | **Amazon Leo** | [Satellite Hardware Development Engineer](https://spacejobs.now/jobs/amazon-leo/satellite-hardware-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $136,000–$184,000/yr | US persons, green card included | Nov 3 |
 | **Astrolab** | [Sr. RF Electrical Engineer](https://spacejobs.now/jobs/astrolab/sr-rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $169,000–$187,000/yr | No citizenship limit stated | Oct 30 |
 | **Impulse Space** | [Software Defined Radio Engineer](https://spacejobs.now/jobs/impulse-space/software-defined-radio-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $130,000–$210,000/yr | US persons, or an export license | Oct 30 |

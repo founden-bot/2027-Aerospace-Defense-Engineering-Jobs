@@ -5,7 +5,7 @@ description: "17 open jobs at Beyond Reach Labs, SpaceX and others, with stated 
 
 # Experienced aerospace and defense engineering jobs in New York, NY
 
-**17 open jobs, most at Beyond Reach Labs, SpaceX. Updated Dec 29, 2026.** [All of New York](../states/new-york.md).
+**17 open jobs, most at Beyond Reach Labs, SpaceX. Updated Dec 30, 2026.** [All of New York](../states/new-york.md).
 
 [The whole list](../README.md)
 

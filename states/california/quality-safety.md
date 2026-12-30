@@ -1,17 +1,18 @@
 ---
 title: "Quality and mission assurance jobs in California for people with experience"
-description: "215 open jobs at SpaceX, Relativity Space, Vast, Bastion Technologies and others, with stated pay and who may apply. Updated every day."
+description: "218 open jobs at SpaceX, Relativity Space, Vast, Bastion Technologies and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in California for people with experience
 
-**215 open jobs, most at SpaceX, Relativity Space, Vast, Bastion Technologies. Updated Dec 29, 2026.** [All of California](../california.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**218 open jobs, most at SpaceX, Relativity Space, Vast, Bastion Technologies. Updated Dec 30, 2026.** [All of California](../california.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **SpaceX** | [Dimensional Inspector - Turbine Wheels](https://spacejobs.now/jobs/spacex/dimensional-inspector-turbine-wheels?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $24.00–$31.00/hr | US persons, or an export license | Dec 29 |
+| **Amazon Leo** | [ASIC Failure Analysis and Reliability Engineer, Silicon Operations, AMZ Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-failure-analysis-and-reliability-engineer-silicon-operations-amz-leo-supply-chain?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $213,000–$287,500/yr | No citizenship limit stated | Dec 29 |
 | **Hadrian** | [EHS Programs Manager](https://spacejobs.now/jobs/hadrian/ehs-programs-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $130,000–$160,000/yr | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Fire Protection Engineer](https://spacejobs.now/jobs/spacex/fire-protection-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 3 more |  | US persons, or an export license | Dec 28 |
 | **Leonardo DRS** | [Senior Supplier Quality Engineer](https://spacejobs.now/jobs/leonardo-drs/senior-supplier-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cypress, CA | $101,098–$144,570/yr | US citizens only | Dec 27 |
@@ -73,6 +74,7 @@ description: "215 open jobs at SpaceX, Relativity Space, Vast, Bastion Technolog
 | **Northrop Grumman** | [Calibration Technician 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-2?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $56,000–$93,400/yr | US citizens only | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [System Safety Engineer IV](https://spacejobs.now/jobs/jpl/system-safety-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $166,296–$197,704/yr | Ask about citizenship | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Reliability Engineer IV](https://spacejobs.now/jobs/jpl/electronics-reliability-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $169,520–$200,824/yr | Ask about citizenship | Dec 1 |
+| **Millennium Space Systems** | [Spacecraft Systems Engineer (Mid-Career), Second shift](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-systems-engineer-mid-career-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$176,250/yr | US citizens only | Nov 27 |
 | **Millennium Space Systems** | [Mechanical and Propulsion Engineer, Second Shift](https://spacejobs.now/jobs/millennium-space-systems/mechanical-and-propulsion-engineer-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$176,250/yr | US citizens only | Nov 27 |
 | **SpaceX** | [Flight Reliability Engineer, System Safety (Starship)](https://spacejobs.now/jobs/spacex/flight-reliability-engineer-system-safety-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $110,000–$130,000/yr | US persons, or an export license | Nov 25 |
 | **Relativity Space** | [Quality Inspector II, Production Floor, First Shift](https://spacejobs.now/jobs/relativity-space/quality-inspector-ii-production-floor-first-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $25.80–$38.70/hr | US persons, or an export license | Nov 25 |
@@ -132,6 +134,7 @@ description: "215 open jobs at SpaceX, Relativity Space, Vast, Bastion Technolog
 | **Impulse Space** | [Senior Flight Reliability Engineer](https://spacejobs.now/jobs/impulse-space/senior-flight-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $140,000–$200,000/yr | US citizens only | Oct 30 |
 | **Impulse Space** | [Senior Build Reliability Engineer (Propulsion)](https://spacejobs.now/jobs/impulse-space/senior-build-reliability-engineer-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $140,000–$170,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Senior Build Reliability Engineer (Machine Shop)](https://spacejobs.now/jobs/impulse-space/senior-build-reliability-engineer-machine-shop?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $140,000–$170,000/yr | US persons, or an export license | Oct 30 |
+| **Impulse Space** | [NDT Engineer, Computed Tomography (CT Level III)](https://spacejobs.now/jobs/impulse-space/ndt-engineer-computed-tomography-ct-level-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $140,000–$190,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Manager, Non-Destructive Testing (NDT)](https://spacejobs.now/jobs/impulse-space/manager-non-destructive-testing-ndt?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $175,000–$195,000/yr | US persons, or an export license | Oct 30 |
 | **Cowboy Space** | [GPU System Reliability Engineer Lead](https://spacejobs.now/jobs/cowboy-space/gpu-system-reliability-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | San Carlos, California | $150,000–$225,000/yr | US persons, or an export license | Oct 30 |
 | **Rocket Lab** | [Senior Systems Safety Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-systems-safety-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $125,300–$187,850/yr | US citizens only | Oct 29 |

@@ -5,7 +5,7 @@ description: "65 open jobs at United Launch Alliance, SEAKR Engineering, General
 
 # Experienced aerospace and defense engineering jobs in Centennial, CO
 
-**65 open jobs, most at United Launch Alliance, SEAKR Engineering, General Atomics, Redwire. Updated Dec 29, 2026.** [All of Colorado](../states/colorado.md).
+**65 open jobs, most at United Launch Alliance, SEAKR Engineering, General Atomics, Redwire. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

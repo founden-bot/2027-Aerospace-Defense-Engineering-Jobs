@@ -1,11 +1,11 @@
 ---
 title: "True Anomaly: open jobs for engineers and technicians with experience"
-description: "144 open jobs at True Anomaly and others, with stated pay and who may apply. Updated every day."
+description: "143 open jobs at True Anomaly and others, with stated pay and who may apply. Updated every day."
 ---
 
 # True Anomaly: open jobs for engineers and technicians with experience
 
-**144 open jobs, most at True Anomaly. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/true-anomaly?utm_source=github&utm_medium=aerospace-engineering-list).
+**143 open jobs, most at True Anomaly. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/true-anomaly?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -69,7 +69,6 @@ description: "144 open jobs at True Anomaly and others, with stated pay and who 
 | **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $165,000/yr | US citizens only | Oct 5 |
 | **True Anomaly** | [Mechanisms Engineer II](https://spacejobs.now/jobs/true-anomaly/mechanisms-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $90,000–$135,000/yr | US persons, or an export license | Oct 5 |
 | **True Anomaly** | [Senior Motor Control Engineer](https://spacejobs.now/jobs/true-anomaly/senior-motor-control-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$200,000/yr | US citizens only | Oct 5 |
-| **True Anomaly** | [Senior Space RF Engineer, Antenna & Full-Wave EM Modeling](https://spacejobs.now/jobs/true-anomaly/senior-space-rf-engineer-antenna-full-wave-em-modeling?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $150,000–$210,000/yr | US persons, or an export license | Oct 5 |
 | **True Anomaly** | [Mission Architect, Rendezvous and Proximity Operations](https://spacejobs.now/jobs/true-anomaly/mission-architect-rendezvous-and-proximity-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $175,000–$270,000/yr | US citizens only | Oct 2 |
 | **True Anomaly** | [Mission Systems Engineer](https://spacejobs.now/jobs/true-anomaly/mission-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $150,000–$225,000/yr | US citizens only | Oct 1 |
 | **True Anomaly** | [Mission Architect, Missile Defense](https://spacejobs.now/jobs/true-anomaly/mission-architect-missile-defense?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $175,000–$270,000/yr | US citizens only | Oct 1 |

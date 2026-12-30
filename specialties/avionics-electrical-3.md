@@ -5,12 +5,15 @@ description: "770 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo 
 
 # Avionics and electrical jobs for people with experience, part 3
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
 [The whole list](../README.md) | Jobs 618 to 770 of 770 | Part [1](avionics-electrical.md), [2](avionics-electrical-2.md), 3
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **K2 Space** | [Radiation Effects Engineer](https://spacejobs.now/jobs/k2-space/radiation-effects-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$150,000/yr | US persons, or an export license | Aug 25 |
+| **Amazon Leo** | [Sr. Harness Design Engineer, Harness Design](https://spacejobs.now/jobs/amazon-leo/sr-harness-design-engineer-harness-design?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Aug 25 |
+| **Amazon Leo** | [Sr. Engineer, Electronics Packaging, , Configuration Management](https://spacejobs.now/jobs/amazon-leo/sr-engineer-electronics-packaging-configuration-management?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
 | **Amazon Leo** | [Senior Electrical Engineer, Satellite Avionics](https://spacejobs.now/jobs/amazon-leo/senior-electrical-engineer-satellite-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
 | **Amazon Leo** | [Power Electronics Engineer, Amazon Leo Power Team](https://spacejobs.now/jobs/amazon-leo/power-electronics-engineer-amazon-leo-power-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Aug 24 |
 | **Voyager Technologies** | [Senior Components Engineer](https://spacejobs.now/jobs/voyager/senior-components-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $145,000–$185,000/yr | US citizens only | Aug 21 |
@@ -27,7 +30,6 @@ Updated Dec 29, 2026.
 | **Muon Space** | [Senior Engineering Manager, Electrical Systems](https://spacejobs.now/jobs/muon-space/senior-engineering-manager-electrical-systems?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $216,000–$237,000/yr | US persons, or an export license | Aug 18 |
 | **SpaceX** | [Sr. Electrical Design Engineer, Laser Powder Bed Fusion Printers (Raptor)](https://spacejobs.now/jobs/spacex/sr-electrical-design-engineer-laser-powder-bed-fusion-printers-raptor?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$230,000/yr | US persons, or an export license | Aug 17 |
 | **Muon Space** | [Engineering Manager, Compute Components](https://spacejobs.now/jobs/muon-space/engineering-manager-compute-components?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $240,000–$265,000/yr | US persons, or an export license | Aug 17 |
-| **Muon Space** | [Senior FPGA Engineer, Networking & Security](https://spacejobs.now/jobs/muon-space/senior-fpga-engineer-networking-security?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $213,000–$237,000/yr | US citizens only | Aug 17 |
 | **Orbital Operations** | [Avionics Mechanical Engineer](https://spacejobs.now/jobs/orbital-operations/avionics-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA |  | Ask about citizenship | Aug 17 |
 | **Katalyst Space Technologies** | [Senior Electrical Engineer, Avionics](https://spacejobs.now/jobs/katalyst-space/senior-electrical-engineer-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $145,000–$180,000/yr | Ask about citizenship | Aug 17 |
 | **SpaceX** | [Sr. Manager, Power Plant (Starship)](https://spacejobs.now/jobs/spacex/sr-manager-power-plant-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Aug 17 |
@@ -146,9 +148,7 @@ Updated Dec 29, 2026.
 | **K2 Space** | [Electrical Engineer, Digital Design](https://spacejobs.now/jobs/k2-space/electrical-engineer-digital-design?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $105,000–$200,000/yr | US persons, or an export license | Sep 2025 |
 | **E-Space** | [Avionics Engineering Lead](https://spacejobs.now/jobs/e-space/avionics-engineering-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$220,000/yr | No visa sponsorship | Jul 2025 |
 | **Astranis** | [Power Electronics Team Lead](https://spacejobs.now/jobs/astranis/power-electronics-team-lead?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $160,000–$215,000/yr | US persons, green card included | Jul 2025 |
-| **Apex** | [Spacecraft Avionics Engineer (Mid)](https://spacejobs.now/jobs/apex/spacecraft-avionics-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $125,000–$155,000/yr | US persons, green card included | Jun 2025 |
 | **Apex** | [Senior Power Electronics Engineer](https://spacejobs.now/jobs/apex/senior-power-electronics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $165,000–$195,000/yr | US persons, green card included | Apr 2025 |
-| **Apex** | [Power Electronics Engineer (Mid)](https://spacejobs.now/jobs/apex/power-electronics-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $125,000–$155,000/yr | US persons, green card included | Mar 2025 |
 | **E-Space** | [System Electrical Engineer](https://spacejobs.now/jobs/e-space/system-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $110,000–$200,000/yr | No visa sponsorship | Mar 2025 |
 | **Reflect Orbital** | [Avionics Engineer](https://spacejobs.now/jobs/reflect-orbital/avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $100,000–$200,000/yr | Ask about citizenship | Feb 2025 |
 | **Astranis** | [PCB Layout Team Lead](https://spacejobs.now/jobs/astranis/pcb-layout-team-lead?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$235,000/yr | US persons, green card included | Jan 2025 |

@@ -5,7 +5,7 @@ description: "6 open jobs at Lockheed Martin, Voyager Technologies and others, w
 
 # Manufacturing and technicians jobs in Louisiana for people with experience
 
-**6 open jobs, most at Lockheed Martin, Voyager Technologies. Updated Dec 29, 2026.** [All of Louisiana](../louisiana.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**6 open jobs, most at Lockheed Martin, Voyager Technologies. Updated Dec 30, 2026.** [All of Louisiana](../louisiana.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

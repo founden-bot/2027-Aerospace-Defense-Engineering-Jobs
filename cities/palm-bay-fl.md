@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Palm Bay, FL"
-description: "53 open jobs at L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "54 open jobs at L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Palm Bay, FL
 
-**53 open jobs, most at L3Harris. Updated Dec 29, 2026.** [All of Florida](../states/florida.md).
+**54 open jobs, most at L3Harris. Updated Dec 30, 2026.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Specialist, Software Engineering](https://spacejobs.now/jobs/l3harris/specialist-software-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL and 2 more |  | US citizens only | Dec 23 |
 | **L3Harris** | [Senior Associate, Software Engineering](https://spacejobs.now/jobs/l3harris/senior-associate-software-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL and 1 more |  | Ask about citizenship | Dec 23 |
 | **L3Harris** | [Lead, Systems Engineering](https://spacejobs.now/jobs/l3harris/lead-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL and 1 more |  | US citizens only | Dec 23 |

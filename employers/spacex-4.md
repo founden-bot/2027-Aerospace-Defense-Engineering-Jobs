@@ -1,16 +1,24 @@
 ---
 title: "SpaceX: open jobs for engineers and technicians with experience, part 4"
-description: "1,373 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "1,376 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # SpaceX: open jobs for engineers and technicians with experience, part 4
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 955 to 1,268 of 1,373 | Part [1](spacex.md), [2](spacex-2.md), [3](spacex-3.md), 4, [5](spacex-5.md)
+[The whole list](../README.md) | Jobs 956 to 1,269 of 1,376 | Part [1](spacex.md), [2](spacex-2.md), [3](spacex-3.md), 4, [5](spacex-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Integration Technician (Payloads) - Multiple Shifts](https://spacejobs.now/jobs/spacex/integration-technician-payloads-multiple-shifts?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $23.00–$29.75/hr | US persons, or an export license | Sep 16 |
+| **SpaceX** | [Structural Welder (Starship Launch Hardware) - Night Shift](https://spacejobs.now/jobs/spacex/structural-welder-starship-launch-hardware-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 16 |
+| **SpaceX** | [HVAC Programmer](https://spacejobs.now/jobs/spacex/hvac-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 16 |
+| **SpaceX** | [Software Engineer, Internal Applications](https://spacejobs.now/jobs/spacex/software-engineer-internal-applications?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Sep 15 |
+| **SpaceX** | [Network Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/network-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 2 more | $125,000–$165,000/yr | US citizens only | Sep 15 |
+| **SpaceX** | [Materials R&D Technician, Silicon Wafer Engineering](https://spacejobs.now/jobs/spacex/materials-r-d-technician-silicon-wafer-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Sep 15 |
+| **SpaceX** | [Fabrication Technician (Panel Systems) - Multiple Shifts - Level 4/5](https://spacejobs.now/jobs/spacex/fabrication-technician-panel-systems-multiple-shifts-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 14 |
+| **SpaceX** | [Millwright (Gas/Steam Turbines)](https://spacejobs.now/jobs/spacex/millwright-gas-steam-turbines?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Sep 13 |
 | **SpaceX** | [Soft Goods Technician, Sewer (Starfall)](https://spacejobs.now/jobs/spacex/soft-goods-technician-sewer-starfall?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $20.00–$24.50/hr | US persons, or an export license | Sep 13 |
 | **SpaceX** | [Quality Inspector (Starfall)](https://spacejobs.now/jobs/spacex/quality-inspector-starfall?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25.00–$31.00/hr | US persons, or an export license | Sep 13 |
 | **SpaceX** | [Parachute Rigger & Quality Specialist (Starfall)](https://spacejobs.now/jobs/spacex/parachute-rigger-quality-specialist-starfall?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25.00–$31.00/hr | US persons, or an export license | Sep 13 |
@@ -117,7 +125,6 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Thermal Development Technician (Starship) - Temporary](https://spacejobs.now/jobs/spacex/thermal-development-technician-starship-temporary?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Aug 21 |
 | **SpaceX** | [Mechanical Engineer, Aviation Hardware (Starlink)](https://spacejobs.now/jobs/spacex/mechanical-engineer-aviation-hardware-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $100,000–$135,000/yr | US persons, or an export license | Aug 21 |
 | **SpaceX** | [Electromagnetic Effects Engineer (Starlink Aviation)](https://spacejobs.now/jobs/spacex/electromagnetic-effects-engineer-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $105,000–$145,000/yr | US persons, or an export license | Aug 21 |
-| **SpaceX** | [Electronics Technician (Falcon Test)](https://spacejobs.now/jobs/spacex/electronics-technician-falcon-test?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Aug 21 |
 | **SpaceX** | [Electrical Engineer, Launch Infrastructure (Starship)](https://spacejobs.now/jobs/spacex/electrical-engineer-launch-infrastructure-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Aug 21 |
 | **SpaceX** | [Sr. Mechanical Design Engineer (Starfall)](https://spacejobs.now/jobs/spacex/sr-mechanical-design-engineer-starfall?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $135,000–$190,000/yr | US persons, or an export license | Aug 20 |
 | **SpaceX** | [Sr. BAW Device Engineer (Starlink/Akoustis)](https://spacejobs.now/jobs/spacex/sr-baw-device-engineer-starlink-akoustis?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 20 |
@@ -272,7 +279,6 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Sr. Materials Engineer, AI Satellites (Starmind)](https://spacejobs.now/jobs/spacex/sr-materials-engineer-ai-satellites-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 22 |
 | **SpaceX** | [Materials Engineer, AI Satellites (Starmind)](https://spacejobs.now/jobs/spacex/materials-engineer-ai-satellites-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 22 |
 | **SpaceX** | [Manager, Automation & Controls Engineering (Power Generation & Utilities)](https://spacejobs.now/jobs/spacex/manager-automation-controls-engineering-power-generation-utilities?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jul 21 |
-| **SpaceX** | [Environmental Engineer (AI Supercomputer)](https://spacejobs.now/jobs/spacex/environmental-engineer-ai-supercomputer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Jul 21 |
 | **SpaceX** | [Sr. Automation & Controls Engineer, Assembly Manufacturing (Starlink)](https://spacejobs.now/jobs/spacex/sr-automation-controls-engineer-assembly-manufacturing-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 21 |
 | **SpaceX** | [Materials R&D Technician, Silicon Crystal Growth](https://spacejobs.now/jobs/spacex/materials-r-d-technician-silicon-crystal-growth?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 21 |
 | **SpaceX** | [RF/Microwave Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/rf-microwave-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Jul 21 |
@@ -294,12 +300,9 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Dimensional Inspector - Supply Chain (Starship)](https://spacejobs.now/jobs/spacex/dimensional-inspector-supply-chain-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jul 15 |
 | **SpaceX** | [Power Plant Engineer](https://spacejobs.now/jobs/spacex/power-plant-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jul 14 |
 | **SpaceX** | [Sr. RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/sr-rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$205,000/yr | US persons, or an export license | Jul 14 |
-| **SpaceX** | [Machine Maintenance Technician](https://spacejobs.now/jobs/spacex/machine-maintenance-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $31.00–$36.00/hr | US persons, or an export license | Jul 14 |
-| **SpaceX** | [Maintenance Technician (Starlink) - Level 4/5](https://spacejobs.now/jobs/spacex/maintenance-technician-starlink-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $46.00–$54.00/hr | US persons, or an export license | Jul 14 |
 | **SpaceX** | [Production Machinist (Starlink) - 2nd Shift](https://spacejobs.now/jobs/spacex/production-machinist-starlink-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $23.00–$29.00/hr | US persons, or an export license | Jul 14 |
 | **SpaceX** | [Production Machinist (Starlink) - 1st Shift](https://spacejobs.now/jobs/spacex/production-machinist-starlink-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $23.00–$29.00/hr | US persons, or an export license | Jul 14 |
 | **SpaceX** | [RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $105,000–$122,500/yr | US persons, or an export license | Jul 14 |
-| **SpaceX** | [Sr. ASIC Design Verification Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-asic-design-verification-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA and 1 more | $165,000–$260,000/yr | US persons, or an export license | Jul 14 |
 | **SpaceX** | [Software Engineer, Satellite Systems (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-satellite-systems-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US citizens only | Jul 13 |
 | **SpaceX** | [Application Software Engineer, Spaceport Experience](https://spacejobs.now/jobs/spacex/application-software-engineer-spaceport-experience?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jul 13 |
 | **SpaceX** | [NDE Inspector (Starship)](https://spacejobs.now/jobs/spacex/nde-inspector-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jul 10 |
@@ -322,6 +325,3 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Maintenance Technician](https://spacejobs.now/jobs/spacex/maintenance-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jul 8 |
 | **SpaceX** | [CNC Machinist, Tool & Die (Starlink)](https://spacejobs.now/jobs/spacex/cnc-machinist-tool-die-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 7 |
 | **SpaceX** | [Silicon Packaging Technician, Silicon Assembly (Starlink)](https://spacejobs.now/jobs/spacex/silicon-packaging-technician-silicon-assembly-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 7 |
-| **SpaceX** | [Thermal Hardware Engineer (Starship Heat Shield)](https://spacejobs.now/jobs/spacex/thermal-hardware-engineer-starship-heat-shield?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Jul 7 |
-| **SpaceX** | [Sr. Launch Engineer, Stage 0 Propellant Generation (Starship)](https://spacejobs.now/jobs/spacex/sr-launch-engineer-stage-0-propellant-generation-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Jul 7 |
-| **SpaceX** | [Software Engineer (Starshield) - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-starshield-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US citizens only | Jul 7 |

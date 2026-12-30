@@ -1,16 +1,19 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Colorado, part 4"
-description: "1,208 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major and others, with stated pay and who may apply. Updated every day."
+description: "1,209 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Colorado, part 4
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 901 to 1,208 of 1,208 | Part [1](colorado.md), [2](colorado-2.md), [3](colorado-3.md), 4
+[The whole list](../README.md) | Jobs 902 to 1,209 of 1,209 | Part [1](colorado.md), [2](colorado-2.md), [3](colorado-3.md), 4
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lockheed Martin** | [Electronics Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $145,100–$269,500/yr | US citizens only | Oct 5 |
+| **True Anomaly** | [Mechanisms Engineer II](https://spacejobs.now/jobs/true-anomaly/mechanisms-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $90,000–$135,000/yr | US persons, or an export license | Oct 5 |
+| **True Anomaly** | [Senior Motor Control Engineer](https://spacejobs.now/jobs/true-anomaly/senior-motor-control-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$200,000/yr | US citizens only | Oct 5 |
 | **Peraton** | [Mid-level Full Stack Software Engineer - SATCOM](https://spacejobs.now/jobs/peraton/mid-level-full-stack-software-engineer-satcom?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Oct 5 |
 | **SciTec** | [System Security Architect (Clearance Required)](https://spacejobs.now/jobs/scitec/system-security-architect-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $174,000–$219,000/yr | US citizens only | Oct 5 |
 | **Northrop Grumman** | [Construction Design Engineer 2 (AHT)](https://spacejobs.now/jobs/northrop-grumman/construction-design-engineer-2-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $75,800–$113,800/yr | US citizens only | Oct 5 |
@@ -31,7 +34,6 @@ Updated Dec 29, 2026.
 | **Gravitics** | [Head of Engineering](https://spacejobs.now/jobs/gravitics/head-of-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $200,000–$275,000/yr | US persons, green card included | Oct 1 |
 | **True Anomaly** | [Mission Systems Engineer](https://spacejobs.now/jobs/true-anomaly/mission-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $150,000–$225,000/yr | US citizens only | Oct 1 |
 | **True Anomaly** | [Mission Architect, Missile Defense](https://spacejobs.now/jobs/true-anomaly/mission-architect-missile-defense?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $175,000–$270,000/yr | US citizens only | Oct 1 |
-| **Space Dynamics Laboratory** | [Enterprise Architecture Mission Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/enterprise-architecture-mission-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $128,000–$170,000/yr | US citizens only | Oct 1 |
 | **Lockheed Martin** | [Systems Engineer Senior Staff (Level 5)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-staff-level-5?utm_source=github&utm_medium=aerospace-engineering-list) | Highlands Ranch, CO and 2 more | $129,000–$269,500/yr | US citizens only | Sep 30 |
 | **Lockheed Martin** | [Systems Engineer Senior Staff](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Highlands Ranch, CO | $145,100–$269,500/yr | US citizens only | Sep 30 |
 | **Lockheed Martin** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/lockheed-martin/staff-propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Highlands Ranch, CO and 1 more | $118,000–$219,100/yr | US citizens only | Sep 30 |
@@ -50,7 +52,6 @@ Updated Dec 29, 2026.
 | **Ursa Major** | [Avionics Test Manager](https://spacejobs.now/jobs/ursa-major/avionics-test-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Longmont, Colorado | $132,000–$165,000/yr | US citizens only | Sep 29 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $145,100–$269,500/yr | US citizens only | Sep 29 |
 | **True Anomaly** | [Information Systems Security Officer (ISSO)](https://spacejobs.now/jobs/true-anomaly/information-systems-security-officer-isso?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $115,000–$160,000/yr | US citizens only | Sep 29 |
-| **CesiumAstro** | [Senior Staff Assembly, Integration & Test (AIT) Engineer - $25K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/senior-staff-assembly-integration-test-ait-engineer-25k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $184,000–$225,000/yr | US persons, or an export license | Sep 29 |
 | **CesiumAstro** | [Senior Electronics Test Engineer](https://spacejobs.now/jobs/cesiumastro/senior-electronics-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $133,000–$161,000/yr | US persons, or an export license | Sep 29 |
 | **Ursa Major** | [Senior Systems Engineer, In-Space](https://spacejobs.now/jobs/ursa-major/senior-systems-engineer-in-space?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $133,000–$166,000/yr | US citizens only | Sep 29 |
 | **York Space Systems** | [Systems Architect Engineer - New Business Proposals](https://spacejobs.now/jobs/york-space-systems/systems-architect-engineer-new-business-proposals?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $185,000–$225,000/yr | US citizens only | Sep 29 |
@@ -89,7 +90,6 @@ Updated Dec 29, 2026.
 | **Lockheed Martin** | [Space Vehicle (SV) Systems Design Lead](https://spacejobs.now/jobs/lockheed-martin/space-vehicle-sv-systems-design-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $178,500–$331,500/yr | US citizens only | Sep 21 |
 | **Lockheed Martin** | [Mechanical Engineer - Mass Properties](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-mass-properties?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $79,300–$147,300/yr | US citizens only | Sep 21 |
 | **Blue Canyon Technologies** | [Propulsion Subsystem Engineer II](https://spacejobs.now/jobs/blue-canyon-technologies/propulsion-subsystem-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Lafayette, CO | $80,000–$130,000/yr | No citizenship limit stated | Sep 21 |
-| **Voyager Technologies** | [Manufacturing Engineer](https://spacejobs.now/jobs/voyager/manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $90,000–$115,000/yr | US persons, or an export license | Sep 18 |
 | **Lockheed Martin** | [Inspector - Receiving - N1](https://spacejobs.now/jobs/lockheed-martin/inspector-receiving-n1?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $41,000–$76,100/yr | US citizens only | Sep 18 |
 | **York Space Systems** | [Senior Electrical Design Engineer](https://spacejobs.now/jobs/york-space-systems/senior-electrical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $130,000–$205,000/yr | US citizens only | Sep 18 |
 | **Lockheed Martin** | [Software Systems Engineer Senior Staff (Level 5)](https://spacejobs.now/jobs/lockheed-martin/software-systems-engineer-senior-staff-level-5?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $145,100–$269,500/yr | US citizens only | Sep 17 |

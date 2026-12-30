@@ -1,16 +1,17 @@
 ---
 title: "Quality and mission assurance jobs in Colorado for people with experience"
-description: "52 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies and others, with stated pay and who may apply. Updated every day."
+description: "53 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Colorado for people with experience
 
-**52 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Dec 29, 2026.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**53 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Quality Assurance Engineer (Engineer, Quality Control) - Littleton, CO](https://spacejobs.now/jobs/redwire/quality-assurance-engineer-engineer-quality-control-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $83,000–$115,000/yr |  | Dec 29 |
 | **Voyager Technologies** | [Supplier Quality Engineer III](https://spacejobs.now/jobs/voyager/supplier-quality-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 3 more | $110,000–$135,000/yr | US persons, or an export license | Dec 24 |
 | **Voyager Technologies** | [Staff Hardware Quality Engineer](https://spacejobs.now/jobs/voyager/staff-hardware-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $135,000–$160,000/yr | US persons, or an export license | Dec 24 |
 | **Voyager Technologies** | [Senior Hardware Quality Engineer](https://spacejobs.now/jobs/voyager/senior-hardware-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,000–$135,000/yr | US persons, or an export license | Dec 24 |

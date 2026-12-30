@@ -1,11 +1,11 @@
 ---
 title: "Propulsion jobs for people with experience"
-description: "249 open jobs at Rocket Lab, Voyager Technologies, Ursa Major, Relativity Space and others, with stated pay and who may apply. Updated every day."
+description: "250 open jobs at Rocket Lab, Ursa Major, Voyager Technologies, Relativity Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Propulsion jobs for people with experience
 
-**249 open jobs, most at Rocket Lab, Voyager Technologies, Ursa Major, Relativity Space. Updated Dec 29, 2026.** [The same work with filters](https://spacejobs.now/roles/propulsion?utm_source=github&utm_medium=aerospace-engineering-list).
+**250 open jobs, most at Rocket Lab, Ursa Major, Voyager Technologies, Relativity Space. Updated Dec 30, 2026.** [The same work with filters](https://spacejobs.now/roles/propulsion?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/propulsion.md) (106), [Colorado](../states/colorado/propulsion.md) (52), [Texas](../states/texas/propulsion.md) (24), [Washington](../states/washington/propulsion.md) (19), [Florida](../states/florida/propulsion.md) (6), [Alabama](../states/alabama/propulsion.md) (13), [Michigan](../states/michigan/propulsion.md) (5)
 
@@ -13,6 +13,8 @@ description: "249 open jobs at Rocket Lab, Voyager Technologies, Ursa Major, Rel
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Impulse Space** | [Lead Propulsion Materials Engineer](https://spacejobs.now/jobs/impulse-space/lead-propulsion-materials-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $150,000–$190,000/yr | US persons, or an export license | Dec 30 |
+| **L3Harris** | [Senior Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Dec 30 |
 | **General Atomics** | [Propulsion Engineer](https://spacejobs.now/jobs/general-atomics/propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $99,500–$170,750/yr | US citizens only | Dec 27 |
 | **Firefly Aerospace** | [Turbopump Engineer III](https://spacejobs.now/jobs/firefly-aerospace/turbopump-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 27 |
 | **Firefly Aerospace** | [Propulsion Engineer II/III (Spacecraft Engine Team)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-ii-iii-spacecraft-engine-team?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
@@ -25,7 +27,7 @@ description: "249 open jobs at Rocket Lab, Voyager Technologies, Ursa Major, Rel
 | **Relativity Space** | [Propulsion Components Test Engineer II](https://spacejobs.now/jobs/relativity-space/propulsion-components-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Dec 21 |
 | **Republic Space** | [Sr. Propulsion Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL and 1 more |  | US citizens only | Dec 21 |
 | **Northrop Grumman** | [Propulsion Engineer - Level 2 or Level 3](https://spacejobs.now/jobs/northrop-grumman/propulsion-engineer-level-2-or-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ | $81,500–$122,000/yr | US citizens only | Dec 21 |
-| **Impulse Space** | [Manager, Propulsion Systems (Spacecrafts)](https://spacejobs.now/jobs/impulse-space/manager-propulsion-systems-spacecrafts?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $170,000–$210,000/yr | US persons, or an export license | Dec 19 |
+| **Impulse Space** | [Manager, Propulsion Systems (Spacecraft)](https://spacejobs.now/jobs/impulse-space/manager-propulsion-systems-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $170,000–$210,000/yr | US persons, or an export license | Dec 19 |
 | **L3Harris** | [Specialist , Project Engineering](https://spacejobs.now/jobs/l3harris/specialist-project-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Dec 19 |
 | **Voyager Technologies** | [Propulsion Engineering Manager (Hall Thrusters)](https://spacejobs.now/jobs/voyager/propulsion-engineering-manager-hall-thrusters?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $180,000–$195,000/yr | No citizenship limit stated | Dec 18 |
 | **Voyager Technologies** | [Quality Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/quality-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA and 2 more | $125,000–$170,000/yr | Ask about citizenship | Dec 18 |
@@ -47,7 +49,7 @@ description: "249 open jobs at Rocket Lab, Voyager Technologies, Ursa Major, Rel
 | **Rocketdyne** | [Sr Associate Mechanical Engineer](https://spacejobs.now/jobs/rocketdyne/sr-associate-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $95,000–$115,000/yr | No citizenship limit stated | Dec 10 |
 | **Northrop Grumman** | [Sr Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | WV | $127,000–$191,000/yr | US citizens only | Dec 10 |
 | **Northrop Grumman** | [Principal Engineer Propulsion](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | WV | $101,500–$152,500/yr | US citizens only | Dec 10 |
-| **Voyager Technologies** | [Propulsion Engineer](https://spacejobs.now/jobs/voyager/propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pittsburgh, PA |  | US persons, or an export license | Dec 9 |
+| **Voyager Technologies** | [Propulsion Engineer](https://spacejobs.now/jobs/voyager/propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pittsburgh, PA and 1 more |  | US persons, or an export license | Dec 9 |
 | **Quantum Space** | [Propulsion Test Engineer III](https://spacejobs.now/jobs/quantum-space/propulsion-test-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Rockville, MD | $160,000–$190,000/yr | US persons, or an export license | Dec 9 |
 | **Voyager Technologies** | [Mechanical Engineer IV](https://spacejobs.now/jobs/voyager/mechanical-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Reno, NV and 1 more | $135,000–$185,000/yr | US citizens only | Dec 8 |
 | **Barber-Nichols** | [Senior Staff Turbomachinery Engineer](https://spacejobs.now/jobs/barber-nichols/senior-staff-turbomachinery-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | CO |  | No citizenship limit stated | Dec 7 |
@@ -74,7 +76,6 @@ description: "249 open jobs at Rocket Lab, Voyager Technologies, Ursa Major, Rel
 | **SpaceX** | [Propulsion Engineer, Thermal & Fluid Analysis (Starship)](https://spacejobs.now/jobs/spacex/propulsion-engineer-thermal-fluid-analysis-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 25 |
 | **SpaceX** | [Principal Propulsion Software Engineer](https://spacejobs.now/jobs/spacex/principal-propulsion-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 25 |
 | **SpaceX** | [Sr. Propulsion Analyst, Structures (Raptor)](https://spacejobs.now/jobs/spacex/sr-propulsion-analyst-structures-raptor?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $135,000–$215,000/yr | US persons, or an export license | Nov 25 |
-| **Voyager Technologies** | [Propulsion Engineer II](https://spacejobs.now/jobs/voyager/propulsion-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA | $95,000–$125,000/yr | US persons, or an export license | Nov 25 |
 | **Boeing** | [Advanced Propulsion Systems Engineer – Satellite Liquid & Electric Propulsion](https://spacejobs.now/jobs/boeing/advanced-propulsion-systems-engineer-satellite-liquid-electric-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$162,150/yr | US citizens only | Nov 25 |
 | **Voyager Technologies** | [Senior Project Engineer](https://spacejobs.now/jobs/voyager/senior-project-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $108,000–$138,000/yr | US citizens only | Nov 24 |
 | **SpaceWorks Enterprises** | [Senior Propulsion Engineer](https://spacejobs.now/jobs/spaceworks/senior-propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Atlanta, GA | $120/hr | US citizens only | Nov 24 |

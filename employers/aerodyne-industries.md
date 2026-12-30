@@ -5,7 +5,7 @@ description: "26 open jobs at Aerodyne Industries and others, with stated pay an
 
 # Aerodyne Industries: open jobs for engineers and technicians with experience
 
-**26 open jobs, most at Aerodyne Industries. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/aerodyne-industries?utm_source=github&utm_medium=aerospace-engineering-list).
+**26 open jobs, most at Aerodyne Industries. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/aerodyne-industries?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -30,8 +30,8 @@ description: "26 open jobs at Aerodyne Industries and others, with stated pay an
 | **Aerodyne Industries** | [Senior Mechanical Designer / Senior Mechanical Engineer](https://spacejobs.now/jobs/aerodyne-industries/senior-mechanical-designer-senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenbelt, MD |  | US persons, green card included | Nov 27 |
 | **Aerodyne Industries** | [Electromagnetic Environmental Effects Engineer (R0175369) (A)](https://spacejobs.now/jobs/aerodyne-industries/electromagnetic-environmental-effects-engineer-r0175369-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $115,500+/yr | Ask about citizenship | Nov 18 |
 | **Aerodyne Industries** | [Radio Frequency Engineer R0169636-40 (J)](https://spacejobs.now/jobs/aerodyne-industries/radio-frequency-engineer-r0169636-40-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $83,000–$98,000/yr | US citizens only | Nov 18 |
+| **Aerodyne Industries** | [Materials Test Engineer (R0175202-3) A](https://spacejobs.now/jobs/aerodyne-industries/materials-test-engineer-r0175202-3-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$100,000/yr | US citizens only | Nov 14 |
 | **Aerodyne Industries** | [Mechanical Design Engineer (Welding/Manufacturing) (R0175373) A](https://spacejobs.now/jobs/aerodyne-industries/mechanical-design-engineer-welding-manufacturing-r0175373-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$80,000/yr | No citizenship limit stated | Nov 13 |
-| **Aerodyne Industries** | [CNC Turning Center Programmer/Machinist (R0174672) (J)](https://spacejobs.now/jobs/aerodyne-industries/cnc-turning-center-programmer-machinist-r0174672-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $50/hr | US citizens only | Nov 10 |
 | **Aerodyne Industries** | [Structural Dynamics Engineer (R0174105) (A)](https://spacejobs.now/jobs/aerodyne-industries/structural-dynamics-engineer-r0174105-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $64,600–$70,000/yr | Ask about citizenship | Nov 9 |
 | **Aerodyne Industries** | [Space Launch Systems Stress Analyst Engineer (R0177600)A](https://spacejobs.now/jobs/aerodyne-industries/space-launch-systems-stress-analyst-engineer-r0177600-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $68,000–$73,000/yr | US citizens only | Nov 9 |
 | **Aerodyne Industries** | [Fracture Control Engineer (R0174099) (A)](https://spacejobs.now/jobs/aerodyne-industries/fracture-control-engineer-r0174099-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $64,600–$110,000/yr | Ask about citizenship | Nov 9 |

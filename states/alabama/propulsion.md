@@ -5,7 +5,7 @@ description: "13 open jobs at L3Harris, Aerodyne Industries, TriVector Services,
 
 # Propulsion jobs in Alabama for people with experience
 
-**13 open jobs, most at L3Harris, Aerodyne Industries, TriVector Services, United Launch Alliance. Updated Dec 29, 2026.** [All of Alabama](../alabama.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**13 open jobs, most at L3Harris, Aerodyne Industries, TriVector Services, United Launch Alliance. Updated Dec 30, 2026.** [All of Alabama](../alabama.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 

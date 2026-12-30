@@ -1,20 +1,21 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Florida"
-description: "402 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher and others, with stated pay and who may apply. Updated every day."
+description: "401 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Florida
 
-**402 open jobs, most at SpaceX, L3Harris, Lockheed Martin, Star Catcher. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Florida](https://spacejobs.now/states/florida?utm_source=github&utm_medium=aerospace-engineering-list).
+**401 open jobs, most at SpaceX, L3Harris, Lockheed Martin, Star Catcher. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Florida](https://spacejobs.now/states/florida?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Manufacturing and technicians](../states/florida/manufacturing.md) (105), [Systems, integration and test](../states/florida/systems-test.md) (66), [Quality and mission assurance](../states/florida/quality-safety.md) (53), [Mechanical, structures and thermal](../states/florida/mechanical-structures.md) (50), [Avionics and electrical](../states/florida/avionics-electrical.md) (35), [Software, data and IT](../states/florida/ground-software.md) (30), [GNC and flight software](../states/florida/gnc-flight-software.md) (23), [Launch and mission operations](../states/florida/launch-mission-ops.md) (21), [RF, antennas and satellite communications](../states/florida/rf-communications.md) (12), [Propulsion](../states/florida/propulsion.md) (6)
+**By specialty:** [Manufacturing and technicians](../states/florida/manufacturing.md) (105), [Systems, integration and test](../states/florida/systems-test.md) (67), [Quality and mission assurance](../states/florida/quality-safety.md) (53), [Mechanical, structures and thermal](../states/florida/mechanical-structures.md) (50), [Avionics and electrical](../states/florida/avionics-electrical.md) (34), [Software, data and IT](../states/florida/ground-software.md) (30), [GNC and flight software](../states/florida/gnc-flight-software.md) (23), [Launch and mission operations](../states/florida/launch-mission-ops.md) (21), [RF, antennas and satellite communications](../states/florida/rf-communications.md) (11), [Propulsion](../states/florida/propulsion.md) (6)
 
-**By city:** [Cape Canaveral, FL](../cities/cape-canaveral-fl.md) (153), [Palm Bay, FL](../cities/palm-bay-fl.md) (53), [Merritt Island, FL](../cities/merritt-island-fl.md) (46), [Jacksonville, FL](../cities/jacksonville-fl.md) (36), [Melbourne, FL](../cities/melbourne-fl.md) (21), [Homestead, FL](../cities/homestead-fl.md) (11), [Titusville, FL](../cities/titusville-fl.md) (10), [Orlando, FL](../cities/orlando-fl.md) (9), [Jupiter, FL](../cities/jupiter-fl.md) (6), [Patrick AFB, FL](../cities/patrick-afb-fl.md) (6)
+**By city:** [Cape Canaveral, FL](../cities/cape-canaveral-fl.md) (153), [Palm Bay, FL](../cities/palm-bay-fl.md) (54), [Merritt Island, FL](../cities/merritt-island-fl.md) (46), [Jacksonville, FL](../cities/jacksonville-fl.md) (36), [Melbourne, FL](../cities/melbourne-fl.md) (19), [Homestead, FL](../cities/homestead-fl.md) (11), [Titusville, FL](../cities/titusville-fl.md) (10), [Orlando, FL](../cities/orlando-fl.md) (9), [Jupiter, FL](../cities/jupiter-fl.md) (6), [Patrick AFB, FL](../cities/patrick-afb-fl.md) (6)
 
-[The whole list](../README.md) | Jobs 1 to 308 of 402 | Part 1, [2](florida-2.md)
+[The whole list](../README.md) | Jobs 1 to 308 of 401 | Part 1, [2](florida-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
 | **SpaceX** | [Sr. Process Engineer, Industrial Water Treatment (Starship)](https://spacejobs.now/jobs/spacex/sr-process-engineer-industrial-water-treatment-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Maintenance & Reliability Engineer, Thermal Hardware (Starship)](https://spacejobs.now/jobs/spacex/maintenance-reliability-engineer-thermal-hardware-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 28 |
 | **Stoke Space** | [Launch Technician - Vehicle Integration](https://spacejobs.now/jobs/stoke-space/launch-technician-vehicle-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $40.13–$60.17/hr | US persons, green card included | Dec 24 |
@@ -322,4 +323,3 @@ description: "402 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher a
 | **SpaceX** | [Thermal Hardware Specialist, Kiln - Level 4/5](https://spacejobs.now/jobs/spacex/thermal-hardware-specialist-kiln-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Oct 7 |
 | **Star Catcher** | [IT Support Technician](https://spacejobs.now/jobs/star-catcher/it-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, green card included | Oct 7 |
 | **Lockheed Martin** | [Test Missile Integrator](https://spacejobs.now/jobs/lockheed-martin/test-missile-integrator?utm_source=github&utm_medium=aerospace-engineering-list) | Titusville, FL and 1 more | $79,300–$147,300/yr | US citizens only | Oct 7 |
-| **Rocketdyne** | [Machinist](https://spacejobs.now/jobs/rocketdyne/machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Jupiter, FL |  | US citizens only | Oct 7 |

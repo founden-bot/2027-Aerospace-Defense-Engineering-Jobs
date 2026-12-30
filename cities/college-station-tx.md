@@ -5,7 +5,7 @@ description: "6 open jobs at SpaceX and others, with stated pay and who may appl
 
 # Experienced aerospace and defense engineering jobs in College Station, TX
 
-**6 open jobs, most at SpaceX. Updated Dec 29, 2026.** [All of Texas](../states/texas.md).
+**6 open jobs, most at SpaceX. Updated Dec 30, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 

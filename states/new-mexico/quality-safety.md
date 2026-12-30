@@ -5,7 +5,7 @@ description: "7 open jobs at Virgin Galactic, Rocket Lab, Sierra Lobo and others
 
 # Quality and mission assurance jobs in New Mexico for people with experience
 
-**7 open jobs, most at Virgin Galactic, Rocket Lab, Sierra Lobo. Updated Dec 29, 2026.** [All of New Mexico](../new-mexico.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**7 open jobs, most at Virgin Galactic, Rocket Lab, Sierra Lobo. Updated Dec 30, 2026.** [All of New Mexico](../new-mexico.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

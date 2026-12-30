@@ -5,7 +5,7 @@ description: "44 open jobs at Northwood Space, Parsons and others, with stated p
 
 # Experienced aerospace and defense engineering jobs in Torrance, CA
 
-**44 open jobs, most at Northwood Space, Parsons. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**44 open jobs, most at Northwood Space, Parsons. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

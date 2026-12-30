@@ -5,7 +5,7 @@ description: "70 open jobs at Astranis and others, with stated pay and who may a
 
 # Astranis: open jobs for engineers and technicians with experience
 
-**70 open jobs, most at Astranis. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/astranis?utm_source=github&utm_medium=aerospace-engineering-list).
+**70 open jobs, most at Astranis. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/astranis?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -43,7 +43,7 @@ description: "70 open jobs at Astranis and others, with stated pay and who may a
 | **Astranis** | [Senior Mechanical Engineer- Spacecraft Configuration](https://spacejobs.now/jobs/astranis/senior-mechanical-engineer-spacecraft-configuration?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$235,000/yr | US persons, green card included | Jun 2025 |
 | **Astranis** | [PCB Layout Team Lead](https://spacejobs.now/jobs/astranis/pcb-layout-team-lead?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$235,000/yr | US persons, green card included | Jan 2025 |
 | **Astranis** | [PCB/PCBA Manufacturing Engineer, Supply Chain](https://spacejobs.now/jobs/astranis/pcb-pcba-manufacturing-engineer-supply-chain?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $140,000–$200,000/yr | US persons, green card included | Aug 2024 |
-| **Astranis** | [Spacecraft Mechanical Ground Support Equipment Engineer](https://spacejobs.now/jobs/astranis/spacecraft-mechanical-ground-support-equipment-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $115,000–$180,000/yr | US persons, green card included | May 2024 |
+| **Astranis** | [Tooling Design Engineer – GSE](https://spacejobs.now/jobs/astranis/tooling-design-engineer-gse?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $100,000–$155,000/yr | US persons, green card included | May 2024 |
 | **Astranis** | [Senior FPGA Engineer](https://spacejobs.now/jobs/astranis/senior-fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $170,000–$260,000/yr | US persons, green card included | May 2024 |
 | **Astranis** | [Satellite Operator](https://spacejobs.now/jobs/astranis/satellite-operator?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $44–$49/hr | US persons, green card included | Apr 2024 |
 | **Astranis** | [Embedded Software Engineer - Network Software](https://spacejobs.now/jobs/astranis/embedded-software-engineer-network-software?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $130,000–$175,000/yr | US persons, green card included | Apr 2024 |

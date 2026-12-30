@@ -1,13 +1,13 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Texas, part 4"
-description: "1,024 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
+description: "1,025 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Texas, part 4
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 966 to 1,024 of 1,024 | Part [1](texas.md), [2](texas-2.md), [3](texas-3.md), 4
+[The whole list](../README.md) | Jobs 967 to 1,025 of 1,025 | Part [1](texas.md), [2](texas-2.md), [3](texas-3.md), 4
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Updated Dec 29, 2026.
 | **AST SpaceMobile** | [Senior RF Testing and Integration Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-rf-testing-and-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 11 |
 | **AST SpaceMobile** | [Lead Spacecraft Mechanisms Engineering Technician](https://spacejobs.now/jobs/ast-spacemobile/lead-spacecraft-mechanisms-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 9 |
 | **AST SpaceMobile** | [Electronics Soldering Technician / PCBA Rework Specialist](https://spacejobs.now/jobs/ast-spacemobile/electronics-soldering-technician-pcba-rework-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 8 |
-| **AST SpaceMobile** | [Shift Structures Mechanic Lead](https://spacejobs.now/jobs/ast-spacemobile/shift-structures-mechanic-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 5 |
+| **AST SpaceMobile** | [Shift Structures Mechanic Lead](https://spacejobs.now/jobs/ast-spacemobile/shift-structures-mechanic-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
 | **AST SpaceMobile** | [Machinist- Satellite Components](https://spacejobs.now/jobs/ast-spacemobile/machinist-satellite-components?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
 | **AST SpaceMobile** | [Senior CNC Programmer](https://spacejobs.now/jobs/ast-spacemobile/senior-cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
 | **AST SpaceMobile** | [RF System Integration Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-system-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Feb 2026 |

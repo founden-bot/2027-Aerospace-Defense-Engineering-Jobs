@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Denver, CO"
-description: "131 open jobs at True Anomaly, Quindar, Lockheed Martin, Muon Space and others, with stated pay and who may apply. Updated every day."
+description: "130 open jobs at True Anomaly, Quindar, Lockheed Martin, Muon Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Denver, CO
 
-**131 open jobs, most at True Anomaly, Quindar, Lockheed Martin, Muon Space. Updated Dec 29, 2026.** [All of Colorado](../states/colorado.md).
+**130 open jobs, most at True Anomaly, Quindar, Lockheed Martin, Muon Space. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
@@ -76,7 +76,6 @@ description: "131 open jobs at True Anomaly, Quindar, Lockheed Martin, Muon Spac
 | **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $165,000/yr | US citizens only | Oct 5 |
 | **True Anomaly** | [Mechanisms Engineer II](https://spacejobs.now/jobs/true-anomaly/mechanisms-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $90,000–$135,000/yr | US persons, or an export license | Oct 5 |
 | **True Anomaly** | [Senior Motor Control Engineer](https://spacejobs.now/jobs/true-anomaly/senior-motor-control-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$200,000/yr | US citizens only | Oct 5 |
-| **True Anomaly** | [Senior Space RF Engineer, Antenna & Full-Wave EM Modeling](https://spacejobs.now/jobs/true-anomaly/senior-space-rf-engineer-antenna-full-wave-em-modeling?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $150,000–$210,000/yr | US persons, or an export license | Oct 5 |
 | **Muon Space** | [Senior Remote Sensing Data Scientist, Cal/Val](https://spacejobs.now/jobs/muon-space/senior-remote-sensing-data-scientist-cal-val?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $192,000–$213,000/yr | US persons, or an export license | Oct 2 |
 | **Muon Space** | [Remote Sensing Data Scientist](https://spacejobs.now/jobs/muon-space/remote-sensing-data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $171,000–$191,000/yr | US persons, or an export license | Oct 2 |
 | **Gravitics** | [Head of Engineering](https://spacejobs.now/jobs/gravitics/head-of-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $200,000–$275,000/yr | US persons, green card included | Oct 1 |

@@ -1,16 +1,17 @@
 ---
 title: "Quality and mission assurance jobs in Texas for people with experience"
-description: "81 open jobs at SpaceX, Barrios Technology, Firefly Aerospace, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
+description: "82 open jobs at SpaceX, Barrios Technology, Firefly Aerospace, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Texas for people with experience
 
-**81 open jobs, most at SpaceX, Barrios Technology, Firefly Aerospace, AST SpaceMobile. Updated Dec 29, 2026.** [All of Texas](../texas.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**82 open jobs, most at SpaceX, Barrios Technology, Firefly Aerospace, AST SpaceMobile. Updated Dec 30, 2026.** [All of Texas](../texas.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Lead Environmental Engineer](https://spacejobs.now/jobs/spacex/lead-environmental-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 29 |
 | **Firefly Aerospace** | [NDT Inspector](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 29 |
 | **Firefly Aerospace** | [NDT Engineer](https://spacejobs.now/jobs/firefly-aerospace/ndt-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 29 |
 | **SpaceX** | [Reliability Technician, Solar Cells (Starlink)](https://spacejobs.now/jobs/spacex/reliability-technician-solar-cells-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 29 |

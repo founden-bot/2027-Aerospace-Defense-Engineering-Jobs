@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Austin, TX"
-description: "56 open jobs at CesiumAstro, Amazon Leo, SpaceX, York Space Systems and others, with stated pay and who may apply. Updated every day."
+description: "55 open jobs at CesiumAstro, Amazon Leo, SpaceX, York Space Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Austin, TX
 
-**56 open jobs, most at CesiumAstro, Amazon Leo, SpaceX, York Space Systems. Updated Dec 29, 2026.** [All of Texas](../states/texas.md).
+**55 open jobs, most at CesiumAstro, Amazon Leo, SpaceX, York Space Systems. Updated Dec 30, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
@@ -33,7 +33,6 @@ description: "56 open jobs at CesiumAstro, Amazon Leo, SpaceX, York Space System
 | **Amazon Leo** | [Software Dev Engineer - Test, Amazon Leo Customer Terminal Software](https://spacejobs.now/jobs/amazon-leo/software-dev-engineer-test-amazon-leo-customer-terminal-software?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $143,700–$194,400/yr | US persons, green card included | Dec 9 |
 | **CesiumAstro** | [Senior Wire Harness Design Engineer](https://spacejobs.now/jobs/cesiumastro/senior-wire-harness-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 2 more |  | US persons, or an export license | Dec 7 |
 | **Amazon Leo** | [Design Verification Manager](https://spacejobs.now/jobs/amazon-leo/design-verification-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $208,000–$280,800/yr | US persons, green card included | Dec 7 |
-| **SpaceX** | [Sr. Design Verification Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-design-verification-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more |  | US persons, or an export license | Dec 4 |
 | **York Space Systems** | [Advanced Development and Autonomy Software Lead](https://spacejobs.now/jobs/york-space-systems/advanced-development-and-autonomy-software-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 2 more | $160,000–$210,000/yr | US citizens only | Dec 4 |
 | **York Space Systems** | [Advanced Development and Autonomy Software Engineer](https://spacejobs.now/jobs/york-space-systems/advanced-development-and-autonomy-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more | $110,000–$190,000/yr | US citizens only | Dec 4 |
 | **CesiumAstro** | [Staff Reliability Engineer](https://spacejobs.now/jobs/cesiumastro/staff-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more |  | US persons, or an export license | Dec 2 |

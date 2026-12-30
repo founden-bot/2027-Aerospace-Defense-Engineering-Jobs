@@ -1,11 +1,11 @@
 ---
 title: "Software, data and IT jobs in Virginia for people with experience"
-description: "68 open jobs at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium and others, with stated pay and who may apply. Updated every day."
+description: "66 open jobs at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in Virginia for people with experience
 
-**68 open jobs, most at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium. Updated Dec 29, 2026.** [All of Virginia](../virginia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**66 open jobs, most at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium. Updated Dec 30, 2026.** [All of Virginia](../virginia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
@@ -53,7 +53,6 @@ description: "68 open jobs at Amazon Leo, Lockheed Martin, Northrop Grumman, Iri
 | **HawkEye 360** | [Director, Enterprise IT & Applications](https://spacejobs.now/jobs/hawkeye-360/director-enterprise-it-applications?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $155,000–$200,000/yr | US persons, green card included | Oct 26 |
 | **Lockheed Martin** | [Database Administration Sr - E3](https://spacejobs.now/jobs/lockheed-martin/database-administration-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA and 2 more | $95,900–$178,100/yr | US citizens only | Oct 21 |
 | **L3Harris** | [Lead, Software Engineer](https://spacejobs.now/jobs/l3harris/lead-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA and 4 more |  | US citizens only | Oct 19 |
-| **Planet** | [Senior Data Engineer, GMS Data Team](https://spacejobs.now/jobs/planet/senior-data-engineer-gms-data-team?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA | $142,800–$178,500/yr | Ask about citizenship | Oct 16 |
 | **Lockheed Martin** | [Application Software Engineer - TS/SCI with Poly Required](https://spacejobs.now/jobs/lockheed-martin/application-software-engineer-ts-sci-with-poly-required?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $91,200–$169,400/yr | No citizenship limit stated | Oct 13 |
 | **CACI** | [Network Engineer](https://spacejobs.now/jobs/caci/network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Sterling, VA | $120,800–$265,800/yr | US citizens only | Oct 7 |
 | **CACI** | [Infrastructure/Network Lead](https://spacejobs.now/jobs/caci/infrastructure-network-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Sterling, VA | $120,800–$265,800/yr | US citizens only | Oct 7 |
@@ -68,7 +67,6 @@ description: "68 open jobs at Amazon Leo, Lockheed Martin, Northrop Grumman, Iri
 | **Amazon Leo** | [SAP Production Planning(PP) / Manufacturing Functional](https://spacejobs.now/jobs/amazon-leo/sap-production-planning-pp-manufacturing-functional?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $153,600–$207,800/yr | US persons, green card included | Aug 17 |
 | **Lockheed Martin** | [High Performance Computing (HPC) DevOps Engineer Sr - TS/SCI Poly Required](https://spacejobs.now/jobs/lockheed-martin/high-performance-computing-hpc-devops-engineer-sr-ts-sci-poly-required?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $95,900–$178,100/yr | US citizens only | Aug 14 |
 | **Muon Space** | [Senior Software Engineer, Government Programs](https://spacejobs.now/jobs/muon-space/senior-software-engineer-government-programs?utm_source=github&utm_medium=aerospace-engineering-list) | Northern, VA | $202,000–$225,000/yr | US citizens only | Aug 11 |
-| **Amazon Leo** | [Sr Atlassian Admin Engineer, Amazon Leo Productivity Engineering Application Services (ALPEAS)](https://spacejobs.now/jobs/amazon-leo/sr-atlassian-admin-engineer-amazon-leo-productivity-engineering-application-services?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $135,500–$183,300/yr | US citizens only | Aug 5 |
 | **Anduril** | [Ground Software Engineer, Space](https://spacejobs.now/jobs/anduril/ground-software-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, Virginia and 3 more | $144,000–$222,000/yr | US citizens only | Jul 30 |
 | **Anduril** | [Senior Ground Software Engineer, Space](https://spacejobs.now/jobs/anduril/senior-ground-software-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, Virginia and 3 more | $165,000–$254,000/yr | US citizens only | Jul 30 |
 | **Amazon Leo** | [Systems Development Engineer](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $129,200–$174,800/yr | US persons, green card included | Jun 30 |

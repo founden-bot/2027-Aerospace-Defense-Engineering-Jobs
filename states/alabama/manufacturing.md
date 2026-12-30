@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing and technicians jobs in Alabama for people with experience"
-description: "37 open jobs at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "36 open jobs at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in Alabama for people with experience
 
-**37 open jobs, most at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris. Updated Dec 29, 2026.** [All of Alabama](../alabama.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**36 open jobs, most at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris. Updated Dec 30, 2026.** [All of Alabama](../alabama.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 
@@ -33,7 +33,6 @@ description: "37 open jobs at Lockheed Martin, United Launch Alliance, TriVector
 | **Karman Space & Defense** | [Senior Manufacturing Engineer](https://spacejobs.now/jobs/karman-space-defense/senior-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, Alabama and 1 more |  | US persons, green card included | Nov 12 |
 | **Lockheed Martin** | [Technician Senior](https://spacejobs.now/jobs/lockheed-martin/technician-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $41,900–$77,700/yr | US citizens only | Nov 11 |
 | **Lockheed Martin** | [Manufacturing Support Team Member/Manufacturing Planner - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-manufacturing-planner-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $89,100–$165,500/yr | US citizens only | Nov 10 |
-| **Aerodyne Industries** | [CNC Turning Center Programmer/Machinist (R0174672) (J)](https://spacejobs.now/jobs/aerodyne-industries/cnc-turning-center-programmer-machinist-r0174672-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $50/hr | US citizens only | Nov 10 |
 | **Lockheed Martin** | [Manufacturing Support/Production Scheduler - Level 4](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-production-scheduler-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $89,100–$165,500/yr | US citizens only | Nov 9 |
 | **Beyond Gravity** | [Manufacturing Engineer](https://spacejobs.now/jobs/beyond-gravity/manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Trinity, AL |  | No citizenship limit stated | Nov 9 |
 | **United Launch Alliance** | [Mechanical Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-2?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL |  | US persons, green card included | Nov 8 |

@@ -1,17 +1,19 @@
 ---
 title: "Mechanical, structures and thermal jobs in Texas for people with experience"
-description: "134 open jobs at SpaceX, Firefly Aerospace, Intuitive Machines, Oceaneering and others, with stated pay and who may apply. Updated every day."
+description: "136 open jobs at SpaceX, Firefly Aerospace, Intuitive Machines, Oceaneering and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in Texas for people with experience
 
-**134 open jobs, most at SpaceX, Firefly Aerospace, Intuitive Machines, Oceaneering. Updated Dec 29, 2026.** [All of Texas](../texas.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**136 open jobs, most at SpaceX, Firefly Aerospace, Intuitive Machines, Oceaneering. Updated Dec 30, 2026.** [All of Texas](../texas.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **METECS** | [Terramechanics Engineer](https://spacejobs.now/jobs/metecs/terramechanics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 29 |
+| **SpaceX** | [Fluid Systems Engineer, Solar Cell Factory (Starlink)](https://spacejobs.now/jobs/spacex/fluid-systems-engineer-solar-cell-factory-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 29 |
+| **SpaceX** | [Principal Water Treatment Engineer, Solar Cell Factory (Starlink)](https://spacejobs.now/jobs/spacex/principal-water-treatment-engineer-solar-cell-factory-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 29 |
 | **Firefly Aerospace** | [Space Coast, Florida - Firefly Aerospace Engineering/Skilled Labor HIRING Event February 4-5th, 2027 INVITE ONLY](https://spacejobs.now/jobs/firefly-aerospace/space-coast-florida-firefly-aerospace-engineering-skilled-labor-hiring-event-february-4?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Huntsville, Alabama - Firefly Aerospace Engineering HIRING Event (January 14-15th, 2027 INVITE ONLY)](https://spacejobs.now/jobs/firefly-aerospace/huntsville-alabama-firefly-aerospace-engineering-hiring-event-january-14-15th-2027-invite?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Fluids Engineer III](https://spacejobs.now/jobs/firefly-aerospace/fluids-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Dec 27 |
@@ -84,7 +86,6 @@ description: "134 open jobs at SpaceX, Firefly Aerospace, Intuitive Machines, Oc
 | **Barrios Technology** | [Mechanical Engineer](https://spacejobs.now/jobs/barrios-technology/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **Aerodyne Industries** | [Structural Dynamics Engineer (R0174105) (A)](https://spacejobs.now/jobs/aerodyne-industries/structural-dynamics-engineer-r0174105-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $64,600–$70,000/yr | Ask about citizenship | Nov 9 |
 | **Aerodyne Industries** | [Fracture Control Engineer (R0174099) (A)](https://spacejobs.now/jobs/aerodyne-industries/fracture-control-engineer-r0174099-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $64,600–$110,000/yr | Ask about citizenship | Nov 9 |
-| **Firefly Aerospace** | [Mechanical Engineer II](https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Nov 8 |
 | **SpaceX** | [Fluid Systems Engineer, Starlink Infrastructure](https://spacejobs.now/jobs/spacex/fluid-systems-engineer-starlink-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 6 |
 | **Oceaneering** | [Structural Analyst P3](https://spacejobs.now/jobs/oceaneering/structural-analyst-p3?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Nov 6 |
 | **SpaceX** | [Integration Engineer, Heatshield (Starship)](https://spacejobs.now/jobs/spacex/integration-engineer-heatshield-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 5 |
@@ -93,6 +94,7 @@ description: "134 open jobs at SpaceX, Firefly Aerospace, Intuitive Machines, Oc
 | **METECS** | [Mechanical Engineer](https://spacejobs.now/jobs/metecs/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Nov 2 |
 | **SpaceX** | [Sr. Tooling Designer, Injection Molding](https://spacejobs.now/jobs/spacex/sr-tooling-designer-injection-molding?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 31 |
 | **SpaceX** | [Sr. Thermal Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-thermal-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 30 |
+| **Firefly Aerospace** | [Fluids Engineer II](https://spacejobs.now/jobs/firefly-aerospace/fluids-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **SpaceX** | [Sr. Mechanical Design Engineer, PCB (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/sr-mechanical-design-engineer-pcb-starlink-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 29 |
 | **SpaceX** | [Sr. Fluid Systems Engineer, Solar Cell Factory](https://spacejobs.now/jobs/spacex/sr-fluid-systems-engineer-solar-cell-factory?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 28 |
 | **Oceaneering** | [Mechanical Engineer III](https://spacejobs.now/jobs/oceaneering/mechanical-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Oct 28 |
@@ -100,9 +102,9 @@ description: "134 open jobs at SpaceX, Firefly Aerospace, Intuitive Machines, Oc
 | **SpaceX** | [Sr. Fluids Systems Engineer, Production (Starship)](https://spacejobs.now/jobs/spacex/sr-fluids-systems-engineer-production-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 27 |
 | **Firefly Aerospace** | [Analysis Engineer III](https://spacejobs.now/jobs/firefly-aerospace/analysis-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 27 |
 | **E-Space** | [Senior Structural Dynamics Analyst, Deployable Antenna Structures](https://spacejobs.now/jobs/e-space/senior-structural-dynamics-analyst-deployable-antenna-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX | $140,000–$210,000/yr | No visa sponsorship | Oct 22 |
-| **Firefly Aerospace** | [Fluids Engineer II](https://spacejobs.now/jobs/firefly-aerospace/fluids-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 22 |
 | **Firefly Aerospace** | [Analysis Engineer II/III (Spacecraft Structures)](https://spacejobs.now/jobs/firefly-aerospace/analysis-engineer-ii-iii-spacecraft-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 22 |
 | **SpaceX** | [Field Engineer (Gas/Steam Turbines)](https://spacejobs.now/jobs/spacex/field-engineer-gas-steam-turbines?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 21 |
+| **Firefly Aerospace** | [Mechanical Engineer II](https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 21 |
 | **Firefly Aerospace** | [Mechanisms Engineer III (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/mechanisms-engineer-iii-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Mechanical Engineer III - Payload](https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-iii-payload?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Manager, Engineering](https://spacejobs.now/jobs/firefly-aerospace/manager-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | No citizenship limit stated | Oct 20 |

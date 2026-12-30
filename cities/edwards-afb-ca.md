@@ -5,7 +5,7 @@ description: "5 open jobs at Sierra Lobo and others, with stated pay and who may
 
 # Experienced aerospace and defense engineering jobs in Edwards AFB, CA
 
-**5 open jobs, most at Sierra Lobo. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**5 open jobs, most at Sierra Lobo. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

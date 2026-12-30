@@ -5,7 +5,7 @@ description: "19 open jobs at Virgin Galactic and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Truth or Consequences, NM
 
-**19 open jobs, most at Virgin Galactic. Updated Dec 29, 2026.** [All of New Mexico](../states/new-mexico.md).
+**19 open jobs, most at Virgin Galactic. Updated Dec 30, 2026.** [All of New Mexico](../states/new-mexico.md).
 
 [The whole list](../README.md)
 

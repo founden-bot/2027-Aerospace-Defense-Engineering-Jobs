@@ -1,20 +1,22 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Connecticut"
-description: "43 open jobs at Enjet Aero, CACI, SpaceX, RTX and others, with stated pay and who may apply. Updated every day."
+description: "45 open jobs at Enjet Aero, CACI, SpaceX, RTX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Connecticut
 
-**43 open jobs, most at Enjet Aero, CACI, SpaceX, RTX. Updated Dec 29, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Connecticut](https://spacejobs.now/states/connecticut?utm_source=github&utm_medium=aerospace-engineering-list).
+**45 open jobs, most at Enjet Aero, CACI, SpaceX, RTX. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Connecticut](https://spacejobs.now/states/connecticut?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Manufacturing and technicians](../states/connecticut/manufacturing.md) (20), [Quality and mission assurance](../states/connecticut/quality-safety.md) (11), [Mechanical, structures and thermal](../states/connecticut/mechanical-structures.md) (6)
+**By specialty:** [Manufacturing and technicians](../states/connecticut/manufacturing.md) (22), [Quality and mission assurance](../states/connecticut/quality-safety.md) (11), [Mechanical, structures and thermal](../states/connecticut/mechanical-structures.md) (6)
 
-**By city:** [Bloomfield, CT](../cities/bloomfield-ct.md) (16), [Danbury, CT](../cities/danbury-ct.md) (15), [Manchester, CT](../cities/manchester-ct.md) (5)
+**By city:** [Danbury, CT](../cities/danbury-ct.md) (17), [Bloomfield, CT](../cities/bloomfield-ct.md) (16), [Manchester, CT](../cities/manchester-ct.md) (5)
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **CACI** | [Optician](https://spacejobs.now/jobs/caci/optician?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,800–$83,500/yr | No citizenship limit stated | Dec 29 |
+| **CACI** | [CNC Machinist](https://spacejobs.now/jobs/caci/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,400–$82,600/yr |  | Dec 29 |
 | **CACI** | [CAD Drafter / Designer](https://spacejobs.now/jobs/caci/cad-drafter-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $94,400–$198,200/yr | No citizenship limit stated | Dec 23 |
 | **Enjet Aero** | [CNC Machinist 3rd Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25–$40/hr | No citizenship limit stated | Dec 21 |
 | **Enjet Aero** | [CNC Milling Machinist](https://spacejobs.now/jobs/enjet-aero/cnc-milling-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT and 1 more | $25–$40/hr | No citizenship limit stated | Dec 21 |

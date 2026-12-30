@@ -5,7 +5,7 @@ description: "7 open jobs at Busek, Enjet Aero, Redwire, Revolution Space and ot
 
 # Quality and mission assurance jobs in Massachusetts for people with experience
 
-**7 open jobs, most at Busek, Enjet Aero, Redwire, Revolution Space. Updated Dec 29, 2026.** [All of Massachusetts](../massachusetts.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**7 open jobs, most at Busek, Enjet Aero, Redwire, Revolution Space. Updated Dec 30, 2026.** [All of Massachusetts](../massachusetts.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

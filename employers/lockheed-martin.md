@@ -1,13 +1,13 @@
 ---
 title: "Lockheed Martin: open jobs for engineers and technicians with experience"
-description: "582 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "579 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Lockheed Martin: open jobs for engineers and technicians with experience
 
-**582 open jobs, most at Lockheed Martin. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=aerospace-engineering-list).
+**579 open jobs, most at Lockheed Martin. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=aerospace-engineering-list).
 
-[The whole list](../README.md) | Jobs 1 to 313 of 582 | Part 1, [2](lockheed-martin-2.md)
+[The whole list](../README.md) | Jobs 1 to 313 of 579 | Part 1, [2](lockheed-martin-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -139,7 +139,6 @@ description: "582 open jobs at Lockheed Martin and others, with stated pay and w
 | **Lockheed Martin** | [Satellite Mission Analysis SR - Data Scientist - E3](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-analysis-sr-data-scientist-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Dec 10 |
 | **Lockheed Martin** | [Satellite Mission Engr Sr - E3](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Grand Forks, ND and 4 more | $76,700–$178,100/yr | US citizens only | Dec 10 |
 | **Lockheed Martin** | [Information Systems Security Officer - E4 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e4-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 1 more | $104,900–$219,100/yr | No citizenship limit stated | Dec 10 |
-| **Lockheed Martin** | [Aeronautical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/aeronautical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $79,300–$147,300/yr | US citizens only | Dec 9 |
 | **Lockheed Martin** | [Electronics Engineer III, Interim Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-interim-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hill AFB, UT | $85,300–$158,300/yr | US citizens only | Dec 9 |
 | **Lockheed Martin** | [Electronics Engineering Aide Spec - N3](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-aide-spec-n3?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $57,800–$107,400/yr | US citizens only | Dec 9 |
 | **Lockheed Martin** | [Project Engineer - Lab Manager](https://spacejobs.now/jobs/lockheed-martin/project-engineer-lab-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $65,500–$121,700/yr | No citizenship limit stated | Dec 9 |
@@ -324,3 +323,4 @@ description: "582 open jobs at Lockheed Martin and others, with stated pay and w
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $118,000–$219,100/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-staff-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | US citizens only | Nov 5 |
+| **Lockheed Martin** | [Systems Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $118,000–$219,100/yr | US citizens only | Nov 5 |

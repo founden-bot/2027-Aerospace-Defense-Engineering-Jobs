@@ -1,11 +1,11 @@
 ---
 title: "E-Space: open jobs for engineers and technicians with experience"
-description: "85 open jobs at E-Space and others, with stated pay and who may apply. Updated every day."
+description: "84 open jobs at E-Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # E-Space: open jobs for engineers and technicians with experience
 
-**85 open jobs, most at E-Space. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/e-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**84 open jobs, most at E-Space. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/e-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -79,7 +79,6 @@ description: "85 open jobs at E-Space and others, with stated pay and who may ap
 | **E-Space** | [Electrical Engineering Lab Technician](https://spacejobs.now/jobs/e-space/electrical-engineering-lab-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $80,000–$100,000/yr | No visa sponsorship | Apr 2 |
 | **E-Space** | [Staff Harness & Interconnect Engineer](https://spacejobs.now/jobs/e-space/staff-harness-interconnect-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$220,000/yr | No visa sponsorship | Mar 18 |
 | **E-Space** | [Senior Antenna Design Engineer - Phased Array Antenna & RF Front-End Electronics](https://spacejobs.now/jobs/e-space/senior-antenna-design-engineer-phased-array-antenna-rf-front-end-electronics?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Jan 2026 |
-| **E-Space** | [ASIC Verification Engineer](https://spacejobs.now/jobs/e-space/asic-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $140,000–$210,000/yr | No visa sponsorship | Jan 2026 |
 | **E-Space** | [Senior PCB Layout Engineer](https://spacejobs.now/jobs/e-space/senior-pcb-layout-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$200,000/yr | No visa sponsorship | Jan 2026 |
 | **E-Space** | [PLC Programmer/Controls and Power Systems Engineer](https://spacejobs.now/jobs/e-space/plc-programmer-controls-and-power-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Jan 2026 |
 | **E-Space** | [Chemical Process Engineer - Thin Film](https://spacejobs.now/jobs/e-space/chemical-process-engineer-thin-film?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Jan 2026 |

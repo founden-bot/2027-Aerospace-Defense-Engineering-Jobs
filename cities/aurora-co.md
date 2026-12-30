@@ -1,16 +1,20 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Aurora, CO"
-description: "48 open jobs at Northrop Grumman, RTX, SciTec, Stellar Solutions and others, with stated pay and who may apply. Updated every day."
+description: "52 open jobs at Northrop Grumman, RTX, Booz Allen Hamilton, SciTec and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Aurora, CO
 
-**48 open jobs, most at Northrop Grumman, RTX, SciTec, Stellar Solutions. Updated Dec 29, 2026.** [All of Colorado](../states/colorado.md).
+**52 open jobs, most at Northrop Grumman, RTX, Booz Allen Hamilton, SciTec. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Solution Architect, Lead](https://spacejobs.now/jobs/booz-allen/solution-architect-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Data Analyst, Lead](https://spacejobs.now/jobs/booz-allen/data-analyst-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
 | **SciTec** | [Associate / Staff Mission Data Analyst (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-mission-data-analyst-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, Colorado and 1 more | $88,000–$127,000/yr | US citizens only | Dec 22 |
 | **Northrop Grumman** | [Systems Engineer - Level 7](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-7?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $217,500–$326,000/yr | US citizens only | Dec 18 |
 | **Northrop Grumman** | [Systems Engineer Lead - Level 4](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-lead-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $147,500–$221,000/yr | US citizens only | Dec 18 |

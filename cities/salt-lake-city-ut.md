@@ -5,7 +5,7 @@ description: "9 open jobs at Karman Space & Defense, L3Harris, Northrop Grumman 
 
 # Experienced aerospace and defense engineering jobs in Salt Lake City, UT
 
-**9 open jobs, most at Karman Space & Defense, L3Harris, Northrop Grumman. Updated Dec 29, 2026.** [All of Utah](../states/utah.md).
+**9 open jobs, most at Karman Space & Defense, L3Harris, Northrop Grumman. Updated Dec 30, 2026.** [All of Utah](../states/utah.md).
 
 [The whole list](../README.md)
 

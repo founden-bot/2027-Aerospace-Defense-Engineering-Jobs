@@ -5,7 +5,7 @@ description: "31 open jobs at Lockheed Martin, United Launch Alliance, Bastion T
 
 # Quality and mission assurance jobs in Alabama for people with experience
 
-**31 open jobs, most at Lockheed Martin, United Launch Alliance, Bastion Technologies, L3Harris. Updated Dec 29, 2026.** [All of Alabama](../alabama.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**31 open jobs, most at Lockheed Martin, United Launch Alliance, Bastion Technologies, L3Harris. Updated Dec 30, 2026.** [All of Alabama](../alabama.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

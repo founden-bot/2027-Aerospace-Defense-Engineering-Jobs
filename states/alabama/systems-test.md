@@ -5,7 +5,7 @@ description: "23 open jobs at Lockheed Martin, TriVector Services, Aerodyne Indu
 
 # Systems, integration and test jobs in Alabama for people with experience
 
-**23 open jobs, most at Lockheed Martin, TriVector Services, Aerodyne Industries, Northrop Grumman. Updated Dec 29, 2026.** [All of Alabama](../alabama.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**23 open jobs, most at Lockheed Martin, TriVector Services, Aerodyne Industries, Northrop Grumman. Updated Dec 30, 2026.** [All of Alabama](../alabama.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

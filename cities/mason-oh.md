@@ -5,7 +5,7 @@ description: "13 open jobs at Rocketdyne, L3Harris and others, with stated pay a
 
 # Experienced aerospace and defense engineering jobs in Mason, OH
 
-**13 open jobs, most at Rocketdyne, L3Harris. Updated Dec 29, 2026.** [All of Ohio](../states/ohio.md).
+**13 open jobs, most at Rocketdyne, L3Harris. Updated Dec 30, 2026.** [All of Ohio](../states/ohio.md).
 
 [The whole list](../README.md)
 

@@ -1,17 +1,16 @@
 ---
 title: "Lockheed Martin: open jobs for engineers and technicians with experience, part 2"
-description: "582 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "579 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Lockheed Martin: open jobs for engineers and technicians with experience, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 314 to 582 of 582 | Part [1](lockheed-martin.md), 2
+[The whole list](../README.md) | Jobs 314 to 579 of 579 | Part [1](lockheed-martin.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [Systems Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $118,000–$219,100/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Electronics Engineer III, Avionics Testing](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-avionics-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Circuit Design Engineer III, Avionics](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $110,300–$227,600/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Technician - Calibration Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-calibration-sr-n2?utm_source=github&utm_medium=aerospace-engineering-list) | MS | $41,900–$77,700/yr | US citizens only | Nov 5 |
@@ -46,7 +45,7 @@ Updated Dec 29, 2026.
 | **Lockheed Martin** | [Dev Sec Engineering Sr - E3](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 6 more | $110,300–$227,600/yr | US citizens only | Oct 31 |
 | **Lockheed Martin** | [Senior Software Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Severn, MD and 2 more | $110,300–$309,900/yr | US citizens only | Oct 30 |
 | **Lockheed Martin** | [Quantum Opto-electronics Research Manager](https://spacejobs.now/jobs/lockheed-martin/quantum-opto-electronics-research-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Louisville, CO | $166,900–$309,900/yr | US citizens only | Oct 30 |
-| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 2 more | $135,700–$280,000/yr | US citizens only | Oct 30 |
+| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 2 more | $150,800–$280,000/yr | US citizens only | Oct 30 |
 | **Lockheed Martin** | [Systems Engineering Field Tech Support Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-field-tech-support-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 1 more | $72,500–$134,600/yr | US citizens only | Oct 30 |
 | **Lockheed Martin** | [Electronics Engineering Manager](https://spacejobs.now/jobs/lockheed-martin/electronics-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | US citizens only | Oct 30 |
 | **Lockheed Martin** | [Electronics Engineer V](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-v?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 1 more | $129,000–$239,600/yr | US citizens only | Oct 30 |
@@ -138,7 +137,6 @@ Updated Dec 29, 2026.
 | **Lockheed Martin** | [Environmental Health & Safety Engineer](https://spacejobs.now/jobs/lockheed-martin/environmental-health-safety-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $59,900–$111,300/yr | US citizens only | Oct 13 |
 | **Lockheed Martin** | [Environmental Health & Safety Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/environmental-health-safety-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $59,900–$111,300/yr | US citizens only | Oct 12 |
 | **Lockheed Martin** | [Technician - Process Sr - Level 2](https://spacejobs.now/jobs/lockheed-martin/technician-process-sr-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $47,100–$87,500/yr | No citizenship limit stated | Oct 12 |
-| **Lockheed Martin** | [Data Scientist Sr - E3](https://spacejobs.now/jobs/lockheed-martin/data-scientist-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $110,300–$204,900/yr | Ask about citizenship | Oct 9 |
 | **Lockheed Martin** | [Industrial Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $79,300–$147,300/yr | US citizens only | Oct 8 |
 | **Lockheed Martin** | [Systems Engineer-IT Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 1 more | $118,000–$219,100/yr | No citizenship limit stated | Oct 8 |
 | **Lockheed Martin** | [Laser Electro-Optical Eng Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/laser-electro-optical-eng-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Louisville, CO | $166,900–$309,900/yr | US citizens only | Oct 8 |
@@ -160,7 +158,6 @@ Updated Dec 29, 2026.
 | **Lockheed Martin** | [Systems Architect Prin - E6](https://spacejobs.now/jobs/lockheed-martin/systems-architect-prin-e6?utm_source=github&utm_medium=aerospace-engineering-list) | Highlands Ranch, CO and 3 more | $205,300–$381,300/yr | US citizens only | Oct 7 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $79,300–$147,300/yr | US citizens only | Oct 7 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 4](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | US citizens only | Oct 7 |
-| **Lockheed Martin** | [Development Engineering Lead V](https://spacejobs.now/jobs/lockheed-martin/development-engineering-lead-v?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $145,100–$269,500/yr | US citizens only | Oct 6 |
 | **Lockheed Martin** | [Senior RF Engineer Sr (Level III) - Top Secret clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-sr-level-iii-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Oct 6 |
 | **Lockheed Martin** | [Senior RF Engineer (Level III) - Top Secret clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-level-iii-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Oct 6 |
 | **Lockheed Martin** | [Inspector Spec - N3](https://spacejobs.now/jobs/lockheed-martin/inspector-spec-n3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $56,600–$105,000/yr | US citizens only | Oct 6 |

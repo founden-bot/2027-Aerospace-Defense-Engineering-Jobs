@@ -5,7 +5,7 @@ description: "18 open jobs at Beyond Reach Labs, Frontgrade Technologies, SpaceX
 
 # Manufacturing and technicians jobs in New York for people with experience
 
-**18 open jobs, most at Beyond Reach Labs, Frontgrade Technologies, SpaceX, L3Harris. Updated Dec 29, 2026.** [All of New York](../new-york.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**18 open jobs, most at Beyond Reach Labs, Frontgrade Technologies, SpaceX, L3Harris. Updated Dec 30, 2026.** [All of New York](../new-york.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

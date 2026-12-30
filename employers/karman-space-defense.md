@@ -1,11 +1,11 @@
 ---
 title: "Karman Space & Defense: open jobs for engineers and technicians with experience"
-description: "74 open jobs at Karman Space & Defense and others, with stated pay and who may apply. Updated every day."
+description: "73 open jobs at Karman Space & Defense and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Karman Space & Defense: open jobs for engineers and technicians with experience
 
-**74 open jobs, most at Karman Space & Defense. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/karman-space-defense?utm_source=github&utm_medium=aerospace-engineering-list).
+**73 open jobs, most at Karman Space & Defense. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/karman-space-defense?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -21,7 +21,7 @@ description: "74 open jobs at Karman Space & Defense and others, with stated pay
 | **Karman Space & Defense** | [CNC Machinist (VTL) - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-vtl-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $30–$45/hr | No citizenship limit stated | Dec 11 |
 | **Karman Space & Defense** | [Electrical Engineer II](https://spacejobs.now/jobs/karman-space-defense/electrical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $105,000–$130,000/yr | US citizens only | Dec 10 |
 | **Karman Space & Defense** | [Machine Shop Quality Inspector](https://spacejobs.now/jobs/karman-space-defense/machine-shop-quality-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $30–$40/hr | US citizens only | Dec 10 |
-| **Karman Space & Defense** | [Machine Shop Helper - 2nd Shift Weekend](https://spacejobs.now/jobs/karman-space-defense/machine-shop-helper-2nd-shift-weekend?utm_source=github&utm_medium=aerospace-engineering-list) | Corona, California | $19–$24/hr | No citizenship limit stated | Dec 9 |
+| **Karman Space & Defense** | [Machine Shop Assistant - 2nd Shift Weekend](https://spacejobs.now/jobs/karman-space-defense/machine-shop-assistant-2nd-shift-weekend?utm_source=github&utm_medium=aerospace-engineering-list) | Corona, California | $19–$24/hr | No citizenship limit stated | Dec 9 |
 | **Karman Space & Defense** | [Test Engineer II](https://spacejobs.now/jobs/karman-space-defense/test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $110,000–$135,000/yr | US citizens only | Dec 9 |
 | **Karman Space & Defense** | [CNC Machine Maintenance Technician](https://spacejobs.now/jobs/karman-space-defense/cnc-machine-maintenance-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Corona, California | $35–$40/hr | No citizenship limit stated | Dec 4 |
 | **Karman Space & Defense** | [CNC 5 Axis Machinist - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-5-axis-machinist-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Corona, California and 1 more | $30–$45/hr | No citizenship limit stated | Dec 4 |
@@ -61,7 +61,6 @@ description: "74 open jobs at Karman Space & Defense and others, with stated pay
 | **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California and 1 more | $30–$50/hr | US citizens only | Nov 12 |
 | **Karman Space & Defense** | [CNC Programmer - Supervisor](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer-supervisor?utm_source=github&utm_medium=aerospace-engineering-list) | Huntington Beach, California | $100,000–$135,000/yr | No citizenship limit stated | Nov 12 |
 | **Karman Space & Defense** | [Composites Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/composites-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $165,000–$220,000/yr | US citizens only | Nov 12 |
-| **Karman Space & Defense** | [Deburr Technician](https://spacejobs.now/jobs/karman-space-defense/deburr-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Wilsonville, Oregon |  | No citizenship limit stated | Nov 12 |
 | **Karman Space & Defense** | [Deburr Technician - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/deburr-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $24–$34/hr | No citizenship limit stated | Nov 12 |
 | **Karman Space & Defense** | [Design Engineer II](https://spacejobs.now/jobs/karman-space-defense/design-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $110,000–$135,000/yr | US citizens only | Nov 12 |
 | **Karman Space & Defense** | [Design Engineer III](https://spacejobs.now/jobs/karman-space-defense/design-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $120,000–$150,000/yr | US citizens only | Nov 12 |

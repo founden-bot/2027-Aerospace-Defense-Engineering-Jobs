@@ -1,16 +1,21 @@
 ---
 title: "Manufacturing and technicians jobs in Arizona for people with experience"
-description: "15 open jobs at Northrop Grumman, Solestial, Viasat, Virgin Galactic and others, with stated pay and who may apply. Updated every day."
+description: "20 open jobs at Rocket Lab, Northrop Grumman, Solestial, Viasat and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in Arizona for people with experience
 
-**15 open jobs, most at Northrop Grumman, Solestial, Viasat, Virgin Galactic. Updated Dec 29, 2026.** [All of Arizona](../arizona.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**20 open jobs, most at Rocket Lab, Northrop Grumman, Solestial, Viasat. Updated Dec 30, 2026.** [All of Arizona](../arizona.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Senior Manufacturing Engineer I – Solar Array](https://spacejobs.now/jobs/rocket-lab/senior-manufacturing-engineer-i-solar-array?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ |  | US persons, or an export license | Dec 29 |
+| **Rocket Lab** | [Senior Manufacturing Engineer II – Factory & Capital Equipment](https://spacejobs.now/jobs/rocket-lab/senior-manufacturing-engineer-ii-factory-capital-equipment?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ |  | US persons, or an export license | Dec 29 |
+| **Rocket Lab** | [Senior Manufacturing Engineer I - Electric Propulsion](https://spacejobs.now/jobs/rocket-lab/senior-manufacturing-engineer-i-electric-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ |  | US persons, or an export license | Dec 29 |
+| **Rocket Lab** | [Lead Manufacturing Engineer – Structures & Mechanical](https://spacejobs.now/jobs/rocket-lab/lead-manufacturing-engineer-structures-mechanical?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ |  | US persons, or an export license | Dec 29 |
+| **Rocket Lab** | [Lead Manufacturing Engineer - Integration & Test](https://spacejobs.now/jobs/rocket-lab/lead-manufacturing-engineer-integration-test?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ |  | US persons, or an export license | Dec 29 |
 | **Northrop Grumman** | [Principal/Engineer Manufacturing (Level 2 or 3)](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-manufacturing-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $74,000–$111,000/yr | US citizens only | Dec 17 |
 | **Solestial** | [Fabrication Technician – Wet Process Equipment](https://spacejobs.now/jobs/solestial/fabrication-technician-wet-process-equipment?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ |  | No citizenship limit stated | Dec 16 |
 | **Planet** | [Senior Manufacturing Production Manager, Optical Payloads](https://spacejobs.now/jobs/planet/senior-manufacturing-production-manager-optical-payloads?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ | $142,800–$178,500/yr | Ask about citizenship | Dec 10 |

@@ -1,16 +1,17 @@
 ---
 title: "Systems, integration and test jobs in Massachusetts for people with experience"
-description: "20 open jobs at MIT Lincoln Laboratory, L3Harris, General Atomics, Redwire and others, with stated pay and who may apply. Updated every day."
+description: "21 open jobs at MIT Lincoln Laboratory, L3Harris, General Atomics, Redwire and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Massachusetts for people with experience
 
-**20 open jobs, most at MIT Lincoln Laboratory, L3Harris, General Atomics, Redwire. Updated Dec 29, 2026.** [All of Massachusetts](../massachusetts.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**21 open jobs, most at MIT Lincoln Laboratory, L3Harris, General Atomics, Redwire. Updated Dec 30, 2026.** [All of Massachusetts](../massachusetts.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Tomorrow.io** | [Verification & Validation Senior Engineer](https://spacejobs.now/jobs/tomorrow-io/verification-validation-senior-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boston, Massachusetts | $160,000–$180,000/yr |  | Dec 29 |
 | **General Atomics** | [Senior Project Engineer](https://spacejobs.now/jobs/general-atomics/senior-project-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Acton, MA | $130,500–$228,375/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Lead Systems Integration and Test Engineer](https://spacejobs.now/jobs/general-atomics/lead-systems-integration-and-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Acton, MA | $118,500–$207,750/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Aerospace Vibration Assembly, Integration & Test Engineer](https://spacejobs.now/jobs/general-atomics/aerospace-vibration-assembly-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Acton, MA | $90,500–$155,375/yr | US citizens only | Dec 27 |

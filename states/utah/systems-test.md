@@ -5,7 +5,7 @@ description: "12 open jobs at Northrop Grumman, Space Dynamics Laboratory, L3Har
 
 # Systems, integration and test jobs in Utah for people with experience
 
-**12 open jobs, most at Northrop Grumman, Space Dynamics Laboratory, L3Harris, Lockheed Martin. Updated Dec 29, 2026.** [All of Utah](../utah.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**12 open jobs, most at Northrop Grumman, Space Dynamics Laboratory, L3Harris, Lockheed Martin. Updated Dec 30, 2026.** [All of Utah](../utah.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

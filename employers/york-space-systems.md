@@ -1,11 +1,11 @@
 ---
 title: "York Space Systems: open jobs for engineers and technicians with experience"
-description: "50 open jobs at York Space Systems and others, with stated pay and who may apply. Updated every day."
+description: "49 open jobs at York Space Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # York Space Systems: open jobs for engineers and technicians with experience
 
-**50 open jobs, most at York Space Systems. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/york-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
+**49 open jobs, most at York Space Systems. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/york-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -39,7 +39,6 @@ description: "50 open jobs at York Space Systems and others, with stated pay and
 | **York Space Systems** | [Sr Software Engineer, Embedded Flight Software](https://spacejobs.now/jobs/york-space-systems/sr-software-engineer-embedded-flight-software?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $145,000–$245,000/yr | US citizens only | Nov 3 |
 | **York Space Systems** | [Propulsion Engineer Senior](https://spacejobs.now/jobs/york-space-systems/propulsion-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $115,000–$180,000/yr | US citizens only | Nov 3 |
 | **York Space Systems** | [Industrial Engineer III](https://spacejobs.now/jobs/york-space-systems/industrial-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $140,000–$160,000/yr | US citizens only | Oct 27 |
-| **York Space Systems** | [Test Equipment Maintenance Technician](https://spacejobs.now/jobs/york-space-systems/test-equipment-maintenance-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $32–$45/hr | US citizens only | Oct 15 |
 | **York Space Systems** | [Industrial Engineer II](https://spacejobs.now/jobs/york-space-systems/industrial-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $95,000–$136,000/yr | US citizens only | Oct 15 |
 | **York Space Systems** | [Flight Dynamics Engineer](https://spacejobs.now/jobs/york-space-systems/flight-dynamics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $115,000–$180,000/yr | US citizens only | Oct 13 |
 | **York Space Systems** | [Senior Site Reliability Engineer](https://spacejobs.now/jobs/york-space-systems/senior-site-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $145,000–$220,000/yr | US persons, green card included | Oct 13 |

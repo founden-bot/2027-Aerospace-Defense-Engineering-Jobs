@@ -1,16 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Chantilly, VA"
-description: "52 open jobs at Elveo Mobile, Anduril, Redwire, Stellar Solutions and others, with stated pay and who may apply. Updated every day."
+description: "54 open jobs at Elveo Mobile, Anduril, Redwire, Booz Allen Hamilton and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Chantilly, VA
 
-**52 open jobs, most at Elveo Mobile, Anduril, Redwire, Stellar Solutions. Updated Dec 29, 2026.** [All of Virginia](../states/virginia.md).
+**54 open jobs, most at Elveo Mobile, Anduril, Redwire, Booz Allen Hamilton. Updated Dec 30, 2026.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Data Scientist](https://spacejobs.now/jobs/booz-allen/data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Astrodynamics Aerospace Engineer, Lead](https://spacejobs.now/jobs/booz-allen/astrodynamics-aerospace-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $112,800–$257,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Software Engineer](https://spacejobs.now/jobs/booz-allen/software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA and 1 more | $69,400–$158,000/yr | US citizens only | Dec 27 |
 | **Rocket Lab** | [Principal Embedded Software Engineer](https://spacejobs.now/jobs/rocket-lab/principal-embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA and 1 more |  | US citizens only | Dec 22 |
 | **Leidos** | [Satellite Communications Engineer](https://spacejobs.now/jobs/leidos/satellite-communications-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $135,250–$244,400/yr | US citizens only | Dec 22 |

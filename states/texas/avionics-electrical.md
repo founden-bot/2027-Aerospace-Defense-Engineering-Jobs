@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical jobs in Texas for people with experience"
-description: "80 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
+description: "81 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Texas for people with experience
 
-**80 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries. Updated Dec 29, 2026.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**81 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries. Updated Dec 30, 2026.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
@@ -19,6 +19,7 @@ description: "80 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne I
 | **Firefly Aerospace** | [Wire Harness Electrical Engineer II](https://spacejobs.now/jobs/firefly-aerospace/wire-harness-electrical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Senior Hardware Design Engineer](https://spacejobs.now/jobs/firefly-aerospace/senior-hardware-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Manager, Electrical Engineering](https://spacejobs.now/jobs/firefly-aerospace/manager-electrical-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
+| **Firefly Aerospace** | [FPGA Design Engineer II](https://spacejobs.now/jobs/firefly-aerospace/fpga-design-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Chief Engineer - Electrical Engineering](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-electrical-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Aerodyne Industries** | [Avionics Systems Engineer for MBSE (R0179027) (A)](https://spacejobs.now/jobs/aerodyne-industries/avionics-systems-engineer-for-mbse-r0179027-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500+/yr | US persons, green card included | Dec 23 |
 | **Aerodyne Industries** | [Avionics Systems Engineer for Trade Study (R0179024) (A)](https://spacejobs.now/jobs/aerodyne-industries/avionics-systems-engineer-for-trade-study-r0179024-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500+/yr | US persons, green card included | Dec 22 |
@@ -59,13 +60,13 @@ description: "80 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne I
 | **CesiumAstro** | [Senior Electrical Engineer – Satellite C&DH Subsystem - $10K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/senior-electrical-engineer-satellite-c-dh-subsystem-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 2 more |  | US persons, or an export license | Nov 3 |
 | **CACI** | [NASA Electrical, Electronic, and Electromechanical (EEE) Parts Engineer](https://spacejobs.now/jobs/caci/nasa-electrical-electronic-and-electromechanical-eee-parts-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Oct 30 |
 | **Oceaneering** | [Electrical Engineer II](https://spacejobs.now/jobs/oceaneering/electrical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Oct 30 |
+| **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | No citizenship limit stated | Oct 29 |
 | **Firefly Aerospace** | [Electrical Engineer - Spacecraft Avionics II / III](https://spacejobs.now/jobs/firefly-aerospace/electrical-engineer-spacecraft-avionics-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 29 |
 | **SpaceX** | [Sr. Electrical Design Engineer (PE)](https://spacejobs.now/jobs/spacex/sr-electrical-design-engineer-pe?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 26 |
 | **SpaceX** | [Power Systems Engineer, Launch Pad (Starship)](https://spacejobs.now/jobs/spacex/power-systems-engineer-launch-pad-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 26 |
 | **SpaceX** | [Sr. IC Package Design Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-ic-package-design-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more |  | US persons, or an export license | Oct 23 |
 | **Firefly Aerospace** | [Spacecraft Electrical Engineer - Radiation Effects](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-electrical-engineer-radiation-effects?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Instrumentation & Controls Manager Engineering GSE](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-manager-engineering-gse?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
-| **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | No citizenship limit stated | Oct 20 |
 | **CesiumAstro** | [Staff Power Electronics Engineer - $10K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/staff-power-electronics-engineer-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more |  | US persons, or an export license | Oct 19 |
 | **SpaceX** | [PCB Designer (Starmind)](https://spacejobs.now/jobs/spacex/pcb-designer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 14 |
 | **CesiumAstro** | [Wire Harness Design Engineer II](https://spacejobs.now/jobs/cesiumastro/wire-harness-design-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Oct 9 |

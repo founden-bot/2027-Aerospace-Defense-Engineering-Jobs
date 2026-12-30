@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Santa Clara, CA"
-description: "61 open jobs at E-Space and others, with stated pay and who may apply. Updated every day."
+description: "60 open jobs at E-Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Santa Clara, CA
 
-**61 open jobs, most at E-Space. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**60 open jobs, most at E-Space. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
@@ -59,7 +59,6 @@ description: "61 open jobs at E-Space and others, with stated pay and who may ap
 | **E-Space** | [Senior AI / Embedded ML Engineer](https://spacejobs.now/jobs/e-space/senior-ai-embedded-ml-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$225,000/yr | No visa sponsorship | Apr 16 |
 | **E-Space** | [Electrical Engineering Lab Technician](https://spacejobs.now/jobs/e-space/electrical-engineering-lab-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $80,000–$100,000/yr | No visa sponsorship | Apr 2 |
 | **E-Space** | [Staff Harness & Interconnect Engineer](https://spacejobs.now/jobs/e-space/staff-harness-interconnect-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$220,000/yr | No visa sponsorship | Mar 18 |
-| **E-Space** | [ASIC Verification Engineer](https://spacejobs.now/jobs/e-space/asic-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $140,000–$210,000/yr | No visa sponsorship | Jan 2026 |
 | **E-Space** | [Senior PCB Layout Engineer](https://spacejobs.now/jobs/e-space/senior-pcb-layout-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$200,000/yr | No visa sponsorship | Jan 2026 |
 | **E-Space** | [Staff Satellite Electrical Engineer – Mixed Signal Circuits](https://spacejobs.now/jobs/e-space/staff-satellite-electrical-engineer-mixed-signal-circuits?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $120,000–$200,000/yr | No visa sponsorship | Oct 2025 |
 | **E-Space** | [Staff Electrical Engineer – Test Systems](https://spacejobs.now/jobs/e-space/staff-electrical-engineer-test-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA |  | No visa sponsorship | Sep 2025 |

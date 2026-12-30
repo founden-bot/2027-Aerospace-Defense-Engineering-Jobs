@@ -5,7 +5,7 @@ description: "23 open jobs at Logos Space and others, with stated pay and who ma
 
 # Logos Space: open jobs for engineers and technicians with experience
 
-**23 open jobs, most at Logos Space. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/logos-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**23 open jobs, most at Logos Space. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/logos-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance jobs in Washington for people with experience"
-description: "43 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and others, with stated pay and who may apply. Updated every day."
+description: "44 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Washington for people with experience
 
-**43 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Stoke Space. Updated Dec 29, 2026.** [All of Washington](../washington.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**44 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Stoke Space. Updated Dec 30, 2026.** [All of Washington](../washington.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
@@ -27,7 +27,7 @@ description: "43 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and ot
 | **Stoke Space** | [NDT Inspector - Radiography](https://spacejobs.now/jobs/stoke-space/ndt-inspector-radiography?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $26.25–$60.17/hr | US persons, green card included | Nov 17 |
 | **Rocketdyne** | [Senior Quality Engineer](https://spacejobs.now/jobs/rocketdyne/senior-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $120,000–$140,000/yr | No citizenship limit stated | Nov 17 |
 | **Amazon Leo** | [Senior Security Compliance Specialist, Amazon Leo Security Assurance](https://spacejobs.now/jobs/amazon-leo/senior-security-compliance-specialist-amazon-leo-security-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington and 1 more | $119,300–$208,900/yr | US persons, green card included | Nov 17 |
-| **SpaceX** | [Quality Inspector - Starlink Aviation](https://spacejobs.now/jobs/spacex/quality-inspector-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $27.00–$33.00/hr | US persons, or an export license | Nov 16 |
+| **SpaceX** | [Quality Inspector - Starlink Aviation](https://spacejobs.now/jobs/spacex/quality-inspector-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $30.00–$36.00/hr | US persons, or an export license | Nov 16 |
 | **Cowboy Space** | [Senior EHS Manager](https://spacejobs.now/jobs/cowboy-space/senior-ehs-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $145,000–$170,000/yr | US persons, or an export license | Nov 10 |
 | **SpaceX** | [Environmental Health & Safety Engineer (Satellites)](https://spacejobs.now/jobs/spacex/environmental-health-safety-engineer-satellites?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA and 1 more | $95,000–$130,000/yr | US persons, or an export license | Nov 6 |
 | **Stoke Space** | [Flight System Safety Responsible Engineer](https://spacejobs.now/jobs/stoke-space/flight-system-safety-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $109,725–$193,620/yr | US persons, green card included | Oct 23 |
@@ -35,6 +35,7 @@ description: "43 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and ot
 | **Lockheed Martin** | [Safety Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/safety-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Silverdale, WA | $79,300–$147,300/yr | No citizenship limit stated | Oct 14 |
 | **Starcloud** | [Senior Information System Security Manager (Active TS/SCI)](https://spacejobs.now/jobs/starcloud/senior-information-system-security-manager-active-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $180,000–$200,000/yr | US citizens only | Oct 14 |
 | **Amazon Leo** | [Environmental, Health and Safety (EHS) Manager](https://spacejobs.now/jobs/amazon-leo/environmental-health-and-safety-ehs-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $111,300–$186,100/yr | US persons, green card included | Oct 13 |
+| **Amazon Leo** | [Principal Supplier Quality Engineer, Leo Quality](https://spacejobs.now/jobs/amazon-leo/principal-supplier-quality-engineer-leo-quality?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $163,400–$221,000/yr | US persons, green card included | Oct 6 |
 | **Rocketdyne** | [Assembly Inspector (2nd Shift)](https://spacejobs.now/jobs/rocketdyne/assembly-inspector-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $28–$31.25/hr | No citizenship limit stated | Sep 29 |
 | **Amazon Leo** | [Sr. Manufacturing Quality Engineer, AMZ Leo Quality Assurance](https://spacejobs.now/jobs/amazon-leo/sr-manufacturing-quality-engineer-amz-leo-quality-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Sep 29 |
 | **SpaceX** | [Reliability Engineer](https://spacejobs.now/jobs/spacex/reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $105,000–$145,000/yr | US persons, or an export license | Sep 24 |

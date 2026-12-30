@@ -1,16 +1,19 @@
 ---
 title: "Science, imaging and Earth data jobs in Colorado for people with experience"
-description: "41 open jobs at Lockheed Martin, True Anomaly, SciTec, PlanetiQ and others, with stated pay and who may apply. Updated every day."
+description: "44 open jobs at Lockheed Martin, Booz Allen Hamilton, True Anomaly, SciTec and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Science, imaging and Earth data jobs in Colorado for people with experience
 
-**41 open jobs, most at Lockheed Martin, True Anomaly, SciTec, PlanetiQ. Updated Dec 29, 2026.** [All of Colorado](../colorado.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**44 open jobs, most at Lockheed Martin, Booz Allen Hamilton, True Anomaly, SciTec. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
+| **Booz Allen Hamilton** | [Data Analyst, Lead](https://spacejobs.now/jobs/booz-allen/data-analyst-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
 | **Southwest Research Institute** | [Lead Engineer - Principal Engineer - Laser Development Engineer - Boulder, CO](https://spacejobs.now/jobs/southwest-research-institute/lead-engineer-principal-engineer-laser-development-engineer-boulder-co?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO |  | No citizenship limit stated | Dec 27 |
 | **Parsons** | [Space Situational Awareness SME](https://spacejobs.now/jobs/parsons/space-situational-awareness-sme?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $134,100–$241,400/yr | US citizens only | Dec 27 |
 | **Booz Allen Hamilton** | [Space Counter-Space Intelligence Analyst, Senior](https://spacejobs.now/jobs/booz-allen/space-counter-space-intelligence-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $77,500–$176,000/yr | US citizens only | Dec 27 |

@@ -5,7 +5,7 @@ description: "6 open jobs at Rocketdyne and others, with stated pay and who may 
 
 # Experienced aerospace and defense engineering jobs in Jupiter, FL
 
-**6 open jobs, most at Rocketdyne. Updated Dec 29, 2026.** [All of Florida](../states/florida.md).
+**6 open jobs, most at Rocketdyne. Updated Dec 30, 2026.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

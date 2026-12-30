@@ -5,7 +5,7 @@ description: "5 open jobs at GITAI and others, with stated pay and who may apply
 
 # GITAI: open jobs for engineers and technicians with experience
 
-**5 open jobs, most at GITAI. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/gitai?utm_source=github&utm_medium=aerospace-engineering-list).
+**5 open jobs, most at GITAI. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/gitai?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

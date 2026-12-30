@@ -5,7 +5,7 @@ description: "12 open jobs at AST SpaceMobile, Intuitive Machines, Johns Hopkins
 
 # GNC and flight software jobs in Maryland for people with experience
 
-**12 open jobs, most at AST SpaceMobile, Intuitive Machines, Johns Hopkins APL, Quantum Space. Updated Dec 29, 2026.** [All of Maryland](../maryland.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**12 open jobs, most at AST SpaceMobile, Intuitive Machines, Johns Hopkins APL, Quantum Space. Updated Dec 30, 2026.** [All of Maryland](../maryland.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 

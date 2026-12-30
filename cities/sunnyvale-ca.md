@@ -1,22 +1,23 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Sunnyvale, CA"
-description: "65 open jobs at Lockheed Martin, Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "66 open jobs at Lockheed Martin, Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Sunnyvale, CA
 
-**65 open jobs, most at Lockheed Martin, Amazon Leo. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**66 open jobs, most at Lockheed Martin, Amazon Leo. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [ASIC Failure Analysis and Reliability Engineer, Silicon Operations, AMZ Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-failure-analysis-and-reliability-engineer-silicon-operations-amz-leo-supply-chain?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $213,000–$287,500/yr | No citizenship limit stated | Dec 29 |
+| **Amazon Leo** | [ASIC Characterization Engineer, Silicon Operations](https://spacejobs.now/jobs/amazon-leo/asic-characterization-engineer-silicon-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $213,000–$287,500/yr | No citizenship limit stated | Dec 29 |
 | **Lockheed Martin** | [Opto-Mechanical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/opto-mechanical-engineer-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 1 more | $135,700–$251,900/yr | US citizens only | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineering Manager - L5](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineering-manager-l5?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $161,300–$299,500/yr | Ask about citizenship | Dec 22 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 5 more | $85,300–$198,000/yr | US citizens only | Dec 21 |
 | **Lockheed Martin** | [Systems Integration/Test Engineering Sr Mgr - L6](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineering-sr-mgr-l6?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $198,400–$368,400/yr | US citizens only | Dec 21 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 1 more | $110,300–$227,600/yr | No citizenship limit stated | Dec 17 |
-| **Amazon Leo** | [Sr. Software Development Engineer, Embedded Networking](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-embedded-networking?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $193,300–$261,500/yr | US persons, green card included | Dec 17 |
 | **Amazon Leo** | [Software Development Engineer II, Embedded Networking](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ii-embedded-networking?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $165,200–$223,600/yr | US persons, green card included | Dec 17 |
 | **Amazon Leo** | [Senior Software Development Engineer, Embedded Networking](https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-embedded-networking?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $193,300–$261,500/yr | US persons, green card included | Dec 17 |
 | **Lockheed Martin** | [Cable Fab Sr](https://spacejobs.now/jobs/lockheed-martin/cable-fab-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $26.90–$46.13/hr | No citizenship limit stated | Dec 16 |
@@ -58,7 +59,7 @@ description: "65 open jobs at Lockheed Martin, Amazon Leo and others, with state
 | **Lockheed Martin** | [Systems Integration/Test Engineering Mgr - L5](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineering-mgr-l5?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $161,300–$299,500/yr | Ask about citizenship | Nov 5 |
 | **Lockheed Martin** | [Manufacturing/Material Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/manufacturing-material-engineer-sr-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $106,600–$198,000/yr | US citizens only | Nov 2 |
 | **Lockheed Martin** | [Electronics Engineer V, Responsible Engineer](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-v-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 1 more | $161,300–$299,500/yr | No citizenship limit stated | Oct 31 |
-| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 2 more | $135,700–$280,000/yr | US citizens only | Oct 30 |
+| **Lockheed Martin** | [Guidance/Navigation/Control Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 2 more | $150,800–$280,000/yr | US citizens only | Oct 30 |
 | **Lockheed Martin** | [Electrical Systems Integrator (Level 4)](https://spacejobs.now/jobs/lockheed-martin/electrical-systems-integrator-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $131,100–$243,500/yr | US citizens only | Oct 30 |
 | **Lockheed Martin** | [Artificial Intelligence/Machine Learning (AI/ML) Research Scientist](https://spacejobs.now/jobs/lockheed-martin/artificial-intelligence-machine-learning-ai-ml-research-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 1 more | $83,700–$155,500/yr | US citizens only | Oct 29 |
 | **Amazon Leo** | [Design Verification Engineer, Leo Payload FPGA](https://spacejobs.now/jobs/amazon-leo/design-verification-engineer-leo-payload-fpga?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $176,600–$247,300/yr | US persons, green card included | Oct 29 |

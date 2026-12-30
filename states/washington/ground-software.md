@@ -1,16 +1,17 @@
 ---
 title: "Software, data and IT jobs in Washington for people with experience"
-description: "204 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
+description: "206 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in Washington for people with experience
 
-**204 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Dec 29, 2026.** [All of Washington](../washington.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**206 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Dec 30, 2026.** [All of Washington](../washington.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Business Intelligence Engineer, Amazon Leo ProdOps](https://spacejobs.now/jobs/amazon-leo/business-intelligence-engineer-amazon-leo-prodops?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $99,500–$160,000/yr | US persons, green card included | Dec 29 |
 | **SpaceX** | [Sr. Security Engineer (Virtualization)](https://spacejobs.now/jobs/spacex/sr-security-engineer-virtualization?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $190,000–$270,000/yr | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Security Engineer (Blue Team)](https://spacejobs.now/jobs/spacex/security-engineer-blue-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$165,000/yr | US persons, or an export license | Dec 28 |
 | **Amazon Leo** | [Software Development Engineer, Leo Telemetry Platform](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-leo-telemetry-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 24 |
@@ -51,6 +52,7 @@ description: "204 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and
 | **Amazon Leo** | [Sr. Software Engineer, Power Systems](https://spacejobs.now/jobs/amazon-leo/sr-software-engineer-power-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Dec 9 |
 | **Amazon Leo** | [Sr Manager, IMS, Voice, and Messaging, Amazon Leo Direct to Device Software](https://spacejobs.now/jobs/amazon-leo/sr-manager-ims-voice-and-messaging-amazon-leo-direct-to-device-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $220,100–$297,700/yr | US persons, green card included | Dec 9 |
 | **Amazon Leo** | [Sr Manager, 5G Packet Core, Amazon Leo, D2D Software](https://spacejobs.now/jobs/amazon-leo/sr-manager-5g-packet-core-amazon-leo-d2d-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $220,100–$297,700/yr | US persons, green card included | Dec 9 |
+| **Amazon Leo** | [Senior Data Engineer, Amazon Leo ProdOps](https://spacejobs.now/jobs/amazon-leo/senior-data-engineer-amazon-leo-prodops?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $154,600–$209,100/yr | US persons, green card included | Dec 9 |
 | **Starcloud** | [Head of IT Infrastructure](https://spacejobs.now/jobs/starcloud/head-of-it-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $160,000–$200,000/yr | No citizenship limit stated | Dec 8 |
 | **Amazon Leo** | [Software Development Engineer, Amazon Leo e-commerce](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-e-commerce?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 8 |
 | **Amazon Leo** | [Software Development Engineer, Leo Production Engineering Platfroms](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-leo-production-engineering-platfroms?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $143,700–$194,400/yr | US citizens only | Dec 6 |

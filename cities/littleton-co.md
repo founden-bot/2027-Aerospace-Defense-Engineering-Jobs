@@ -5,12 +5,13 @@ description: "236 open jobs at Lockheed Martin, Voyager Technologies, Rocket Lab
 
 # Experienced aerospace and defense engineering jobs in Littleton, CO
 
-**236 open jobs, most at Lockheed Martin, Voyager Technologies, Rocket Lab, Redwire. Updated Dec 29, 2026.** [All of Colorado](../states/colorado.md).
+**236 open jobs, most at Lockheed Martin, Voyager Technologies, Rocket Lab, Redwire. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Quality Assurance Engineer (Engineer, Quality Control) - Littleton, CO](https://spacejobs.now/jobs/redwire/quality-assurance-engineer-engineer-quality-control-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $83,000–$115,000/yr |  | Dec 29 |
 | **Voyager Technologies** | [Supplier Quality Engineer III](https://spacejobs.now/jobs/voyager/supplier-quality-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 3 more | $110,000–$135,000/yr | US persons, or an export license | Dec 24 |
 | **Voyager Technologies** | [Staff Hardware Quality Engineer](https://spacejobs.now/jobs/voyager/staff-hardware-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $135,000–$160,000/yr | US persons, or an export license | Dec 24 |
 | **Voyager Technologies** | [Senior Propulsion Engineer](https://spacejobs.now/jobs/voyager/senior-propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more |  | US persons, or an export license | Dec 24 |
@@ -186,7 +187,6 @@ description: "236 open jobs at Lockheed Martin, Voyager Technologies, Rocket Lab
 | **Lockheed Martin** | [Systems Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | US citizens only | Oct 8 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $79,300–$147,300/yr | US citizens only | Oct 7 |
 | **Lockheed Martin** | [Loads and Dynamics Engineer - Level 4](https://spacejobs.now/jobs/lockheed-martin/loads-and-dynamics-engineer-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $118,000–$219,100/yr | US citizens only | Oct 7 |
-| **Lockheed Martin** | [Development Engineering Lead V](https://spacejobs.now/jobs/lockheed-martin/development-engineering-lead-v?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $145,100–$269,500/yr | US citizens only | Oct 6 |
 | **Lockheed Martin** | [Senior RF Engineer Sr (Level III) - Top Secret clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-sr-level-iii-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Oct 6 |
 | **Lockheed Martin** | [Senior RF Engineer (Level III) - Top Secret clearance](https://spacejobs.now/jobs/lockheed-martin/senior-rf-engineer-level-iii-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Oct 6 |
 | **Lockheed Martin** | [Circuit Design Engineer 3](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-3?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Oct 6 |

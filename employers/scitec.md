@@ -5,12 +5,13 @@ description: "43 open jobs at SciTec and others, with stated pay and who may app
 
 # SciTec: open jobs for engineers and technicians with experience
 
-**43 open jobs, most at SciTec. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/scitec?utm_source=github&utm_medium=aerospace-engineering-list).
+**43 open jobs, most at SciTec. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/scitec?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado |  |  | Dec 29 |
 | **SciTec** | [Staff Integration & Test Engineer](https://spacejobs.now/jobs/scitec/staff-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $102,000–$124,000/yr | US citizens only | Dec 28 |
 | **SciTec** | [Associate / Staff Mission Data Analyst (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-mission-data-analyst-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, Colorado and 1 more | $88,000–$127,000/yr | US citizens only | Dec 22 |
 | **SciTec** | [Associate / Staff Analyst for Mission Data Processing (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-analyst-for-mission-data-processing-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $88,000–$127,000/yr | US citizens only | Dec 22 |
@@ -36,7 +37,6 @@ description: "43 open jobs at SciTec and others, with stated pay and who may app
 | **SciTec** | [Senior Staff / Senior Cybersecurity Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/senior-staff-senior-cybersecurity-engineer-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $125,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [Senior Software Engineer](https://spacejobs.now/jobs/scitec/senior-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, Ohio | $142,000–$174,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [PKI and Certificate Lifecycle Engineer (Clearance Required)](https://spacejobs.now/jobs/scitec/pki-and-certificate-lifecycle-engineer-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $98,000–$135,000/yr | US citizens only | Nov 9 |
-| **SciTec** | [Infrastructure Architect](https://spacejobs.now/jobs/scitec/infrastructure-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $157,000–$193,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [Associate / Staff Digital Systems Engineer (EOS)](https://spacejobs.now/jobs/scitec/associate-staff-digital-systems-engineer-eos?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $88,000–$124,000/yr | US citizens only | Nov 9 |
 | **SciTec** | [Senior Staff / Senior Algorithm Engineer](https://spacejobs.now/jobs/scitec/senior-staff-senior-algorithm-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, Ohio | $114,000–$174,000/yr | US citizens only | Oct 26 |
 | **SciTec** | [Software Security Engineer](https://spacejobs.now/jobs/scitec/software-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $102,000–$157,000/yr | US citizens only | Oct 20 |

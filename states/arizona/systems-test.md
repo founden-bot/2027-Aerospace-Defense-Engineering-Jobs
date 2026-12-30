@@ -1,16 +1,20 @@
 ---
 title: "Systems, integration and test jobs in Arizona for people with experience"
-description: "47 open jobs at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "50 open jobs at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Arizona for people with experience
 
-**47 open jobs, most at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab. Updated Dec 29, 2026.** [All of Arizona](../arizona.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**50 open jobs, most at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab. Updated Dec 30, 2026.** [All of Arizona](../arizona.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Systems Engineer II](https://spacejobs.now/jobs/rocket-lab/systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Dec 30 |
+| **Rocket Lab** | [Senior Integration & Test Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-integration-test-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 2 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Integration & Test Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-integration-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 2 more |  | US citizens only | Dec 29 |
+| **Rocket Lab** | [Senior Avionics Test Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-avionics-test-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ |  | US citizens only | Dec 29 |
 | **Northrop Grumman** | [Principal Systems Engineer (AHT#)](https://spacejobs.now/jobs/northrop-grumman/principal-systems-engineer-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 23 |
 | **Northrop Grumman** | [Integration & Test Electrical Engineer - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/integration-test-electrical-engineer-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $81,500–$122,000/yr | US citizens only | Dec 21 |
 | **Northrop Grumman** | [Systems Engineer - Level 6](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-6?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $171,000–$256,500/yr | US citizens only | Dec 17 |
@@ -19,7 +23,6 @@ description: "47 open jobs at Northrop Grumman, General Dynamics Mission Systems
 | **Northrop Grumman** | [I&T Project Manager - Level 4 - 2nd Shift](https://spacejobs.now/jobs/northrop-grumman/i-t-project-manager-level-4-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ | $127,000–$191,000/yr | US citizens only | Dec 17 |
 | **Northrop Grumman** | [Space Vehicle Test Systems Engineer Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-test-systems-engineer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ | $101,500–$152,500/yr | US citizens only | Dec 16 |
 | **Intuitive Machines** | [Software Systems Engineer](https://spacejobs.now/jobs/intuitive-machines/software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Phoenix, AZ |  | Ask about citizenship | Dec 15 |
-| **Rocket Lab** | [Senior Integration & Test Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-integration-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ and 1 more |  | US citizens only | Dec 11 |
 | **Northrop Grumman** | [Payload Interface Systems Engineer – Level 4.](https://spacejobs.now/jobs/northrop-grumman/payload-interface-systems-engineer-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ and 1 more | $127,000–$191,000/yr | US citizens only | Dec 9 |
 | **Rocket Lab** | [Senior Systems Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ and 2 more |  | US persons, or an export license | Dec 7 |
 | **Rocket Lab** | [Principal Systems Engineer](https://spacejobs.now/jobs/rocket-lab/principal-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ |  | US persons, or an export license | Dec 7 |

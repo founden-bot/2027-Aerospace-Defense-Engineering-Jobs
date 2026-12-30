@@ -5,7 +5,7 @@ description: "10 open jobs at Lockheed Martin, AST SpaceMobile and others, with 
 
 # Experienced aerospace and defense engineering jobs in Titusville, FL
 
-**10 open jobs, most at Lockheed Martin, AST SpaceMobile. Updated Dec 29, 2026.** [All of Florida](../states/florida.md).
+**10 open jobs, most at Lockheed Martin, AST SpaceMobile. Updated Dec 30, 2026.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

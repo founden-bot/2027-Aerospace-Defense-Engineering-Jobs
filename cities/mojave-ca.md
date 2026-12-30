@@ -1,16 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Mojave, CA"
-description: "30 open jobs at Voyager Technologies, Vast, Impulse Space, Virgin Galactic and others, with stated pay and who may apply. Updated every day."
+description: "31 open jobs at Voyager Technologies, Vast, Impulse Space, Virgin Galactic and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Mojave, CA
 
-**30 open jobs, most at Voyager Technologies, Vast, Impulse Space, Virgin Galactic. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**31 open jobs, most at Voyager Technologies, Vast, Impulse Space, Virgin Galactic. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Impulse Space** | [Test Specialist](https://spacejobs.now/jobs/impulse-space/test-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, California | $100,000–$120,000/yr | US persons, or an export license | Dec 30 |
+| **Voyager Technologies** | [Senior Structures Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/senior-structures-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA and 3 more | $130,000–$190,000/yr | US persons, or an export license | Dec 29 |
 | **Voyager Technologies** | [Aerodynamics Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/aerodynamics-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA and 2 more | $103,000–$151,400/yr | US persons, or an export license | Dec 22 |
 | **Voyager Technologies** | [Senior GNC Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/senior-gnc-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA and 3 more | $165,000–$190,000/yr | US persons, or an export license | Dec 21 |
 | **Voyager Technologies** | [Senior Avionics Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/senior-avionics-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA and 3 more | $165,000–$190,000/yr | US persons, or an export license | Dec 18 |
@@ -24,7 +26,6 @@ description: "30 open jobs at Voyager Technologies, Vast, Impulse Space, Virgin 
 | **Voyager Technologies** | [Lead GNC Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/lead-gnc-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA and 3 more | $174,000–$245,000/yr | US persons, or an export license | Dec 4 |
 | **Voyager Technologies** | [Senior Propulsion Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/senior-propulsion-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA | $130,000–$190,000/yr | US persons, or an export license | Dec 2 |
 | **Vast** | [Propulsion Engineer, GSE](https://spacejobs.now/jobs/vast/propulsion-engineer-gse?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, California | $86,000–$195,000/yr | US persons, or an export license | Dec 1 |
-| **Voyager Technologies** | [Propulsion Engineer II](https://spacejobs.now/jobs/voyager/propulsion-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA | $95,000–$125,000/yr | US persons, or an export license | Nov 25 |
 | **Vast** | [Senior Propulsion Engineer](https://spacejobs.now/jobs/vast/senior-propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, California and 1 more | $130,000–$193,000/yr | US persons, or an export license | Nov 16 |
 | **Virgin Galactic** | [Senior Engineer, Propulsion Test](https://spacejobs.now/jobs/virgin-galactic/senior-engineer-propulsion-test?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA | $143,031–$218,132/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Sr. Propulsion Test Technician](https://spacejobs.now/jobs/virgin-galactic/sr-propulsion-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA | $53,040–$72,665/yr | US persons, or an export license | Oct 30 |

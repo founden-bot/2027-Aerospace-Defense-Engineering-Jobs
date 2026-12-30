@@ -5,7 +5,7 @@ description: "46 open jobs at Republic Space, ASRC Federal, Amazon Leo, Barrios 
 
 # Experienced aerospace and defense engineering jobs in Merritt Island, FL
 
-**46 open jobs, most at Republic Space, ASRC Federal, Amazon Leo, Barrios Technology. Updated Dec 29, 2026.** [All of Florida](../states/florida.md).
+**46 open jobs, most at Republic Space, ASRC Federal, Amazon Leo, Barrios Technology. Updated Dec 30, 2026.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

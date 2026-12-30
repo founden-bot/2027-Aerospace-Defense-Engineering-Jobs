@@ -5,7 +5,7 @@ description: "10 open jobs at Starpath and others, with stated pay and who may a
 
 # Experienced aerospace and defense engineering jobs in Carson, CA
 
-**10 open jobs, most at Starpath. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**10 open jobs, most at Starpath. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

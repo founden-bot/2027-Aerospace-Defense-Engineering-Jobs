@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Florida, part 2"
-description: "402 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher and others, with stated pay and who may apply. Updated every day."
+description: "401 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Florida, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 309 to 402 of 402 | Part [1](florida.md), 2
+[The whole list](../README.md) | Jobs 309 to 401 of 401 | Part [1](florida.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Rocketdyne** | [Machinist](https://spacejobs.now/jobs/rocketdyne/machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Jupiter, FL |  | US citizens only | Oct 7 |
 | **L3Harris** | [Senior Specialist, Systems Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Oct 7 |
 | **CACI** | [Quality Engineer](https://spacejobs.now/jobs/caci/quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $65,000–$136,500/yr | US citizens only | Oct 7 |
 | **SpaceX** | [Sr. Materials Engineer, Vehicle Refurbishment](https://spacejobs.now/jobs/spacex/sr-materials-engineer-vehicle-refurbishment?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Oct 6 |
@@ -31,7 +32,6 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Sr. Data Center Administrator](https://spacejobs.now/jobs/spacex/sr-data-center-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 26 |
 | **SpaceX** | [Launch & Test Engineer, Fluids (Starship)](https://spacejobs.now/jobs/spacex/launch-test-engineer-fluids-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 24 |
 | **Sidus Space** | [Senior PCB Design Electrical Engineer](https://spacejobs.now/jobs/sidus-space/senior-pcb-design-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 24 |
-| **CesiumAstro** | [Senior RF Engineer](https://spacejobs.now/jobs/cesiumastro/senior-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Sep 23 |
 | **Sidus Space** | [Hardware Integration and Test Engineer](https://spacejobs.now/jobs/sidus-space/hardware-integration-and-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 22 |
 | **Sidus Space** | [Thermal Engineer - Spacecraft and Satellite Systems](https://spacejobs.now/jobs/sidus-space/thermal-engineer-spacecraft-and-satellite-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 22 |
 | **Lockheed Martin** | [Electrical Systems Integration/Manufacturing Engineer](https://spacejobs.now/jobs/lockheed-martin/electrical-systems-integration-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $104,900–$194,700/yr | US citizens only | Sep 21 |
@@ -58,7 +58,6 @@ Updated Dec 29, 2026.
 | **CesiumAstro** | [Staff EMC/EMI Engineer](https://spacejobs.now/jobs/cesiumastro/staff-emc-emi-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
 | **CesiumAstro** | [Senior Staff Component Engineer](https://spacejobs.now/jobs/cesiumastro/senior-staff-component-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
 | **CesiumAstro** | [Staff Component Engineer](https://spacejobs.now/jobs/cesiumastro/staff-component-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
-| **CesiumAstro** | [Senior PCB Designer](https://spacejobs.now/jobs/cesiumastro/senior-pcb-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Aug 30 |
 | **SpaceX** | [Software Engineer](https://spacejobs.now/jobs/spacex/software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 2 more |  | US persons, or an export license | Aug 30 |
 | **SpaceX** | [Lead Pipe Welder (Starship Launch Hardware) - Night Shift](https://spacejobs.now/jobs/spacex/lead-pipe-welder-starship-launch-hardware-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Aug 30 |
 | **Relativity Space** | [Senior NDE Inspector, Ultrasonic](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-ultrasonic?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $35.20–$52.80/hr | US persons, or an export license | Aug 25 |

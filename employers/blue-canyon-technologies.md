@@ -5,7 +5,7 @@ description: "12 open jobs at Blue Canyon Technologies and others, with stated p
 
 # Blue Canyon Technologies: open jobs for engineers and technicians with experience
 
-**12 open jobs, most at Blue Canyon Technologies. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/blue-canyon-technologies?utm_source=github&utm_medium=aerospace-engineering-list).
+**12 open jobs, most at Blue Canyon Technologies. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/blue-canyon-technologies?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

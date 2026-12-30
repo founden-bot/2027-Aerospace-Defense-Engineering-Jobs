@@ -5,7 +5,7 @@ description: "51 open jobs at Cowboy Space and others, with stated pay and who m
 
 # Cowboy Space: open jobs for engineers and technicians with experience
 
-**51 open jobs, most at Cowboy Space. Updated Dec 29, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cowboy-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**51 open jobs, most at Cowboy Space. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cowboy-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

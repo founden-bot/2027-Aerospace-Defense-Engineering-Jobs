@@ -5,7 +5,7 @@ description: "153 open jobs at SpaceX, Lockheed Martin, Relativity Space, Sidus 
 
 # Experienced aerospace and defense engineering jobs in Cape Canaveral, FL
 
-**153 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Sidus Space. Updated Dec 29, 2026.** [All of Florida](../states/florida.md).
+**153 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Sidus Space. Updated Dec 30, 2026.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

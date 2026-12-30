@@ -5,7 +5,7 @@ description: "32 open jobs at SpaceX, Bluestaq, Northwood Space, BlackSky and ot
 
 # Software, data and IT jobs in District of Columbia for people with experience
 
-**32 open jobs, most at SpaceX, Bluestaq, Northwood Space, BlackSky. Updated Dec 29, 2026.** [All of District of Columbia](../district-of-columbia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**32 open jobs, most at SpaceX, Bluestaq, Northwood Space, BlackSky. Updated Dec 30, 2026.** [All of District of Columbia](../district-of-columbia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

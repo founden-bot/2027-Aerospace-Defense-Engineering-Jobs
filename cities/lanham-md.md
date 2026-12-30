@@ -5,7 +5,7 @@ description: "28 open jobs at AST SpaceMobile and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Lanham, MD
 
-**28 open jobs, most at AST SpaceMobile. Updated Dec 29, 2026.** [All of Maryland](../states/maryland.md).
+**28 open jobs, most at AST SpaceMobile. Updated Dec 30, 2026.** [All of Maryland](../states/maryland.md).
 
 [The whole list](../README.md)
 

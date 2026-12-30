@@ -5,7 +5,7 @@ description: "46 open jobs at Xona Space Systems and others, with stated pay and
 
 # Experienced aerospace and defense engineering jobs in Burlingame, CA
 
-**46 open jobs, most at Xona Space Systems. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**46 open jobs, most at Xona Space Systems. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

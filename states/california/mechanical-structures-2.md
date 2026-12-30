@@ -1,18 +1,16 @@
 ---
 title: "Mechanical, structures and thermal jobs in California for people with experience, part 2"
-description: "349 open jobs at Relativity Space, K2 Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "347 open jobs at Relativity Space, K2 Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in California for people with experience, part 2
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../../README.md) | Jobs 310 to 349 of 349 | Part [1](mechanical-structures.md), 2
+[The whole list](../../README.md) | Jobs 310 to 347 of 347 | Part [1](mechanical-structures.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Inversion Space** | [Staff Aerothermal CFD Engineer](https://spacejobs.now/jobs/inversion-space/staff-aerothermal-cfd-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $161,000–$221,000/yr | US citizens only | May 5 |
-| **K2 Space** | [Principal Solar Design Engineer](https://spacejobs.now/jobs/k2-space/principal-solar-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | May 4 |
 | **Apex** | [Thermal Engineer (Mid)](https://spacejobs.now/jobs/apex/thermal-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $125,000–$155,000/yr | US persons, or an export license | Apr 30 |
 | **K2 Space** | [Solar Design Engineer](https://spacejobs.now/jobs/k2-space/solar-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$140,000/yr | US persons, or an export license | Apr 29 |
 | **K2 Space** | [Senior Solar Design Engineer](https://spacejobs.now/jobs/k2-space/senior-solar-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$175,000/yr | US persons, or an export license | Apr 29 |
@@ -42,7 +40,7 @@ Updated Dec 29, 2026.
 | **Astranis** | [Senior Mechanical Engineer- Spacecraft Configuration](https://spacejobs.now/jobs/astranis/senior-mechanical-engineer-spacecraft-configuration?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$235,000/yr | US persons, green card included | Jun 2025 |
 | **K2 Space** | [Senior Satellite Mechanical Engineer (Structures)](https://spacejobs.now/jobs/k2-space/senior-satellite-mechanical-engineer-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$175,000/yr | US persons, or an export license | Mar 2025 |
 | **Reflect Orbital** | [Mechanical Engineer](https://spacejobs.now/jobs/reflect-orbital/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $90,000–$200,000/yr | Ask about citizenship | Feb 2025 |
-| **Astranis** | [Spacecraft Mechanical Ground Support Equipment Engineer](https://spacejobs.now/jobs/astranis/spacecraft-mechanical-ground-support-equipment-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $115,000–$180,000/yr | US persons, green card included | May 2024 |
+| **Astranis** | [Tooling Design Engineer – GSE](https://spacejobs.now/jobs/astranis/tooling-design-engineer-gse?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $100,000–$155,000/yr | US persons, green card included | May 2024 |
 | **Astranis** | [Mechanical Engineer - Spacecraft Configuration](https://spacejobs.now/jobs/astranis/mechanical-engineer-spacecraft-configuration?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $100,000–$160,000/yr | US persons, green card included | Mar 2024 |
 | **Astranis** | [Thermal Engineer](https://spacejobs.now/jobs/astranis/thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $115,000–$180,000/yr | US persons, green card included | Mar 2024 |
 | **Relativity Space** | [Senior Thermal Engineer](https://spacejobs.now/jobs/relativity-space/senior-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $132,000–$198,000/yr | US persons, or an export license | Feb 2024 |

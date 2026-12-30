@@ -5,7 +5,7 @@ description: "16 open jobs at Enjet Aero, SpaceX and others, with stated pay and
 
 # Experienced aerospace and defense engineering jobs in Bloomfield, CT
 
-**16 open jobs, most at Enjet Aero, SpaceX. Updated Dec 29, 2026.** [All of Connecticut](../states/connecticut.md).
+**16 open jobs, most at Enjet Aero, SpaceX. Updated Dec 30, 2026.** [All of Connecticut](../states/connecticut.md).
 
 [The whole list](../README.md)
 

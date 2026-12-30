@@ -1,16 +1,19 @@
 ---
 title: "SpaceX: open jobs for engineers and technicians with experience, part 5"
-description: "1,373 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "1,376 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # SpaceX: open jobs for engineers and technicians with experience, part 5
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 1,269 to 1,373 of 1,373 | Part [1](spacex.md), [2](spacex-2.md), [3](spacex-3.md), [4](spacex-4.md), 5
+[The whole list](../README.md) | Jobs 1,270 to 1,376 of 1,376 | Part [1](spacex.md), [2](spacex-2.md), [3](spacex-3.md), [4](spacex-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Thermal Hardware Engineer (Starship Heat Shield)](https://spacejobs.now/jobs/spacex/thermal-hardware-engineer-starship-heat-shield?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Jul 7 |
+| **SpaceX** | [Sr. Launch Engineer, Stage 0 Propellant Generation (Starship)](https://spacejobs.now/jobs/spacex/sr-launch-engineer-stage-0-propellant-generation-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Jul 7 |
+| **SpaceX** | [Software Engineer (Starshield) - Top Secret Clearance](https://spacejobs.now/jobs/spacex/software-engineer-starshield-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US citizens only | Jul 7 |
 | **SpaceX** | [Software Engineer, Product Development (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-product-development-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US citizens only | Jul 6 |
 | **SpaceX** | [Software Engineer, High Performance Computing](https://spacejobs.now/jobs/spacex/software-engineer-high-performance-computing?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US citizens only | Jul 6 |
 | **SpaceX** | [Welding Engineer, Materials (Starship)](https://spacejobs.now/jobs/spacex/welding-engineer-materials-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $100,000–$117,500/yr | US persons, or an export license | Jul 6 |
@@ -87,7 +90,6 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Chemical Engineer, PCB (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/chemical-engineer-pcb-starlink-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Industrial Hygienist](https://spacejobs.now/jobs/spacex/industrial-hygienist?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Product Development Engineer (Starlink)](https://spacejobs.now/jobs/spacex/product-development-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
-| **SpaceX** | [Water Treatment Engineer, Solar Cell Factory (Starlink)](https://spacejobs.now/jobs/spacex/water-treatment-engineer-solar-cell-factory-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Principal Water Treatment Engineer, Solar Cell Factory](https://spacejobs.now/jobs/spacex/principal-water-treatment-engineer-solar-cell-factory?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Kiln Technician, Thermal Hardware (Starship)](https://spacejobs.now/jobs/spacex/kiln-technician-thermal-hardware-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | May 29 |
 | **SpaceX** | [Equipment Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/equipment-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | May 29 |

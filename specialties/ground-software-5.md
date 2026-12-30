@@ -1,16 +1,21 @@
 ---
 title: "Software, data and IT jobs for people with experience, part 5"
-description: "1,298 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "1,303 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs for people with experience, part 5
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 1,215 to 1,298 of 1,298 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), [4](ground-software-4.md), 5
+[The whole list](../README.md) | Jobs 1,215 to 1,303 of 1,303 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), [4](ground-software-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Full Stack Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US citizens only | Jun 26 |
+| **SpaceX** | [Sr. Site Reliability Engineer (Application Software)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-application-software?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Jun 26 |
+| **Relativity Space** | [Infrastructure Engineer II](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $104,000–$156,000/yr | US persons, or an export license | Jun 26 |
+| **SpaceX** | [Sr. Network Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-network-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 1 more | $165,000–$265,000/yr | US citizens only | Jun 26 |
+| **Umbra** | [Senior Software Engineer (Remote Sensing)](https://spacejobs.now/jobs/umbra/senior-software-engineer-remote-sensing?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $155,000–$185,000/yr | US persons, or an export license | Jun 25 |
 | **K2 Space** | [Senior Data Analyst](https://spacejobs.now/jobs/k2-space/senior-data-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$180,000/yr | US persons, or an export license | Jun 24 |
 | **SpaceX** | [Site Reliability Engineer (Top Secret Clearance)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $145,000–$195,000/yr | US citizens only | Jun 19 |
 | **SpaceX** | [Sr. Site Reliability Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 2 more | $165,000–$270,000/yr | US citizens only | Jun 17 |

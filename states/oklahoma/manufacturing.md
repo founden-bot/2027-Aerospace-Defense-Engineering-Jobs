@@ -5,7 +5,7 @@ description: "7 open jobs at Quantum Space, Agile Space Industries and others, w
 
 # Manufacturing and technicians jobs in Oklahoma for people with experience
 
-**7 open jobs, most at Quantum Space, Agile Space Industries. Updated Dec 29, 2026.** [All of Oklahoma](../oklahoma.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**7 open jobs, most at Quantum Space, Agile Space Industries. Updated Dec 30, 2026.** [All of Oklahoma](../oklahoma.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

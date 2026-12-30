@@ -1,16 +1,18 @@
 ---
 title: "Software, data and IT jobs in Texas for people with experience"
-description: "96 open jobs at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology and others, with stated pay and who may apply. Updated every day."
+description: "98 open jobs at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in Texas for people with experience
 
-**96 open jobs, most at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology. Updated Dec 29, 2026.** [All of Texas](../texas.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**98 open jobs, most at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology. Updated Dec 30, 2026.** [All of Texas](../texas.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Data Center Technician](https://spacejobs.now/jobs/spacex/data-center-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Dec 29 |
+| **SpaceX** | [Operations Systems and Controls Analyst](https://spacejobs.now/jobs/spacex/operations-systems-and-controls-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Sr. Network Security Engineer](https://spacejobs.now/jobs/spacex/sr-network-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 4 more |  | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Sr. Telecommunications Engineer, Data Centers](https://spacejobs.now/jobs/spacex/sr-telecommunications-engineer-data-centers?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 23 |
 | **SpaceX** | [Sr. Fiber Engineer, Data Centers](https://spacejobs.now/jobs/spacex/sr-fiber-engineer-data-centers?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 23 |

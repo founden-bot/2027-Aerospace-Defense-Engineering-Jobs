@@ -1,16 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Danbury, CT"
-description: "15 open jobs at CACI and others, with stated pay and who may apply. Updated every day."
+description: "17 open jobs at CACI and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Danbury, CT
 
-**15 open jobs, most at CACI. Updated Dec 29, 2026.** [All of Connecticut](../states/connecticut.md).
+**17 open jobs, most at CACI. Updated Dec 30, 2026.** [All of Connecticut](../states/connecticut.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **CACI** | [Optician](https://spacejobs.now/jobs/caci/optician?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,800–$83,500/yr | No citizenship limit stated | Dec 29 |
+| **CACI** | [CNC Machinist](https://spacejobs.now/jobs/caci/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,400–$82,600/yr |  | Dec 29 |
 | **CACI** | [CAD Drafter / Designer](https://spacejobs.now/jobs/caci/cad-drafter-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $94,400–$198,200/yr | No citizenship limit stated | Dec 23 |
 | **CACI** | [Mechanical Engineer](https://spacejobs.now/jobs/caci/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $86,600–$218,100/yr | US citizens only | Dec 18 |
 | **CACI** | [Thermal Analyst](https://spacejobs.now/jobs/caci/thermal-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $72,700–$149,200/yr | US citizens only | Dec 17 |

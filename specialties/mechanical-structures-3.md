@@ -1,16 +1,19 @@
 ---
 title: "Mechanical, structures and thermal jobs for people with experience, part 3"
-description: "932 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relativity Space and others, with stated pay and who may apply. Updated every day."
+description: "934 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relativity Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs for people with experience, part 3
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 617 to 929 of 932 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), 3, [4](mechanical-structures-4.md)
+[The whole list](../README.md) | Jobs 617 to 930 of 934 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), 3, [4](mechanical-structures-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Gravitics** | [Senior Mechanisms Engineer](https://spacejobs.now/jobs/gravitics/senior-mechanisms-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $130,000–$165,000/yr | US persons, or an export license | Oct 13 |
+| **Gravitics** | [Staff Thermal Engineer](https://spacejobs.now/jobs/gravitics/staff-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $145,000–$195,000/yr | US persons, or an export license | Oct 13 |
+| **Inversion Space** | [Senior Avionics Mechanical Engineer](https://spacejobs.now/jobs/inversion-space/senior-avionics-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $137,000–$193,000/yr | US citizens only | Oct 13 |
 | **General Astronautics** | [Mechanical Engineer](https://spacejobs.now/jobs/general-astronautics/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $140,000–$200,000/yr | US persons, or an export license | Oct 13 |
 | **Relativity Space** | [Vehicle Fluids Engineer II](https://spacejobs.now/jobs/relativity-space/vehicle-fluids-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Oct 13 |
 | **Stoke Space** | [Mechanisms Engineer - Separation Systems](https://spacejobs.now/jobs/stoke-space/mechanisms-engineer-separation-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $109,725–$252,105/yr | US persons, green card included | Oct 13 |
@@ -28,7 +31,6 @@ Updated Dec 29, 2026.
 | **Intuitive Machines** | [Mid Level Stress Analyst - Nebula](https://spacejobs.now/jobs/intuitive-machines/mid-level-stress-analyst-nebula?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Oct 8 |
 | **CesiumAstro** | [Mechanical Engineer II](https://spacejobs.now/jobs/cesiumastro/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $96,000–$125,000/yr | US persons, or an export license | Oct 8 |
 | **Relativity Space** | [Structural Analysis Engineer II](https://spacejobs.now/jobs/relativity-space/structural-analysis-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Oct 8 |
-| **L3Harris** | [Sr. Associate, Facilities Engineer - Ground Support Equipment (GSE)](https://spacejobs.now/jobs/l3harris/sr-associate-facilities-engineer-ground-support-equipment-gse?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Oct 8 |
 | **CesiumAstro** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/cesiumastro/staff-propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $150,000–$181,000/yr | US persons, or an export license | Oct 7 |
 | **Lockheed Martin** | [Senior Thermal Analyst](https://spacejobs.now/jobs/lockheed-martin/senior-thermal-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Severn, MD | $118,000–$219,100/yr | US citizens only | Oct 7 |
 | **Ursa Major** | [Loads and Dynamics Analyst, II](https://spacejobs.now/jobs/ursa-major/loads-and-dynamics-analyst-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $87,000–$109,000/yr | US citizens only | Oct 7 |
@@ -318,9 +320,8 @@ Updated Dec 29, 2026.
 | **K2 Space** | [Senior Satellite Mechanical Engineer (Structures)](https://spacejobs.now/jobs/k2-space/senior-satellite-mechanical-engineer-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$175,000/yr | US persons, or an export license | Mar 2025 |
 | **Deimos-One** | [Senior Aerospace Engineer](https://spacejobs.now/jobs/deimos-one/senior-aerospace-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Remote (United States) | $160,000–$200,000/yr | US persons, or an export license | Feb 2025 |
 | **Reflect Orbital** | [Mechanical Engineer](https://spacejobs.now/jobs/reflect-orbital/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $90,000–$200,000/yr | Ask about citizenship | Feb 2025 |
-| **Astranis** | [Spacecraft Mechanical Ground Support Equipment Engineer](https://spacejobs.now/jobs/astranis/spacecraft-mechanical-ground-support-equipment-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $115,000–$180,000/yr | US persons, green card included | May 2024 |
+| **Astranis** | [Tooling Design Engineer – GSE](https://spacejobs.now/jobs/astranis/tooling-design-engineer-gse?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $100,000–$155,000/yr | US persons, green card included | May 2024 |
 | **Astranis** | [Mechanical Engineer - Spacecraft Configuration](https://spacejobs.now/jobs/astranis/mechanical-engineer-spacecraft-configuration?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $100,000–$160,000/yr | US persons, green card included | Mar 2024 |
 | **Astranis** | [Thermal Engineer](https://spacejobs.now/jobs/astranis/thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $115,000–$180,000/yr | US persons, green card included | Mar 2024 |
 | **Relativity Space** | [Senior Thermal Engineer](https://spacejobs.now/jobs/relativity-space/senior-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $132,000–$198,000/yr | US persons, or an export license | Feb 2024 |
 | **E-Space** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/e-space/senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $120,000–$210,000/yr | No visa sponsorship | Nov 2023 |
-| **Astranis** | [Mechanical Engineer, Electronics Packaging & RF Components](https://spacejobs.now/jobs/astranis/mechanical-engineer-electronics-packaging-rf-components?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $100,000–$160,000/yr | US persons, green card included | Oct 2023 |

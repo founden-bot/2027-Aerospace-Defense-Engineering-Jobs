@@ -1,16 +1,20 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in California, part 8"
-description: "2,891 open jobs at SpaceX, Relativity Space, Rocket Lab, K2 Space and others, with stated pay and who may apply. Updated every day."
+description: "2,884 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in California, part 8
 
-Updated Dec 29, 2026.
+Updated Dec 30, 2026.
 
-[The whole list](../README.md) | Jobs 2,121 to 2,431 of 2,891 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), 8, [9](california-9.md), [10](california-10.md)
+[The whole list](../README.md) | Jobs 2,119 to 2,430 of 2,884 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), 8, [9](california-9.md), [10](california-10.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Relativity Space** | [Manufacturing Engineer II, Structures](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-ii-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Sep 8 |
+| **Relativity Space** | [Senior Build Reliability Engineer, Avionics](https://spacejobs.now/jobs/relativity-space/senior-build-reliability-engineer-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Sep 8 |
+| **K2 Space** | [Principal Tooling Engineer](https://spacejobs.now/jobs/k2-space/principal-tooling-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | Sep 8 |
+| **Vast** | [Quality Inspector](https://spacejobs.now/jobs/vast/quality-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $33–$53/hr | US persons, or an export license | Sep 8 |
 | **Astranis** | [PCBA SMT Technician](https://spacejobs.now/jobs/astranis/pcba-smt-technician?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $30–$60/hr | US persons, green card included | Sep 8 |
 | **Astranis** | [PCBA Conformal Coating Technician](https://spacejobs.now/jobs/astranis/pcba-conformal-coating-technician?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $30–$60/hr | US persons, green card included | Sep 8 |
 | **Amazon Leo** | [Sr. Communication Sys Engineer, Modeling and Simulation](https://spacejobs.now/jobs/amazon-leo/sr-communication-sys-engineer-modeling-and-simulation?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $151,200–$204,600/yr | US citizens only | Sep 8 |
@@ -165,7 +169,6 @@ Updated Dec 29, 2026.
 | **Muon Space** | [Engineering Manager, Compute Components](https://spacejobs.now/jobs/muon-space/engineering-manager-compute-components?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $240,000–$265,000/yr | US persons, or an export license | Aug 17 |
 | **Muon Space** | [FPGA RF Signal Processing Engineer](https://spacejobs.now/jobs/muon-space/fpga-rf-signal-processing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $190,000–$212,000/yr | US citizens only | Aug 17 |
 | **Apex** | [Technician: Assembly, Integration & Test](https://spacejobs.now/jobs/apex/technician-assembly-integration-test?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $37–$46/hr | US persons, green card included | Aug 17 |
-| **Muon Space** | [Senior FPGA Engineer, Networking & Security](https://spacejobs.now/jobs/muon-space/senior-fpga-engineer-networking-security?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $213,000–$237,000/yr | US citizens only | Aug 17 |
 | **Muon Space** | [​​Platform Engineer, Onboard Compute](https://spacejobs.now/jobs/muon-space/platform-engineer-onboard-compute?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $190,000–$212,000/yr | US persons, or an export license | Aug 17 |
 | **Orbital Operations** | [Turbomachinery Mechanical Design Engineer](https://spacejobs.now/jobs/orbital-operations/turbomachinery-mechanical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA |  | Ask about citizenship | Aug 17 |
 | **Orbital Operations** | [Structures Design Engineer](https://spacejobs.now/jobs/orbital-operations/structures-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA |  | Ask about citizenship | Aug 17 |
@@ -320,5 +323,3 @@ Updated Dec 29, 2026.
 | **SpaceX** | [Test Specialist - Multiple Shifts (Components)](https://spacejobs.now/jobs/spacex/test-specialist-multiple-shifts-components?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $33.00–$39.00/hr | US persons, or an export license | Jul 17 |
 | **Relativity Space** | [Senior Robotics Engineer](https://spacejobs.now/jobs/relativity-space/senior-robotics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $146,000–$218,000/yr | US persons, or an export license | Jul 17 |
 | **Relativity Space** | [Robotics Engineer II](https://spacejobs.now/jobs/relativity-space/robotics-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Jul 17 |
-| **True Anomaly** | [Avionics Production Engineer (Senior-Staff)](https://spacejobs.now/jobs/true-anomaly/avionics-production-engineer-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $160,000–$215,000/yr | US persons, or an export license | Jul 17 |
-| **Xona Space Systems** | [RF Electrical Engineer](https://spacejobs.now/jobs/xona-space/rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $130,000–$180,000/yr | US persons, green card included | Jul 17 |

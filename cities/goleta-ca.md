@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Goleta, CA"
-description: "22 open jobs at Redwire, RTX, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "23 open jobs at Redwire, RTX, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Goleta, CA
 
-**22 open jobs, most at Redwire, RTX, Northrop Grumman. Updated Dec 29, 2026.** [All of California](../states/california.md).
+**23 open jobs, most at Redwire, RTX, Northrop Grumman. Updated Dec 30, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Contractor, Structural Engineer (Multi-Level) - Goleta, CA](https://spacejobs.now/jobs/redwire/contractor-structural-engineer-multi-level-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $55.00–$85.00/hr | US persons, or an export license | Dec 29 |
 | **Redwire** | [Staff Structural Engineer - Goleta, CA](https://spacejobs.now/jobs/redwire/staff-structural-engineer-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $147,000–$180,000/yr | US persons, or an export license | Dec 22 |
 | **Redwire** | [Contractor- Systems Engineer, Staff - Goleta, CA](https://spacejobs.now/jobs/redwire/contractor-systems-engineer-staff-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $62.00–$84.00/hr | US persons, or an export license | Dec 21 |
 | **Redwire** | [Contractor - Advanced Programs Engineer, Staff (Mechanical Engineer, Lead) - Goleta, CA](https://spacejobs.now/jobs/redwire/contractor-advanced-programs-engineer-staff-mechanical-engineer-lead-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $65.00–$84.00/hr | US persons, or an export license | Dec 21 |

@@ -5,7 +5,7 @@ description: "24 open jobs at Northrop Grumman, Karman Space & Defense, GE Aeros
 
 # Manufacturing and technicians jobs in Utah for people with experience
 
-**24 open jobs, most at Northrop Grumman, Karman Space & Defense, GE Aerospace, Space Dynamics Laboratory. Updated Dec 29, 2026.** [All of Utah](../utah.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**24 open jobs, most at Northrop Grumman, Karman Space & Defense, GE Aerospace, Space Dynamics Laboratory. Updated Dec 30, 2026.** [All of Utah](../utah.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

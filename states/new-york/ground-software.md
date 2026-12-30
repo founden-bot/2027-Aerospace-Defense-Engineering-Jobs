@@ -5,7 +5,7 @@ description: "9 open jobs at SpaceX, L3Harris and others, with stated pay and wh
 
 # Software, data and IT jobs in New York for people with experience
 
-**9 open jobs, most at SpaceX, L3Harris. Updated Dec 29, 2026.** [All of New York](../new-york.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**9 open jobs, most at SpaceX, L3Harris. Updated Dec 30, 2026.** [All of New York](../new-york.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

@@ -6,6 +6,8 @@ Open jobs in the United States for engineers and technicians with experience: ro
 
 [SpaceJobs.Now](https://spacejobs.now/?utm_source=github&utm_medium=aerospace-engineering-list), a free job board for the space industry, reads each employer's own careers site every night, and this list follows twice a day. A job leaves it when the employer takes it down. Each link opens the job's page: the whole posting, what it asks for and how to apply.
 
+**Jan 26, 2027 · [RecruitMilitary National Virtual Career Fair](recruitmilitary-january-26-2027.md)** · Check Boeing and Leidos jobs, clearance requirements and application dates.
+
 **Jump to:** [GNC and flight software](#gnc-and-flight-software) (568), [Propulsion](#propulsion) (250), [Avionics and electrical](#avionics-and-electrical) (770), [RF, antennas and satellite communications](#rf-antennas-and-satellite-communications) (344), [Systems, integration and test](#systems-integration-and-test) (1,306), [Mechanical, structures and thermal](#mechanical-structures-and-thermal) (934), [Software, data and IT](#software-data-and-it) (1,303), [Manufacturing and technicians](#manufacturing-and-technicians) (1,597), [Quality and mission assurance](#quality-and-mission-assurance) (600), [Launch and mission operations](#launch-and-mission-operations) (268), [Science, imaging and Earth data](#science-imaging-and-earth-data) (182), [by state](#by-state), [by city](#by-city), [employers](#employers), [who may apply](#who-may-apply)
 
 ## By state
@@ -159,7 +161,7 @@ By the first place each posting names. Each state's page goes on by specialty an
 
 ## Mechanical, structures and thermal
 
-20 of the 934 open, each employer's newest first. All of them: [Mechanical, structures and thermal](specialties/mechanical-structures.md). By state: [California](states/california/mechanical-structures.md) (347), [Colorado](states/colorado/mechanical-structures.md) (126), [Texas](states/texas/mechanical-structures.md) (136), [Washington](states/washington/mechanical-structures.md) (74), [Florida](states/florida/mechanical-structures.md) (50).
+19 of the 934 open, each employer's newest first. All of them: [Mechanical, structures and thermal](specialties/mechanical-structures.md). By state: [California](states/california/mechanical-structures.md) (347), [Colorado](states/colorado/mechanical-structures.md) (126), [Texas](states/texas/mechanical-structures.md) (136), [Washington](states/washington/mechanical-structures.md) (74), [Florida](states/florida/mechanical-structures.md) (50).
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -182,7 +184,6 @@ By the first place each posting names. Each state's page goes on by specialty an
 | **Array Labs** | [Mechanical Engineer](https://spacejobs.now/jobs/array-labs/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redwood City, CA | $150,000–$250,000/yr | US persons, or an export license | Dec 23 |
 | **Space Dynamics Laboratory** | [Thermal Mechanical Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/thermal-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | North Logan, UT | $80,000–$120,000/yr | US citizens only | Dec 23 |
 | **CACI** | [CAD Drafter / Designer](https://spacejobs.now/jobs/caci/cad-drafter-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $94,400–$198,200/yr | No citizenship limit stated | Dec 23 |
-| **Relativity Space** | [Avionics Mechanical Design Engineer II](https://spacejobs.now/jobs/relativity-space/avionics-mechanical-design-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Dec 22 |
 
 ## Software, data and IT
 

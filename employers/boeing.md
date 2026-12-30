@@ -7,6 +7,8 @@ description: "21 open jobs at Boeing and others, with stated pay and who may app
 
 **21 open jobs, most at Boeing. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/boeing?utm_source=github&utm_medium=aerospace-engineering-list).
 
+**Jan 26, 2027 · [RecruitMilitary National Virtual Career Fair](../recruitmilitary-january-26-2027.md)** · Check Boeing and Leidos jobs, clearance requirements and application dates.
+
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |

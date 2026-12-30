@@ -214,6 +214,8 @@ def table_page(path, title, jobs, lead, today, more=()):
     top = [name for _, name, _ in employers_of(jobs)][:4]
     here = "../" * path.count("/")
     intro = [f"# {title}", "", f"**{len(jobs):,} open jobs, most at {', '.join(top)}. Updated {today:%b} {today.day}, {today.year}.** {lead}", ""]
+    if path in {f"employers/{e[0]}" for e in FAIR_ROLES}:
+        intro += fair_notice(dt.datetime.now(dt.timezone.utc), here)
     for heading, entries in more:
         if entries:
             intro += [f"**{heading}:** " + listed(entries, here), ""]
@@ -237,6 +239,76 @@ def table_page(path, title, jobs, lead, today, more=()):
     return [name(i) for i in range(len(parts))]
 
 
+# The event and the four recruiting questions were checked against RecruitMilitary's
+# All Exhibitors and the employers' requisitions on Dec 30. The open roles come
+# from the same feed as the other pages. Never transfer advice to a repost.
+FAIR = "recruitmilitary-january-26-2027"
+FAIR_END = dt.datetime(2027, 1, 26, 21, tzinfo=dt.timezone.utc)
+FAIR_ROLES = (
+    ("boeing", "senior-software-engineer-ground-segment-software-lead", "2026-11-25",
+     "JR2026530674", "2027-01-04", "CLEAR-US:top-secret:held",
+     "Boeing asks for a bachelor's degree and 10+ years each in ground mission software, software engineering and object-oriented design. You need active Top Secret clearance and eligibility for special access programs and SCI.",
+     "How much of the lead's time goes to hands-on development versus reviewing designs across teams?"),
+    ("boeing", "senior-systems-engineer-spacecraft-systems-architect", "2026-12-10",
+     "JR2026529781", "2027-01-08", "CLEAR-US:ts-sci:held",
+     "Boeing asks for an eligible science or engineering bachelor's degree, 10+ years in systems engineering and active Top Secret clearance with SCI access.",
+     "Who owns the interface between spacecraft requirements and embedded software, and where does the architect get involved in integration?"),
+    ("boeing", "satellite-electrical-power-and-harness-systems-engineer-associate", "2026-12-28",
+     "JR2026529732", "2027-01-12", "CLEAR-US:ts-sci:get",
+     "You can apply without an active clearance. Boeing requires the ability to get Top Secret clearance with SCI access after starting. Check the eligible degrees in the posting. You need 2+ years of related work or equivalent education and experience, including 2+ years with electrical systems or harness design.",
+     "Would aircraft wiring and voltage-drop testing count toward the electrical experience requirement?"),
+    ("leidos", "satellite-comm-sme", "2026-12-22",
+     "R-00198459", None, "CLEAR-US:top-secret:held",
+     "Leidos asks for 7+ years in satellite communications, a relevant degree or equivalent experience, current Top Secret clearance and the ability to obtain and maintain program SCI access. Check the requirements for military satellite allocation, communications security, field work and 25% travel.",
+     "How much of the job is field installation versus troubleshooting from Charlotte, and what does a typical trip look like?"),
+)
+
+
+def fair_link(path):
+    return link(path) + "&utm_campaign=rm-national-20270126"
+
+
+def fair_notice(now, here=""):
+    if now >= FAIR_END:
+        return []
+    return [f"**Jan 26, 2027 · [RecruitMilitary National Virtual Career Fair]({here}{FAIR}.md)** · Check Boeing and Leidos jobs, clearance requirements and application dates.", ""]
+
+
+def fair_page(jobs, index, now):
+    """Keep shared links useful after each cutoff and retire the invitation after the event."""
+    title = "RecruitMilitary National Virtual Career Fair, January 26, 2027"
+    more = [f"[Current Boeing jobs]({fair_link('/employers/boeing')}) · [Current Leidos jobs]({fair_link('/employers/leidos')}) · [Space jobs for veterans]({fair_link('/space-jobs-for-veterans')})"]
+    if now >= FAIR_END:
+        write(FAIR + ".md", ["# " + title, "", "This event has ended. You can still check both employers for new openings.", ""] + more)
+        return []
+    day = now.date()
+    read = dt.date.fromisoformat(index["builtAt"][:10])
+    live = {j["path"]: j for j in jobs} if read in (day, day - dt.timedelta(days=1)) else {}
+    lines = ["# " + title, "",
+             "**Boeing and Leidos** are on the exhibitor list. Apply before a deadline, even if your conversation comes later. Keep the job number and ask about the team or its next opening.", "",
+             "**Tuesday, 11 a.m. to 3 p.m. Central, online.** Free for U.S. veterans, transitioning service members, Guard and Reserve members and military spouses. On RecruitMilitary, open **Job Fairs**, select the January 26 national fair and choose **Register Now**. Check **All Exhibitors** before you log in.", "",
+             "SpaceJobs.Now checked the roster on December 30, 2026. This independent shortlist covers openings at participating employers. Ask which ones the representatives handle. Each job has its own citizenship and clearance rules.", ""]
+    count = 0
+    for employer, role, posted_on, req, until, clearance, fit, ask in FAIR_ROLES:
+        j = live.get(f"/jobs/{employer}/{role}")
+        if not j or (j.get("postedAt") or "")[:10] != posted_on or clearance not in j.get("codes", []):
+            continue
+        if until and day > dt.date.fromisoformat(until):
+            continue
+        if not count:
+            lines += [f"## Openings checked {read:%B} {read.day}, {read.year}", "",
+                      "These roles require U.S. citizenship. SCI means sensitive compartmented information. Check the full posting for every requirement and confirm the role is still accepting applications.", ""]
+        count += 1
+        closes = "No fixed closing date listed" if not until else f"Apply by January {dt.date.fromisoformat(until).day}"
+        lines += [f"### {cell(j['company'])} · [{cell(j['title'])}]({fair_link(j['path'])})", "",
+                  " · ".join(filter(None, [f"**{closes}**", req, cell(j.get("where")), pay_of(j)])), "",
+                  fit, "", f"**A question to take to the fair**\n\n> {ask}", ""]
+    lines += ["## Check both employers for new jobs", ""] + more + ["",
+              "Save one example of a problem you solved, the test you ran and what changed. Leave out sensitive details. If a job has closed, give the recruiter its number and ask which team hires for similar work."]
+    write(FAIR + ".md", lines, title, "Boeing and Leidos roles, qualifications and questions for veterans and military spouses meeting recruiters online.")
+    return [FAIR]
+
+
 def main():
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date()
@@ -252,7 +324,7 @@ def main():
 
     # Every way to a job that has enough of them for a page: its state, its specialty, the two together, its town, its employer.
     what = CONFIG["what"][0].upper() + CONFIG["what"][1:]
-    pages = []
+    pages = fair_page(jobs, index, now)
     kind_of = lambda j: j["kind"]
     in_state = lambda code, kind=None: f"states/{slug(STATE_NAME[code])}" + (f"/{kind}" if kind else "")
     states = grouped(jobs, state_of)
@@ -294,6 +366,7 @@ def main():
         f"**{len(jobs):,} open jobs at {len(companies)} employers, {with_pay:,} with the pay in the posting. Updated {today:%b} {today.day}, {today.year}.**", "",
         f"[SpaceJobs.Now]({link('/')}), a free job board for the space industry, reads each employer's own careers site every night, and this list follows twice a day. A job leaves it when the employer takes it down. Each link opens the job's page: the whole posting, what it asks for and how to apply.", "",
     ]
+    head += fair_notice(now)
     head += ["**Jump to:** " + ", ".join(f"[{name}](#{anchor(name)}) ({len(own):,})" for name, own in sections) + ", [by state](#by-state), [by city](#by-city), [employers](#employers), [who may apply](#who-may-apply)", ""]
     head += ["## By state", "", "By the first place each posting names. Each state's page goes on by specialty and by city.", "", listed([(in_state(code), STATE_NAME[code], len(own)) for code, own in states]), "",
              "## By city", "", listed([town_entry(t, own) for t, own in towns][:40]) + f", and [every city](cities/README.md) ({len(towns):,}).", "",

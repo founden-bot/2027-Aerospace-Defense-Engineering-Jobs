@@ -6,6 +6,8 @@ Open jobs in the United States for engineers and technicians with experience: ro
 
 [SpaceJobs.Now](https://spacejobs.now/?utm_source=github&utm_medium=aerospace-engineering-list), a free job board for the space industry, reads each employer's own careers site every night, and this list follows twice a day. A job leaves it when the employer takes it down. Each link opens the job's page: the whole posting, what it asks for and how to apply.
 
+**Starting without experience?** [Paid shop training without a college degree](paid-aerospace-training.md) lists first jobs separately, with pay and the classes each requires.
+
 **Jan 26, 2027 · [RecruitMilitary National Virtual Career Fair](recruitmilitary-january-26-2027.md)** · Check Boeing and Leidos jobs, clearance requirements and application dates.
 
 **Jump to:** [GNC and flight software](#gnc-and-flight-software) (568), [Propulsion](#propulsion) (250), [Avionics and electrical](#avionics-and-electrical) (770), [RF, antennas and satellite communications](#rf-antennas-and-satellite-communications) (344), [Systems, integration and test](#systems-integration-and-test) (1,306), [Mechanical, structures and thermal](#mechanical-structures-and-thermal) (934), [Software, data and IT](#software-data-and-it) (1,303), [Manufacturing and technicians](#manufacturing-and-technicians) (1,597), [Quality and mission assurance](#quality-and-mission-assurance) (600), [Launch and mission operations](#launch-and-mission-operations) (268), [Science, imaging and Earth data](#science-imaging-and-earth-data) (182), [by state](#by-state), [by city](#by-city), [employers](#employers), [who may apply](#who-may-apply)

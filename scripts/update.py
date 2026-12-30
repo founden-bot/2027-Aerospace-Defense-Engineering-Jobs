@@ -18,6 +18,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 OWNER, _, REPO = os.environ.get("GITHUB_REPOSITORY", "founden-bot/" + os.path.basename(ROOT)).partition("/")
@@ -216,6 +217,8 @@ def table_page(path, title, jobs, lead, today, more=()):
     intro = [f"# {title}", "", f"**{len(jobs):,} open jobs, most at {', '.join(top)}. Updated {today:%b} {today.day}, {today.year}.** {lead}", ""]
     if path in {f"employers/{e[0]}" for e in FAIR_ROLES}:
         intro += fair_notice(dt.datetime.now(dt.timezone.utc), here)
+    if path == "specialties/manufacturing":
+        intro += training_link(here)
     for heading, entries in more:
         if entries:
             intro += [f"**{heading}:** " + listed(entries, here), ""]
@@ -309,6 +312,51 @@ def fair_page(jobs, index, now):
     return [FAIR]
 
 
+# First jobs are an editorial companion, never counted in the experienced jobs or CSV.
+# Import eligibility and pay from the live employer-checked list. Keep the link
+# to that list if RSS is unavailable, with no saved copies of expired openings.
+TRAINING = "paid-aerospace-training"
+TRAINING_URL = f"{SITE}/{TRAINING}?utm_source=github&utm_medium=aerospace-engineering-list&utm_campaign=paid-training"
+TRAINING_FEED = f"{SITE}/rss/jobs.xml?list=paid-training&source=github"
+
+
+def training_page(today):
+    title = "Paid aerospace training jobs without a college degree"
+    rows = []
+    available = False
+    try:
+        req = urllib.request.Request(TRAINING_FEED, headers={"User-Agent": "spacejobs-github-list"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            channel = ET.fromstring(r.read(512_000)).find("channel")
+        if channel is None or channel.findtext("link") != f"{SITE}/{TRAINING}":
+            raise ValueError("Training feed not available")
+        available = True
+        for item in channel.findall("item"):
+            url = item.findtext("link", "")
+            if not url.startswith(f"{SITE}/{TRAINING}?opening=") or any(c in url for c in "() <>\n"):
+                continue
+            name, detail = (cell(item.findtext(key, "")) for key in ("title", "description"))
+            if name and detail:
+                rows.extend([f"## {name}", "", detail, "", f"[Check availability and apply for {name}]({url})", ""])
+    except (OSError, ValueError, ET.ParseError) as error:
+        print("Training feed unavailable:", type(error).__name__)
+    lines = ["# " + title, "", "Start with a paid job at a supplier that teaches you on the shop floor. Some shops serve several industries. A welding trainee job can require classes before you start.", ""]
+    if available:
+        lines += [f"[Check the live list]({TRAINING_URL}) · [Follow by RSS]({TRAINING_FEED}) · [Experienced jobs](README.md)", ""]
+    if rows:
+        lines += [f"Checked {today:%b} {today.day}, {today.year}. Each link checks the opening again when you visit.", ""] + rows
+    else:
+        lines += ["No openings could be verified at the last update. Check back for new listings.", ""]
+    lines += ["## What to put on a first application", "",
+              "Use one example from class, a repair or a home project. Name the tool, how you checked the result and a safety step you followed. If you have welding training, include your program dates and the processes you used. Check the shift and commute before you apply."]
+    write(TRAINING + ".md", lines, title, "First paid shop jobs at aerospace suppliers, with hourly pay, location, training and entry requirements.")
+    return [TRAINING]
+
+
+def training_link(here=""):
+    return [f"**Starting without experience?** [Paid shop training without a college degree]({here}{TRAINING}.md) lists first jobs separately, with pay and the classes each requires.", ""]
+
+
 def main():
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date()
@@ -324,7 +372,7 @@ def main():
 
     # Every way to a job that has enough of them for a page: its state, its specialty, the two together, its town, its employer.
     what = CONFIG["what"][0].upper() + CONFIG["what"][1:]
-    pages = fair_page(jobs, index, now)
+    pages = fair_page(jobs, index, now) + training_page(today)
     kind_of = lambda j: j["kind"]
     in_state = lambda code, kind=None: f"states/{slug(STATE_NAME[code])}" + (f"/{kind}" if kind else "")
     states = grouped(jobs, state_of)
@@ -366,6 +414,7 @@ def main():
         f"**{len(jobs):,} open jobs at {len(companies)} employers, {with_pay:,} with the pay in the posting. Updated {today:%b} {today.day}, {today.year}.**", "",
         f"[SpaceJobs.Now]({link('/')}), a free job board for the space industry, reads each employer's own careers site every night, and this list follows twice a day. A job leaves it when the employer takes it down. Each link opens the job's page: the whole posting, what it asks for and how to apply.", "",
     ]
+    head += training_link()
     head += fair_notice(now)
     head += ["**Jump to:** " + ", ".join(f"[{name}](#{anchor(name)}) ({len(own):,})" for name, own in sections) + ", [by state](#by-state), [by city](#by-city), [employers](#employers), [who may apply](#who-may-apply)", ""]
     head += ["## By state", "", "By the first place each posting names. Each state's page goes on by specialty and by city.", "", listed([(in_state(code), STATE_NAME[code], len(own)) for code, own in states]), "",

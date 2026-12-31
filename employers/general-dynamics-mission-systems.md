@@ -5,7 +5,7 @@ description: "20 open jobs at General Dynamics Mission Systems and others, with 
 
 # General Dynamics Mission Systems: open jobs for engineers and technicians with experience
 
-**20 open jobs, most at General Dynamics Mission Systems. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/general-dynamics-mission-systems?utm_source=github&utm_medium=aerospace-engineering-list).
+**20 open jobs, most at General Dynamics Mission Systems. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/general-dynamics-mission-systems?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

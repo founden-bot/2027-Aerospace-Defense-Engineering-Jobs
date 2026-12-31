@@ -5,7 +5,7 @@ description: "10 open jobs at Quantum Space, Agile Space Industries and others, 
 
 # Experienced aerospace and defense engineering jobs in Tulsa, OK
 
-**10 open jobs, most at Quantum Space, Agile Space Industries. Updated Dec 30, 2026.** [All of Oklahoma](../states/oklahoma.md).
+**10 open jobs, most at Quantum Space, Agile Space Industries. Updated Dec 31, 2026.** [All of Oklahoma](../states/oklahoma.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "347 open jobs at Relativity Space, K2 Space, Vast, SpaceX and othe
 
 # Mechanical, structures and thermal jobs in California for people with experience, part 2
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
 [The whole list](../../README.md) | Jobs 310 to 347 of 347 | Part [1](mechanical-structures.md), 2
 
@@ -21,7 +21,7 @@ Updated Dec 30, 2026.
 | **Anduril** | [Senior Mechanical Engineer: Optical Payloads, Space](https://spacejobs.now/jobs/anduril/senior-mechanical-engineer-optical-payloads-space?utm_source=github&utm_medium=aerospace-engineering-list) | Costa Mesa, California | $183,000–$243,000/yr | US citizens only | Mar 11 |
 | **Anduril** | [Senior Materials and Process Engineer, Space](https://spacejobs.now/jobs/anduril/senior-materials-and-process-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Costa Mesa, California | $147,000–$196,000/yr | US citizens only | Mar 11 |
 | **Space Kinetic** | [Senior Mechanical Design Engineer](https://spacejobs.now/jobs/space-kinetic/senior-mechanical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $120,000–$160,000/yr | US citizens only | Mar 9 |
-| **K2 Space** | [Principal Satellite Mechanical Engineer](https://spacejobs.now/jobs/k2-space/principal-satellite-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $185,000–$200,000/yr | US persons, or an export license | Mar 6 |
+| **K2 Space** | [Principal Satellite Mechanical Engineer](https://spacejobs.now/jobs/k2-space/principal-satellite-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $185,000–$200,000/yr | US persons, or an export license | Mar 2026 |
 | **Space Kinetic** | [Senior Mechanism Simulation Engineer](https://spacejobs.now/jobs/space-kinetic/senior-mechanism-simulation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,000–$200,000/yr | US citizens only | Mar 2026 |
 | **Rocket Lab** | [Structural Analyst II](https://spacejobs.now/jobs/rocket-lab/structural-analyst-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,800–$138,425/yr | US persons, or an export license | Jan 2026 |
 | **Relativity Space** | [Senior Mechanical Engineer, Tooling](https://spacejobs.now/jobs/relativity-space/senior-mechanical-engineer-tooling?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Jan 2026 |

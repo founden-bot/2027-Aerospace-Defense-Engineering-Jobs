@@ -5,12 +5,13 @@ description: "1,597 open jobs at SpaceX, Rocket Lab, Lockheed Martin, Relativity
 
 # Manufacturing and technicians jobs for people with experience, part 6
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 1,582 to 1,597 of 1,597 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md), 6
+[The whole list](../README.md) | Jobs 1,581 to 1,597 of 1,597 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md), 6
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Vast** | [Tooling Engineer](https://spacejobs.now/jobs/vast/tooling-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,340–$159,468/yr | US persons, or an export license | Sep 2025 |
 | **AST SpaceMobile** | [Sr. Propulsion Technician](https://spacejobs.now/jobs/ast-spacemobile/sr-propulsion-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Homestead, Florida |  | No citizenship limit stated | Sep 2025 |
 | **AST SpaceMobile** | [Mechatronics or Aerospace Technician](https://spacejobs.now/jobs/ast-spacemobile/mechatronics-or-aerospace-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Homestead, Florida |  | No citizenship limit stated | Sep 2025 |
 | **AST SpaceMobile** | [Lead Manufacturing Engineer](https://spacejobs.now/jobs/ast-spacemobile/lead-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Homestead, Florida |  | No citizenship limit stated | Sep 2025 |

@@ -5,7 +5,7 @@ description: "7 open jobs at Northrop Grumman and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Rolling Meadows, IL
 
-**7 open jobs, most at Northrop Grumman. Updated Dec 30, 2026.** [All of Illinois](../states/illinois.md).
+**7 open jobs, most at Northrop Grumman. Updated Dec 31, 2026.** [All of Illinois](../states/illinois.md).
 
 [The whole list](../README.md)
 

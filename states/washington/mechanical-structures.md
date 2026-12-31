@@ -5,7 +5,7 @@ description: "74 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and 
 
 # Mechanical, structures and thermal jobs in Washington for people with experience
 
-**74 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Dec 30, 2026.** [All of Washington](../washington.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**74 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

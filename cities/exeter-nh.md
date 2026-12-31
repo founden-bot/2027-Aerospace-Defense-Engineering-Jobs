@@ -5,7 +5,7 @@ description: "20 open jobs at Frontgrade Technologies and others, with stated pa
 
 # Experienced aerospace and defense engineering jobs in Exeter, NH
 
-**20 open jobs, most at Frontgrade Technologies. Updated Dec 30, 2026.** [All of New Hampshire](../states/new-hampshire.md).
+**20 open jobs, most at Frontgrade Technologies. Updated Dec 31, 2026.** [All of New Hampshire](../states/new-hampshire.md).
 
 [The whole list](../README.md)
 

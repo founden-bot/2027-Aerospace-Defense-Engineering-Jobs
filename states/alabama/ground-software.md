@@ -5,7 +5,7 @@ description: "12 open jobs at Lockheed Martin, Northrop Grumman, York Space Syst
 
 # Software, data and IT jobs in Alabama for people with experience
 
-**12 open jobs, most at Lockheed Martin, Northrop Grumman, York Space Systems, Iridium. Updated Dec 30, 2026.** [All of Alabama](../alabama.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**12 open jobs, most at Lockheed Martin, Northrop Grumman, York Space Systems, Iridium. Updated Dec 31, 2026.** [All of Alabama](../alabama.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

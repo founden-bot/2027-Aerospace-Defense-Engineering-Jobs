@@ -5,7 +5,7 @@ description: "5 open jobs at Northrop Grumman, Iridium, Viasat and others, with 
 
 # Launch and mission operations jobs in Arizona for people with experience
 
-**5 open jobs, most at Northrop Grumman, Iridium, Viasat. Updated Dec 30, 2026.** [All of Arizona](../arizona.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**5 open jobs, most at Northrop Grumman, Iridium, Viasat. Updated Dec 31, 2026.** [All of Arizona](../arizona.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 

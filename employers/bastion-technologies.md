@@ -5,7 +5,7 @@ description: "43 open jobs at Bastion Technologies and others, with stated pay a
 
 # Bastion Technologies: open jobs for engineers and technicians with experience
 
-**43 open jobs, most at Bastion Technologies. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/bastion-technologies?utm_source=github&utm_medium=aerospace-engineering-list).
+**43 open jobs, most at Bastion Technologies. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/bastion-technologies?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

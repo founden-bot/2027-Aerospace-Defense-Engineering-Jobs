@@ -5,7 +5,7 @@ description: "10 open jobs at Northrop Grumman, Leidos and others, with stated p
 
 # Experienced aerospace and defense engineering jobs in North Carolina
 
-**10 open jobs, most at Northrop Grumman, Leidos. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in North Carolina](https://spacejobs.now/states/north-carolina?utm_source=github&utm_medium=aerospace-engineering-list).
+**10 open jobs, most at Northrop Grumman, Leidos. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in North Carolina](https://spacejobs.now/states/north-carolina?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Software, data and IT](../states/north-carolina/ground-software.md) (7)
 

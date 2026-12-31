@@ -5,7 +5,7 @@ description: "14 open jobs at L3Harris, Revolution Space and others, with stated
 
 # Experienced aerospace and defense engineering jobs in Wilmington, MA
 
-**14 open jobs, most at L3Harris, Revolution Space. Updated Dec 30, 2026.** [All of Massachusetts](../states/massachusetts.md).
+**14 open jobs, most at L3Harris, Revolution Space. Updated Dec 31, 2026.** [All of Massachusetts](../states/massachusetts.md).
 
 [The whole list](../README.md)
 

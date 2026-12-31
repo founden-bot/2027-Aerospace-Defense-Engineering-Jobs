@@ -5,7 +5,7 @@ description: "32 open jobs at United Launch Alliance, Karman Space & Defense and
 
 # Experienced aerospace and defense engineering jobs in Decatur, AL
 
-**32 open jobs, most at United Launch Alliance, Karman Space & Defense. Updated Dec 30, 2026.** [All of Alabama](../states/alabama.md).
+**32 open jobs, most at United Launch Alliance, Karman Space & Defense. Updated Dec 31, 2026.** [All of Alabama](../states/alabama.md).
 
 [The whole list](../README.md)
 

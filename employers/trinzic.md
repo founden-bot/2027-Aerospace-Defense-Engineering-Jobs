@@ -5,7 +5,7 @@ description: "13 open jobs at Trinzic and others, with stated pay and who may ap
 
 # Trinzic: open jobs for engineers and technicians with experience
 
-**13 open jobs, most at Trinzic. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/trinzic?utm_source=github&utm_medium=aerospace-engineering-list).
+**13 open jobs, most at Trinzic. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/trinzic?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

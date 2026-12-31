@@ -5,7 +5,7 @@ description: "19 open jobs at Viasat, Lockheed Martin, SpaceWorks Enterprises, L
 
 # Experienced aerospace and defense engineering jobs in Georgia
 
-**19 open jobs, most at Viasat, Lockheed Martin, SpaceWorks Enterprises, Leidos. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Georgia](https://spacejobs.now/states/georgia?utm_source=github&utm_medium=aerospace-engineering-list).
+**19 open jobs, most at Viasat, Lockheed Martin, SpaceWorks Enterprises, Leidos. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Georgia](https://spacejobs.now/states/georgia?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By city:** [Duluth, GA](../cities/duluth-ga.md) (11)
 

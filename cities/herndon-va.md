@@ -5,7 +5,7 @@ description: "46 open jobs at HawkEye 360, General Atomics, Lockheed Martin, Van
 
 # Experienced aerospace and defense engineering jobs in Herndon, VA
 
-**46 open jobs, most at HawkEye 360, General Atomics, Lockheed Martin, Vantor. Updated Dec 30, 2026.** [All of Virginia](../states/virginia.md).
+**46 open jobs, most at HawkEye 360, General Atomics, Lockheed Martin, Vantor. Updated Dec 31, 2026.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

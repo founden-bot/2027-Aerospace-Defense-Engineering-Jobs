@@ -5,7 +5,7 @@ description: "21 open jobs at Lockheed Martin, Northrop Grumman, Quantum Space, 
 
 # Avionics and electrical jobs in Maryland for people with experience
 
-**21 open jobs, most at Lockheed Martin, Northrop Grumman, Quantum Space, AST SpaceMobile. Updated Dec 30, 2026.** [All of Maryland](../maryland.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**21 open jobs, most at Lockheed Martin, Northrop Grumman, Quantum Space, AST SpaceMobile. Updated Dec 31, 2026.** [All of Maryland](../maryland.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

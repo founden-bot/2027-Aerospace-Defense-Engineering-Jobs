@@ -5,7 +5,7 @@ description: "169 open jobs at CesiumAstro and others, with stated pay and who m
 
 # CesiumAstro: open jobs for engineers and technicians with experience
 
-**169 open jobs, most at CesiumAstro. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cesiumastro?utm_source=github&utm_medium=aerospace-engineering-list).
+**169 open jobs, most at CesiumAstro. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cesiumastro?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -179,4 +179,4 @@ description: "169 open jobs at CesiumAstro and others, with stated pay and who m
 | **CesiumAstro** | [Senior Valve Design Engineer I](https://spacejobs.now/jobs/cesiumastro/senior-valve-design-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $118,000–$142,000/yr | US persons, or an export license | Jun 3 |
 | **CesiumAstro** | [Sales Support Technician](https://spacejobs.now/jobs/cesiumastro/sales-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $31.26–$40.64/hr | US persons, or an export license | Jun 3 |
 | **CesiumAstro** | [RF Systems Architect](https://spacejobs.now/jobs/cesiumastro/rf-systems-architect?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more |  | US persons, or an export license | May 13 |
-| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 6 |
+| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 2026 |

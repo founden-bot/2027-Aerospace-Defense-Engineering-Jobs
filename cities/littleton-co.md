@@ -5,7 +5,7 @@ description: "236 open jobs at Lockheed Martin, Voyager Technologies, Rocket Lab
 
 # Experienced aerospace and defense engineering jobs in Littleton, CO
 
-**236 open jobs, most at Lockheed Martin, Voyager Technologies, Rocket Lab, Redwire. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
+**236 open jobs, most at Lockheed Martin, Voyager Technologies, Rocket Lab, Redwire. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

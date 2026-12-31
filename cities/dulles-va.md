@@ -5,7 +5,7 @@ description: "56 open jobs at Northrop Grumman, TrustPoint and others, with stat
 
 # Experienced aerospace and defense engineering jobs in Dulles, VA
 
-**56 open jobs, most at Northrop Grumman, TrustPoint. Updated Dec 30, 2026.** [All of Virginia](../states/virginia.md).
+**56 open jobs, most at Northrop Grumman, TrustPoint. Updated Dec 31, 2026.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

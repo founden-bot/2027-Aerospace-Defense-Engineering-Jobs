@@ -5,7 +5,7 @@ description: "22 open jobs at Portal Space Systems and others, with stated pay a
 
 # Experienced aerospace and defense engineering jobs in Bothell, WA
 
-**22 open jobs, most at Portal Space Systems. Updated Dec 30, 2026.** [All of Washington](../states/washington.md).
+**22 open jobs, most at Portal Space Systems. Updated Dec 31, 2026.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 

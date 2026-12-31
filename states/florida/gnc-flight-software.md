@@ -5,7 +5,7 @@ description: "23 open jobs at Republic Space, Star Catcher, CesiumAstro, L3Harri
 
 # GNC and flight software jobs in Florida for people with experience
 
-**23 open jobs, most at Republic Space, Star Catcher, CesiumAstro, L3Harris. Updated Dec 30, 2026.** [All of Florida](../florida.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**23 open jobs, most at Republic Space, Star Catcher, CesiumAstro, L3Harris. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 

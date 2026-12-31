@@ -5,7 +5,7 @@ description: "45 open jobs at SpaceX, Bluestaq, Northwood Space, Anduril and oth
 
 # Experienced aerospace and defense engineering jobs in Washington, DC
 
-**45 open jobs, most at SpaceX, Bluestaq, Northwood Space, Anduril. Updated Dec 30, 2026.** [All of District of Columbia](../states/district-of-columbia.md).
+**45 open jobs, most at SpaceX, Bluestaq, Northwood Space, Anduril. Updated Dec 31, 2026.** [All of District of Columbia](../states/district-of-columbia.md).
 
 [The whole list](../README.md)
 

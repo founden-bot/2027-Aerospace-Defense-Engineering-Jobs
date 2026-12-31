@@ -5,7 +5,7 @@ description: "815 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and
 
 # Experienced aerospace and defense engineering jobs in Washington
 
-**815 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Washington](https://spacejobs.now/states/washington?utm_source=github&utm_medium=aerospace-engineering-list).
+**815 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Washington](https://spacejobs.now/states/washington?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Software, data and IT](../states/washington/ground-software.md) (206), [Manufacturing and technicians](../states/washington/manufacturing.md) (145), [Systems, integration and test](../states/washington/systems-test.md) (99), [GNC and flight software](../states/washington/gnc-flight-software.md) (91), [Mechanical, structures and thermal](../states/washington/mechanical-structures.md) (74), [Avionics and electrical](../states/washington/avionics-electrical.md) (60), [RF, antennas and satellite communications](../states/washington/rf-communications.md) (46), [Quality and mission assurance](../states/washington/quality-safety.md) (44), [Launch and mission operations](../states/washington/launch-mission-ops.md) (27), [Propulsion](../states/washington/propulsion.md) (19)
 

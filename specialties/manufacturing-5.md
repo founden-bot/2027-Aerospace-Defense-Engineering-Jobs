@@ -5,12 +5,13 @@ description: "1,597 open jobs at SpaceX, Rocket Lab, Lockheed Martin, Relativity
 
 # Manufacturing and technicians jobs for people with experience, part 5
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 1,265 to 1,581 of 1,597 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), 5, [6](manufacturing-6.md)
+[The whole list](../README.md) | Jobs 1,264 to 1,580 of 1,597 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), 5, [6](manufacturing-6.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Ursa Major** | [Director of Operations](https://spacejobs.now/jobs/ursa-major/director-of-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $180,000–$220,000/yr | US citizens only | Aug 31 |
 | **CesiumAstro** | [Lab Manager](https://spacejobs.now/jobs/cesiumastro/lab-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $54.56–$65.59/hr | US persons, or an export license | Aug 30 |
 | **SpaceX** | [Lead Pipe Welder (Starship Launch Hardware) - Night Shift](https://spacejobs.now/jobs/spacex/lead-pipe-welder-starship-launch-hardware-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Aug 30 |
 | **SpaceX** | [Lead Development Test Technician (Starship Structural Test) - 1st Shift](https://spacejobs.now/jobs/spacex/lead-development-test-technician-starship-structural-test-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Aug 28 |
@@ -327,4 +328,3 @@ Updated Dec 30, 2026.
 | **Relativity Space** | [Manufacturing Engineer II, Integration & Test](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-ii-integration-test?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $109,000–$163,000/yr | US persons, or an export license | Oct 2025 |
 | **Vast** | [Avionics Manufacturing Engineer, Wiring Harnesses](https://spacejobs.now/jobs/vast/avionics-manufacturing-engineer-wiring-harnesses?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $93,480–$132,696/yr | US persons, or an export license | Oct 2025 |
 | **Ursa Major** | [Development Technician, Inerts](https://spacejobs.now/jobs/ursa-major/development-technician-inerts?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $25.00–$30.00/hr | US citizens only | Sep 2025 |
-| **Vast** | [Tooling Engineer](https://spacejobs.now/jobs/vast/tooling-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,340–$159,468/yr | US persons, or an export license | Sep 2025 |

@@ -5,7 +5,7 @@ description: "121 open jobs at BAE Systems and others, with stated pay and who m
 
 # BAE Systems: open jobs for engineers and technicians with experience
 
-**121 open jobs, most at BAE Systems. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/bae-systems-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**121 open jobs, most at BAE Systems. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/bae-systems-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

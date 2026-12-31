@@ -5,7 +5,7 @@ description: "77 open jobs at Muon Space and others, with stated pay and who may
 
 # Muon Space: open jobs for engineers and technicians with experience
 
-**77 open jobs, most at Muon Space. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/muon-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**77 open jobs, most at Muon Space. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/muon-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

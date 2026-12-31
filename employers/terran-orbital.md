@@ -5,7 +5,7 @@ description: "16 open jobs at Terran Orbital and others, with stated pay and who
 
 # Terran Orbital: open jobs for engineers and technicians with experience
 
-**16 open jobs, most at Terran Orbital. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/terran-orbital?utm_source=github&utm_medium=aerospace-engineering-list).
+**16 open jobs, most at Terran Orbital. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/terran-orbital?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

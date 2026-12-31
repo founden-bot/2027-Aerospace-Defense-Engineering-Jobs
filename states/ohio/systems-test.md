@@ -5,7 +5,7 @@ description: "6 open jobs at Rocketdyne, Northrop Grumman, Sierra Lobo and other
 
 # Systems, integration and test jobs in Ohio for people with experience
 
-**6 open jobs, most at Rocketdyne, Northrop Grumman, Sierra Lobo. Updated Dec 30, 2026.** [All of Ohio](../ohio.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**6 open jobs, most at Rocketdyne, Northrop Grumman, Sierra Lobo. Updated Dec 31, 2026.** [All of Ohio](../ohio.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

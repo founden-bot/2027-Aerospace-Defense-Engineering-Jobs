@@ -5,7 +5,7 @@ description: "12 open jobs at Lockheed Martin, Peraton, Space Dynamics Laborator
 
 # Systems, integration and test jobs in New Mexico for people with experience
 
-**12 open jobs, most at Lockheed Martin, Peraton, Space Dynamics Laboratory, Stellar Solutions. Updated Dec 30, 2026.** [All of New Mexico](../new-mexico.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**12 open jobs, most at Lockheed Martin, Peraton, Space Dynamics Laboratory, Stellar Solutions. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

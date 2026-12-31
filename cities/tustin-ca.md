@@ -5,7 +5,7 @@ description: "16 open jobs at Virgin Galactic and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Tustin, CA
 
-**16 open jobs, most at Virgin Galactic. Updated Dec 30, 2026.** [All of California](../states/california.md).
+**16 open jobs, most at Virgin Galactic. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

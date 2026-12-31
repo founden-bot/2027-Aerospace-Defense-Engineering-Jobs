@@ -5,7 +5,7 @@ description: "579 open jobs at Lockheed Martin and others, with stated pay and w
 
 # Lockheed Martin: open jobs for engineers and technicians with experience, part 2
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
 [The whole list](../README.md) | Jobs 314 to 579 of 579 | Part [1](lockheed-martin.md), 2
 

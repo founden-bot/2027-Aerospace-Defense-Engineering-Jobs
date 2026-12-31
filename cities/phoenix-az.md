@@ -5,7 +5,7 @@ description: "9 open jobs at Rocket Lab, Intuitive Machines and others, with sta
 
 # Experienced aerospace and defense engineering jobs in Phoenix, AZ
 
-**9 open jobs, most at Rocket Lab, Intuitive Machines. Updated Dec 30, 2026.** [All of Arizona](../states/arizona.md).
+**9 open jobs, most at Rocket Lab, Intuitive Machines. Updated Dec 31, 2026.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 

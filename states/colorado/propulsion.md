@@ -5,7 +5,7 @@ description: "52 open jobs at Ursa Major, True Anomaly, Voyager Technologies, Re
 
 # Propulsion jobs in Colorado for people with experience
 
-**52 open jobs, most at Ursa Major, True Anomaly, Voyager Technologies, Relativity Space. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**52 open jobs, most at Ursa Major, True Anomaly, Voyager Technologies, Relativity Space. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 

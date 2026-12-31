@@ -5,7 +5,7 @@ description: "49 open jobs at York Space Systems and others, with stated pay and
 
 # York Space Systems: open jobs for engineers and technicians with experience
 
-**49 open jobs, most at York Space Systems. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/york-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
+**49 open jobs, most at York Space Systems. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/york-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

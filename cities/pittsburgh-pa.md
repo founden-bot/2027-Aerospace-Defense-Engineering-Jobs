@@ -5,7 +5,7 @@ description: "23 open jobs at Voyager Technologies, General Dynamics Mission Sys
 
 # Experienced aerospace and defense engineering jobs in Pittsburgh, PA
 
-**23 open jobs, most at Voyager Technologies, General Dynamics Mission Systems. Updated Dec 30, 2026.** [All of Pennsylvania](../states/pennsylvania.md).
+**23 open jobs, most at Voyager Technologies, General Dynamics Mission Systems. Updated Dec 31, 2026.** [All of Pennsylvania](../states/pennsylvania.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "6 open jobs at Comtech, Iridium, Northrop Grumman, Rocket Lab and 
 
 # Quality and mission assurance jobs in Arizona for people with experience
 
-**6 open jobs, most at Comtech, Iridium, Northrop Grumman, Rocket Lab. Updated Dec 30, 2026.** [All of Arizona](../arizona.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**6 open jobs, most at Comtech, Iridium, Northrop Grumman, Rocket Lab. Updated Dec 31, 2026.** [All of Arizona](../arizona.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

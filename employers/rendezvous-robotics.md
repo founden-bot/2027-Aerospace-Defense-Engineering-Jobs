@@ -5,7 +5,7 @@ description: "10 open jobs at Rendezvous Robotics and others, with stated pay an
 
 # Rendezvous Robotics: open jobs for engineers and technicians with experience
 
-**10 open jobs, most at Rendezvous Robotics. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/rendezvous-robotics?utm_source=github&utm_medium=aerospace-engineering-list).
+**10 open jobs, most at Rendezvous Robotics. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/rendezvous-robotics?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

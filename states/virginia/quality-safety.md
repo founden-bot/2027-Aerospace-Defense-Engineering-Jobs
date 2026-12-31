@@ -5,7 +5,7 @@ description: "5 open jobs at Amazon Leo, ASRC Federal, L3Harris, SES and others,
 
 # Quality and mission assurance jobs in Virginia for people with experience
 
-**5 open jobs, most at Amazon Leo, ASRC Federal, L3Harris, SES. Updated Dec 30, 2026.** [All of Virginia](../virginia.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**5 open jobs, most at Amazon Leo, ASRC Federal, L3Harris, SES. Updated Dec 31, 2026.** [All of Virginia](../virginia.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

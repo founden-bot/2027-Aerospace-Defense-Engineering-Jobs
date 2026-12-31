@@ -5,7 +5,7 @@ description: "63 open jobs at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grum
 
 # Experienced aerospace and defense engineering jobs in Ohio
 
-**63 open jobs, most at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grumman. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Ohio](https://spacejobs.now/states/ohio?utm_source=github&utm_medium=aerospace-engineering-list).
+**63 open jobs, most at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grumman. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Ohio](https://spacejobs.now/states/ohio?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/ohio/manufacturing.md) (27), [Software, data and IT](../states/ohio/ground-software.md) (8), [Science, imaging and Earth data](../states/ohio/science-imaging.md) (7), [Systems, integration and test](../states/ohio/systems-test.md) (6), [Avionics and electrical](../states/ohio/avionics-electrical.md) (5), [Quality and mission assurance](../states/ohio/quality-safety.md) (5)
 

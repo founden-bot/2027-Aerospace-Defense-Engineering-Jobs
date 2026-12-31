@@ -5,12 +5,13 @@ description: "1,597 open jobs at SpaceX, Rocket Lab, Lockheed Martin, Relativity
 
 # Manufacturing and technicians jobs for people with experience, part 4
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 949 to 1,264 of 1,597 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), 4, [5](manufacturing-5.md), [6](manufacturing-6.md)
+[The whole list](../README.md) | Jobs 948 to 1,263 of 1,597 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), 4, [5](manufacturing-5.md), [6](manufacturing-6.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Relativity Space** | [Senior Robotics Automation and Controls Engineer](https://spacejobs.now/jobs/relativity-space/senior-robotics-automation-and-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Oct 27 |
 | **Firefly Aerospace** | [Environmental Test Technician II, (2nd Shift)](https://spacejobs.now/jobs/firefly-aerospace/environmental-test-technician-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 27 |
 | **EnduroSat** | [Sr. Manager of Avionics Manufacturing](https://spacejobs.now/jobs/endurosat/sr-manager-of-avionics-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $180,000–$200,000/yr | US persons, or an export license | Oct 27 |
 | **CACI** | [System Test Technician](https://spacejobs.now/jobs/caci/system-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $49,200–$100,900/yr | No citizenship limit stated | Oct 27 |
@@ -326,4 +327,3 @@ Updated Dec 30, 2026.
 | **SpaceX** | [Materials R&D Technician, Solar Cell Characterization](https://spacejobs.now/jobs/spacex/materials-r-d-technician-solar-cell-characterization?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Sep 1 |
 | **CACI** | [Manufacturing Electrical Test Engineer](https://spacejobs.now/jobs/caci/manufacturing-electrical-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $85,800–$180,200/yr | No citizenship limit stated | Sep 1 |
 | **SpaceX** | [TIG Welder (Starship) - Level 4/5](https://spacejobs.now/jobs/spacex/tig-welder-starship-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Aug 31 |
-| **Ursa Major** | [Director of Operations](https://spacejobs.now/jobs/ursa-major/director-of-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $180,000–$220,000/yr | US citizens only | Aug 31 |

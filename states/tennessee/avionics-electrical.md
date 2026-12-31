@@ -5,7 +5,7 @@ description: "10 open jobs at SpaceX and others, with stated pay and who may app
 
 # Avionics and electrical jobs in Tennessee for people with experience
 
-**10 open jobs, most at SpaceX. Updated Dec 30, 2026.** [All of Tennessee](../tennessee.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**10 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Tennessee](../tennessee.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "1,025 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Int
 
 # Experienced aerospace and defense engineering jobs in Texas, part 4
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
 [The whole list](../README.md) | Jobs 967 to 1,025 of 1,025 | Part [1](texas.md), [2](texas-2.md), [3](texas-3.md), 4
 

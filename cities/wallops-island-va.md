@@ -5,7 +5,7 @@ description: "24 open jobs at Rocket Lab, Peraton, Trinzic, ASRC Federal and oth
 
 # Experienced aerospace and defense engineering jobs in Wallops Island, VA
 
-**24 open jobs, most at Rocket Lab, Peraton, Trinzic, ASRC Federal. Updated Dec 30, 2026.** [All of Virginia](../states/virginia.md).
+**24 open jobs, most at Rocket Lab, Peraton, Trinzic, ASRC Federal. Updated Dec 31, 2026.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

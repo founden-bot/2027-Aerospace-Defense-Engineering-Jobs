@@ -5,7 +5,7 @@ description: "105 open jobs at SpaceX, ASRC Federal, Lockheed Martin, L3Harris a
 
 # Manufacturing and technicians jobs in Florida for people with experience
 
-**105 open jobs, most at SpaceX, ASRC Federal, Lockheed Martin, L3Harris. Updated Dec 30, 2026.** [All of Florida](../florida.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**105 open jobs, most at SpaceX, ASRC Federal, Lockheed Martin, L3Harris. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

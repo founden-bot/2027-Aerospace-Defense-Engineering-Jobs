@@ -5,7 +5,7 @@ description: "81 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne I
 
 # Avionics and electrical jobs in Texas for people with experience
 
-**81 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries. Updated Dec 30, 2026.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**81 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

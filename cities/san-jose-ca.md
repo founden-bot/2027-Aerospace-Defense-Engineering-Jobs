@@ -5,7 +5,7 @@ description: "70 open jobs at Muon Space, Momentus, General Dynamics Mission Sys
 
 # Experienced aerospace and defense engineering jobs in San Jose, CA
 
-**70 open jobs, most at Muon Space, Momentus, General Dynamics Mission Systems. Updated Dec 30, 2026.** [All of California](../states/california.md).
+**70 open jobs, most at Muon Space, Momentus, General Dynamics Mission Systems. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

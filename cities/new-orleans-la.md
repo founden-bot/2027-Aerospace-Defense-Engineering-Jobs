@@ -5,7 +5,7 @@ description: "6 open jobs at Lockheed Martin, Bastion Technologies and others, w
 
 # Experienced aerospace and defense engineering jobs in New Orleans, LA
 
-**6 open jobs, most at Lockheed Martin, Bastion Technologies. Updated Dec 30, 2026.** [All of Louisiana](../states/louisiana.md).
+**6 open jobs, most at Lockheed Martin, Bastion Technologies. Updated Dec 31, 2026.** [All of Louisiana](../states/louisiana.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "1,306 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, 
 
 # Systems, integration and test jobs for people with experience
 
-**1,306 open jobs, most at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris. Updated Dec 30, 2026.** [The same work with filters](https://spacejobs.now/roles/systems-test?utm_source=github&utm_medium=aerospace-engineering-list).
+**1,306 open jobs, most at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/systems-test?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/systems-test.md) (430), [Colorado](../states/colorado/systems-test.md) (275), [Texas](../states/texas/systems-test.md) (118), [Washington](../states/washington/systems-test.md) (99), [Florida](../states/florida/systems-test.md) (67), [Virginia](../states/virginia/systems-test.md) (71), [Alabama](../states/alabama/systems-test.md) (23), [Maryland](../states/maryland/systems-test.md) (33), [Arizona](../states/arizona/systems-test.md) (50), [Pennsylvania](../states/pennsylvania/systems-test.md) (18), [Utah](../states/utah/systems-test.md) (12), [Massachusetts](../states/massachusetts/systems-test.md) (21), [New Mexico](../states/new-mexico/systems-test.md) (12), [Ohio](../states/ohio/systems-test.md) (6), [New York](../states/new-york/systems-test.md) (10), [Mississippi](../states/mississippi/systems-test.md) (8), [Indiana](../states/indiana/systems-test.md) (6), [Nevada](../states/nevada/systems-test.md) (5)
 

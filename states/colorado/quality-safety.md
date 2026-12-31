@@ -5,7 +5,7 @@ description: "53 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager 
 
 # Quality and mission assurance jobs in Colorado for people with experience
 
-**53 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**53 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
@@ -62,5 +62,5 @@ description: "53 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager 
 | **Ursa Major** | [Senior Systems Engineer](https://spacejobs.now/jobs/ursa-major/senior-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $130,000–$163,000/yr | US citizens only | Aug 18 |
 | **True Anomaly** | [Environmental Health and Safety Test Site Engineer (III-Senior)](https://spacejobs.now/jobs/true-anomaly/environmental-health-and-safety-test-site-engineer-iii-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $120,000–$150,000/yr | US persons, or an export license | Jul 9 |
 | **CesiumAstro** | [Senior Supplier Quality Engineer](https://spacejobs.now/jobs/cesiumastro/senior-supplier-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $121,000–$143,000/yr | US persons, or an export license | Jun 8 |
-| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 6 |
+| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 2026 |
 | **Katalyst Space Technologies** | [Quality Engineer](https://spacejobs.now/jobs/katalyst-space/quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $110,000–$145,000/yr | Ask about citizenship | Feb 2026 |

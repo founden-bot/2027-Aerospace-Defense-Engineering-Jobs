@@ -5,7 +5,7 @@ description: "130 open jobs at True Anomaly, Quindar, Lockheed Martin, Muon Spac
 
 # Experienced aerospace and defense engineering jobs in Denver, CO
 
-**130 open jobs, most at True Anomaly, Quindar, Lockheed Martin, Muon Space. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
+**130 open jobs, most at True Anomaly, Quindar, Lockheed Martin, Muon Space. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

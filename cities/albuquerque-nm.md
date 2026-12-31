@@ -5,7 +5,7 @@ description: "24 open jobs at Rocket Lab, Omitron, Space Dynamics Laboratory, Na
 
 # Experienced aerospace and defense engineering jobs in Albuquerque, NM
 
-**24 open jobs, most at Rocket Lab, Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory. Updated Dec 30, 2026.** [All of New Mexico](../states/new-mexico.md).
+**24 open jobs, most at Rocket Lab, Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory. Updated Dec 31, 2026.** [All of New Mexico](../states/new-mexico.md).
 
 [The whole list](../README.md)
 

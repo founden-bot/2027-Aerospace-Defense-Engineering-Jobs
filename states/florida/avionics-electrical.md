@@ -5,7 +5,7 @@ description: "34 open jobs at Lockheed Martin, Star Catcher, CesiumAstro, L3Harr
 
 # Avionics and electrical jobs in Florida for people with experience
 
-**34 open jobs, most at Lockheed Martin, Star Catcher, CesiumAstro, L3Harris. Updated Dec 30, 2026.** [All of Florida](../florida.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**34 open jobs, most at Lockheed Martin, Star Catcher, CesiumAstro, L3Harris. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

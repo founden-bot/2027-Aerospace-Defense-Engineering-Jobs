@@ -5,7 +5,7 @@ description: "19 open jobs at CesiumAstro, L3Harris and others, with stated pay 
 
 # Experienced aerospace and defense engineering jobs in Melbourne, FL
 
-**19 open jobs, most at CesiumAstro, L3Harris. Updated Dec 30, 2026.** [All of Florida](../states/florida.md).
+**19 open jobs, most at CesiumAstro, L3Harris. Updated Dec 31, 2026.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

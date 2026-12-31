@@ -5,7 +5,7 @@ description: "63 open jobs at SpaceX and others, with stated pay and who may app
 
 # Experienced aerospace and defense engineering jobs in Memphis, TN
 
-**63 open jobs, most at SpaceX. Updated Dec 30, 2026.** [All of Tennessee](../states/tennessee.md).
+**63 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Tennessee](../states/tennessee.md).
 
 [The whole list](../README.md)
 

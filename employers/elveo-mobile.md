@@ -5,7 +5,7 @@ description: "23 open jobs at Elveo Mobile and others, with stated pay and who m
 
 # Elveo Mobile: open jobs for engineers and technicians with experience
 
-**23 open jobs, most at Elveo Mobile. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/elveo-mobile?utm_source=github&utm_medium=aerospace-engineering-list).
+**23 open jobs, most at Elveo Mobile. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/elveo-mobile?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

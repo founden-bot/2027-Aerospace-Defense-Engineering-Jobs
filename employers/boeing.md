@@ -5,7 +5,7 @@ description: "21 open jobs at Boeing and others, with stated pay and who may app
 
 # Boeing: open jobs for engineers and technicians with experience
 
-**21 open jobs, most at Boeing. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/boeing?utm_source=github&utm_medium=aerospace-engineering-list).
+**21 open jobs, most at Boeing. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/boeing?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **Jan 26, 2027 · [RecruitMilitary National Virtual Career Fair](../recruitmilitary-january-26-2027.md)** · Check Boeing and Leidos jobs, clearance requirements and application dates.
 

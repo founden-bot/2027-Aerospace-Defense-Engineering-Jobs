@@ -5,7 +5,7 @@ description: "19 open jobs at Northrop Grumman and others, with stated pay and w
 
 # Experienced aerospace and defense engineering jobs in Gilbert, AZ
 
-**19 open jobs, most at Northrop Grumman. Updated Dec 30, 2026.** [All of Arizona](../states/arizona.md).
+**19 open jobs, most at Northrop Grumman. Updated Dec 31, 2026.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 

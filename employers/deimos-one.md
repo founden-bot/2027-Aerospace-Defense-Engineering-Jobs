@@ -5,7 +5,7 @@ description: "6 open jobs at Deimos-One and others, with stated pay and who may 
 
 # Deimos-One: open jobs for engineers and technicians with experience
 
-**6 open jobs, most at Deimos-One. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/deimos-one?utm_source=github&utm_medium=aerospace-engineering-list).
+**6 open jobs, most at Deimos-One. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/deimos-one?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

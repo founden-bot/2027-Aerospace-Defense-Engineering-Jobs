@@ -5,7 +5,7 @@ description: "57 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stat
 
 # Experienced aerospace and defense engineering jobs in Bellevue, WA
 
-**57 open jobs, most at Amazon Leo, SpaceX, K2 Space. Updated Dec 30, 2026.** [All of Washington](../states/washington.md).
+**57 open jobs, most at Amazon Leo, SpaceX, K2 Space. Updated Dec 31, 2026.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 

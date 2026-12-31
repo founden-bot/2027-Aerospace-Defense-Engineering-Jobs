@@ -5,7 +5,7 @@ description: "494 open jobs at Amazon Leo and others, with stated pay and who ma
 
 # Amazon Leo: open jobs for engineers and technicians with experience, part 2
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
 [The whole list](../README.md) | Jobs 275 to 494 of 494 | Part [1](amazon-leo.md), 2
 

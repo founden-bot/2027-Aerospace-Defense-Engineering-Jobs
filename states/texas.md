@@ -5,7 +5,7 @@ description: "1,025 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Int
 
 # Experienced aerospace and defense engineering jobs in Texas
 
-**1,025 open jobs, most at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Texas](https://spacejobs.now/states/texas?utm_source=github&utm_medium=aerospace-engineering-list).
+**1,025 open jobs, most at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Texas](https://spacejobs.now/states/texas?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/texas/manufacturing.md) (391), [Mechanical, structures and thermal](../states/texas/mechanical-structures.md) (136), [Systems, integration and test](../states/texas/systems-test.md) (118), [Software, data and IT](../states/texas/ground-software.md) (98), [Quality and mission assurance](../states/texas/quality-safety.md) (82), [Avionics and electrical](../states/texas/avionics-electrical.md) (81), [GNC and flight software](../states/texas/gnc-flight-software.md) (45), [Launch and mission operations](../states/texas/launch-mission-ops.md) (27), [Propulsion](../states/texas/propulsion.md) (24), [RF, antennas and satellite communications](../states/texas/rf-communications.md) (21)
 

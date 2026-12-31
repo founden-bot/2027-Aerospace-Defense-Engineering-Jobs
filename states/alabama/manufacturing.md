@@ -5,7 +5,7 @@ description: "36 open jobs at Lockheed Martin, United Launch Alliance, TriVector
 
 # Manufacturing and technicians jobs in Alabama for people with experience
 
-**36 open jobs, most at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris. Updated Dec 30, 2026.** [All of Alabama](../alabama.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**36 open jobs, most at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris. Updated Dec 31, 2026.** [All of Alabama](../alabama.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

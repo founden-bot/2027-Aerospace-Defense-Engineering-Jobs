@@ -5,7 +5,7 @@ description: "10 open jobs at Omitron, Peraton, Boeing, National Radio Astronomy
 
 # Software, data and IT jobs in New Mexico for people with experience
 
-**10 open jobs, most at Omitron, Peraton, Boeing, National Radio Astronomy Observatory. Updated Dec 30, 2026.** [All of New Mexico](../new-mexico.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**10 open jobs, most at Omitron, Peraton, Boeing, National Radio Astronomy Observatory. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

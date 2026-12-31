@@ -5,7 +5,7 @@ description: "17 open jobs at AST SpaceMobile, ASRC Federal, Johns Hopkins APL, 
 
 # Software, data and IT jobs in Maryland for people with experience
 
-**17 open jobs, most at AST SpaceMobile, ASRC Federal, Johns Hopkins APL, Lockheed Martin. Updated Dec 30, 2026.** [All of Maryland](../maryland.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**17 open jobs, most at AST SpaceMobile, ASRC Federal, Johns Hopkins APL, Lockheed Martin. Updated Dec 31, 2026.** [All of Maryland](../maryland.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "80 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering &
 
 # Experienced aerospace and defense engineering jobs in Westminster, CO
 
-**80 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
+**80 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
@@ -90,4 +90,4 @@ description: "80 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering &
 | **Red Canyon Engineering & Software** | [Senior Navigation Engineer](https://spacejobs.now/jobs/red-canyon-software/senior-navigation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,000–$174,900/yr | US persons, green card included | Jun 22 |
 | **CesiumAstro** | [Senior Supplier Quality Engineer](https://spacejobs.now/jobs/cesiumastro/senior-supplier-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $121,000–$143,000/yr | US persons, or an export license | Jun 8 |
 | **CesiumAstro** | [Sales Support Technician](https://spacejobs.now/jobs/cesiumastro/sales-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $31.26–$40.64/hr | US persons, or an export license | Jun 3 |
-| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 6 |
+| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 2026 |

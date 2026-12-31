@@ -5,7 +5,7 @@ description: "10 open jobs at Voyager Technologies, Lockheed Martin, Frontgrade 
 
 # Avionics and electrical jobs in Pennsylvania for people with experience
 
-**10 open jobs, most at Voyager Technologies, Lockheed Martin, Frontgrade Technologies. Updated Dec 30, 2026.** [All of Pennsylvania](../pennsylvania.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**10 open jobs, most at Voyager Technologies, Lockheed Martin, Frontgrade Technologies. Updated Dec 31, 2026.** [All of Pennsylvania](../pennsylvania.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "347 open jobs at Relativity Space, K2 Space, Vast, SpaceX and othe
 
 # Mechanical, structures and thermal jobs in California for people with experience
 
-**347 open jobs, most at Relativity Space, K2 Space, Vast, SpaceX. Updated Dec 30, 2026.** [All of California](../california.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**347 open jobs, most at Relativity Space, K2 Space, Vast, SpaceX. Updated Dec 31, 2026.** [All of California](../california.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md) | Jobs 1 to 309 of 347 | Part 1, [2](mechanical-structures-2.md)
 

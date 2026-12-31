@@ -5,7 +5,7 @@ description: "5 open jobs at Northrop Grumman, Lockheed Martin, Space Dynamics L
 
 # Avionics and electrical jobs in Utah for people with experience
 
-**5 open jobs, most at Northrop Grumman, Lockheed Martin, Space Dynamics Laboratory. Updated Dec 30, 2026.** [All of Utah](../utah.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**5 open jobs, most at Northrop Grumman, Lockheed Martin, Space Dynamics Laboratory. Updated Dec 31, 2026.** [All of Utah](../utah.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

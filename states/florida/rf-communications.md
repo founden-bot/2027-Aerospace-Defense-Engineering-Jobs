@@ -5,7 +5,7 @@ description: "11 open jobs at L3Harris, Star Catcher, Lockheed Martin, Sidus Spa
 
 # RF, antennas and satellite communications jobs in Florida for people with experience
 
-**11 open jobs, most at L3Harris, Star Catcher, Lockheed Martin, Sidus Space. Updated Dec 30, 2026.** [All of Florida](../florida.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**11 open jobs, most at L3Harris, Star Catcher, Lockheed Martin, Sidus Space. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

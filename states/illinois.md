@@ -5,7 +5,7 @@ description: "8 open jobs at Northrop Grumman, SES and others, with stated pay a
 
 # Experienced aerospace and defense engineering jobs in Illinois
 
-**8 open jobs, most at Northrop Grumman, SES. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Illinois](https://spacejobs.now/states/illinois?utm_source=github&utm_medium=aerospace-engineering-list).
+**8 open jobs, most at Northrop Grumman, SES. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Illinois](https://spacejobs.now/states/illinois?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By city:** [Rolling Meadows, IL](../cities/rolling-meadows-il.md) (7)
 

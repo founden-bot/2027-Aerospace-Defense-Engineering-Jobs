@@ -5,7 +5,7 @@ description: "568 open jobs at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Ma
 
 # GNC and flight software jobs for people with experience
 
-**568 open jobs, most at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Martin. Updated Dec 30, 2026.** [The same work with filters](https://spacejobs.now/roles/gnc-flight-software?utm_source=github&utm_medium=aerospace-engineering-list).
+**568 open jobs, most at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Martin. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/gnc-flight-software?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/gnc-flight-software.md) (218), [Colorado](../states/colorado/gnc-flight-software.md) (91), [Texas](../states/texas/gnc-flight-software.md) (45), [Washington](../states/washington/gnc-flight-software.md) (91), [Florida](../states/florida/gnc-flight-software.md) (23), [Virginia](../states/virginia/gnc-flight-software.md) (29), [Maryland](../states/maryland/gnc-flight-software.md) (12), [Arizona](../states/arizona/gnc-flight-software.md) (12), [Massachusetts](../states/massachusetts/gnc-flight-software.md) (8)
 

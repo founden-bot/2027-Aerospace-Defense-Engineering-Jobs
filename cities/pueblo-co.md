@@ -5,7 +5,7 @@ description: "15 open jobs at Voyager Technologies, United Launch Alliance and o
 
 # Experienced aerospace and defense engineering jobs in Pueblo, CO
 
-**15 open jobs, most at Voyager Technologies, United Launch Alliance. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
+**15 open jobs, most at Voyager Technologies, United Launch Alliance. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

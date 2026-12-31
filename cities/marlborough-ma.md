@@ -5,7 +5,7 @@ description: "6 open jobs at Redwire, RTX, Viasat and others, with stated pay an
 
 # Experienced aerospace and defense engineering jobs in Marlborough, MA
 
-**6 open jobs, most at Redwire, RTX, Viasat. Updated Dec 30, 2026.** [All of Massachusetts](../states/massachusetts.md).
+**6 open jobs, most at Redwire, RTX, Viasat. Updated Dec 31, 2026.** [All of Massachusetts](../states/massachusetts.md).
 
 [The whole list](../README.md)
 

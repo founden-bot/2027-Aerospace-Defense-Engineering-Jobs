@@ -5,7 +5,7 @@ description: "5 open jobs at Space Dynamics Laboratory, Northrop Grumman and oth
 
 # Software, data and IT jobs in Utah for people with experience
 
-**5 open jobs, most at Space Dynamics Laboratory, Northrop Grumman. Updated Dec 30, 2026.** [All of Utah](../utah.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**5 open jobs, most at Space Dynamics Laboratory, Northrop Grumman. Updated Dec 31, 2026.** [All of Utah](../utah.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

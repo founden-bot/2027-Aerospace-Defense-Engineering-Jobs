@@ -5,7 +5,7 @@ description: "43 open jobs at SciTec and others, with stated pay and who may app
 
 # SciTec: open jobs for engineers and technicians with experience
 
-**43 open jobs, most at SciTec. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/scitec?utm_source=github&utm_medium=aerospace-engineering-list).
+**43 open jobs, most at SciTec. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/scitec?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

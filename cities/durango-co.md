@@ -5,7 +5,7 @@ description: "9 open jobs at Agile Space Industries and others, with stated pay 
 
 # Experienced aerospace and defense engineering jobs in Durango, CO
 
-**9 open jobs, most at Agile Space Industries. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
+**9 open jobs, most at Agile Space Industries. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

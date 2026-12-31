@@ -5,7 +5,7 @@ description: "126 open jobs at Lockheed Martin, Ursa Major, True Anomaly, United
 
 # Mechanical, structures and thermal jobs in Colorado for people with experience
 
-**126 open jobs, most at Lockheed Martin, Ursa Major, True Anomaly, United Launch Alliance. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**126 open jobs, most at Lockheed Martin, Ursa Major, True Anomaly, United Launch Alliance. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

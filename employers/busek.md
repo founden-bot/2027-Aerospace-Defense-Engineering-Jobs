@@ -5,7 +5,7 @@ description: "11 open jobs at Busek and others, with stated pay and who may appl
 
 # Busek: open jobs for engineers and technicians with experience
 
-**11 open jobs, most at Busek. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/busek?utm_source=github&utm_medium=aerospace-engineering-list).
+**11 open jobs, most at Busek. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/busek?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

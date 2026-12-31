@@ -5,7 +5,7 @@ description: "82 open jobs at SpaceX, Barrios Technology, Firefly Aerospace, AST
 
 # Quality and mission assurance jobs in Texas for people with experience
 
-**82 open jobs, most at SpaceX, Barrios Technology, Firefly Aerospace, AST SpaceMobile. Updated Dec 30, 2026.** [All of Texas](../texas.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**82 open jobs, most at SpaceX, Barrios Technology, Firefly Aerospace, AST SpaceMobile. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

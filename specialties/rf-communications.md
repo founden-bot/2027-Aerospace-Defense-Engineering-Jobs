@@ -5,7 +5,7 @@ description: "344 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems 
 
 # RF, antennas and satellite communications jobs for people with experience
 
-**344 open jobs, most at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems. Updated Dec 30, 2026.** [The same work with filters](https://spacejobs.now/roles/rf-communications?utm_source=github&utm_medium=aerospace-engineering-list).
+**344 open jobs, most at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/rf-communications?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/rf-communications.md) (133), [Colorado](../states/colorado/rf-communications.md) (62), [Texas](../states/texas/rf-communications.md) (21), [Washington](../states/washington/rf-communications.md) (46), [Florida](../states/florida/rf-communications.md) (11), [Virginia](../states/virginia/rf-communications.md) (22), [Maryland](../states/maryland/rf-communications.md) (10), [Arizona](../states/arizona/rf-communications.md) (7), [Massachusetts](../states/massachusetts/rf-communications.md) (6)
 

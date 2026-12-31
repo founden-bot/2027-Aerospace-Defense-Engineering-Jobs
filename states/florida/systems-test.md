@@ -5,7 +5,7 @@ description: "67 open jobs at L3Harris, Lockheed Martin, Sidus Space, Star Catch
 
 # Systems, integration and test jobs in Florida for people with experience
 
-**67 open jobs, most at L3Harris, Lockheed Martin, Sidus Space, Star Catcher. Updated Dec 30, 2026.** [All of Florida](../florida.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**67 open jobs, most at L3Harris, Lockheed Martin, Sidus Space, Star Catcher. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

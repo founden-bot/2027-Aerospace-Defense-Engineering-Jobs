@@ -5,7 +5,7 @@ description: "2,884 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Spa
 
 # Experienced aerospace and defense engineering jobs in California, part 9
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
 [The whole list](../README.md) | Jobs 2,431 to 2,741 of 2,884 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), 9, [10](california-10.md)
 
@@ -300,7 +300,7 @@ Updated Dec 30, 2026.
 | **Anduril** | [Senior Materials and Process Engineer, Space](https://spacejobs.now/jobs/anduril/senior-materials-and-process-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Costa Mesa, California | $147,000–$196,000/yr | US citizens only | Mar 11 |
 | **Observable Space** | [Staff Embedded Software Engineer](https://spacejobs.now/jobs/observable-space/staff-embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $180,000–$230,000/yr | No citizenship limit stated | Mar 10 |
 | **Space Kinetic** | [Senior Mechanical Design Engineer](https://spacejobs.now/jobs/space-kinetic/senior-mechanical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $120,000–$160,000/yr | US citizens only | Mar 9 |
-| **K2 Space** | [Principal Satellite Mechanical Engineer](https://spacejobs.now/jobs/k2-space/principal-satellite-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $185,000–$200,000/yr | US persons, or an export license | Mar 6 |
+| **K2 Space** | [Principal Satellite Mechanical Engineer](https://spacejobs.now/jobs/k2-space/principal-satellite-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $185,000–$200,000/yr | US persons, or an export license | Mar 2026 |
 | **K2 Space** | [Solar Production Technician](https://spacejobs.now/jobs/k2-space/solar-production-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $30–$40/hr | US persons, or an export license | Mar 2026 |
 | **K2 Space** | [Senior Electro-Mechanical Engineering Technician](https://spacejobs.now/jobs/k2-space/senior-electro-mechanical-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $38–$48/hr | US persons, or an export license | Mar 2026 |
 | **K2 Space** | [Senior PCBA Rework Technician](https://spacejobs.now/jobs/k2-space/senior-pcba-rework-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $38–$48/hr | US persons, or an export license | Mar 2026 |

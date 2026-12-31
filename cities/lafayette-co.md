@@ -5,7 +5,7 @@ description: "7 open jobs at Blue Canyon Technologies and others, with stated pa
 
 # Experienced aerospace and defense engineering jobs in Lafayette, CO
 
-**7 open jobs, most at Blue Canyon Technologies. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
+**7 open jobs, most at Blue Canyon Technologies. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

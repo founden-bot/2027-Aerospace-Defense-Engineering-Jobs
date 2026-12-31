@@ -5,7 +5,7 @@ description: "600 open jobs at SpaceX, Lockheed Martin, Relativity Space, Northr
 
 # Quality and mission assurance jobs for people with experience, part 2
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
 [The whole list](../README.md) | Jobs 313 to 600 of 600 | Part [1](quality-safety.md), 2
 
@@ -277,7 +277,7 @@ Updated Dec 30, 2026.
 | **Amazon Leo** | [Security Compliance Specialist, Leo Security](https://spacejobs.now/jobs/amazon-leo/security-compliance-specialist-leo-security?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $102,000–$178,400/yr | US persons, green card included | Apr 10 |
 | **K2 Space** | [Principal Satellite Design Reliability Engineer](https://spacejobs.now/jobs/k2-space/principal-satellite-design-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | Apr 1 |
 | **K2 Space** | [Senior Satellite Design Reliability Engineer](https://spacejobs.now/jobs/k2-space/senior-satellite-design-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$175,000/yr | US persons, or an export license | Apr 1 |
-| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 6 |
+| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 2026 |
 | **Amazon Leo** | [Senior Certification Aviation Engineer](https://spacejobs.now/jobs/amazon-leo/senior-certification-aviation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Feb 2026 |
 | **Relativity Space** | [Senior NDE Engineer](https://spacejobs.now/jobs/relativity-space/senior-nde-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Feb 2026 |
 | **Katalyst Space Technologies** | [Quality Engineer](https://spacejobs.now/jobs/katalyst-space/quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $110,000–$145,000/yr | Ask about citizenship | Feb 2026 |

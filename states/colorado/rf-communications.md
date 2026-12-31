@@ -5,7 +5,7 @@ description: "62 open jobs at BAE Systems, Lockheed Martin, CesiumAstro, Northro
 
 # RF, antennas and satellite communications jobs in Colorado for people with experience
 
-**62 open jobs, most at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**62 open jobs, most at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

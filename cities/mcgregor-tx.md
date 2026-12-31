@@ -5,7 +5,7 @@ description: "31 open jobs at SpaceX and others, with stated pay and who may app
 
 # Experienced aerospace and defense engineering jobs in McGregor, TX
 
-**31 open jobs, most at SpaceX. Updated Dec 30, 2026.** [All of Texas](../states/texas.md).
+**31 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 

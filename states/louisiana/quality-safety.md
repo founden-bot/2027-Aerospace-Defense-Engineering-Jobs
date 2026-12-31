@@ -5,7 +5,7 @@ description: "6 open jobs at SpaceX, Bastion Technologies, Lockheed Martin and o
 
 # Quality and mission assurance jobs in Louisiana for people with experience
 
-**6 open jobs, most at SpaceX, Bastion Technologies, Lockheed Martin. Updated Dec 30, 2026.** [All of Louisiana](../louisiana.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**6 open jobs, most at SpaceX, Bastion Technologies, Lockheed Martin. Updated Dec 31, 2026.** [All of Louisiana](../louisiana.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

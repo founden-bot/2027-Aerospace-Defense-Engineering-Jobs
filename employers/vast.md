@@ -5,7 +5,7 @@ description: "145 open jobs at Vast and others, with stated pay and who may appl
 
 # Vast: open jobs for engineers and technicians with experience
 
-**145 open jobs, most at Vast. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/vast?utm_source=github&utm_medium=aerospace-engineering-list).
+**145 open jobs, most at Vast. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/vast?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

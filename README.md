@@ -2,7 +2,7 @@
 
 Open jobs in the United States for engineers and technicians with experience: rockets, satellites, spacecraft, missile defense and the ground systems behind them, by specialty, with the pay each posting states and whether it is open to US citizens only, to US persons or to anyone.
 
-**8,122 open jobs at 177 employers, 6,177 with the pay in the posting. Updated Dec 30, 2026.**
+**8,122 open jobs at 177 employers, 6,177 with the pay in the posting. Updated Dec 31, 2026.**
 
 [SpaceJobs.Now](https://spacejobs.now/?utm_source=github&utm_medium=aerospace-engineering-list), a free job board for the space industry, reads each employer's own careers site every night, and this list follows twice a day. A job leaves it when the employer takes it down. Each link opens the job's page: the whole posting, what it asks for and how to apply.
 
@@ -84,7 +84,7 @@ By the first place each posting names. Each state's page goes on by specialty an
 
 ## Avionics and electrical
 
-20 of the 770 open, each employer's newest first. All of them: [Avionics and electrical](specialties/avionics-electrical.md). By state: [California](states/california/avionics-electrical.md) (293), [Colorado](states/colorado/avionics-electrical.md) (142), [Texas](states/texas/avionics-electrical.md) (81), [Washington](states/washington/avionics-electrical.md) (60), [Florida](states/florida/avionics-electrical.md) (34).
+19 of the 770 open, each employer's newest first. All of them: [Avionics and electrical](specialties/avionics-electrical.md). By state: [California](states/california/avionics-electrical.md) (293), [Colorado](states/colorado/avionics-electrical.md) (142), [Texas](states/texas/avionics-electrical.md) (81), [Washington](states/washington/avionics-electrical.md) (60), [Florida](states/florida/avionics-electrical.md) (34).
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -107,7 +107,6 @@ By the first place each posting names. Each state's page goes on by specialty an
 | **MIT Lincoln Laboratory** | [Electrical Engineer (Associate Staff 3/4)](https://spacejobs.now/jobs/mit-lincoln-laboratory/electrical-engineer-associate-staff-3-4?utm_source=github&utm_medium=aerospace-engineering-list) | Lexington, MA |  | US citizens only | Dec 23 |
 | **Stoke Space** | [Electrical Engineer](https://spacejobs.now/jobs/stoke-space/electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $129,150–$252,105/yr | US persons, green card included | Dec 23 |
 | **Overview Energy** | [Principal Embedded Systems Engineer](https://spacejobs.now/jobs/overview-energy/principal-embedded-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | United States | $180,000–$230,000/yr | US persons, or an export license | Dec 23 |
-| **BAE Systems** | [Project Engineer II – Electrical Harness](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-electrical-harness?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Dec 23 |
 
 ## RF, antennas and satellite communications
 

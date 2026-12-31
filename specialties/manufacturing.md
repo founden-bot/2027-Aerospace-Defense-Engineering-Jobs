@@ -5,13 +5,13 @@ description: "1,597 open jobs at SpaceX, Rocket Lab, Lockheed Martin, Relativity
 
 # Manufacturing and technicians jobs for people with experience
 
-**1,597 open jobs, most at SpaceX, Rocket Lab, Lockheed Martin, Relativity Space. Updated Dec 30, 2026.** [The same work with filters](https://spacejobs.now/roles/manufacturing?utm_source=github&utm_medium=aerospace-engineering-list).
+**1,597 open jobs, most at SpaceX, Rocket Lab, Lockheed Martin, Relativity Space. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/manufacturing?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **Starting without experience?** [Paid shop training without a college degree](../paid-aerospace-training.md) lists first jobs separately, with pay and the classes each requires.
 
 **By state:** [California](../states/california/manufacturing.md) (544), [Colorado](../states/colorado/manufacturing.md) (92), [Texas](../states/texas/manufacturing.md) (391), [Washington](../states/washington/manufacturing.md) (145), [Florida](../states/florida/manufacturing.md) (105), [Virginia](../states/virginia/manufacturing.md) (11), [Alabama](../states/alabama/manufacturing.md) (36), [Maryland](../states/maryland/manufacturing.md) (27), [Arizona](../states/arizona/manufacturing.md) (20), [Pennsylvania](../states/pennsylvania/manufacturing.md) (19), [Utah](../states/utah/manufacturing.md) (24), [Massachusetts](../states/massachusetts/manufacturing.md) (15), [New Mexico](../states/new-mexico/manufacturing.md) (11), [Ohio](../states/ohio/manufacturing.md) (27), [Tennessee](../states/tennessee/manufacturing.md) (14), [New York](../states/new-york/manufacturing.md) (18), [Mississippi](../states/mississippi/manufacturing.md) (14), [Connecticut](../states/connecticut/manufacturing.md) (22), [New Hampshire](../states/new-hampshire/manufacturing.md) (18), [Louisiana](../states/louisiana/manufacturing.md) (6), [Oklahoma](../states/oklahoma/manufacturing.md) (7)
 
-[The whole list](../README.md) | Jobs 1 to 312 of 1,597 | Part 1, [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md), [6](manufacturing-6.md)
+[The whole list](../README.md) | Jobs 1 to 311 of 1,597 | Part 1, [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md), [6](manufacturing-6.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -326,4 +326,3 @@ description: "1,597 open jobs at SpaceX, Rocket Lab, Lockheed Martin, Relativity
 | **SpaceX** | [Instrumentation & Controls Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/instrumentation-controls-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Dec 9 |
 | **SpaceX** | [Sustainability Tooling Specialist - Level 4/5](https://spacejobs.now/jobs/spacex/sustainability-tooling-specialist-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 9 |
 | **SpaceX** | [Instrumentation & Electrical Technician](https://spacejobs.now/jobs/spacex/instrumentation-electrical-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 9 |
-| **SpaceX** | [Welding Foreman, Travel Construction](https://spacejobs.now/jobs/spacex/welding-foreman-travel-construction?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 9 |

@@ -5,7 +5,7 @@ description: "544 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space
 
 # Manufacturing and technicians jobs in California for people with experience
 
-**544 open jobs, most at SpaceX, Relativity Space, Impulse Space, K2 Space. Updated Dec 30, 2026.** [All of California](../california.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**544 open jobs, most at SpaceX, Relativity Space, Impulse Space, K2 Space. Updated Dec 31, 2026.** [All of California](../california.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md) | Jobs 1 to 306 of 544 | Part 1, [2](manufacturing-2.md)
 

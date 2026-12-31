@@ -5,7 +5,7 @@ description: "23 open jobs at Frontgrade Technologies, Mercury Systems, BAE Syst
 
 # Experienced aerospace and defense engineering jobs in New Hampshire
 
-**23 open jobs, most at Frontgrade Technologies, Mercury Systems, BAE Systems. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in New Hampshire](https://spacejobs.now/states/new-hampshire?utm_source=github&utm_medium=aerospace-engineering-list).
+**23 open jobs, most at Frontgrade Technologies, Mercury Systems, BAE Systems. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in New Hampshire](https://spacejobs.now/states/new-hampshire?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/new-hampshire/manufacturing.md) (18)
 

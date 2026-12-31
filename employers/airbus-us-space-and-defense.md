@@ -5,7 +5,7 @@ description: "24 open jobs at Republic Space and others, with stated pay and who
 
 # Republic Space: open jobs for engineers and technicians with experience
 
-**24 open jobs, most at Republic Space. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/airbus-us-space-and-defense?utm_source=github&utm_medium=aerospace-engineering-list).
+**24 open jobs, most at Republic Space. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/airbus-us-space-and-defense?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

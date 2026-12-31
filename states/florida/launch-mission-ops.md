@@ -5,7 +5,7 @@ description: "21 open jobs at Relativity Space, Stoke Space, Amazon Leo, AST Spa
 
 # Launch and mission operations jobs in Florida for people with experience
 
-**21 open jobs, most at Relativity Space, Stoke Space, Amazon Leo, AST SpaceMobile. Updated Dec 30, 2026.** [All of Florida](../florida.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**21 open jobs, most at Relativity Space, Stoke Space, Amazon Leo, AST SpaceMobile. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 

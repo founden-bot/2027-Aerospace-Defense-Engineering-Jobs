@@ -5,7 +5,7 @@ description: "60 open jobs at E-Space and others, with stated pay and who may ap
 
 # Experienced aerospace and defense engineering jobs in Santa Clara, CA
 
-**60 open jobs, most at E-Space. Updated Dec 30, 2026.** [All of California](../states/california.md).
+**60 open jobs, most at E-Space. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

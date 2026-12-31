@@ -5,12 +5,13 @@ description: "1,597 open jobs at SpaceX, Rocket Lab, Lockheed Martin, Relativity
 
 # Manufacturing and technicians jobs for people with experience, part 3
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 633 to 948 of 1,597 | Part [1](manufacturing.md), [2](manufacturing-2.md), 3, [4](manufacturing-4.md), [5](manufacturing-5.md), [6](manufacturing-6.md)
+[The whole list](../README.md) | Jobs 632 to 947 of 1,597 | Part [1](manufacturing.md), [2](manufacturing-2.md), 3, [4](manufacturing-4.md), [5](manufacturing-5.md), [6](manufacturing-6.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Portal Space Systems** | [Build Specialist](https://spacejobs.now/jobs/portal-space-systems/build-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Bothell, WA | $38–$60/hr | US persons, or an export license | Nov 12 |
 | **SpaceX** | [Test Equipment Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/test-equipment-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Nov 12 |
 | **SpaceX** | [Instrumentation Fitter - 2nd Shift](https://spacejobs.now/jobs/spacex/instrumentation-fitter-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Nov 12 |
 | **SpaceX** | [Fabrication Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/fabrication-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX and 1 more |  | US persons, or an export license | Nov 12 |
@@ -326,4 +327,3 @@ Updated Dec 30, 2026.
 | **York Space Systems** | [Industrial Engineer III](https://spacejobs.now/jobs/york-space-systems/industrial-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $140,000–$160,000/yr | US citizens only | Oct 27 |
 | **SpaceX** | [Lead Network Infrastructure Technician](https://spacejobs.now/jobs/spacex/lead-network-infrastructure-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 27 |
 | **Observable Space** | [Lead CNC Machinist - Precision Prototyping](https://spacejobs.now/jobs/observable-space/lead-cnc-machinist-precision-prototyping?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $50–$65/hr | No citizenship limit stated | Oct 27 |
-| **Relativity Space** | [Senior Robotics Automation and Controls Engineer](https://spacejobs.now/jobs/relativity-space/senior-robotics-automation-and-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Oct 27 |

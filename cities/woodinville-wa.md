@@ -5,7 +5,7 @@ description: "47 open jobs at SpaceX, Starcloud, Kymeta and others, with stated 
 
 # Experienced aerospace and defense engineering jobs in Woodinville, WA
 
-**47 open jobs, most at SpaceX, Starcloud, Kymeta. Updated Dec 30, 2026.** [All of Washington](../states/washington.md).
+**47 open jobs, most at SpaceX, Starcloud, Kymeta. Updated Dec 31, 2026.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 

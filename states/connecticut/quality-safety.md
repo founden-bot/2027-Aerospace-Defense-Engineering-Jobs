@@ -5,7 +5,7 @@ description: "11 open jobs at Enjet Aero, CACI, RTX, SpaceX and others, with sta
 
 # Quality and mission assurance jobs in Connecticut for people with experience
 
-**11 open jobs, most at Enjet Aero, CACI, RTX, SpaceX. Updated Dec 30, 2026.** [All of Connecticut](../connecticut.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**11 open jobs, most at Enjet Aero, CACI, RTX, SpaceX. Updated Dec 31, 2026.** [All of Connecticut](../connecticut.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

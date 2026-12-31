@@ -5,7 +5,7 @@ description: "29 open jobs at Northrop Grumman and others, with stated pay and w
 
 # Experienced aerospace and defense engineering jobs in Corinne, UT
 
-**29 open jobs, most at Northrop Grumman. Updated Dec 30, 2026.** [All of Utah](../states/utah.md).
+**29 open jobs, most at Northrop Grumman. Updated Dec 31, 2026.** [All of Utah](../states/utah.md).
 
 [The whole list](../README.md)
 

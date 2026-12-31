@@ -5,7 +5,7 @@ description: "27 open jobs at Amazon Leo, SpaceX, BlackSky, Cowboy Space and oth
 
 # Launch and mission operations jobs in Washington for people with experience
 
-**27 open jobs, most at Amazon Leo, SpaceX, BlackSky, Cowboy Space. Updated Dec 30, 2026.** [All of Washington](../washington.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**27 open jobs, most at Amazon Leo, SpaceX, BlackSky, Cowboy Space. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 

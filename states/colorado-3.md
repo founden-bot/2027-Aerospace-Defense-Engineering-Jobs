@@ -5,7 +5,7 @@ description: "1,209 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Urs
 
 # Experienced aerospace and defense engineering jobs in Colorado, part 3
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
 [The whole list](../README.md) | Jobs 599 to 901 of 1,209 | Part [1](colorado.md), [2](colorado-2.md), 3, [4](colorado-4.md)
 

@@ -5,7 +5,7 @@ description: "91 open jobs at True Anomaly, Lockheed Martin, Impulse Space, Kata
 
 # GNC and flight software jobs in Colorado for people with experience
 
-**91 open jobs, most at True Anomaly, Lockheed Martin, Impulse Space, Katalyst Space Technologies. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**91 open jobs, most at True Anomaly, Lockheed Martin, Impulse Space, Katalyst Space Technologies. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 

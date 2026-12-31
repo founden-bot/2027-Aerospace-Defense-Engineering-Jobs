@@ -5,7 +5,7 @@ description: "182 open jobs at Intuitive Machines, Barrios Technology, CACI, Oce
 
 # Experienced aerospace and defense engineering jobs in Houston, TX
 
-**182 open jobs, most at Intuitive Machines, Barrios Technology, CACI, Oceaneering. Updated Dec 30, 2026.** [All of Texas](../states/texas.md).
+**182 open jobs, most at Intuitive Machines, Barrios Technology, CACI, Oceaneering. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 

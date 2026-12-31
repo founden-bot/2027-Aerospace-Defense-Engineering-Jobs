@@ -5,7 +5,7 @@ description: "1,209 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Urs
 
 # Experienced aerospace and defense engineering jobs in Colorado, part 4
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
 [The whole list](../README.md) | Jobs 902 to 1,209 of 1,209 | Part [1](colorado.md), [2](colorado-2.md), [3](colorado-3.md), 4
 
@@ -306,7 +306,7 @@ Updated Dec 30, 2026.
 | **True Anomaly** | [Staff GNC Engineer](https://spacejobs.now/jobs/true-anomaly/staff-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $195,000–$300,000/yr | US citizens only | Mar 24 |
 | **True Anomaly** | [GNC Engineer II](https://spacejobs.now/jobs/true-anomaly/gnc-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $115,000–$165,000/yr | US persons, or an export license | Mar 24 |
 | **Ursa Major** | [Senior Loads & Dynamics Analyst, Solid Missile Systems](https://spacejobs.now/jobs/ursa-major/senior-loads-dynamics-analyst-solid-missile-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $111,000–$138,000/yr | US citizens only | Mar 10 |
-| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 6 |
+| **CesiumAstro** | [Senior Mission Assurance Manager](https://spacejobs.now/jobs/cesiumastro/senior-mission-assurance-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $180,000–$221,000/yr | US persons, or an export license | Mar 2026 |
 | **Katalyst Space Technologies** | [Quality Engineer](https://spacejobs.now/jobs/katalyst-space/quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $110,000–$145,000/yr | Ask about citizenship | Feb 2026 |
 | **Ursa Major** | [Senior Systems Engineer - Havoc](https://spacejobs.now/jobs/ursa-major/senior-systems-engineer-havoc?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $133,000–$166,000/yr | US citizens only | Feb 2026 |
 | **Katalyst Space Technologies** | [Director of Engineering, Spacecraft](https://spacejobs.now/jobs/katalyst-space/director-of-engineering-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $195,000–$260,000/yr | Ask about citizenship | Feb 2026 |

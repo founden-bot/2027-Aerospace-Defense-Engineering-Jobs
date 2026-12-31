@@ -5,7 +5,7 @@ description: "21 open jobs at Lockheed Martin, CesiumAstro, Aerodyne Industries,
 
 # Avionics and electrical jobs in Alabama for people with experience
 
-**21 open jobs, most at Lockheed Martin, CesiumAstro, Aerodyne Industries, Northrop Grumman. Updated Dec 30, 2026.** [All of Alabama](../alabama.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**21 open jobs, most at Lockheed Martin, CesiumAstro, Aerodyne Industries, Northrop Grumman. Updated Dec 31, 2026.** [All of Alabama](../alabama.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

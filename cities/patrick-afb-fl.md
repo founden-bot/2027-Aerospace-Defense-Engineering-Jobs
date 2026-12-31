@@ -5,7 +5,7 @@ description: "6 open jobs at L3Harris, Space Dynamics Laboratory and others, wit
 
 # Experienced aerospace and defense engineering jobs in Patrick AFB, FL
 
-**6 open jobs, most at L3Harris, Space Dynamics Laboratory. Updated Dec 30, 2026.** [All of Florida](../states/florida.md).
+**6 open jobs, most at L3Harris, Space Dynamics Laboratory. Updated Dec 31, 2026.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

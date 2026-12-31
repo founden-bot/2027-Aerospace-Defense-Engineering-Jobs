@@ -5,7 +5,7 @@ description: "27 open jobs at Lockheed Martin and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Courtland, AL
 
-**27 open jobs, most at Lockheed Martin. Updated Dec 30, 2026.** [All of Alabama](../states/alabama.md).
+**27 open jobs, most at Lockheed Martin. Updated Dec 31, 2026.** [All of Alabama](../states/alabama.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "934 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relati
 
 # Mechanical, structures and thermal jobs for people with experience
 
-**934 open jobs, most at SpaceX, Lockheed Martin, Northrop Grumman, Relativity Space. Updated Dec 30, 2026.** [The same work with filters](https://spacejobs.now/roles/mechanical-structures?utm_source=github&utm_medium=aerospace-engineering-list).
+**934 open jobs, most at SpaceX, Lockheed Martin, Northrop Grumman, Relativity Space. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/mechanical-structures?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/mechanical-structures.md) (347), [Colorado](../states/colorado/mechanical-structures.md) (126), [Texas](../states/texas/mechanical-structures.md) (136), [Washington](../states/washington/mechanical-structures.md) (74), [Florida](../states/florida/mechanical-structures.md) (50), [Virginia](../states/virginia/mechanical-structures.md) (24), [Alabama](../states/alabama/mechanical-structures.md) (27), [Maryland](../states/maryland/mechanical-structures.md) (21), [Arizona](../states/arizona/mechanical-structures.md) (17), [Pennsylvania](../states/pennsylvania/mechanical-structures.md) (13), [Utah](../states/utah/mechanical-structures.md) (18), [Massachusetts](../states/massachusetts/mechanical-structures.md) (7), [New Mexico](../states/new-mexico/mechanical-structures.md) (11), [New York](../states/new-york/mechanical-structures.md) (5), [Connecticut](../states/connecticut/mechanical-structures.md) (6), [Indiana](../states/indiana/mechanical-structures.md) (7)
 

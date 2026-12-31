@@ -5,7 +5,7 @@ description: "15 open jobs at General Dynamics Mission Systems and others, with 
 
 # Experienced aerospace and defense engineering jobs in Scottsdale, AZ
 
-**15 open jobs, most at General Dynamics Mission Systems. Updated Dec 30, 2026.** [All of Arizona](../states/arizona.md).
+**15 open jobs, most at General Dynamics Mission Systems. Updated Dec 31, 2026.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 

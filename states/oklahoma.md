@@ -5,7 +5,7 @@ description: "10 open jobs at Quantum Space, Agile Space Industries and others, 
 
 # Experienced aerospace and defense engineering jobs in Oklahoma
 
-**10 open jobs, most at Quantum Space, Agile Space Industries. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Oklahoma](https://spacejobs.now/states/oklahoma?utm_source=github&utm_medium=aerospace-engineering-list).
+**10 open jobs, most at Quantum Space, Agile Space Industries. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Oklahoma](https://spacejobs.now/states/oklahoma?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/oklahoma/manufacturing.md) (7)
 

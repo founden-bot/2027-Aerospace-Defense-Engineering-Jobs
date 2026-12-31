@@ -5,7 +5,7 @@ description: "231 open jobs at True Anomaly, Lockheed Martin, Northrop Grumman, 
 
 # Software, data and IT jobs in Colorado for people with experience
 
-**231 open jobs, most at True Anomaly, Lockheed Martin, Northrop Grumman, United Launch Alliance. Updated Dec 30, 2026.** [All of Colorado](../colorado.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**231 open jobs, most at True Anomaly, Lockheed Martin, Northrop Grumman, United Launch Alliance. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

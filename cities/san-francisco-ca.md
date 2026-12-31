@@ -5,7 +5,7 @@ description: "99 open jobs at Astranis, Planet, Matter Intelligence, Loft Orbita
 
 # Experienced aerospace and defense engineering jobs in San Francisco, CA
 
-**99 open jobs, most at Astranis, Planet, Matter Intelligence, Loft Orbital. Updated Dec 30, 2026.** [All of California](../states/california.md).
+**99 open jobs, most at Astranis, Planet, Matter Intelligence, Loft Orbital. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

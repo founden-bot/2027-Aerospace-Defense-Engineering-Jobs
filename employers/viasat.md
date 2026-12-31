@@ -5,7 +5,7 @@ description: "122 open jobs at Viasat and others, with stated pay and who may ap
 
 # Viasat: open jobs for engineers and technicians with experience
 
-**122 open jobs, most at Viasat. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/viasat?utm_source=github&utm_medium=aerospace-engineering-list).
+**122 open jobs, most at Viasat. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/viasat?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

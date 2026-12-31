@@ -5,7 +5,7 @@ description: "260 open jobs at Rocket Lab and others, with stated pay and who ma
 
 # Rocket Lab: open jobs for engineers and technicians with experience
 
-**260 open jobs, most at Rocket Lab. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/rocket-lab?utm_source=github&utm_medium=aerospace-engineering-list).
+**260 open jobs, most at Rocket Lab. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/rocket-lab?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

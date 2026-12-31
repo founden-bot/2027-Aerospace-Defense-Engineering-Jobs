@@ -5,12 +5,13 @@ description: "1,597 open jobs at SpaceX, Rocket Lab, Lockheed Martin, Relativity
 
 # Manufacturing and technicians jobs for people with experience, part 2
 
-Updated Dec 30, 2026.
+Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 313 to 632 of 1,597 | Part [1](manufacturing.md), 2, [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md), [6](manufacturing-6.md)
+[The whole list](../README.md) | Jobs 312 to 631 of 1,597 | Part [1](manufacturing.md), 2, [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md), [6](manufacturing-6.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Welding Foreman, Travel Construction](https://spacejobs.now/jobs/spacex/welding-foreman-travel-construction?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 9 |
 | **SpaceX** | [Avionics Technician (Starship Launch Hardware)](https://spacejobs.now/jobs/spacex/avionics-technician-starship-launch-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 9 |
 | **SpaceX** | [Instrumentation & Controls Technician (Starship Launch Hardware)](https://spacejobs.now/jobs/spacex/instrumentation-controls-technician-starship-launch-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 9 |
 | **SpaceX** | [Integration Technician (Falcon Operations) - Night Shift](https://spacejobs.now/jobs/spacex/integration-technician-falcon-operations-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 9 |
@@ -330,4 +331,3 @@ Updated Dec 30, 2026.
 | **SpaceX** | [Supervisor, Machining (Starship Components)](https://spacejobs.now/jobs/spacex/supervisor-machining-starship-components?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $115,000–$155,000/yr | US persons, or an export license | Nov 13 |
 | **Firefly Aerospace** | [CNC Programming](https://spacejobs.now/jobs/firefly-aerospace/cnc-programming?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 13 |
 | **SpaceX** | [Development Test Technician, Mechanical](https://spacejobs.now/jobs/spacex/development-test-technician-mechanical?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Nov 12 |
-| **Portal Space Systems** | [Build Specialist](https://spacejobs.now/jobs/portal-space-systems/build-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Bothell, WA | $38–$60/hr | US persons, or an export license | Nov 12 |

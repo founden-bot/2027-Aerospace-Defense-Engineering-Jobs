@@ -5,7 +5,7 @@ description: "26 open jobs at MIT Lincoln Laboratory and others, with stated pay
 
 # MIT Lincoln Laboratory: open jobs for engineers and technicians with experience
 
-**26 open jobs, most at MIT Lincoln Laboratory. Updated Dec 30, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/mit-lincoln-laboratory?utm_source=github&utm_medium=aerospace-engineering-list).
+**26 open jobs, most at MIT Lincoln Laboratory. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/mit-lincoln-laboratory?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

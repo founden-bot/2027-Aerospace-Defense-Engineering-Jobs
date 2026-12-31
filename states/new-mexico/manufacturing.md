@@ -5,7 +5,7 @@ description: "11 open jobs at Sierra Lobo, Rocket Lab, Virgin Galactic, Redwire 
 
 # Manufacturing and technicians jobs in New Mexico for people with experience
 
-**11 open jobs, most at Sierra Lobo, Rocket Lab, Virgin Galactic, Redwire. Updated Dec 30, 2026.** [All of New Mexico](../new-mexico.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**11 open jobs, most at Sierra Lobo, Rocket Lab, Virgin Galactic, Redwire. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

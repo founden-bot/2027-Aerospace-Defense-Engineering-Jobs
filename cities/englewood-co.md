@@ -5,7 +5,7 @@ description: "25 open jobs at Lockheed Martin, General Atomics, ispace, SEAKR En
 
 # Experienced aerospace and defense engineering jobs in Englewood, CO
 
-**25 open jobs, most at Lockheed Martin, General Atomics, ispace, SEAKR Engineering. Updated Dec 30, 2026.** [All of Colorado](../states/colorado.md).
+**25 open jobs, most at Lockheed Martin, General Atomics, ispace, SEAKR Engineering. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

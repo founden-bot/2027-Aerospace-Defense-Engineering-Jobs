@@ -5,7 +5,7 @@ description: "33 open jobs at Northrop Grumman, Johns Hopkins APL, Quantum Space
 
 # Systems, integration and test jobs in Maryland for people with experience
 
-**33 open jobs, most at Northrop Grumman, Johns Hopkins APL, Quantum Space, AST SpaceMobile. Updated Dec 30, 2026.** [All of Maryland](../maryland.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**33 open jobs, most at Northrop Grumman, Johns Hopkins APL, Quantum Space, AST SpaceMobile. Updated Dec 31, 2026.** [All of Maryland](../maryland.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

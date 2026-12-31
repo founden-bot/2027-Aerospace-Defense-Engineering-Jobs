@@ -5,7 +5,7 @@ description: "22 open jobs at Johns Hopkins APL, York Space Systems and others, 
 
 # Experienced aerospace and defense engineering jobs in Laurel, MD
 
-**22 open jobs, most at Johns Hopkins APL, York Space Systems. Updated Dec 30, 2026.** [All of Maryland](../states/maryland.md).
+**22 open jobs, most at Johns Hopkins APL, York Space Systems. Updated Dec 31, 2026.** [All of Maryland](../states/maryland.md).
 
 [The whole list](../README.md)
 

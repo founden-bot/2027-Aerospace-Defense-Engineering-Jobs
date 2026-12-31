@@ -5,7 +5,7 @@ description: "125 open jobs at NASA Jet Propulsion Laboratory (JPL), Rocket Lab,
 
 # Experienced aerospace and defense engineering jobs in Pasadena, CA
 
-**125 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo. Updated Dec 30, 2026.** [All of California](../states/california.md).
+**125 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

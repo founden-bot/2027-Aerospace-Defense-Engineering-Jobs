@@ -5,7 +5,7 @@ description: "33 open jobs at Rocket Lab, Northrop Grumman, L3Harris, RTX and ot
 
 # Launch and mission operations jobs in Virginia for people with experience
 
-**33 open jobs, most at Rocket Lab, Northrop Grumman, L3Harris, RTX. Updated Dec 30, 2026.** [All of Virginia](../virginia.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**33 open jobs, most at Rocket Lab, Northrop Grumman, L3Harris, RTX. Updated Dec 31, 2026.** [All of Virginia](../virginia.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 

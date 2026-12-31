@@ -5,7 +5,7 @@ description: "98 open jobs at SpaceX, AST SpaceMobile, Intuitive Machines, Barri
 
 # Software, data and IT jobs in Texas for people with experience
 
-**98 open jobs, most at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology. Updated Dec 30, 2026.** [All of Texas](../texas.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**98 open jobs, most at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

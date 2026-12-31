@@ -5,7 +5,7 @@ description: "5 open jobs at Karman Space & Defense and others, with stated pay 
 
 # Experienced aerospace and defense engineering jobs in Oregon
 
-**5 open jobs, most at Karman Space & Defense. Updated Dec 30, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Oregon](https://spacejobs.now/states/oregon?utm_source=github&utm_medium=aerospace-engineering-list).
+**5 open jobs, most at Karman Space & Defense. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Oregon](https://spacejobs.now/states/oregon?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

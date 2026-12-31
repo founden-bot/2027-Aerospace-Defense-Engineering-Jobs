@@ -1,17 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Mojave, CA"
-description: "31 open jobs at Voyager Technologies, Vast, Impulse Space, Virgin Galactic and others, with stated pay and who may apply. Updated every day."
+description: "30 open jobs at Voyager Technologies, Vast, Impulse Space, Virgin Galactic and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Mojave, CA
 
-**31 open jobs, most at Voyager Technologies, Vast, Impulse Space, Virgin Galactic. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**30 open jobs, most at Voyager Technologies, Vast, Impulse Space, Virgin Galactic. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Impulse Space** | [Test Specialist](https://spacejobs.now/jobs/impulse-space/test-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, California | $100,000–$120,000/yr | US persons, or an export license | Dec 30 |
 | **Voyager Technologies** | [Senior Structures Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/senior-structures-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA and 3 more | $130,000–$190,000/yr | US persons, or an export license | Dec 29 |
 | **Voyager Technologies** | [Aerodynamics Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/aerodynamics-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA and 2 more | $103,000–$151,400/yr | US persons, or an export license | Dec 22 |
 | **Voyager Technologies** | [Senior GNC Engineer – Launch Systems](https://spacejobs.now/jobs/voyager/senior-gnc-engineer-launch-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA and 3 more | $165,000–$190,000/yr | US persons, or an export license | Dec 21 |

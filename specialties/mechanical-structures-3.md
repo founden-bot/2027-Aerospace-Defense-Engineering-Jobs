@@ -1,16 +1,17 @@
 ---
 title: "Mechanical, structures and thermal jobs for people with experience, part 3"
-description: "934 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relativity Space and others, with stated pay and who may apply. Updated every day."
+description: "933 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relativity Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs for people with experience, part 3
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 617 to 930 of 934 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), 3, [4](mechanical-structures-4.md)
+[The whole list](../README.md) | Jobs 616 to 929 of 933 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), 3, [4](mechanical-structures-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Gravitics** | [Structures Analyst](https://spacejobs.now/jobs/gravitics/structures-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $110,000–$140,000/yr | US persons, or an export license | Oct 13 |
 | **Gravitics** | [Senior Mechanisms Engineer](https://spacejobs.now/jobs/gravitics/senior-mechanisms-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $130,000–$165,000/yr | US persons, or an export license | Oct 13 |
 | **Gravitics** | [Staff Thermal Engineer](https://spacejobs.now/jobs/gravitics/staff-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $145,000–$195,000/yr | US persons, or an export license | Oct 13 |
 | **Inversion Space** | [Senior Avionics Mechanical Engineer](https://spacejobs.now/jobs/inversion-space/senior-avionics-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $137,000–$193,000/yr | US citizens only | Oct 13 |
@@ -79,7 +80,6 @@ Updated Dec 31, 2026.
 | **Starpath** | [Senior Mechanical Engineer (Rotary Actuators)](https://spacejobs.now/jobs/starpath/senior-mechanical-engineer-rotary-actuators?utm_source=github&utm_medium=aerospace-engineering-list) | Carson, CA | $165,000–$200,000/yr | US persons, or an export license | Sep 28 |
 | **Apex** | [Propulsion Engineer, Structures (Mid)](https://spacejobs.now/jobs/apex/propulsion-engineer-structures-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $115,000–$160,000/yr | US persons, green card included | Sep 28 |
 | **Apex** | [Senior Propulsion Engineer, Structures](https://spacejobs.now/jobs/apex/senior-propulsion-engineer-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$195,000/yr | US persons, green card included | Sep 28 |
-| **Rocket Lab** | [Mechanical Engineer II](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Silver Spring, MD and 1 more | $87,000–$126,000/yr | US persons, or an export license | Sep 28 |
 | **Northrop Grumman** | [Mechanical Antenna Engineer - Level 3/4 - Dulles](https://spacejobs.now/jobs/northrop-grumman/mechanical-antenna-engineer-level-3-4-dulles?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA | $114,000–$171,000/yr | US citizens only | Sep 28 |
 | **Voyager Technologies** | [Mechanical Engineer V - Team Manager](https://spacejobs.now/jobs/voyager/mechanical-engineer-v-team-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Folsom, CA and 3 more | $157,700–$218,300/yr | US citizens only | Sep 25 |
 | **SpaceX** | [Launch & Test Engineer, Fluids (Starship)](https://spacejobs.now/jobs/spacex/launch-test-engineer-fluids-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 24 |
@@ -154,10 +154,12 @@ Updated Dec 31, 2026.
 | **Apex** | [Spacecraft Mechanisms and Actuators Engineer](https://spacejobs.now/jobs/apex/spacecraft-mechanisms-and-actuators-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$190,000/yr | US persons, or an export license | Aug 24 |
 | **Apex** | [Spacecraft Mechanical Engineer (Early)](https://spacejobs.now/jobs/apex/spacecraft-mechanical-engineer-early?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$140,000/yr | US persons, green card included | Aug 24 |
 | **SpaceX** | [Mechanical Engineer, Aviation Integration (Starlink)](https://spacejobs.now/jobs/spacex/mechanical-engineer-aviation-integration-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $100,000–$135,000/yr | US persons, or an export license | Aug 24 |
+| **Rocket Lab** | [Mechanical Engineer II](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $100,800–$126,000/yr | US persons, or an export license | Aug 21 |
 | **True Anomaly** | [Optomechanical Engineer, Staff](https://spacejobs.now/jobs/true-anomaly/optomechanical-engineer-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $185,000–$285,000/yr | US persons, or an export license | Aug 21 |
 | **Star Catcher** | [Opto-Mechanical Engineer](https://spacejobs.now/jobs/star-catcher/opto-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Aug 21 |
 | **Star Catcher** | [Optical Systems Engineer](https://spacejobs.now/jobs/star-catcher/optical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Aug 21 |
 | **SpaceX** | [Mechanical Engineer, Aviation Hardware (Starlink)](https://spacejobs.now/jobs/spacex/mechanical-engineer-aviation-hardware-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $100,000–$135,000/yr | US persons, or an export license | Aug 21 |
+| **Redwire** | [Advanced Programs Engineer, Staff (Mechanical Engineer, Staff) - Goleta, CA](https://spacejobs.now/jobs/redwire/advanced-programs-engineer-staff-mechanical-engineer-staff-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $135,000–$175,000/yr | US persons, or an export license | Aug 21 |
 | **SpaceX** | [Sr. Mechanical Design Engineer (Starfall)](https://spacejobs.now/jobs/spacex/sr-mechanical-design-engineer-starfall?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $135,000–$190,000/yr | US persons, or an export license | Aug 20 |
 | **Elveo Mobile** | [Mechanical Engineer](https://spacejobs.now/jobs/elveo-mobile/mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | Aug 20 |
 | **K2 Space** | [Senior Satellite Mechanical Engineer, Optical Structures](https://spacejobs.now/jobs/k2-space/senior-satellite-mechanical-engineer-optical-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$175,000/yr | US persons, or an export license | Aug 19 |
@@ -279,8 +281,6 @@ Updated Dec 31, 2026.
 | **K2 Space** | [Principal Mechanisms Engineer](https://spacejobs.now/jobs/k2-space/principal-mechanisms-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | Apr 28 |
 | **SpaceX** | [Lead Mechanical Engineer (Starship Avionics)](https://spacejobs.now/jobs/spacex/lead-mechanical-engineer-starship-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Apr 25 |
 | **Outpost** | [VP Vehicle Engineering](https://spacejobs.now/jobs/outpost-space/vp-vehicle-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | United States | $275,000–$325,000/yr | US persons, or an export license | Apr 23 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$250,000/yr | US persons, or an export license | Apr 16 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense III](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $110,000–$165,000/yr | US persons, or an export license | Mar 27 |
 | **True Anomaly** | [Engineering Manager, Mechanisms](https://spacejobs.now/jobs/true-anomaly/engineering-manager-mechanisms?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $155,000–$230,000/yr | US citizens only | Mar 27 |
 | **True Anomaly** | [Mechanisms Engineer (III or Senior), Motor Control](https://spacejobs.now/jobs/true-anomaly/mechanisms-engineer-iii-or-senior-motor-control?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $115,000–$220,000/yr | US citizens only | Mar 26 |
 | **Vast** | [Senior Mechanical Engineer, Thermal Control Systems](https://spacejobs.now/jobs/vast/senior-mechanical-engineer-thermal-control-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $137,760–$195,552/yr | US persons, or an export license | Mar 25 |

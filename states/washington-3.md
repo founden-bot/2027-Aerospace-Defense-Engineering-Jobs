@@ -1,16 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Washington, part 3"
-description: "815 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
+description: "812 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Washington, part 3
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 576 to 815 of 815 | Part [1](washington.md), [2](washington-2.md), 3
+[The whole list](../README.md) | Jobs 576 to 812 of 812 | Part [1](washington.md), [2](washington-2.md), 3
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Systems Development Engineer, Amazon Leo OISL](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-amazon-leo-oisl?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $129,200–$174,800/yr | US persons, green card included | Sep 16 |
+| **Amazon Leo** | [Supplier Mfg Engineer](https://spacejobs.now/jobs/amazon-leo/supplier-mfg-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $117,300–$160,000/yr | US persons, green card included | Sep 15 |
 | **Amazon Leo** | [Sr Technical Program Manager, Antenna Fleet Operations](https://spacejobs.now/jobs/amazon-leo/sr-technical-program-manager-antenna-fleet-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $148,700–$201,200/yr | US persons, green card included | Sep 15 |
 | **Amazon Leo** | [Sr. Software Dev Engineer, Antenna Calibration](https://spacejobs.now/jobs/amazon-leo/sr-software-dev-engineer-antenna-calibration?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Sep 15 |
 | **Amazon Leo** | [Software Development Engineer II, Amazon Leo Commerce](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ii-amazon-leo-commerce?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Sep 15 |
@@ -22,7 +24,6 @@ Updated Dec 31, 2026.
 | **Amazon Leo** | [Sr. RF Ground Systems Engineer, Leo Ground Systems](https://spacejobs.now/jobs/amazon-leo/sr-rf-ground-systems-engineer-leo-ground-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Sep 11 |
 | **Amazon Leo** | [Lead Electric Propulsion Engineer, Amazon Leo, GNC](https://spacejobs.now/jobs/amazon-leo/lead-electric-propulsion-engineer-amazon-leo-gnc?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Sep 11 |
 | **Hubble Network** | [Engineering Manager, RF Hardware](https://spacejobs.now/jobs/hubble-network/engineering-manager-rf-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $200,000–$258,000/yr | US persons, green card included | Sep 10 |
-| **SpaceX** | [Sr. Network Edge Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-network-edge-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $165,000–$270,000/yr | US persons, or an export license | Sep 10 |
 | **SpaceX** | [Sr. Optical Network Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-optical-network-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $165,000–$270,000/yr | US persons, or an export license | Sep 10 |
 | **SpaceX** | [Network Engineer (Starlink)](https://spacejobs.now/jobs/spacex/network-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Sep 10 |
 | **Amazon Leo** | [Software Development Engineer II, Amazon Leo Commerce, Amazon Leo Commerce](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ii-amazon-leo-commerce-amazon-leo-commerce?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Sep 10 |
@@ -168,8 +169,6 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Sr. Site Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA and 2 more | $165,000–$280,000/yr | US persons, or an export license | Jul 28 |
 | **SpaceX** | [Software Engineer, Power Optimization (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-power-optimization-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Jul 28 |
 | **Amazon Leo** | [System Development Engineer - Productivity Tools, Amazon Leo Productivity Engineering Application Services (ALPEAS)](https://spacejobs.now/jobs/amazon-leo/system-development-engineer-productivity-tools-amazon-leo-productivity-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $129,200–$174,800/yr | US citizens only | Jul 28 |
-| **Amazon Leo** | [Propulsion Functional Technician](https://spacejobs.now/jobs/amazon-leo/propulsion-functional-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $33.50–$37.50/hr | No citizenship limit stated | Jul 24 |
-| **SpaceX** | [Test Specialist - Hardware in the Loop, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/test-specialist-hardware-in-the-loop-satellites-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $34.00–$40.00/hr | US persons, or an export license | Jul 23 |
 | **Amazon Leo** | [Manager, Electrical Engineering, Avionics](https://spacejobs.now/jobs/amazon-leo/manager-electrical-engineering-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $175,100–$236,900/yr | US persons, green card included | Jul 23 |
 | **Stoke Space** | [Materials & Process Engineer](https://spacejobs.now/jobs/stoke-space/materials-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $129,150–$252,105/yr | US persons, green card included | Jul 21 |
 | **SpaceX** | [RF/Microwave Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/rf-microwave-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Jul 21 |
@@ -210,11 +209,9 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Sr. Software Engineer, DevOps (Starlink)](https://spacejobs.now/jobs/spacex/sr-software-engineer-devops-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $165,000–$230,000/yr | US persons, or an export license | Jun 5 |
 | **SpaceX** | [Test Specialist (Starlink) - 2nd Shift](https://spacejobs.now/jobs/spacex/test-specialist-starlink-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $34.00–$40.00/hr | US persons, or an export license | Jun 5 |
 | **SpaceX** | [HVAC Technician - Level 4/5 (Starlink)](https://spacejobs.now/jobs/spacex/hvac-technician-level-4-5-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $38.00–$45.00/hr | US persons, or an export license | Jun 4 |
-| **SpaceX** | [Sr. Gateway Site Development Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-gateway-site-development-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $135,000–$200,000/yr | US persons, or an export license | Jun 4 |
 | **Amazon Leo** | [Software Development Manager, Leo MAC, Leo](https://spacejobs.now/jobs/amazon-leo/software-development-manager-leo-mac-leo?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $184,900–$250,200/yr | US persons, green card included | Jun 4 |
 | **SpaceX** | [Network Operations Engineer (Starlink)](https://spacejobs.now/jobs/spacex/network-operations-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $105,000–$122,500/yr | US persons, or an export license | Jun 1 |
 | **Stoke Space** | [CNC Machinist](https://spacejobs.now/jobs/stoke-space/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $32.11–$48.16/hr | US persons, green card included | May 30 |
-| **SpaceX** | [Software Engineer, Hardware Test & Automation (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-hardware-test-automation-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$145,000/yr | US persons, or an export license | May 27 |
 | **SpaceX** | [Electrical Design Engineer (Starlink Mobile)](https://spacejobs.now/jobs/spacex/electrical-design-engineer-starlink-mobile?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $105,000–$120,000/yr | US persons, or an export license | May 26 |
 | **BlackSky** | [Principal Engineer, Spacecraft Test Development](https://spacejobs.now/jobs/blacksky/principal-engineer-spacecraft-test-development?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, WA | $200,000–$230,000/yr | US persons, or an export license | May 26 |
 | **Amazon Leo** | [Antenna Engineer, Amazon Leo](https://spacejobs.now/jobs/amazon-leo/antenna-engineer-amazon-leo?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $117,300–$160,000/yr | US persons, green card included | May 22 |

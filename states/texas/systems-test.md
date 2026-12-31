@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test jobs in Texas for people with experience"
-description: "118 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "119 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Texas for people with experience
 
-**118 open jobs, most at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**119 open jobs, most at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
@@ -92,6 +92,7 @@ description: "118 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazo
 | **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **Oceaneering** | [Project Engineer P2 – Space Systems](https://spacejobs.now/jobs/oceaneering/project-engineer-p2-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 19 |
 | **Oceaneering** | [Spacesuit Project Engineer P1 – Space Systems](https://spacejobs.now/jobs/oceaneering/spacesuit-project-engineer-p1-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 16 |
+| **Amazon Leo** | [System Architecture Lead, Direct-to-Device](https://spacejobs.now/jobs/amazon-leo/system-architecture-lead-direct-to-device?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $151,200–$204,600/yr | US persons, green card included | Oct 16 |
 | **CACI** | [NASA Space Reactor-1 (SR-1) Space Vehicle Modeling and Simulation Engineer](https://spacejobs.now/jobs/caci/nasa-space-reactor-1-sr-1-space-vehicle-modeling-and-simulation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Oct 14 |
 | **Venus Aerospace** | [Instrumentation Engineer](https://spacejobs.now/jobs/venus-aerospace/instrumentation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Oct 13 |
 | **CesiumAstro** | [Senior Communications Test Engineer II](https://spacejobs.now/jobs/cesiumastro/senior-communications-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Oct 8 |

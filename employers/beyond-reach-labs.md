@@ -11,7 +11,7 @@ description: "9 open jobs at Beyond Reach Labs and others, with stated pay and w
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Beyond Reach Labs** | [Integration & Test Technician](https://spacejobs.now/jobs/beyond-reach-labs/integration-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $32–$45/hr | US persons, or an export license | Dec 9 |
+| **Beyond Reach Labs** | [Integration & Test Technician](https://spacejobs.now/jobs/beyond-reach-labs/integration-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $30–$42/hr | US persons, or an export license | Dec 9 |
 | **Beyond Reach Labs** | [Senior Manufacturing Engineer](https://spacejobs.now/jobs/beyond-reach-labs/senior-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $120,000–$160,000/yr | US persons, or an export license | Nov 18 |
 | **Beyond Reach Labs** | [Build Engineer](https://spacejobs.now/jobs/beyond-reach-labs/build-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $100,000–$120,000/yr | US persons, or an export license | Nov 11 |
 | **Beyond Reach Labs** | [Head of Production](https://spacejobs.now/jobs/beyond-reach-labs/head-of-production?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $165,000–$180,000/yr | US persons, or an export license | Nov 9 |

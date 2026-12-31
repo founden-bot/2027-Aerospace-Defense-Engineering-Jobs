@@ -1,11 +1,11 @@
 ---
 title: "Frontgrade Technologies: open jobs for engineers and technicians with experience"
-description: "49 open jobs at Frontgrade Technologies and others, with stated pay and who may apply. Updated every day."
+description: "47 open jobs at Frontgrade Technologies and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Frontgrade Technologies: open jobs for engineers and technicians with experience
 
-**49 open jobs, most at Frontgrade Technologies. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/frontgrade?utm_source=github&utm_medium=aerospace-engineering-list).
+**47 open jobs, most at Frontgrade Technologies. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/frontgrade?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -18,7 +18,6 @@ description: "49 open jobs at Frontgrade Technologies and others, with stated pa
 | **Frontgrade Technologies** | [CNC Operator III - Weekend Shift - $5,000 Sign On - 20% Differential Pay](https://spacejobs.now/jobs/frontgrade/cnc-operator-iii-weekend-shift-5-000-sign-on-20-differential-pay?utm_source=github&utm_medium=aerospace-engineering-list) | Exeter, NH | $27–$33/hr | Ask about citizenship | Dec 21 |
 | **Frontgrade Technologies** | [Production Test Technician II, 2nd Shift](https://spacejobs.now/jobs/frontgrade/production-test-technician-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $22.87–$28.03/hr | US citizens only | Dec 17 |
 | **Frontgrade Technologies** | [Manufacturing Technician - Paint Preparation](https://spacejobs.now/jobs/frontgrade/manufacturing-technician-paint-preparation?utm_source=github&utm_medium=aerospace-engineering-list) | Exeter, NH | $20–$24/hr | Ask about citizenship | Dec 14 |
-| **Frontgrade Technologies** | [Assembler III (Aerospace & Defense)](https://spacejobs.now/jobs/frontgrade/assembler-iii-aerospace-defense?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $22.87–$28.03/hr | Ask about citizenship | Dec 14 |
 | **Frontgrade Technologies** | [Assembler III -$5,000 Sign On](https://spacejobs.now/jobs/frontgrade/assembler-iii-5-000-sign-on?utm_source=github&utm_medium=aerospace-engineering-list) | Exeter, NH | $22–$26/hr | Ask about citizenship | Dec 9 |
 | **Frontgrade Technologies** | [Manufacturing Technician - $5000 Sign-On Bonus](https://spacejobs.now/jobs/frontgrade/manufacturing-technician-5000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Exeter, NH | $21–$24/hr | Ask about citizenship | Dec 9 |
 | **Frontgrade Technologies** | [Digital Engineer IV - $5,000 Sign-On](https://spacejobs.now/jobs/frontgrade/digital-engineer-iv-5-000-sign-on?utm_source=github&utm_medium=aerospace-engineering-list) | York, PA | $143,828–$183,220/yr | Ask about citizenship | Dec 3 |
@@ -39,7 +38,6 @@ description: "49 open jobs at Frontgrade Technologies and others, with stated pa
 | **Frontgrade Technologies** | [Mechanical Engineer IV](https://spacejobs.now/jobs/frontgrade/mechanical-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Hauppauge, NY | $138,540–$173,175/yr | US citizens only | Oct 21 |
 | **Frontgrade Technologies** | [CNC Operator III - $5,000 SIgn On](https://spacejobs.now/jobs/frontgrade/cnc-operator-iii-5-000-sign-on?utm_source=github&utm_medium=aerospace-engineering-list) | Exeter, NH | $27–$33/hr | Ask about citizenship | Oct 20 |
 | **Frontgrade Technologies** | [Mechanical Engineer III](https://spacejobs.now/jobs/frontgrade/mechanical-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $100,566–$125,708/yr | US citizens only | Oct 19 |
-| **Frontgrade Technologies** | [Temporary CCA Semi-Conductor Assembler](https://spacejobs.now/jobs/frontgrade/temporary-cca-semi-conductor-assembler?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $20–$22/hr | Ask about citizenship | Oct 15 |
 | **Frontgrade Technologies** | [Test Engineer III](https://spacejobs.now/jobs/frontgrade/test-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $84,000–$125,000/yr | US citizens only | Oct 7 |
 | **Frontgrade Technologies** | [Machine Operator Torch Braze $5,000 Sign On](https://spacejobs.now/jobs/frontgrade/machine-operator-torch-braze-5-000-sign-on?utm_source=github&utm_medium=aerospace-engineering-list) | Exeter, NH | $22–$27/hr | Ask about citizenship | Oct 3 |
 | **Frontgrade Technologies** | [Manufacturing Process Operator](https://spacejobs.now/jobs/frontgrade/manufacturing-process-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Exeter, NH | $21–$24/hr | Ask about citizenship | Oct 3 |

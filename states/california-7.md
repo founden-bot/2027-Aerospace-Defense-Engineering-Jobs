@@ -1,17 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in California, part 7"
-description: "2,884 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "2,885 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in California, part 7
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 1,813 to 2,118 of 2,884 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), 7, [8](california-8.md), [9](california-9.md), [10](california-10.md)
+[The whole list](../README.md) | Jobs 1,814 to 2,119 of 2,885 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), 7, [8](california-8.md), [9](california-9.md), [10](california-10.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Apex** | [NPI Manufacturing Engineer](https://spacejobs.now/jobs/apex/npi-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$145,000/yr | US persons, green card included | Oct 7 |
 | **Apex** | [Senior Spacecraft GNC Engineer](https://spacejobs.now/jobs/apex/senior-spacecraft-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $152,000–$209,000/yr | US persons, green card included | Oct 7 |
 | **Viasat** | [Systems Engineer - Information Assurance (IA)](https://spacejobs.now/jobs/viasat/systems-engineer-information-assurance-ia?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $120,500–$190,000/yr | US citizens only | Oct 7 |
 | **CesiumAstro** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/cesiumastro/staff-propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $150,000–$181,000/yr | US persons, or an export license | Oct 7 |
@@ -283,7 +282,7 @@ Updated Dec 31, 2026.
 | **Amazon Leo** | [Sr. 5G NTN D2D Phased Array Antenna Architect, Payload Architecture Team](https://spacejobs.now/jobs/amazon-leo/sr-5g-ntn-d2d-phased-array-antenna-architect-payload-architecture-team?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $159,200–$215,300/yr | US persons, green card included | Sep 14 |
 | **Amazon Leo** | [RFIC Design Engineer](https://spacejobs.now/jobs/amazon-leo/rfic-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $153,600–$215,000/yr | US persons, green card included | Sep 14 |
 | **SpaceX** | [Test Specialist (Composites)](https://spacejobs.now/jobs/spacex/test-specialist-composites?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $30.00–$38.00/hr | US persons, or an export license | Sep 12 |
-| **Vast** | [Orbital Tube Welder](https://spacejobs.now/jobs/vast/orbital-tube-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$58.20/hr | US persons, or an export license | Sep 12 |
+| **Vast** | [2nd shift Orbital Tube Welder](https://spacejobs.now/jobs/vast/2nd-shift-orbital-tube-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$58.20/hr | US persons, or an export license | Sep 12 |
 | **CesiumAstro** | [Staff Applications Engineer](https://spacejobs.now/jobs/cesiumastro/staff-applications-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more | $158,000–$199,000/yr | US persons, or an export license | Sep 12 |
 | **Inversion Space** | [Engineering Manager, Arc Vehicle Mechanical](https://spacejobs.now/jobs/inversion-space/engineering-manager-arc-vehicle-mechanical?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $148,000–$203,000/yr | US citizens only | Sep 12 |
 | **Anduril** | [Information Systems Security Officer, Space](https://spacejobs.now/jobs/anduril/information-systems-security-officer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Costa Mesa, California | $124,000–$164,000/yr | US citizens only | Sep 11 |
@@ -293,7 +292,7 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Test Technician (Falcon)](https://spacejobs.now/jobs/spacex/test-technician-falcon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Sep 11 |
 | **Johns Hopkins APL** | [Kill Chain Engineer - El Segundo Field Office](https://spacejobs.now/jobs/johns-hopkins-apl/kill-chain-engineer-el-segundo-field-office?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA |  | US citizens only | Sep 11 |
 | **Observable Space** | [Electrical Engineer](https://spacejobs.now/jobs/observable-space/electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $130,000–$150,000/yr | No citizenship limit stated | Sep 11 |
-| **Vast** | [2nd shift Production Technician](https://spacejobs.now/jobs/vast/2nd-shift-production-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $22.87–$56.92/hr | US persons, or an export license | Sep 11 |
+| **Vast** | [2nd shift Test Technician](https://spacejobs.now/jobs/vast/2nd-shift-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $22.87–$56.92/hr | US persons, or an export license | Sep 11 |
 | **Vast** | [Avionics System Test Engineer](https://spacejobs.now/jobs/vast/avionics-system-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $121,100–$156,800/yr | US persons, or an export license | Sep 11 |
 | **Relativity Space** | [Manufacturing Test Engineer II, Vehicle Integration](https://spacejobs.now/jobs/relativity-space/manufacturing-test-engineer-ii-vehicle-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $109,000–$163,000/yr | US persons, or an export license | Sep 10 |
 | **Observable Space** | [Embedded Software Engineer](https://spacejobs.now/jobs/observable-space/embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $130,000–$150,000/yr | No citizenship limit stated | Sep 10 |
@@ -317,3 +316,4 @@ Updated Dec 31, 2026.
 | **Amazon Leo** | [Electrical Engineer, ALG, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/electrical-engineer-alg-amazon-leo-government?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $122,600–$160,000/yr | US citizens only | Sep 9 |
 | **Vast** | [Supervisor, Environmental Testing](https://spacejobs.now/jobs/vast/supervisor-environmental-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $96,000–$137,000/yr | US persons, or an export license | Sep 8 |
 | **Vast** | [Mechanical Test Engineer II](https://spacejobs.now/jobs/vast/mechanical-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,000–$122,000/yr | US persons, or an export license | Sep 8 |
+| **Relativity Space** | [Manufacturing Engineer II, Structures](https://spacejobs.now/jobs/relativity-space/manufacturing-engineer-ii-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Sep 8 |

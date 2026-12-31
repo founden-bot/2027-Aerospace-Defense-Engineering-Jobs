@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Chandler, AZ"
-description: "34 open jobs at Northrop Grumman, Comtech, Iridium and others, with stated pay and who may apply. Updated every day."
+description: "35 open jobs at Northrop Grumman, Comtech, Iridium and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Chandler, AZ
 
-**34 open jobs, most at Northrop Grumman, Comtech, Iridium. Updated Dec 31, 2026.** [All of Arizona](../states/arizona.md).
+**35 open jobs, most at Northrop Grumman, Comtech, Iridium. Updated Dec 31, 2026.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Comtech** | [Assembly Support II (2nd Shift)](https://spacejobs.now/jobs/comtech/assembly-support-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ |  | No citizenship limit stated | Dec 30 |
 | **Northrop Grumman** | [Principal Electrical Engineer 4 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-4-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 27 |
 | **Northrop Grumman** | [Principal Electrical Engineer 3 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/principal-electrical-engineer-3-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 27 |
 | **Northrop Grumman** | [Electrical Engineer 2 (EGSE)](https://spacejobs.now/jobs/northrop-grumman/electrical-engineer-2-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $98,400–$147,600/yr | US citizens only | Dec 27 |

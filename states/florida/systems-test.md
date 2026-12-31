@@ -1,16 +1,17 @@
 ---
 title: "Systems, integration and test jobs in Florida for people with experience"
-description: "67 open jobs at L3Harris, Lockheed Martin, Sidus Space, Star Catcher and others, with stated pay and who may apply. Updated every day."
+description: "66 open jobs at L3Harris, Lockheed Martin, Sidus Space, Star Catcher and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Florida for people with experience
 
-**67 open jobs, most at L3Harris, Lockheed Martin, Sidus Space, Star Catcher. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**66 open jobs, most at L3Harris, Lockheed Martin, Sidus Space, Star Catcher. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Lead, Systems Engineering](https://spacejobs.now/jobs/l3harris/lead-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL and 1 more |  | US citizens only | Dec 23 |
 | **Republic Space** | [Sr. Systems Test Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | US citizens only | Dec 22 |
@@ -67,11 +68,9 @@ description: "67 open jobs at L3Harris, Lockheed Martin, Sidus Space, Star Catch
 | **Lockheed Martin** | [Mechanical Test Operations Engineer - Certified Test Conductor](https://spacejobs.now/jobs/lockheed-martin/mechanical-test-operations-engineer-certified-test-conductor?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $85,300–$158,300/yr | US citizens only | Oct 26 |
 | **L3Harris** | [Scientist, Ground Systems Architect (Palm Bay, FL)](https://spacejobs.now/jobs/l3harris/scientist-ground-systems-architect-palm-bay-fl?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Oct 24 |
 | **Gravitics** | [Senior Systems Engineer](https://spacejobs.now/jobs/gravitics/senior-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $140,000–$170,000/yr | US persons, or an export license | Oct 13 |
-| **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Oct 9 |
 | **L3Harris** | [Lead, Systems Engineering (Ground Segment Engineer)](https://spacejobs.now/jobs/l3harris/lead-systems-engineering-ground-segment-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | Ask about citizenship | Oct 9 |
 | **CACI** | [Systems Integration Test Engineer (2nd/3rd Shift)](https://spacejobs.now/jobs/caci/systems-integration-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $71,500–$150,200/yr | No citizenship limit stated | Oct 8 |
 | **Lockheed Martin** | [Test Missile Integrator](https://spacejobs.now/jobs/lockheed-martin/test-missile-integrator?utm_source=github&utm_medium=aerospace-engineering-list) | Titusville, FL and 1 more | $79,300–$147,300/yr | US citizens only | Oct 7 |
-| **L3Harris** | [Senior Specialist, Systems Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Oct 7 |
 | **Lockheed Martin** | [Orion Test Operations - Certified Test Conductor](https://spacejobs.now/jobs/lockheed-martin/orion-test-operations-certified-test-conductor?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $85,300–$158,300/yr | US citizens only | Sep 28 |
 | **Sidus Space** | [Hardware Integration and Test Engineer](https://spacejobs.now/jobs/sidus-space/hardware-integration-and-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Sep 22 |
 | **Northrop Grumman** | [Sr Principal Chief Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Apopka, FL | $122,800–$184,200/yr | US citizens only | Sep 4 |

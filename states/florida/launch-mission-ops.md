@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations jobs in Florida for people with experience"
-description: "21 open jobs at Relativity Space, Stoke Space, Amazon Leo, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
+description: "20 open jobs at Relativity Space, Stoke Space, Amazon Leo, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Launch and mission operations jobs in Florida for people with experience
 
-**21 open jobs, most at Relativity Space, Stoke Space, Amazon Leo, AST SpaceMobile. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**20 open jobs, most at Relativity Space, Stoke Space, Amazon Leo, AST SpaceMobile. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 
@@ -14,7 +14,6 @@ description: "21 open jobs at Relativity Space, Stoke Space, Amazon Leo, AST Spa
 | **Stoke Space** | [Launch Technician - Vehicle Integration](https://spacejobs.now/jobs/stoke-space/launch-technician-vehicle-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $40.13–$60.17/hr | US persons, green card included | Dec 24 |
 | **Republic Space** | [Mission Operation Engineer](https://spacejobs.now/jobs/airbus-us-space-and-defense/mission-operation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL and 1 more |  | US citizens only | Dec 22 |
 | **United Launch Alliance** | [Mission Certification Engineer 4 (Payloads-Mechanical Engineer)](https://spacejobs.now/jobs/united-launch-alliance/mission-certification-engineer-4-payloads-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US citizens only | Dec 19 |
-| **CesiumAstro** | [Launch Services Manager - Synchronicity](https://spacejobs.now/jobs/cesiumastro/launch-services-manager-synchronicity?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Dec 17 |
 | **L3Harris** | [Senior Specialist, Systems Engineer - Mission Planner](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-mission-planner?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 11 |
 | **Stoke Space** | [Launch Engineer - Infrastructure](https://spacejobs.now/jobs/stoke-space/launch-engineer-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $109,725–$148,470/yr | US persons, green card included | Dec 10 |
 | **General Dynamics Mission Systems** | [Task Lead Guidance Fleet Support](https://spacejobs.now/jobs/general-dynamics-mission-systems/task-lead-guidance-fleet-support?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $101,357–$109,672/yr | US citizens only | Dec 9 |

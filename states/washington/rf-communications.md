@@ -1,11 +1,11 @@
 ---
 title: "RF, antennas and satellite communications jobs in Washington for people with experience"
-description: "46 open jobs at SpaceX, Amazon Leo, Hubble Network, Kapta Space and others, with stated pay and who may apply. Updated every day."
+description: "45 open jobs at SpaceX, Amazon Leo, Hubble Network, Kapta Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs in Washington for people with experience
 
-**46 open jobs, most at SpaceX, Amazon Leo, Hubble Network, Kapta Space. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**45 open jobs, most at SpaceX, Amazon Leo, Hubble Network, Kapta Space. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 
@@ -53,7 +53,6 @@ description: "46 open jobs at SpaceX, Amazon Leo, Hubble Network, Kapta Space an
 | **SpaceX** | [RF/Microwave Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/rf-microwave-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Jul 21 |
 | **SpaceX** | [Sr. RF/Microwave Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/sr-rf-microwave-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $165,000–$270,000/yr | US persons, or an export license | Jul 21 |
 | **BlackSky** | [Staff Electro-Optical Payload Engineer](https://spacejobs.now/jobs/blacksky/staff-electro-optical-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, WA | $155,000–$180,000/yr | US citizens only | Jul 6 |
-| **SpaceX** | [Sr. Gateway Site Development Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-gateway-site-development-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $135,000–$200,000/yr | US persons, or an export license | Jun 4 |
 | **Amazon Leo** | [Antenna Engineer, Amazon Leo](https://spacejobs.now/jobs/amazon-leo/antenna-engineer-amazon-leo?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $117,300–$160,000/yr | US persons, green card included | May 22 |
 | **Amazon Leo** | [RF Engineer, amazon LEO, Plexus](https://spacejobs.now/jobs/amazon-leo/rf-engineer-amazon-leo-plexus?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $117,300–$160,000/yr | No citizenship limit stated | May 19 |
 | **Hubble Network** | [Wireless Systems Engineer](https://spacejobs.now/jobs/hubble-network/wireless-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington and 1 more | $140,000–$190,000/yr | US persons, green card included | Oct 2024 |

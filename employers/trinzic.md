@@ -1,17 +1,16 @@
 ---
 title: "Trinzic: open jobs for engineers and technicians with experience"
-description: "13 open jobs at Trinzic and others, with stated pay and who may apply. Updated every day."
+description: "12 open jobs at Trinzic and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Trinzic: open jobs for engineers and technicians with experience
 
-**13 open jobs, most at Trinzic. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/trinzic?utm_source=github&utm_medium=aerospace-engineering-list).
+**12 open jobs, most at Trinzic. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/trinzic?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Trinzic** | [Orbital Analyst, Operator, and Trainer](https://spacejobs.now/jobs/trinzic/orbital-analyst-operator-and-trainer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $130,000–$200,000/yr | Ask about citizenship | Dec 28 |
 | **Trinzic** | [Pressure Vessel System (PVS) Engineer](https://spacejobs.now/jobs/trinzic/pressure-vessel-system-pvs-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $39.68–$109.58/hr | No citizenship limit stated | Dec 11 |
 | **Trinzic** | [Engineering Technician IV](https://spacejobs.now/jobs/trinzic/engineering-technician-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $42.48–$70.43/hr | No citizenship limit stated | Dec 11 |
 | **Trinzic** | [Space Systems Integration Engineer](https://spacejobs.now/jobs/trinzic/space-systems-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $150,000–$190,000/yr | US citizens only | Dec 4 |

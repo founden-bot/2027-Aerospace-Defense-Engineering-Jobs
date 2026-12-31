@@ -1,11 +1,11 @@
 ---
 title: "Propulsion jobs in Colorado for people with experience"
-description: "52 open jobs at Ursa Major, True Anomaly, Voyager Technologies, Relativity Space and others, with stated pay and who may apply. Updated every day."
+description: "51 open jobs at Ursa Major, True Anomaly, Voyager Technologies, Relativity Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Propulsion jobs in Colorado for people with experience
 
-**52 open jobs, most at Ursa Major, True Anomaly, Voyager Technologies, Relativity Space. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**51 open jobs, most at Ursa Major, True Anomaly, Voyager Technologies, Relativity Space. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 
@@ -20,7 +20,6 @@ description: "52 open jobs at Ursa Major, True Anomaly, Voyager Technologies, Re
 | **Ursa Major** | [Manager, Cryogenic Engines](https://spacejobs.now/jobs/ursa-major/manager-cryogenic-engines?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $152,000–$189,700/yr | US citizens only | Dec 7 |
 | **True Anomaly** | [Senior Propulsion Engineer, Solids](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-solids?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $165,000–$245,000/yr | US citizens only | Dec 7 |
 | **Voyager Technologies** | [Senior Project Engineer](https://spacejobs.now/jobs/voyager/senior-project-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $108,000–$138,000/yr | US citizens only | Nov 24 |
-| **Agile Space Industries** | [Senior Propulsion Design Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-propulsion-design-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Durango, CO | $116,000–$145,000/yr | No citizenship limit stated | Nov 20 |
 | **Ursa Major** | [Staff Propulsion Engineer, Combustion Devices, Liquids](https://spacejobs.now/jobs/ursa-major/staff-propulsion-engineer-combustion-devices-liquids?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $155,000–$193,000/yr | US citizens only | Nov 18 |
 | **Ursa Major** | [Staff Propulsion Engineer, Fluid & Mechanical Systems, Liquids](https://spacejobs.now/jobs/ursa-major/staff-propulsion-engineer-fluid-mechanical-systems-liquids?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $155,000–$193,000/yr | US citizens only | Nov 18 |
 | **Blue Canyon Technologies** | [Principal Propulsion Subsystem Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/principal-propulsion-subsystem-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lafayette, CO | $130,000–$230,000/yr | No citizenship limit stated | Nov 17 |

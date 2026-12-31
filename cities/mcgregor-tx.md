@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in McGregor, TX"
-description: "31 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "32 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in McGregor, TX
 
-**31 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
+**32 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Metrology Specialist](https://spacejobs.now/jobs/spacex/metrology-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Dec 30 |
 | **SpaceX** | [Propulsion Technician (Raptor Test Electrical)](https://spacejobs.now/jobs/spacex/propulsion-technician-raptor-test-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Dec 18 |
 | **SpaceX** | [Propulsion Technician (Raptor Shop / Test) - 2nd Shift](https://spacejobs.now/jobs/spacex/propulsion-technician-raptor-shop-test-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Dec 18 |
 | **SpaceX** | [Instrumentation & Controls Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/instrumentation-controls-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Dec 9 |

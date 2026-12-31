@@ -1,18 +1,17 @@
 ---
 title: "Software, data and IT jobs in New Mexico for people with experience"
-description: "10 open jobs at Omitron, Peraton, Boeing, National Radio Astronomy Observatory and others, with stated pay and who may apply. Updated every day."
+description: "9 open jobs at Omitron, Peraton, Boeing, Parsons and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in New Mexico for people with experience
 
-**10 open jobs, most at Omitron, Peraton, Boeing, National Radio Astronomy Observatory. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**9 open jobs, most at Omitron, Peraton, Boeing, Parsons. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **Parsons** | [Software Engineer](https://spacejobs.now/jobs/parsons/software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM | $74,800–$130,900/yr | US citizens only | Dec 28 |
-| **National Radio Astronomy Observatory** | [Software Engineer II - III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 2 more | $87,000–$121,000/yr | No visa sponsorship | Dec 18 |
 | **Boeing** | [Senior Software Engineer – Ground Segment Software Lead](https://spacejobs.now/jobs/boeing/senior-software-engineer-ground-segment-software-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $198,050–$286,350/yr | US citizens only | Nov 25 |
 | **Space Dynamics Laboratory** | [Senior Cloud Network Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-cloud-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 2 more | $113,000–$193,000/yr | US citizens only | Nov 25 |
 | **Omitron** | [Senior Software Engineer (C++/Python)](https://spacejobs.now/jobs/omitron/senior-software-engineer-c-python?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US citizens only | Nov 25 |

@@ -1,16 +1,21 @@
 ---
 title: "Software, data and IT jobs for people with experience, part 3"
-description: "1,303 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "1,304 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs for people with experience, part 3
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 601 to 908 of 1,303 | Part [1](ground-software.md), [2](ground-software-2.md), 3, [4](ground-software-4.md), [5](ground-software-5.md)
+[The whole list](../README.md) | Jobs 601 to 909 of 1,304 | Part [1](ground-software.md), [2](ground-software-2.md), 3, [4](ground-software-4.md), [5](ground-software-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Senior Network Software Engineer II - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-network-software-engineer-ii-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA and 1 more | $130,000–$227,000/yr | US citizens only | Nov 13 |
+| **Rocket Lab** | [Principal Network Software Engineer - TS/SCI](https://spacejobs.now/jobs/rocket-lab/principal-network-software-engineer-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA and 1 more | $170,000–$259,000/yr | US citizens only | Nov 13 |
+| **Loft Orbital** | [IT Platform Engineer](https://spacejobs.now/jobs/loft-orbital/it-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $108,000–$162,000/yr | No citizenship limit stated | Nov 13 |
+| **SpaceX** | [OT Systems Engineer](https://spacejobs.now/jobs/spacex/ot-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Nov 13 |
+| **Voyager Technologies** | [Senior DataOps Engineer](https://spacejobs.now/jobs/voyager/senior-dataops-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Remote (United States) | $140,000–$180,000/yr | US citizens only | Nov 12 |
 | **SpaceX** | [Principal Software Engineer, CDN (Starlink)](https://spacejobs.now/jobs/spacex/principal-software-engineer-cdn-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 2 more | $255,000–$355,000/yr | US persons, or an export license | Nov 12 |
 | **SpaceX** | [Sr. Software Engineer, CDN (Starlink)](https://spacejobs.now/jobs/spacex/sr-software-engineer-cdn-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 2 more | $185,000–$280,000/yr | US persons, or an export license | Nov 12 |
 | **Bluestaq** | [Senior Solutions Engineer](https://spacejobs.now/jobs/bluestaq/senior-solutions-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $140,000–$180,000/yr | US citizens only | Nov 12 |
@@ -81,7 +86,6 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Supervisor, IT Network Infrastructure](https://spacejobs.now/jobs/spacex/supervisor-it-network-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Nov 5 |
 | **Northwood Space** | [Senior Infrastructure Engineer (Platform)](https://spacejobs.now/jobs/northwood-space/senior-infrastructure-engineer-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $145,000–$190,000/yr | US persons, or an export license | Nov 5 |
 | **SpaceX** | [Space Operations Software Engineer](https://spacejobs.now/jobs/spacex/space-operations-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Nov 5 |
-| **Intuitive Machines** | [Network Engineer (Cisco & Extreme / FISMA](https://spacejobs.now/jobs/intuitive-machines/network-engineer-cisco-extreme-fisma?utm_source=github&utm_medium=aerospace-engineering-list) | Greenbelt, MD | $110,000–$120,000/yr | Ask about citizenship | Nov 5 |
 | **SpaceX** | [Software Engineer, Telemetry - Top Secret Clearance (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-telemetry-top-secret-clearance-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $125,000–$160,000/yr | US citizens only | Nov 5 |
 | **Northwood Space** | [Infrastructure Engineer, Cloud (Platform)](https://spacejobs.now/jobs/northwood-space/infrastructure-engineer-cloud-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA and 1 more | $125,000–$162,000/yr | US persons, or an export license | Nov 5 |
 | **Amazon Leo** | [Software Development Engineer, Software Defined Network Controller](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-software-defined-network-controller?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Nov 5 |
@@ -282,7 +286,6 @@ Updated Dec 31, 2026.
 | **Vast** | [IT Support Specialist II](https://spacejobs.now/jobs/vast/it-support-specialist-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27–$39/hr | US persons, or an export license | Oct 16 |
 | **SpaceX** | [Sr. Security Engineer (Infrastructure)](https://spacejobs.now/jobs/spacex/sr-security-engineer-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 16 |
 | **SpaceX** | [Security Engineer (Infrastructure)](https://spacejobs.now/jobs/spacex/security-engineer-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 16 |
-| **Agile Space Industries** | [Staff Software Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA and 1 more | $144,000–$180,000/yr | No citizenship limit stated | Oct 16 |
 | **SpaceX** | [Security Engineer (OT)](https://spacejobs.now/jobs/spacex/security-engineer-ot?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Oct 16 |
 | **Amazon Leo** | [Sr. Software Dev Engineer, Antenna System Validation](https://spacejobs.now/jobs/amazon-leo/sr-software-dev-engineer-antenna-system-validation?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Oct 16 |
 | **Muon Space** | [Software Engineering Manager, Information Systems](https://spacejobs.now/jobs/muon-space/software-engineering-manager-information-systems?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $196,000–$217,000/yr | US citizens only | Oct 15 |
@@ -317,5 +320,3 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Site Reliability Engineer, Data Center Infrastructure](https://spacejobs.now/jobs/spacex/site-reliability-engineer-data-center-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 8 |
 | **Lockheed Martin** | [Systems Engineer-IT Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 1 more | $118,000–$219,100/yr | No citizenship limit stated | Oct 8 |
 | **SpaceX** | [IT Windows System Engineer - Top Secret Clearance](https://spacejobs.now/jobs/spacex/it-windows-system-engineer-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $130,000–$175,000/yr | US citizens only | Oct 8 |
-| **York Space Systems** | [Information Systems Security Manager - Security](https://spacejobs.now/jobs/york-space-systems/information-systems-security-manager-security?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $130,000–$165,000/yr | US citizens only | Oct 8 |
-| **York Space Systems** | [Ground Software Engineer Senior - Security Clearance; Field-Based) - Grand Forks](https://spacejobs.now/jobs/york-space-systems/ground-software-engineer-senior-security-clearance-field-based-grand-forks?utm_source=github&utm_medium=aerospace-engineering-list) | Grand Forks AFB, ND |  | US citizens only | Oct 8 |

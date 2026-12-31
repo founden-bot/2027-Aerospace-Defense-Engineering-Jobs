@@ -1,16 +1,20 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Briggs, TX"
-description: "54 open jobs at Firefly Aerospace and others, with stated pay and who may apply. Updated every day."
+description: "57 open jobs at Firefly Aerospace and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Briggs, TX
 
-**54 open jobs, most at Firefly Aerospace. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
+**57 open jobs, most at Firefly Aerospace. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Firefly Aerospace** | [Quality Specialist III - CMM Programming](https://spacejobs.now/jobs/firefly-aerospace/quality-specialist-iii-cmm-programming?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Dec 31 |
+| **Firefly Aerospace** | [NDT Inspector II - Ultrasonic (UT)](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector-ii-ultrasonic-ut?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 31 |
+| **Firefly Aerospace** | [NDT Inspector II - Radiographic Testing (RT)](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector-ii-radiographic-testing-rt?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 31 |
+| **Firefly Aerospace** | [NDT Inspector II – Ground Support Equipment (GSE) / CWI-NDT](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector-ii-ground-support-equipment-gse-cwi-ndt?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  |  | Dec 31 |
 | **Firefly Aerospace** | [NDT Inspector](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 29 |
 | **Firefly Aerospace** | [NDT Engineer](https://spacejobs.now/jobs/firefly-aerospace/ndt-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 29 |
 | **Firefly Aerospace** | [Turbopump Engineer III](https://spacejobs.now/jobs/firefly-aerospace/turbopump-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 27 |
@@ -40,6 +44,7 @@ description: "54 open jobs at Firefly Aerospace and others, with stated pay and 
 | **Firefly Aerospace** | [Machine Shop Lead](https://spacejobs.now/jobs/firefly-aerospace/machine-shop-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 6 |
 | **Firefly Aerospace** | [Components Manufacturing Technician ll](https://spacejobs.now/jobs/firefly-aerospace/components-manufacturing-technician-ll?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 4 |
 | **Firefly Aerospace** | [Launch Engineer IV, Test and Launch Operations](https://spacejobs.now/jobs/firefly-aerospace/launch-engineer-iv-test-and-launch-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 3 |
+| **Firefly Aerospace** | [Vehicle Integration Technician III](https://spacejobs.now/jobs/firefly-aerospace/vehicle-integration-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Instrumentation & Controls Engineer III-Ground Systems](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-engineer-iii-ground-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | No citizenship limit stated | Oct 29 |
 | **Firefly Aerospace** | [Fluids Engineer II](https://spacejobs.now/jobs/firefly-aerospace/fluids-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Flight Tig Welder](https://spacejobs.now/jobs/firefly-aerospace/flight-tig-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
@@ -55,7 +60,6 @@ description: "54 open jobs at Firefly Aerospace and others, with stated pay and 
 | **Firefly Aerospace** | [Manufacturing Engineer III-Composites](https://spacejobs.now/jobs/firefly-aerospace/manufacturing-engineer-iii-composites?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 21 |
 | **Firefly Aerospace** | [Flight TIG Welder II-2nd Shift](https://spacejobs.now/jobs/firefly-aerospace/flight-tig-welder-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 21 |
 | **Firefly Aerospace** | [Composites Manufacturing Engineer II-Alternate Shift Option](https://spacejobs.now/jobs/firefly-aerospace/composites-manufacturing-engineer-ii-alternate-shift-option?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 21 |
-| **Firefly Aerospace** | [Vehicle Integration Technician III](https://spacejobs.now/jobs/firefly-aerospace/vehicle-integration-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Vehicle Integration Technician II](https://spacejobs.now/jobs/firefly-aerospace/vehicle-integration-technician-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Test Engineer, IV Propulsion](https://spacejobs.now/jobs/firefly-aerospace/test-engineer-iv-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Supervisor, Composites (Weekend-1st Shift)](https://spacejobs.now/jobs/firefly-aerospace/supervisor-composites-weekend-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
@@ -64,4 +68,3 @@ description: "54 open jobs at Firefly Aerospace and others, with stated pay and 
 | **Firefly Aerospace** | [Instrumentation & Controls Manager Engineering GSE](https://spacejobs.now/jobs/firefly-aerospace/instrumentation-controls-manager-engineering-gse?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Flight OTW Welder II](https://spacejobs.now/jobs/firefly-aerospace/flight-otw-welder-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Quality Engineer II Composites](https://spacejobs.now/jobs/firefly-aerospace/quality-engineer-ii-composites?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 19 |
-| **Firefly Aerospace** | [Quality Specialist III - CMM Programming](https://spacejobs.now/jobs/firefly-aerospace/quality-specialist-iii-cmm-programming?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 6 |

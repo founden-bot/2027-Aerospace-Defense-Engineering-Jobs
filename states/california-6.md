@@ -1,16 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in California, part 6"
-description: "2,884 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "2,885 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in California, part 6
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 1,507 to 1,812 of 2,884 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), 6, [7](california-7.md), [8](california-8.md), [9](california-9.md), [10](california-10.md)
+[The whole list](../README.md) | Jobs 1,508 to 1,813 of 2,885 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), 6, [7](california-7.md), [8](california-8.md), [9](california-9.md), [10](california-10.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Apex** | [Software Engineer, Embedded](https://spacejobs.now/jobs/apex/software-engineer-embedded?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $140,000–$200,000/yr | US persons, green card included | Oct 29 |
+| **Apex** | [Site Reliability Engineer](https://spacejobs.now/jobs/apex/site-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $155,000–$195,000/yr | US persons, green card included | Oct 29 |
 | **Apex** | [Senior Spacecraft Manufacturing Engineer](https://spacejobs.now/jobs/apex/senior-spacecraft-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $124,000–$165,000/yr | US persons, green card included | Oct 29 |
 | **Apex** | [Senior Software Engineer, Operating Systems](https://spacejobs.now/jobs/apex/senior-software-engineer-operating-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $205,000–$300,000/yr | US persons, green card included | Oct 29 |
 | **Apex** | [Senior Mission Integration Engineer - SV Design](https://spacejobs.now/jobs/apex/senior-mission-integration-engineer-sv-design?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$190,000/yr | US persons, green card included | Oct 29 |
@@ -78,7 +80,6 @@ Updated Dec 31, 2026.
 | **Vast** | [Senior Infrastructure Engineer](https://spacejobs.now/jobs/vast/senior-infrastructure-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $146,000–$208,000/yr | Ask about citizenship | Oct 27 |
 | **Proteus Space** | [Spacecraft Mechanical Engineer](https://spacejobs.now/jobs/proteus-space/spacecraft-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $130,000–$170,000/yr | No citizenship limit stated | Oct 27 |
 | **Proteus Space** | [Spacecraft Flight Dynamics Engineer](https://spacejobs.now/jobs/proteus-space/spacecraft-flight-dynamics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $150,000–$190,000/yr | No citizenship limit stated | Oct 27 |
-| **Apex** | [Receiving Inspector](https://spacejobs.now/jobs/apex/receiving-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $28–$45/hr | US persons, green card included | Oct 27 |
 | **Viasat** | [Team Lead, Connectivity Management - Aviation Edge Software (MAS)](https://spacejobs.now/jobs/viasat/team-lead-connectivity-management-aviation-edge-software-mas?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $168,000–$265,000/yr | No citizenship limit stated | Oct 27 |
 | **Rocket Lab** | [Principal Systems Engineer - Mission Architecture](https://spacejobs.now/jobs/rocket-lab/principal-systems-engineer-mission-architecture?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $173,000–$260,000/yr | US citizens only | Oct 27 |
 | **Observable Space** | [Lead CNC Machinist - Precision Prototyping](https://spacejobs.now/jobs/observable-space/lead-cnc-machinist-precision-prototyping?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $50–$65/hr | No citizenship limit stated | Oct 27 |
@@ -257,7 +258,6 @@ Updated Dec 31, 2026.
 | **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 1st Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $29.42–$47.09/hr | US citizens only | Oct 13 |
 | **Relativity Space** | [Senior Avionics Hardware Engineer, Power](https://spacejobs.now/jobs/relativity-space/senior-avionics-hardware-engineer-power?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $106,000–$146,500/yr | US persons, or an export license | Oct 12 |
 | **Relativity Space** | [Senior Avionics Hardware Engineer, RF](https://spacejobs.now/jobs/relativity-space/senior-avionics-hardware-engineer-rf?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $148,000–$222,000/yr | US persons, or an export license | Oct 12 |
-| **Vast** | [Electric Propulsion Specialist](https://spacejobs.now/jobs/vast/electric-propulsion-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $42.97–$61/hr | US persons, or an export license | Oct 12 |
 | **Voyager Technologies** | [Electronic Optical Technician](https://spacejobs.now/jobs/voyager/electronic-optical-technician?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $75,000–$110,000/yr | US citizens only | Oct 12 |
 | **Vast** | [Mechanical Engineering, Thermal Control Systems](https://spacejobs.now/jobs/vast/mechanical-engineering-thermal-control-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$122,220/yr | US persons, or an export license | Oct 12 |
 | **Vast** | [Mechanical Engineering, Structures](https://spacejobs.now/jobs/vast/mechanical-engineering-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$122,220/yr | US persons, or an export license | Oct 12 |
@@ -272,7 +272,6 @@ Updated Dec 31, 2026.
 | **Rocket Lab** | [Senior Systems Engineer II - Mission Architecture](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-mission-architecture?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Oct 9 |
 | **Rocket Lab** | [Senior Systems Engineer I - Mission Architecture](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-mission-architecture?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $124,000–$171,000/yr | US citizens only | Oct 9 |
 | **Relativity Space** | [Vehicle Integration Test Specialist](https://spacejobs.now/jobs/relativity-space/vehicle-integration-test-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $38.40–$57.60/hr | US persons, or an export license | Oct 9 |
-| **Terran Orbital** | [Sr. PCB Design Engineer](https://spacejobs.now/jobs/terran-orbital/sr-pcb-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $130,000–$180,000/yr | US persons, green card included | Oct 9 |
 | **SpaceX** | [Environmental Health & Safety Specialist (Raptor/Starship)](https://spacejobs.now/jobs/spacex/environmental-health-safety-specialist-raptor-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $33.00–$39.00/hr | US persons, or an export license | Oct 9 |
 | **Terran Orbital** | [PLM Administrator](https://spacejobs.now/jobs/terran-orbital/plm-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $100,000–$140,000/yr | US citizens only | Oct 9 |
 | **Viasat** | [Electro-Optical Systems Project Engineer](https://spacejobs.now/jobs/viasat/electro-optical-systems-project-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $141,500–$224,000/yr | US citizens only | Oct 9 |
@@ -317,3 +316,4 @@ Updated Dec 31, 2026.
 | **K2 Space** | [Quality Inspector, CMM](https://spacejobs.now/jobs/k2-space/quality-inspector-cmm?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $33–$48/hr | US persons, or an export license | Oct 7 |
 | **Muon Space** | [Senior Manager, Test Operations](https://spacejobs.now/jobs/muon-space/senior-manager-test-operations?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $185,000–$205,000/yr | US persons, or an export license | Oct 7 |
 | **K2 Space** | [Spacecraft Fluids & Pumps Engineering Technician](https://spacejobs.now/jobs/k2-space/spacecraft-fluids-pumps-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $35–$45/hr | US persons, or an export license | Oct 7 |
+| **Apex** | [NPI Manufacturing Engineer](https://spacejobs.now/jobs/apex/npi-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$145,000/yr | US persons, green card included | Oct 7 |

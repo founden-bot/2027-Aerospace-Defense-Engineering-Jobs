@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Goleta, CA"
-description: "23 open jobs at Redwire, RTX, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "24 open jobs at Redwire, RTX, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Goleta, CA
 
-**23 open jobs, most at Redwire, RTX, Northrop Grumman. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**24 open jobs, most at Redwire, RTX, Northrop Grumman. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
@@ -33,4 +33,5 @@ description: "23 open jobs at Redwire, RTX, Northrop Grumman and others, with st
 | **RTX** | [Vision Systems - Principal Systems Engineer](https://spacejobs.now/jobs/rtx/vision-systems-principal-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $118,300–$224,900/yr | US citizens only | Sep 15 |
 | **Redwire** | [Staff Mechanical Engineer - Goleta, CA](https://spacejobs.now/jobs/redwire/staff-mechanical-engineer-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $135,000–$180,000/yr | US persons, or an export license | Sep 10 |
 | **Redwire** | [Contractor - Sr Quality Engineer (Quality Engineer, Senior) - Goleta, CA](https://spacejobs.now/jobs/redwire/contractor-sr-quality-engineer-quality-engineer-senior-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $52.00–$60.00/hr | US persons, or an export license | Aug 25 |
+| **Redwire** | [Advanced Programs Engineer, Staff (Mechanical Engineer, Staff) - Goleta, CA](https://spacejobs.now/jobs/redwire/advanced-programs-engineer-staff-mechanical-engineer-staff-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $135,000–$175,000/yr | US persons, or an export license | Aug 21 |
 | **Redwire** | [Senior Systems Engineer - Goleta, CA](https://spacejobs.now/jobs/redwire/senior-systems-engineer-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $110,000–$150,000/yr | US persons, or an export license | Aug 19 |

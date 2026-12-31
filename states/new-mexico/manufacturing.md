@@ -1,19 +1,16 @@
 ---
 title: "Manufacturing and technicians jobs in New Mexico for people with experience"
-description: "11 open jobs at Sierra Lobo, Rocket Lab, Virgin Galactic, Redwire and others, with stated pay and who may apply. Updated every day."
+description: "8 open jobs at Sierra Lobo, Virgin Galactic, Redwire, X-Bow Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in New Mexico for people with experience
 
-**11 open jobs, most at Sierra Lobo, Rocket Lab, Virgin Galactic, Redwire. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**8 open jobs, most at Sierra Lobo, Virgin Galactic, Redwire, X-Bow Systems. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Rocket Lab** | [Senior Ops Support Technician](https://spacejobs.now/jobs/rocket-lab/senior-ops-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 30 |
-| **Rocket Lab** | [Composite Technician I-Senior](https://spacejobs.now/jobs/rocket-lab/composite-technician-i-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 17 |
-| **Rocket Lab** | [Composites Engineer II](https://spacejobs.now/jobs/rocket-lab/composites-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 3 |
 | **Redwire** | [Electronic Assembly Technician (Assembler, 2) - Albuquerque, NM](https://spacejobs.now/jobs/redwire/electronic-assembly-technician-assembler-2-albuquerque-nm?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Nov 9 |
 | **Sierra Lobo** | [Pipefitter - Surge Worker](https://spacejobs.now/jobs/sierra-lobo/pipefitter-surge-worker?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM |  | No citizenship limit stated | Nov 9 |
 | **Sierra Lobo** | [Mechanic Welder](https://spacejobs.now/jobs/sierra-lobo/mechanic-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM |  | No citizenship limit stated | Nov 9 |

@@ -16,7 +16,7 @@ description: "45 open jobs at Enjet Aero, CACI, SpaceX, RTX and others, with sta
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **CACI** | [Optician](https://spacejobs.now/jobs/caci/optician?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,800–$83,500/yr | No citizenship limit stated | Dec 29 |
-| **CACI** | [CNC Machinist](https://spacejobs.now/jobs/caci/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,400–$82,600/yr |  | Dec 29 |
+| **CACI** | [CNC Machinist](https://spacejobs.now/jobs/caci/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $41,400–$82,600/yr | US citizens only | Dec 29 |
 | **CACI** | [CAD Drafter / Designer](https://spacejobs.now/jobs/caci/cad-drafter-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $94,400–$198,200/yr | No citizenship limit stated | Dec 23 |
 | **Enjet Aero** | [CNC Machinist 3rd Shift](https://spacejobs.now/jobs/enjet-aero/cnc-machinist-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT | $25–$40/hr | No citizenship limit stated | Dec 21 |
 | **Enjet Aero** | [CNC Milling Machinist](https://spacejobs.now/jobs/enjet-aero/cnc-milling-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Bloomfield, CT and 1 more | $25–$40/hr | No citizenship limit stated | Dec 21 |

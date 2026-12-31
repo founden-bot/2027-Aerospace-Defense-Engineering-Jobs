@@ -1,16 +1,17 @@
 ---
 title: "Mechanical, structures and thermal jobs in Alabama for people with experience"
-description: "27 open jobs at United Launch Alliance, Lockheed Martin, Aerodyne Industries, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "28 open jobs at United Launch Alliance, Lockheed Martin, Aerodyne Industries, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in Alabama for people with experience
 
-**27 open jobs, most at United Launch Alliance, Lockheed Martin, Aerodyne Industries, L3Harris. Updated Dec 31, 2026.** [All of Alabama](../alabama.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**28 open jobs, most at United Launch Alliance, Lockheed Martin, Aerodyne Industries, L3Harris. Updated Dec 31, 2026.** [All of Alabama](../alabama.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 8 more | $70,500–$163,700/yr | US citizens only | Dec 30 |
 | **CesiumAstro** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/cesiumastro/senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 5 more |  | US persons, or an export license | Dec 23 |
 | **United Launch Alliance** | [Composite Strength Analysis Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/composite-strength-analysis-engineer-2?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL |  | US persons, green card included | Dec 22 |
 | **L3Harris** | [Specialist, Mechanical Engineering - Tool Design Engineering](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineering-tool-design-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Dec 18 |

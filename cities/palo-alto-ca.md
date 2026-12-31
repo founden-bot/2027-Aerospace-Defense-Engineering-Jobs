@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Palo Alto, CA"
-description: "82 open jobs at SpaceX, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "83 open jobs at SpaceX, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Palo Alto, CA
 
-**82 open jobs, most at SpaceX, Lockheed Martin. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**83 open jobs, most at SpaceX, Lockheed Martin. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Network Edge Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-network-edge-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more | $165,000–$280,000/yr | US persons, or an export license | Dec 30 |
 | **SpaceX** | [Embedded Software Engineer, Wireless (Starlink)](https://spacejobs.now/jobs/spacex/embedded-software-engineer-wireless-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more | $125,000–$155,000/yr | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Principal DFT Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/principal-dft-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more |  | US persons, or an export license | Dec 25 |
 | **SpaceX** | [Sr. SOC/ASIC DFT Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-soc-asic-dft-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more |  | US persons, or an export license | Dec 24 |

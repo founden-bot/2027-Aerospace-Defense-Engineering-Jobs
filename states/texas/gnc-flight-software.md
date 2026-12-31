@@ -1,11 +1,11 @@
 ---
 title: "GNC and flight software jobs in Texas for people with experience"
-description: "45 open jobs at CACI, Firefly Aerospace, SpaceX, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
+description: "46 open jobs at CACI, Firefly Aerospace, SpaceX, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
 ---
 
 # GNC and flight software jobs in Texas for people with experience
 
-**45 open jobs, most at CACI, Firefly Aerospace, SpaceX, Intuitive Machines. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**46 open jobs, most at CACI, Firefly Aerospace, SpaceX, Intuitive Machines. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 
@@ -39,6 +39,7 @@ description: "45 open jobs at CACI, Firefly Aerospace, SpaceX, Intuitive Machine
 | **SpaceX** | [GNC Engineer (Starship)](https://spacejobs.now/jobs/spacex/gnc-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 21 |
 | **Bastion Technologies** | [GNC Engineer (BT-26193)](https://spacejobs.now/jobs/bastion-technologies/gnc-engineer-bt-26193?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Nov 9 |
 | **Barrios Technology** | [Flight Software Engineer](https://spacejobs.now/jobs/barrios-technology/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
+| **Amazon Leo** | [Sr. Software Dev Engineer, Amazon Leo Customer Terminal Software](https://spacejobs.now/jobs/amazon-leo/sr-software-dev-engineer-amazon-leo-customer-terminal-software?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $168,100–$227,400/yr | US persons, green card included | Nov 6 |
 | **CACI** | [NASA Commercial Spacecraft Flight Software Systems Engineer](https://spacejobs.now/jobs/caci/nasa-commercial-spacecraft-flight-software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Oct 30 |
 | **Firefly Aerospace** | [Senior Flight Software Engineer, Elytra](https://spacejobs.now/jobs/firefly-aerospace/senior-flight-software-engineer-elytra?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 27 |
 | **Firefly Aerospace** | [Spacecraft GNC Engineer II](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-gnc-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |

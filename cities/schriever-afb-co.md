@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Schriever AFB, CO"
-description: "10 open jobs at L3Harris, Northrop Grumman, Peraton, Qwaltec and others, with stated pay and who may apply. Updated every day."
+description: "11 open jobs at L3Harris, Northrop Grumman, Peraton, Qwaltec and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Schriever AFB, CO
 
-**10 open jobs, most at L3Harris, Northrop Grumman, Peraton, Qwaltec. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**11 open jobs, most at L3Harris, Northrop Grumman, Peraton, Qwaltec. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **US Space Force** | [Heating Ventilation Air Conditioning Equipment Mechanic](https://spacejobs.now/jobs/us-space-force/heating-ventilation-air-conditioning-equipment-mechanic?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $66,179–$77,199/yr | US citizens only | Dec 31 |
 | **L3Harris** | [Senior Specialist, Systems Engineering (Model and Simulation Systems Engineer)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineering-model-and-simulation-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $92,500–$171,500/yr | US citizens only | Dec 21 |
 | **L3Harris** | [Sr. Specialist, Cyber Infrastructure Systems Engineer (Systems Administrator)](https://spacejobs.now/jobs/l3harris/sr-specialist-cyber-infrastructure-systems-engineer-systems-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $92,500–$171,500/yr | US citizens only | Dec 17 |
 | **Qwaltec** | [Satellite Systems Operator](https://spacejobs.now/jobs/qwaltec/satellite-systems-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO |  | US citizens only | Dec 11 |

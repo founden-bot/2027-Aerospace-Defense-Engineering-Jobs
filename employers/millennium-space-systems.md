@@ -1,17 +1,20 @@
 ---
 title: "Millennium Space Systems: open jobs for engineers and technicians with experience"
-description: "37 open jobs at Millennium Space Systems and others, with stated pay and who may apply. Updated every day."
+description: "42 open jobs at Millennium Space Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Millennium Space Systems: open jobs for engineers and technicians with experience
 
-**37 open jobs, most at Millennium Space Systems. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/millennium-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
+**42 open jobs, most at Millennium Space Systems. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/millennium-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Millennium Space Systems** | [Spacecraft Mechanical Engineer (Experienced)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-mechanical-engineer-experienced?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA |  | US citizens only | Dec 29 |
 | **Millennium Space Systems** | [Senior Spacecraft Avionics Security Engineer](https://spacejobs.now/jobs/millennium-space-systems/senior-spacecraft-avionics-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $146,200–$215,000/yr | US citizens only | Dec 29 |
+| **Millennium Space Systems** | [Mission Assurance Engineer, PMP](https://spacejobs.now/jobs/millennium-space-systems/mission-assurance-engineer-pmp?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA |  |  | Dec 29 |
+| **Millennium Space Systems** | [Mission Assurance Engineer, OPS](https://spacejobs.now/jobs/millennium-space-systems/mission-assurance-engineer-ops?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  |  | Dec 29 |
 | **Millennium Space Systems** | [Mission Operations Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $99,000–$215,000/yr | US citizens only | Dec 18 |
 | **Millennium Space Systems** | [Information Systems Security Officer](https://spacejobs.now/jobs/millennium-space-systems/information-systems-security-officer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $92,650–$136,250/yr | US citizens only | Dec 17 |
 | **Millennium Space Systems** | [Autonomy Engineering Manager](https://spacejobs.now/jobs/millennium-space-systems/autonomy-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $151,300–$222,500/yr | US citizens only | Dec 17 |
@@ -34,12 +37,14 @@ description: "37 open jobs at Millennium Space Systems and others, with stated p
 | **Millennium Space Systems** | [Firmware/Flight Software Engineering, Second Shift](https://spacejobs.now/jobs/millennium-space-systems/firmware-flight-software-engineering-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $135,150–$198,750/yr | US citizens only | Dec 3 |
 | **Millennium Space Systems** | [Data Platform & Analytics Manager](https://spacejobs.now/jobs/millennium-space-systems/data-platform-analytics-manager?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $173,400–$255,000/yr | US citizens only | Dec 3 |
 | **Millennium Space Systems** | [Product REA - Electrical](https://spacejobs.now/jobs/millennium-space-systems/product-rea-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA |  | US citizens only | Dec 3 |
+| **Millennium Space Systems** | [Senior Network Engineer](https://spacejobs.now/jobs/millennium-space-systems/senior-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $128,350–$188,750/yr |  | Dec 2 |
 | **Millennium Space Systems** | [Production Operations Specialist (ATLO) 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/production-operations-specialist-atlo-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $80,000–$143,000/yr | US citizens only | Dec 2 |
 | **Millennium Space Systems** | [Spacecraft Systems Engineer (Mid-Career), Second shift](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-systems-engineer-mid-career-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$176,250/yr | US citizens only | Nov 27 |
 | **Millennium Space Systems** | [Mechanical and Propulsion Engineer, Second Shift](https://spacejobs.now/jobs/millennium-space-systems/mechanical-and-propulsion-engineer-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$176,250/yr | US citizens only | Nov 27 |
 | **Millennium Space Systems** | [Senior Environmental Test Engineer 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/senior-environmental-test-engineer-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $111,350–$163,750/yr | US citizens only | Nov 25 |
 | **Millennium Space Systems** | [Network Engineer](https://spacejobs.now/jobs/millennium-space-systems/network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $102,850–$151,250/yr | US citizens only | Nov 25 |
 | **Millennium Space Systems** | [Environmental Test Engineer - 1st Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-engineer-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $76,500–$133,750/yr | US citizens only | Nov 25 |
+| **Millennium Space Systems** | [Electrical & Avionics Engineer – Mission Assurance](https://spacejobs.now/jobs/millennium-space-systems/electrical-avionics-engineer-mission-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA |  |  | Nov 25 |
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Mid to Senior Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-mid-to-senior-career?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $102,000–$182,500/yr | US citizens only | Nov 24 |
 | **Millennium Space Systems** | [Mission Operations Engineer (Mid Level)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-mid-level?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $99,000–$215,000/yr | US citizens only | Nov 24 |
 | **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $111,000–$165,000/yr | US citizens only | Nov 22 |

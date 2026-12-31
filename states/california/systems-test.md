@@ -1,21 +1,23 @@
 ---
 title: "Systems, integration and test jobs in California for people with experience"
-description: "430 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "431 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in California for people with experience
 
-**430 open jobs, most at Northrop Grumman, Impulse Space, Vast, SpaceX. Updated Dec 31, 2026.** [All of California](../california.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**431 open jobs, most at Northrop Grumman, Impulse Space, Vast, SpaceX. Updated Dec 31, 2026.** [All of California](../california.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
-[The whole list](../../README.md) | Jobs 1 to 308 of 430 | Part 1, [2](systems-test-2.md)
+[The whole list](../../README.md) | Jobs 1 to 308 of 431 | Part 1, [2](systems-test-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Systems Engineer](https://spacejobs.now/jobs/booz-allen/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $62,000–$198,000/yr | US citizens only | Dec 31 |
+| **Booz Allen Hamilton** | [Integration and Risk Engineer](https://spacejobs.now/jobs/booz-allen/integration-and-risk-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Technical Baseline Systems Engineer](https://spacejobs.now/jobs/booz-allen/technical-baseline-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Systems Test Engineer](https://spacejobs.now/jobs/booz-allen/systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Systems Integration Engineer, Lead](https://spacejobs.now/jobs/booz-allen/systems-integration-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $99,000–$225,000/yr | US citizens only | Dec 30 |
-| **Booz Allen Hamilton** | [Systems Engineer](https://spacejobs.now/jobs/booz-allen/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $62,000–$198,000/yr | US citizens only | Dec 30 |
 | **Vast** | [Staff Test Engineer, Thermal Control Systems](https://spacejobs.now/jobs/vast/staff-test-engineer-thermal-control-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $162,360–$230,472/yr | US persons, or an export license | Dec 29 |
+| **Relativity Space** | [Sr Avionics RF Test Systems Engineer](https://spacejobs.now/jobs/relativity-space/sr-avionics-rf-test-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $148,000–$222,000/yr | US persons, or an export license | Dec 29 |
 | **Amazon Leo** | [ASIC Characterization Engineer, Silicon Operations](https://spacejobs.now/jobs/amazon-leo/asic-characterization-engineer-silicon-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $213,000–$287,500/yr | No citizenship limit stated | Dec 29 |
 | **Voyager Technologies** | [MSAD Systems Engineer VI - Team Manager](https://spacejobs.now/jobs/voyager/msad-systems-engineer-vi-team-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Folsom, CA and 3 more | $161,016–$279,160/yr | US citizens only | Dec 28 |
 | **Booz Allen Hamilton** | [Mission Engineer](https://spacejobs.now/jobs/booz-allen/mission-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 28 |
@@ -236,7 +238,6 @@ description: "430 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and
 | **Impulse Space** | [Optical Test Engineer II](https://spacejobs.now/jobs/impulse-space/optical-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $115,000–$165,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Optical Test Engineer](https://spacejobs.now/jobs/impulse-space/optical-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $115,000–$160,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Mission Architect (Staff-level)](https://spacejobs.now/jobs/impulse-space/mission-architect-staff-level?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $175,000–$205,000/yr | US citizens only | Oct 30 |
-| **Impulse Space** | [Manager, Spacecraft Vehicle Engineering](https://spacejobs.now/jobs/impulse-space/manager-spacecraft-vehicle-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $175,000–$205,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Manager, Spacecraft Testbeds (HITL/HIL)](https://spacejobs.now/jobs/impulse-space/manager-spacecraft-testbeds-hitl-hil?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $175,000–$205,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Avionics Test Engineer](https://spacejobs.now/jobs/impulse-space/avionics-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $105,000–$140,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Avionics Ground Systems Engineer (Electrical)](https://spacejobs.now/jobs/impulse-space/avionics-ground-systems-engineer-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $100,000–$160,000/yr | US persons, or an export license | Oct 30 |
@@ -318,4 +319,3 @@ description: "430 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and
 | **Varda Space Industries** | [Senior Payload Systems Integration & Test Engineer](https://spacejobs.now/jobs/varda/senior-payload-systems-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$202,703/yr | US persons, green card included | Sep 30 |
 | **Xona Space Systems** | [Spacecraft Test Engineer](https://spacejobs.now/jobs/xona-space/spacecraft-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $145,000–$175,000/yr | US persons, green card included | Sep 29 |
 | **CesiumAstro** | [Staff Communication Systems Modeling & Simulation](https://spacejobs.now/jobs/cesiumastro/staff-communication-systems-modeling-simulation?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 1 more |  | US persons, or an export license | Sep 29 |
-| **E-Space** | [Senior Communications Systems Engineer – Satellite & NTN](https://spacejobs.now/jobs/e-space/senior-communications-systems-engineer-satellite-ntn?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$200,000/yr | No visa sponsorship | Sep 29 |

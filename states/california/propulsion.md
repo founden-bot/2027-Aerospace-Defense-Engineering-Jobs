@@ -1,16 +1,18 @@
 ---
 title: "Propulsion jobs in California for people with experience"
-description: "106 open jobs at Rocket Lab, Impulse Space, Relativity Space, SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "107 open jobs at Rocket Lab, Impulse Space, Relativity Space, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Propulsion jobs in California for people with experience
 
-**106 open jobs, most at Rocket Lab, Impulse Space, Relativity Space, SpaceX. Updated Dec 31, 2026.** [All of California](../california.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**107 open jobs, most at Rocket Lab, Impulse Space, Relativity Space, SpaceX. Updated Dec 31, 2026.** [All of California](../california.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Vast** | [Electric Propulsion Specialist](https://spacejobs.now/jobs/vast/electric-propulsion-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $42–$61/hr | US persons, or an export license | Dec 30 |
+| **SpaceX** | [Sr. Electric Propulsion Engineer, Mechanical (Starshield)](https://spacejobs.now/jobs/spacex/sr-electric-propulsion-engineer-mechanical-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Dec 30 |
 | **Impulse Space** | [Lead Propulsion Materials Engineer](https://spacejobs.now/jobs/impulse-space/lead-propulsion-materials-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $150,000–$190,000/yr | US persons, or an export license | Dec 30 |
 | **Relativity Space** | [Propulsion Components Test Engineer II](https://spacejobs.now/jobs/relativity-space/propulsion-components-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Dec 21 |
 | **Impulse Space** | [Manager, Propulsion Systems (Spacecraft)](https://spacejobs.now/jobs/impulse-space/manager-propulsion-systems-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $170,000–$210,000/yr | US persons, or an export license | Dec 19 |
@@ -61,7 +63,6 @@ description: "106 open jobs at Rocket Lab, Impulse Space, Relativity Space, Spac
 | **Venus Aerospace** | [Principal Propulsion Engineer (PPMS)](https://spacejobs.now/jobs/venus-aerospace/principal-propulsion-engineer-ppms?utm_source=github&utm_medium=aerospace-engineering-list) | Oceanside, CA |  | US persons, green card included | Oct 25 |
 | **Relativity Space** | [Fluids Analyst II, Combustion Devices](https://spacejobs.now/jobs/relativity-space/fluids-analyst-ii-combustion-devices?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Oct 22 |
 | **Relativity Space** | [Turbomachinery Engineer II, Turbine Development](https://spacejobs.now/jobs/relativity-space/turbomachinery-engineer-ii-turbine-development?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Oct 15 |
-| **Vast** | [Electric Propulsion Specialist](https://spacejobs.now/jobs/vast/electric-propulsion-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $42.97–$61/hr | US persons, or an export license | Oct 12 |
 | **Rocket Lab** | [Senior Propulsion Engineer I, Engine Systems](https://spacejobs.now/jobs/rocket-lab/senior-propulsion-engineer-i-engine-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $115,200–$208,475/yr | US persons, or an export license | Oct 8 |
 | **Rocket Lab** | [Senior Propulsion Engineer II, Engine Systems](https://spacejobs.now/jobs/rocket-lab/senior-propulsion-engineer-ii-engine-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$277,275/yr | US persons, or an export license | Oct 8 |
 | **Rocket Lab** | [Principal Combustion Devices Engineer](https://spacejobs.now/jobs/rocket-lab/principal-combustion-devices-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $162,000–$276,375/yr | US persons, or an export license | Oct 8 |

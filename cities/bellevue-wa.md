@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Bellevue, WA"
-description: "57 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stated pay and who may apply. Updated every day."
+description: "58 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Bellevue, WA
 
-**57 open jobs, most at Amazon Leo, SpaceX, K2 Space. Updated Dec 31, 2026.** [All of Washington](../states/washington.md).
+**58 open jobs, most at Amazon Leo, SpaceX, K2 Space. Updated Dec 31, 2026.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Data Engineer II, LEO GIS Geospatial Team](https://spacejobs.now/jobs/amazon-leo/data-engineer-ii-leo-gis-geospatial-team?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $132,100–$178,800/yr | US persons, green card included | Dec 30 |
 | **Amazon Leo** | [Business Intelligence Engineer, Amazon Leo ProdOps](https://spacejobs.now/jobs/amazon-leo/business-intelligence-engineer-amazon-leo-prodops?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $99,500–$160,000/yr | US persons, green card included | Dec 29 |
 | **Amazon Leo** | [Sr. Supplier Quality Engineer, Amazon Leo Supplier Quality Assurance](https://spacejobs.now/jobs/amazon-leo/sr-supplier-quality-engineer-amazon-leo-supplier-quality-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Dec 23 |
 | **Amazon Leo** | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington and 1 more | $176,600–$287,500/yr | No citizenship limit stated | Dec 23 |

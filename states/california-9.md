@@ -1,16 +1,19 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in California, part 9"
-description: "2,884 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "2,885 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in California, part 9
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 2,431 to 2,741 of 2,884 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), 9, [10](california-10.md)
+[The whole list](../README.md) | Jobs 2,431 to 2,741 of 2,885 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), 9, [10](california-10.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Test Specialist - Multiple Shifts (Components)](https://spacejobs.now/jobs/spacex/test-specialist-multiple-shifts-components?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $33.00–$39.00/hr | US persons, or an export license | Jul 17 |
+| **Relativity Space** | [Senior Robotics Engineer](https://spacejobs.now/jobs/relativity-space/senior-robotics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $146,000–$218,000/yr | US persons, or an export license | Jul 17 |
+| **Relativity Space** | [Robotics Engineer II](https://spacejobs.now/jobs/relativity-space/robotics-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Jul 17 |
 | **True Anomaly** | [Avionics Production Engineer (Senior-Staff)](https://spacejobs.now/jobs/true-anomaly/avionics-production-engineer-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $160,000–$215,000/yr | US persons, or an export license | Jul 17 |
 | **Xona Space Systems** | [RF Electrical Engineer](https://spacejobs.now/jobs/xona-space/rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $130,000–$180,000/yr | US persons, green card included | Jul 17 |
 | **Relativity Space** | [Senior Software Engineer (Factory Platform)](https://spacejobs.now/jobs/relativity-space/senior-software-engineer-factory-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $154,000–$230,000/yr | US persons, or an export license | Jul 16 |
@@ -22,7 +25,6 @@ Updated Dec 31, 2026.
 | **Vast** | [Propulsion Test Engineer](https://spacejobs.now/jobs/vast/propulsion-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, California | $86,000–$122,000/yr | US persons, or an export license | Jul 15 |
 | **SpaceX** | [Sr. 3GPP RAN Standardization Engineer (Starlink Mobile)](https://spacejobs.now/jobs/spacex/sr-3gpp-ran-standardization-engineer-starlink-mobile?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $170,000–$230,000/yr | US persons, or an export license | Jul 15 |
 | **SpaceX** | [Sr. RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/sr-rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$205,000/yr | US persons, or an export license | Jul 14 |
-| **SpaceX** | [RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $105,000–$122,500/yr | US persons, or an export license | Jul 14 |
 | **Vast** | [Reliability Engineer](https://spacejobs.now/jobs/vast/reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,000–$195,000/yr | US persons, or an export license | Jul 14 |
 | **Inversion Space** | [Senior Antenna Engineer](https://spacejobs.now/jobs/inversion-space/senior-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $161,000–$221,000/yr | US citizens only | Jul 13 |
 | **SpaceX** | [Software Engineer, Satellite Systems (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-satellite-systems-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US citizens only | Jul 13 |
@@ -69,7 +71,6 @@ Updated Dec 31, 2026.
 | **Relativity Space** | [Supervisor, Integration Technicians, Weekend Shift](https://spacejobs.now/jobs/relativity-space/supervisor-integration-technicians-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $118,000–$178,000/yr | US persons, or an export license | Jul 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Gravitational-Wave Research Scientist III](https://spacejobs.now/jobs/jpl/gravitational-wave-research-scientist-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $144,664–$180,752/yr | Most nationalities | Jul 2 |
 | **SpaceX** | [Technical Trainer, CNC Machining (Starship Components)](https://spacejobs.now/jobs/spacex/technical-trainer-cnc-machining-starship-components?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $95,000–$120,000/yr | US persons, or an export license | Jul 1 |
-| **Relativity Space** | [Supervisor, Machine Shop, Second Shift](https://spacejobs.now/jobs/relativity-space/supervisor-machine-shop-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,000–$168,000/yr | US persons, or an export license | Jul 1 |
 | **SpaceX** | [Sr. Design Criteria Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-design-criteria-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $135,000–$190,000/yr | US persons, or an export license | Jun 30 |
 | **SpaceX** | [Quality Inspector (Falcon & Dragon)](https://spacejobs.now/jobs/spacex/quality-inspector-falcon-dragon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $26.00–$32.00/hr | US persons, or an export license | Jun 30 |
 | **K2 Space** | [Principal Launch Mission Manager](https://spacejobs.now/jobs/k2-space/principal-launch-mission-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | Jun 29 |
@@ -321,4 +322,3 @@ Updated Dec 31, 2026.
 | **Vast** | [Fluids Test Engineer](https://spacejobs.now/jobs/vast/fluids-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,340–$159,468/yr | US persons, or an export license | Feb 2026 |
 | **Vast** | [Avionics PCBA Soldering Technician](https://spacejobs.now/jobs/vast/avionics-pcba-soldering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $24.48–$40.16/hr | US persons, or an export license | Jan 2026 |
 | **Relativity Space** | [Senior Instrumentation & Controls Engineer, Test Systems](https://spacejobs.now/jobs/relativity-space/senior-instrumentation-controls-engineer-test-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $154,000–$230,000/yr | US persons, or an export license | Jan 2026 |
-| **Relativity Space** | [Director, Supplier Industrialization Engineering](https://spacejobs.now/jobs/relativity-space/director-supplier-industrialization-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $195,000–$293,000/yr | US persons, or an export license | Jan 2026 |

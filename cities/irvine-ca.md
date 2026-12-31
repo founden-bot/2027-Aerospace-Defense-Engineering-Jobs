@@ -11,6 +11,7 @@ description: "32 open jobs at Terran Orbital, Turion Space, TRL11, SpaceX and ot
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA and 1 more | $105,000–$122,500/yr | US persons, or an export license | Dec 31 |
 | **Terran Orbital** | [AIT Technician - EGSE (Weekday Shift)](https://spacejobs.now/jobs/terran-orbital/ait-technician-egse-weekday-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $28–$37/hr | US citizens only | Dec 4 |
 | **TRL11** | [Systems Engineer](https://spacejobs.now/jobs/trl11/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, California | $120,000–$200,000/yr | Ask about citizenship | Dec 4 |
 | **TRL11** | [Lead Mechanical Engineer](https://spacejobs.now/jobs/trl11/lead-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, California |  | Ask about citizenship | Dec 4 |
@@ -31,7 +32,6 @@ description: "32 open jobs at Terran Orbital, Turion Space, TRL11, SpaceX and ot
 | **Turion Space** | [Staff Mission Operations Engineer](https://spacejobs.now/jobs/turion-space/staff-mission-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $175,000–$225,000/yr | US citizens only | Oct 19 |
 | **Turion Space** | [Chief Engineer, Space Domain Awareness](https://spacejobs.now/jobs/turion-space/chief-engineer-space-domain-awareness?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $200,000–$275,000/yr | US citizens only | Oct 15 |
 | **Terran Orbital** | [Manager, Test Systems](https://spacejobs.now/jobs/terran-orbital/manager-test-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $160,000–$190,000/yr | US citizens only | Oct 13 |
-| **Terran Orbital** | [Sr. PCB Design Engineer](https://spacejobs.now/jobs/terran-orbital/sr-pcb-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $130,000–$180,000/yr | US persons, green card included | Oct 9 |
 | **Terran Orbital** | [PLM Administrator](https://spacejobs.now/jobs/terran-orbital/plm-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $100,000–$140,000/yr | US citizens only | Oct 9 |
 | **SpaceX** | [Principal RFIC Engineer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/principal-rfic-engineer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA and 1 more | $210,000–$340,000/yr | US persons, or an export license | Sep 22 |
 | **Terran Orbital** | [Sr. Structural Analysis Engineer](https://spacejobs.now/jobs/terran-orbital/sr-structural-analysis-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $105,000–$155,000/yr | US citizens only | Aug 28 |

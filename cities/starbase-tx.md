@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Starbase, TX"
-description: "225 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "224 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Starbase, TX
 
-**225 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
+**224 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
@@ -137,7 +137,6 @@ description: "225 open jobs at SpaceX and others, with stated pay and who may ap
 | **SpaceX** | [Supplier Quality Specialist (Starship)](https://spacejobs.now/jobs/spacex/supplier-quality-specialist-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 16 |
 | **SpaceX** | [Corrosion Control Technician](https://spacejobs.now/jobs/spacex/corrosion-control-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 16 |
 | **SpaceX** | [Security Engineer (OT)](https://spacejobs.now/jobs/spacex/security-engineer-ot?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Oct 16 |
-| **SpaceX** | [Maintenance Technician - Level 4/5](https://spacejobs.now/jobs/spacex/maintenance-technician-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 16 |
 | **SpaceX** | [Full Stack Software Engineer, Launch Software](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-launch-software?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Oct 15 |
 | **SpaceX** | [Controls Technician](https://spacejobs.now/jobs/spacex/controls-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 12 |
 | **SpaceX** | [Principal Mechanical Engineer (Starship)](https://spacejobs.now/jobs/spacex/principal-mechanical-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 10 |

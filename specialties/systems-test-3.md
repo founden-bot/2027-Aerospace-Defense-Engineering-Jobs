@@ -1,16 +1,20 @@
 ---
 title: "Systems, integration and test jobs for people with experience, part 3"
-description: "1,306 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "1,305 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs for people with experience, part 3
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 609 to 914 of 1,306 | Part [1](systems-test.md), [2](systems-test-2.md), 3, [4](systems-test-4.md), [5](systems-test-5.md)
+[The whole list](../README.md) | Jobs 609 to 914 of 1,305 | Part [1](systems-test.md), [2](systems-test-2.md), 3, [4](systems-test-4.md), [5](systems-test-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lockheed Martin** | [Systems Integration/Test Engineer Stf - CLEARANCE REQUIRED](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Nov 11 |
+| **Lockheed Martin** | [Systems Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $95,900–$178,100/yr | US citizens only | Nov 11 |
+| **Lockheed Martin** | [Chief Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/chief-engineer-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 2 more | $166,900–$309,900/yr | Ask about citizenship | Nov 11 |
+| **Viasat** | [System Test Engineer (Temp)](https://spacejobs.now/jobs/viasat/system-test-engineer-temp?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $141,500–$224,000/yr | US citizens only | Nov 11 |
 | **Stellar Solutions** | [Mission Protection Systems Engineer (OSS-SR)](https://spacejobs.now/jobs/stellar-solutions/mission-protection-systems-engineer-oss-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $155,000–$175,000/yr | US citizens only | Nov 11 |
 | **X-Bow Systems** | [Lead Systems Engineer - Solid Rocket Motors (SRM)](https://spacejobs.now/jobs/x-bow-systems/lead-systems-engineer-solid-rocket-motors-srm?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 1 more |  | US citizens only | Nov 11 |
 | **United Launch Alliance** | [Payload Accommodations Avionics Mission Integration Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/payload-accommodations-avionics-mission-integration-engineer-2?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $81,695–$136,159/yr | US citizens only | Nov 11 |
@@ -37,8 +41,6 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Design Criteria Engineer (Starshield)](https://spacejobs.now/jobs/spacex/design-criteria-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $100,000–$130,000/yr | US persons, or an export license | Nov 9 |
 | **Logos Space** | [Staff DSP Engineer, PNT Waveform Design](https://spacejobs.now/jobs/logos-space/staff-dsp-engineer-pnt-waveform-design?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA and 1 more | $190,000–$250,000/yr | Ask about citizenship | Nov 9 |
 | **Zeno Power** | [Chief Engineer - Space](https://spacejobs.now/jobs/zeno-power/chief-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $195,000–$245,000/yr | US persons, green card included | Nov 9 |
-| **Agile Space Industries** | [Senior Systems Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-systems-engineer-i-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA and 2 more | $116,000–$160,000/yr | No citizenship limit stated | Nov 9 |
-| **Agile Space Industries** | [Senior LabVIEW Engineer – Test Systems & Automation](https://spacejobs.now/jobs/agile-space-industries/senior-labview-engineer-test-systems-automation?utm_source=github&utm_medium=aerospace-engineering-list) | Tulsa, OK | $92,000–$180,000/yr | No citizenship limit stated | Nov 9 |
 | **Stellar Solutions** | [Test Engineer - Missile Warning](https://spacejobs.now/jobs/stellar-solutions/test-engineer-missile-warning?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $115,000–$157,000/yr | US citizens only | Nov 9 |
 | **Stellar Solutions** | [Systems Test Engineer](https://spacejobs.now/jobs/stellar-solutions/systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $130,000–$144,000/yr | US citizens only | Nov 9 |
 | **Stellar Solutions** | [Systems Engineer Space Systems Development](https://spacejobs.now/jobs/stellar-solutions/systems-engineer-space-systems-development?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $126,000–$152,000/yr | US citizens only | Nov 9 |
@@ -203,7 +205,6 @@ Updated Dec 31, 2026.
 | **Impulse Space** | [Optical Test Engineer II](https://spacejobs.now/jobs/impulse-space/optical-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $115,000–$165,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Optical Test Engineer](https://spacejobs.now/jobs/impulse-space/optical-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $115,000–$160,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Mission Architect (Staff-level)](https://spacejobs.now/jobs/impulse-space/mission-architect-staff-level?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $175,000–$205,000/yr | US citizens only | Oct 30 |
-| **Impulse Space** | [Manager, Spacecraft Vehicle Engineering](https://spacejobs.now/jobs/impulse-space/manager-spacecraft-vehicle-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $175,000–$205,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Manager, Spacecraft Testbeds (HITL/HIL)](https://spacejobs.now/jobs/impulse-space/manager-spacecraft-testbeds-hitl-hil?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $175,000–$205,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Avionics Test Engineer](https://spacejobs.now/jobs/impulse-space/avionics-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $105,000–$140,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Avionics Ground Systems Engineer (Electrical)](https://spacejobs.now/jobs/impulse-space/avionics-ground-systems-engineer-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $100,000–$160,000/yr | US persons, or an export license | Oct 30 |
@@ -316,4 +317,3 @@ Updated Dec 31, 2026.
 | **Northrop Grumman** | [Technical Services Engineer 2 / 3](https://spacejobs.now/jobs/northrop-grumman/technical-services-engineer-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Roy, UT | $72,100–$108,100/yr | US citizens only | Oct 21 |
 | **Amazon Leo** | [Network Development Engineer, 5G NTN Network Integration and Test](https://spacejobs.now/jobs/amazon-leo/network-development-engineer-5g-ntn-network-integration-and-test?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $136,000–$184,000/yr | US persons, green card included | Oct 21 |
 | **Lockheed Martin** | [Model-Based Systems Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/model-based-systems-engineer-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $95,900–$178,100/yr | US citizens only | Oct 20 |
-| **Lockheed Martin** | [Electro-Optical Systems Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/electro-optical-systems-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Louisville, CO | $110,300–$204,900/yr | No citizenship limit stated | Oct 20 |

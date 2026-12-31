@@ -1,13 +1,13 @@
 ---
 title: "RF, antennas and satellite communications jobs for people with experience, part 2"
-description: "344 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems and others, with stated pay and who may apply. Updated every day."
+description: "342 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs for people with experience, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 306 to 344 of 344 | Part [1](rf-communications.md), 2
+[The whole list](../README.md) | Jobs 306 to 342 of 342 | Part [1](rf-communications.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -20,12 +20,10 @@ Updated Dec 31, 2026.
 | **K2 Space** | [Mission Payload Engineer (Commercial)](https://spacejobs.now/jobs/k2-space/mission-payload-engineer-commercial?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$135,000/yr | US persons, or an export license | Jul 8 |
 | **BlackSky** | [Staff Electro-Optical Payload Engineer](https://spacejobs.now/jobs/blacksky/staff-electro-optical-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, WA | $155,000–$180,000/yr | US citizens only | Jul 6 |
 | **Tomorrow.io** | [GNSS Payload Engineer](https://spacejobs.now/jobs/tomorrow-io/gnss-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $140,000–$160,000/yr | US persons, or an export license | Jul 1 |
-| **Tomorrow.io** | [Radar Engineer](https://spacejobs.now/jobs/tomorrow-io/radar-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $105,000–$125,000/yr | US persons, or an export license | Jun 30 |
 | **Amazon Leo** | [Principal Modem Systems Architect](https://spacejobs.now/jobs/amazon-leo/principal-modem-systems-architect?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $220,000–$290,700/yr | US persons, green card included | Jun 22 |
 | **Amazon Leo** | [Senior DSP Engineer, ALG, Amazon Leo Government](https://spacejobs.now/jobs/amazon-leo/senior-dsp-engineer-alg-amazon-leo-government?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $137,300–$185,700/yr | US citizens only | Jun 18 |
 | **MMA Design** | [RF Engineer](https://spacejobs.now/jobs/mma-design/rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $160,000–$200,000/yr | No citizenship limit stated | Jun 15 |
 | **Intuitive Machines** | [Space Communications Engineer](https://spacejobs.now/jobs/intuitive-machines/space-communications-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Jun 15 |
-| **SpaceX** | [Sr. Gateway Site Development Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-gateway-site-development-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $135,000–$200,000/yr | US persons, or an export license | Jun 4 |
 | **SpaceX** | [Sr. RF Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-rf-software-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Jun 2 |
 | **SpaceX** | [Sr. RFIC Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-rfic-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | May 27 |
 | **Amazon Leo** | [Antenna Engineer, Amazon Leo](https://spacejobs.now/jobs/amazon-leo/antenna-engineer-amazon-leo?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $117,300–$160,000/yr | US persons, green card included | May 22 |

@@ -1,16 +1,17 @@
 ---
 title: "Systems, integration and test jobs for people with experience, part 4"
-description: "1,306 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "1,305 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs for people with experience, part 4
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 915 to 1,223 of 1,306 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), 4, [5](systems-test-5.md)
+[The whole list](../README.md) | Jobs 915 to 1,224 of 1,305 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), 4, [5](systems-test-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lockheed Martin** | [Electro-Optical Systems Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/electro-optical-systems-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Louisville, CO | $110,300–$204,900/yr | No citizenship limit stated | Oct 20 |
 | **AST SpaceMobile** | [Senior Principal Systems Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-principal-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Oct 20 |
 | **AST SpaceMobile** | [Mid-Level Systems Engineer](https://spacejobs.now/jobs/ast-spacemobile/mid-level-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Oct 20 |
 | **RTX** | [Senior Systems Engineer](https://spacejobs.now/jobs/rtx/senior-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $95,500–$181,700/yr | US citizens only | Oct 20 |
@@ -25,6 +26,7 @@ Updated Dec 31, 2026.
 | **Relativity Space** | [Senior Structures Test Engineer](https://spacejobs.now/jobs/relativity-space/senior-structures-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Oct 16 |
 | **Lockheed Martin** | [Systems Engineering Ground Test - Pre-Production & Deployment System Test Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-ground-test-pre-production-deployment-system-test-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $145,100–$269,500/yr | US citizens only | Oct 16 |
 | **Oceaneering** | [Spacesuit Project Engineer P1 – Space Systems](https://spacejobs.now/jobs/oceaneering/spacesuit-project-engineer-p1-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 16 |
+| **Amazon Leo** | [System Architecture Lead, Direct-to-Device](https://spacejobs.now/jobs/amazon-leo/system-architecture-lead-direct-to-device?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $151,200–$204,600/yr | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [Lab Test Engineer, Environmental Test](https://spacejobs.now/jobs/amazon-leo/lab-test-engineer-environmental-test?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $99,400–$160,000/yr | US persons, green card included | Oct 16 |
 | **SpaceX** | [Lead Software Engineer, Components Test (Starshield)](https://spacejobs.now/jobs/spacex/lead-software-engineer-components-test-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$265,000/yr | US persons, or an export license | Oct 15 |
 | **Turion Space** | [Chief Engineer, Space Domain Awareness](https://spacejobs.now/jobs/turion-space/chief-engineer-space-domain-awareness?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $200,000–$275,000/yr | US citizens only | Oct 15 |
@@ -61,7 +63,6 @@ Updated Dec 31, 2026.
 | **Viasat** | [Program Field Engineering Lead](https://spacejobs.now/jobs/viasat/program-field-engineering-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Remote (United States) | $141,500–$224,000/yr | US citizens only | Oct 9 |
 | **Relativity Space** | [Senior Factory Test Operations Engineer](https://spacejobs.now/jobs/relativity-space/senior-factory-test-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Oct 9 |
 | **Trinzic** | [Spacecraft Subsystem SME](https://spacejobs.now/jobs/trinzic/spacecraft-subsystem-sme?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $150,000–$229,000/yr | US citizens only | Oct 9 |
-| **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Oct 9 |
 | **L3Harris** | [Lead, Systems Engineering (Ground Segment Engineer)](https://spacejobs.now/jobs/l3harris/lead-systems-engineering-ground-segment-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | Ask about citizenship | Oct 9 |
 | **Muon Space** | [Instrument Integration Lab Specialist II](https://spacejobs.now/jobs/muon-space/instrument-integration-lab-specialist-ii?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $147,000–$172,000/yr | US persons, or an export license | Oct 8 |
 | **Relativity Space** | [Lead, Dynamic Environments Engineering](https://spacejobs.now/jobs/relativity-space/lead-dynamic-environments-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $136,000–$204,000/yr | US persons, or an export license | Oct 8 |
@@ -87,7 +88,6 @@ Updated Dec 31, 2026.
 | **York Space Systems** | [Software Test Developer II](https://spacejobs.now/jobs/york-space-systems/software-test-developer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $125,000–$175,000/yr | US persons, green card included | Oct 7 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer - Level 3](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ | $98,400–$147,600/yr | US citizens only | Oct 7 |
 | **Northrop Grumman** | [Space Vehicle Systems Engineer](https://spacejobs.now/jobs/northrop-grumman/space-vehicle-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ | $79,300–$118,900/yr | US citizens only | Oct 7 |
-| **L3Harris** | [Senior Specialist, Systems Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Oct 7 |
 | **Amazon Leo** | [Senior Spacecraft Systems Engineer](https://spacejobs.now/jobs/amazon-leo/senior-spacecraft-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $151,200–$204,600/yr | US persons, green card included | Oct 7 |
 | **Varda Space Industries** | [Senior Environmental Test Engineer](https://spacejobs.now/jobs/varda/senior-environmental-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,000–$170,000/yr | US persons, green card included | Oct 6 |
 | **Hubble Network** | [Radio Frequency (RF) Test Engineer](https://spacejobs.now/jobs/hubble-network/radio-frequency-rf-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $105,000–$175,000/yr | US persons, green card included | Oct 6 |
@@ -320,3 +320,4 @@ Updated Dec 31, 2026.
 | **Rendezvous Robotics** | [Test Engineer](https://spacejobs.now/jobs/rendezvous-robotics/test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $80,000–$150,000/yr | US persons, or an export license | Jun 23 |
 | **Northrop Grumman** | [Military Skillbridge Space Network Systems Engineer - TS SCI Poly](https://spacejobs.now/jobs/northrop-grumman/military-skillbridge-space-network-systems-engineer-ts-sci-poly?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $103,600–$155,400/yr | US citizens only | Jun 23 |
 | **LeoLabs** | [Radar Systems Engineer](https://spacejobs.now/jobs/leolabs/radar-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington DC Metro |  | US citizens only | Jun 22 |
+| **CesiumAstro** | [Product Test Engineer II](https://spacejobs.now/jobs/cesiumastro/product-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Jun 18 |

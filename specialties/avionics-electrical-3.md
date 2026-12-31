@@ -1,20 +1,16 @@
 ---
 title: "Avionics and electrical jobs for people with experience, part 3"
-description: "770 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "765 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs for people with experience, part 3
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 618 to 770 of 770 | Part [1](avionics-electrical.md), [2](avionics-electrical-2.md), 3
+[The whole list](../README.md) | Jobs 618 to 765 of 765 | Part [1](avionics-electrical.md), [2](avionics-electrical-2.md), 3
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **K2 Space** | [Radiation Effects Engineer](https://spacejobs.now/jobs/k2-space/radiation-effects-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$150,000/yr | US persons, or an export license | Aug 25 |
-| **Amazon Leo** | [Sr. Harness Design Engineer, Harness Design](https://spacejobs.now/jobs/amazon-leo/sr-harness-design-engineer-harness-design?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Aug 25 |
-| **Amazon Leo** | [Sr. Engineer, Electronics Packaging, , Configuration Management](https://spacejobs.now/jobs/amazon-leo/sr-engineer-electronics-packaging-configuration-management?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
-| **Amazon Leo** | [Senior Electrical Engineer, Satellite Avionics](https://spacejobs.now/jobs/amazon-leo/senior-electrical-engineer-satellite-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
 | **Amazon Leo** | [Power Electronics Engineer, Amazon Leo Power Team](https://spacejobs.now/jobs/amazon-leo/power-electronics-engineer-amazon-leo-power-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Aug 24 |
 | **Voyager Technologies** | [Senior Components Engineer](https://spacejobs.now/jobs/voyager/senior-components-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $145,000–$185,000/yr | US citizens only | Aug 21 |
 | **Starcloud** | [Senior Harness Engineer](https://spacejobs.now/jobs/starcloud/senior-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $130,000–$160,000/yr | No citizenship limit stated | Aug 21 |
@@ -78,7 +74,6 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Harness Engineering Specialist (Starshield)](https://spacejobs.now/jobs/spacex/harness-engineering-specialist-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $33.00–$39.00/hr | US persons, or an export license | Jul 16 |
 | **SpaceX** | [Power Plant Engineer](https://spacejobs.now/jobs/spacex/power-plant-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jul 14 |
 | **SpaceX** | [Sr. RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/sr-rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$205,000/yr | US persons, or an export license | Jul 14 |
-| **SpaceX** | [RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $105,000–$122,500/yr | US persons, or an export license | Jul 14 |
 | **Loft Orbital** | [Senior Electrical Systems Engineer](https://spacejobs.now/jobs/loft-orbital/senior-electrical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $150,000–$200,000/yr | No citizenship limit stated | Jul 13 |
 | **Loft Orbital** | [Senior Electrical Engineer](https://spacejobs.now/jobs/loft-orbital/senior-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $150,000–$200,000/yr | No citizenship limit stated | Jul 13 |
 | **SpaceX** | [Sr. Hardware Design Engineer - Electrical, Satellites Payload (Starlink)](https://spacejobs.now/jobs/spacex/sr-hardware-design-engineer-electrical-satellites-payload-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $150,000–$245,000/yr | US persons, or an export license | Jul 10 |

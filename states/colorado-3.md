@@ -1,17 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Colorado, part 3"
-description: "1,209 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major and others, with stated pay and who may apply. Updated every day."
+description: "1,204 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Colorado, part 3
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 599 to 901 of 1,209 | Part [1](colorado.md), [2](colorado-2.md), 3, [4](colorado-4.md)
+[The whole list](../README.md) | Jobs 600 to 902 of 1,204 | Part [1](colorado.md), [2](colorado-2.md), 3, [4](colorado-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [Systems Integration/Test Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-staff-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | US citizens only | Nov 5 |
 | **Redwire** | [Chief Engineer, Space Missions - Littleton, CO](https://spacejobs.now/jobs/redwire/chief-engineer-space-missions-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $222,000–$265,000/yr | US persons, or an export license | Nov 5 |
 | **Lockheed Martin** | [Electronics Engineer III, Avionics Testing](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-avionics-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 5 |
@@ -35,7 +34,7 @@ Updated Dec 31, 2026.
 | **BAE Systems** | [Principal Engineer – Spacecraft System Test Engineer (AI&T)](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-spacecraft-system-test-engineer-ai-t?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $118,095–$200,762/yr | US citizens only | Nov 4 |
 | **Blue Canyon Technologies** | [Sr. Propulsion Subsystem Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/sr-propulsion-subsystem-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lafayette, CO | $108,000–$165,000/yr | No citizenship limit stated | Nov 4 |
 | **Blue Canyon Technologies** | [Business Intelligence Developer II](https://spacejobs.now/jobs/blue-canyon-technologies/business-intelligence-developer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $90,000–$125,000/yr | No citizenship limit stated | Nov 4 |
-| **BAE Systems** | [Optical Engineer Senior](https://spacejobs.now/jobs/bae-systems-space/optical-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr |  | Nov 3 |
+| **BAE Systems** | [Optical Engineer Senior](https://spacejobs.now/jobs/bae-systems-space/optical-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr | US citizens only | Nov 3 |
 | **CesiumAstro** | [Senior RF Test Engineer](https://spacejobs.now/jobs/cesiumastro/senior-rf-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $134,000–$161,000/yr | US persons, or an export license | Nov 3 |
 | **True Anomaly** | [Electrical Engineer (Senior-Principal), CD&H](https://spacejobs.now/jobs/true-anomaly/electrical-engineer-senior-principal-cd-h?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $150,000–$310,000/yr | US citizens only | Nov 3 |
 | **BAE Systems** | [Engineer Senior – Spacecraft Optical Communications - $20K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-spacecraft-optical-communications-20k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $97,008–$164,914/yr | US citizens only | Nov 3 |
@@ -239,7 +238,6 @@ Updated Dec 31, 2026.
 | **RTX** | [Intelligence Analyst](https://spacejobs.now/jobs/rtx/intelligence-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $57,200–$108,800/yr | US citizens only | Oct 16 |
 | **CesiumAstro** | [Senior Staff Power Electronics Engineer - $15K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/senior-staff-power-electronics-engineer-15k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $184,000–$225,000/yr | US persons, or an export license | Oct 15 |
 | **Lockheed Martin** | [Staff Mechanical Engineer](https://spacejobs.now/jobs/lockheed-martin/staff-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Oct 15 |
-| **Frontgrade Technologies** | [Temporary CCA Semi-Conductor Assembler](https://spacejobs.now/jobs/frontgrade/temporary-cca-semi-conductor-assembler?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $20–$22/hr | Ask about citizenship | Oct 15 |
 | **York Space Systems** | [Industrial Engineer II](https://spacejobs.now/jobs/york-space-systems/industrial-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $95,000–$136,000/yr | US citizens only | Oct 15 |
 | **Northrop Grumman** | [Software Signal Processing Engineer](https://spacejobs.now/jobs/northrop-grumman/software-signal-processing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $83,400–$125,200/yr | US citizens only | Oct 15 |
 | **Northrop Grumman** | [Principal / Sr Principal Software Signal Processing Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-software-signal-processing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $103,600–$155,400/yr | US citizens only | Oct 15 |
@@ -314,3 +312,5 @@ Updated Dec 31, 2026.
 | **True Anomaly** | [Senior Propulsion Development Engineer, Test Stand](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer-test-stand?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $165,000/yr | US persons, or an export license | Oct 5 |
 | **True Anomaly** | [Senior Propulsion Engineer, Design (Combustion Devices)](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-engineer-design-combustion-devices?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $165,000/yr | US citizens only | Oct 5 |
 | **Lockheed Martin** | [Systems Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-administration-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | US citizens only | Oct 5 |
+| **Lockheed Martin** | [Electronics Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $145,100–$269,500/yr | US citizens only | Oct 5 |
+| **True Anomaly** | [Mechanisms Engineer II](https://spacejobs.now/jobs/true-anomaly/mechanisms-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $90,000–$135,000/yr | US persons, or an export license | Oct 5 |

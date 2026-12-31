@@ -1,17 +1,18 @@
 ---
 title: "Amazon Leo: open jobs for engineers and technicians with experience, part 2"
-description: "494 open jobs at Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "493 open jobs at Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Amazon Leo: open jobs for engineers and technicians with experience, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 275 to 494 of 494 | Part [1](amazon-leo.md), 2
+[The whole list](../README.md) | Jobs 275 to 493 of 493 | Part [1](amazon-leo.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **Amazon Leo** | [Systems Development Engineer, OISL Test Automation](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-oisl-test-automation?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $129,200–$174,800/yr | US persons, green card included | Oct 17 |
+| **Amazon Leo** | [System Architecture Lead, Direct-to-Device](https://spacejobs.now/jobs/amazon-leo/system-architecture-lead-direct-to-device?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $151,200–$204,600/yr | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [Sr Software Development Engineer, Software Defined Network Agent](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-software-defined-network-agent?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [Sr. Software Dev Engineer, Antenna System Validation](https://spacejobs.now/jobs/amazon-leo/sr-software-dev-engineer-antenna-system-validation?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [Software Development Engineer – Embedded Networking, Amazon Leo Optical Inter-Satellite Link](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-embedded-networking-amazon-leo-optical-inter-satellite-link?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Oct 16 |
@@ -55,7 +56,6 @@ Updated Dec 31, 2026.
 | **Amazon Leo** | [Phased Array DSP & Digital Beamforming Architect, Payload Architecture Team](https://spacejobs.now/jobs/amazon-leo/phased-array-dsp-digital-beamforming-architect-payload-architecture-team?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $159,200–$215,300/yr | US persons, green card included | Sep 29 |
 | **Amazon Leo** | [Network Dev Engineer, Amazon Leo Enterprise Network Infrastructure](https://spacejobs.now/jobs/amazon-leo/network-dev-engineer-amazon-leo-enterprise-network-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $136,000–$184,000/yr | US citizens only | Sep 29 |
 | **Amazon Leo** | [5G NTN Payload Verification Architect, Payload Architecture Team](https://spacejobs.now/jobs/amazon-leo/5g-ntn-payload-verification-architect-payload-architecture-team?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $159,200–$215,300/yr | US persons, green card included | Sep 29 |
-| **Amazon Leo** | [MFG Functional Technician III](https://spacejobs.now/jobs/amazon-leo/mfg-functional-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $41.25–$45.25/hr | US persons, green card included | Sep 28 |
 | **Amazon Leo** | [Signal & Power Integrity Engineer](https://spacejobs.now/jobs/amazon-leo/signal-power-integrity-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $96,600–$160,000/yr | US persons, green card included | Sep 25 |
 | **Amazon Leo** | [Senior Software Development Engineer, Leo Manufacturing Software Systems](https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-leo-manufacturing-software-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $168,100–$227,400/yr | US citizens only | Sep 25 |
 | **Amazon Leo** | [RF DVT Engineer, Amazon Leo Silicon](https://spacejobs.now/jobs/amazon-leo/rf-dvt-engineer-amazon-leo-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $153,600–$215,000/yr | US persons, green card included | Sep 25 |
@@ -183,7 +183,6 @@ Updated Dec 31, 2026.
 | **Amazon Leo** | [Signal Integrity & Power Integrity Engineer](https://spacejobs.now/jobs/amazon-leo/signal-integrity-power-integrity-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Jul 29 |
 | **Amazon Leo** | [Senior Phased Array Architect, Payload Phased Array Systems](https://spacejobs.now/jobs/amazon-leo/senior-phased-array-architect-payload-phased-array-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Jul 29 |
 | **Amazon Leo** | [System Development Engineer - Productivity Tools, Amazon Leo Productivity Engineering Application Services (ALPEAS)](https://spacejobs.now/jobs/amazon-leo/system-development-engineer-productivity-tools-amazon-leo-productivity-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $129,200–$174,800/yr | US citizens only | Jul 28 |
-| **Amazon Leo** | [Propulsion Functional Technician](https://spacejobs.now/jobs/amazon-leo/propulsion-functional-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $33.50–$37.50/hr | No citizenship limit stated | Jul 24 |
 | **Amazon Leo** | [Manager, Electrical Engineering, Avionics](https://spacejobs.now/jobs/amazon-leo/manager-electrical-engineering-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $175,100–$236,900/yr | US persons, green card included | Jul 23 |
 | **Amazon Leo** | [Sr Tools Applications Engineer](https://spacejobs.now/jobs/amazon-leo/sr-tools-applications-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $151,200–$204,600/yr | US citizens only | Jul 20 |
 | **Amazon Leo** | [Harnessing Engineer , Satellite Hardware](https://spacejobs.now/jobs/amazon-leo/harnessing-engineer-satellite-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $117,300–$160,000/yr | US persons, green card included | Jul 20 |

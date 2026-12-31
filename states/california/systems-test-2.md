@@ -1,16 +1,17 @@
 ---
 title: "Systems, integration and test jobs in California for people with experience, part 2"
-description: "430 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "431 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in California for people with experience, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../../README.md) | Jobs 309 to 430 of 430 | Part [1](systems-test.md), 2
+[The whole list](../../README.md) | Jobs 309 to 431 of 431 | Part [1](systems-test.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **E-Space** | [Senior Communications Systems Engineer – Satellite & NTN](https://spacejobs.now/jobs/e-space/senior-communications-systems-engineer-satellite-ntn?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$200,000/yr | No visa sponsorship | Sep 29 |
 | **EnduroSat** | [Manager of Environmental Testing](https://spacejobs.now/jobs/endurosat/manager-of-environmental-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $150,000–$200,000/yr | US persons, or an export license | Sep 29 |
 | **Amazon Leo** | [5G NTN Payload Verification Architect, Payload Architecture Team](https://spacejobs.now/jobs/amazon-leo/5g-ntn-payload-verification-architect-payload-architecture-team?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $159,200–$215,300/yr | US persons, green card included | Sep 29 |
 | **Varda Space Industries** | [Director, Payload Systems Integration & Test](https://spacejobs.now/jobs/varda/director-payload-systems-integration-test?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $192,500–$278,056/yr | US persons, green card included | Sep 26 |

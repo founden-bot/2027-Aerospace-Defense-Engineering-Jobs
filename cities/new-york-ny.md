@@ -11,7 +11,7 @@ description: "17 open jobs at Beyond Reach Labs, SpaceX and others, with stated 
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Beyond Reach Labs** | [Integration & Test Technician](https://spacejobs.now/jobs/beyond-reach-labs/integration-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $32–$45/hr | US persons, or an export license | Dec 9 |
+| **Beyond Reach Labs** | [Integration & Test Technician](https://spacejobs.now/jobs/beyond-reach-labs/integration-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $30–$42/hr | US persons, or an export license | Dec 9 |
 | **SpaceX** | [Lead Security Architect](https://spacejobs.now/jobs/spacex/lead-security-architect?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY and 1 more | $225,000–$250,000/yr | US persons, or an export license | Dec 2 |
 | **SpaceX** | [Mobile Android Engineer](https://spacejobs.now/jobs/spacex/mobile-android-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY and 1 more | $140,000–$225,000/yr | US persons, or an export license | Nov 30 |
 | **SpaceX** | [Mobile iOS Engineer](https://spacejobs.now/jobs/spacex/mobile-ios-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY and 1 more | $140,000–$225,000/yr | US persons, or an export license | Nov 30 |

@@ -1,23 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Albuquerque, NM"
-description: "24 open jobs at Rocket Lab, Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory and others, with stated pay and who may apply. Updated every day."
+description: "18 open jobs at Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory, Redwire and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Albuquerque, NM
 
-**24 open jobs, most at Rocket Lab, Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory. Updated Dec 31, 2026.** [All of New Mexico](../states/new-mexico.md).
+**18 open jobs, most at Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory, Redwire. Updated Dec 31, 2026.** [All of New Mexico](../states/new-mexico.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Rocket Lab** | [Senior Ops Support Technician](https://spacejobs.now/jobs/rocket-lab/senior-ops-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 30 |
-| **National Radio Astronomy Observatory** | [Software Engineer II - III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 2 more | $87,000–$121,000/yr | No visa sponsorship | Dec 18 |
-| **Rocket Lab** | [Composite Technician I-Senior](https://spacejobs.now/jobs/rocket-lab/composite-technician-i-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 17 |
 | **Space Dynamics Laboratory** | [Mission Engineer - Spectrum Management & RF Coordination](https://spacejobs.now/jobs/space-dynamics-laboratory/mission-engineer-spectrum-management-rf-coordination?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 3 more | $123,000–$200,000/yr | US citizens only | Dec 12 |
-| **Rocket Lab** | [Quality Engineer II](https://spacejobs.now/jobs/rocket-lab/quality-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 1 more |  | US persons, or an export license | Dec 11 |
 | **National Radio Astronomy Observatory** | [Systems Engineer II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 3 more | $87,000–$121,000/yr | No visa sponsorship | Dec 11 |
-| **Rocket Lab** | [Composites Engineer II](https://spacejobs.now/jobs/rocket-lab/composites-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 3 |
 | **Boeing** | [Senior Software Engineer – Ground Segment Software Lead](https://spacejobs.now/jobs/boeing/senior-software-engineer-ground-segment-software-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $198,050–$286,350/yr | US citizens only | Nov 25 |
 | **Space Dynamics Laboratory** | [Senior Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 2 more | $157,000–$235,000/yr | US citizens only | Nov 25 |
 | **Space Dynamics Laboratory** | [Senior Cloud Network Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-cloud-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 2 more | $113,000–$193,000/yr | US citizens only | Nov 25 |
@@ -25,7 +20,6 @@ description: "24 open jobs at Rocket Lab, Omitron, Space Dynamics Laboratory, Na
 | **Omitron** | [Lead Systems Engineer](https://spacejobs.now/jobs/omitron/lead-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US citizens only | Nov 25 |
 | **Omitron** | [Cybersecurity Engineer/Information Assurance (IA) Specialist](https://spacejobs.now/jobs/omitron/cybersecurity-engineer-information-assurance-ia-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US citizens only | Nov 25 |
 | **Omitron** | [Cybersecurity Engineer](https://spacejobs.now/jobs/omitron/cybersecurity-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US citizens only | Nov 25 |
-| **Rocket Lab** | [Panel Program Engineer II](https://spacejobs.now/jobs/rocket-lab/panel-program-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Nov 24 |
 | **National Radio Astronomy Observatory** | [Electronics Engineer II-III, UPDATED](https://spacejobs.now/jobs/national-radio-astronomy-observatory/electronics-engineer-ii-iii-updated?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $87,000–$121,000/yr | No visa sponsorship | Nov 20 |
 | **Space Dynamics Laboratory** | [Senior-Level Multidisciplinary Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-level-multidisciplinary-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $115,000–$180,000/yr | US citizens only | Nov 13 |
 | **Redwire** | [Electronic Assembly Technician (Assembler, 2) - Albuquerque, NM](https://spacejobs.now/jobs/redwire/electronic-assembly-technician-assembler-2-albuquerque-nm?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Nov 9 |

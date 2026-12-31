@@ -1,16 +1,21 @@
 ---
 title: "Systems, integration and test jobs for people with experience, part 2"
-description: "1,306 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "1,305 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs for people with experience, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 301 to 608 of 1,306 | Part [1](systems-test.md), 2, [3](systems-test-3.md), [4](systems-test-4.md), [5](systems-test-5.md)
+[The whole list](../README.md) | Jobs 302 to 608 of 1,305 | Part [1](systems-test.md), 2, [3](systems-test-3.md), [4](systems-test-4.md), [5](systems-test-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Northrop Grumman** | [Sr. Principal Systems Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $127,000–$191,000/yr | US citizens only | Dec 9 |
+| **Northrop Grumman** | [Principal Engineer Ground Systems Hardware Installation/Sr Principal Engineer Ground Systems Hardware Installation](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-ground-systems-hardware-installation-sr-principal-engineer-ground?utm_source=github&utm_medium=aerospace-engineering-list) | Manhattan Beach, CA | $118,000–$176,500/yr | US citizens only | Dec 9 |
+| **Northrop Grumman** | [Principal/Engineer Aeronautical (Level 2 or 3)](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-aeronautical-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $94,000–$141,500/yr | US citizens only | Dec 9 |
+| **Northrop Grumman** | [Payload Interface Systems Engineer – Level 4.](https://spacejobs.now/jobs/northrop-grumman/payload-interface-systems-engineer-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ and 1 more | $127,000–$191,000/yr | US citizens only | Dec 9 |
+| **Northrop Grumman** | [Director of Engineering 1 - MCO BU Engineering](https://spacejobs.now/jobs/northrop-grumman/director-of-engineering-1-mco-bu-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA | $211,000–$316,000/yr | US citizens only | Dec 9 |
 | **Millennium Space Systems** | [Mission Analysis Engineer (Senior)](https://spacejobs.now/jobs/millennium-space-systems/mission-analysis-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $180,500–$269,000/yr | US citizens only | Dec 9 |
 | **L3Harris** | [Lead, Integration and Test Engineering](https://spacejobs.now/jobs/l3harris/lead-integration-and-test-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Rochester, NY | $106,000–$197,000/yr | US citizens only | Dec 9 |
 | **Amazon Leo** | [Software Dev Engineer - Test, Amazon Leo Customer Terminal Software](https://spacejobs.now/jobs/amazon-leo/software-dev-engineer-test-amazon-leo-customer-terminal-software?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $143,700–$194,400/yr | US persons, green card included | Dec 9 |
@@ -262,7 +267,6 @@ Updated Dec 31, 2026.
 | **Rocket Lab** | [Senior Test Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-test-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $108,800–$136,000/yr | Ask about citizenship | Nov 18 |
 | **Rocket Lab** | [Test Engineer II – Stage Fluids and Propulsion Components](https://spacejobs.now/jobs/rocket-lab/test-engineer-ii-stage-fluids-and-propulsion-components?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $95,200–$136,625/yr | US persons, or an export license | Nov 18 |
 | **Rocket Lab** | [Senior Test Engineer I – Stage Fluids and Propulsion Components](https://spacejobs.now/jobs/rocket-lab/senior-test-engineer-i-stage-fluids-and-propulsion-components?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $108,800–$171,675/yr | US persons, or an export license | Nov 18 |
-| **Agile Space Industries** | [Senior Staff Systems Engineer](https://spacejobs.now/jobs/agile-space-industries/senior-staff-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Remote (United States) | $160,000–$200,000/yr | No citizenship limit stated | Nov 18 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf?utm_source=github&utm_medium=aerospace-engineering-list) | FL and 1 more | $104,900–$219,100/yr | US citizens only | Nov 18 |
 | **Lockheed Martin** | [Systems Engineer Senior Staff, Electrical Integration](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-staff-electrical-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $161,300–$299,500/yr | US citizens only | Nov 18 |
 | **Aerodyne Industries** | [Electromagnetic Environmental Effects Engineer (R0175369) (A)](https://spacejobs.now/jobs/aerodyne-industries/electromagnetic-environmental-effects-engineer-r0175369-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $115,500+/yr | Ask about citizenship | Nov 18 |
@@ -292,7 +296,6 @@ Updated Dec 31, 2026.
 | **Karman Space & Defense** | [Test Development Engineer III](https://spacejobs.now/jobs/karman-space-defense/test-development-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $130,000–$150,000/yr | US citizens only | Nov 16 |
 | **Loft Orbital** | [Production Planner](https://spacejobs.now/jobs/loft-orbital/production-planner?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $93,000–$140,000/yr | No citizenship limit stated | Nov 16 |
 | **AST SpaceMobile** | [Integration & Test Systems Engineer (Epsilon3 Developer)](https://spacejobs.now/jobs/ast-spacemobile/integration-test-systems-engineer-epsilon3-developer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | US persons, green card included | Nov 16 |
-| **Qwaltec** | [Solutions Architect](https://spacejobs.now/jobs/qwaltec/solutions-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Nov 16 |
 | **Vast** | [Senior Propulsion Engineer](https://spacejobs.now/jobs/vast/senior-propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, California and 1 more | $130,000–$193,000/yr | US persons, or an export license | Nov 16 |
 | **Oceaneering** | [Mechatronics Mechanical Design Engineer P3 – Space Systems](https://spacejobs.now/jobs/oceaneering/mechatronics-mechanical-design-engineer-p3-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Nov 16 |
 | **BAE Systems** | [Engineer Senior Principal III - Mission Chief Engineer](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-iii-mission-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO and 1 more | $153,377–$260,743/yr | US citizens only | Nov 15 |
@@ -315,7 +318,3 @@ Updated Dec 31, 2026.
 | **Firefly Aerospace** | [Systems Engineer III/IV (Launch Vehicles)](https://spacejobs.now/jobs/firefly-aerospace/systems-engineer-iii-iv-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Nov 12 |
 | **Viasat** | [Radiation Effects Engineer](https://spacejobs.now/jobs/viasat/radiation-effects-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | RI) and 1 more | $155,500–$246,000/yr | US citizens only | Nov 11 |
 | **Viasat** | [System Test Automation Engineer- Temp](https://spacejobs.now/jobs/viasat/system-test-automation-engineer-temp?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $120,500–$190,000/yr | US citizens only | Nov 11 |
-| **Lockheed Martin** | [Systems Integration/Test Engineer Stf - CLEARANCE REQUIRED](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Nov 11 |
-| **Lockheed Martin** | [Systems Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $95,900–$178,100/yr | US citizens only | Nov 11 |
-| **Lockheed Martin** | [Chief Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/chief-engineer-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 2 more | $166,900–$309,900/yr | Ask about citizenship | Nov 11 |
-| **Viasat** | [System Test Engineer (Temp)](https://spacejobs.now/jobs/viasat/system-test-engineer-temp?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $141,500–$224,000/yr | US citizens only | Nov 11 |

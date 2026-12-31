@@ -1,16 +1,18 @@
 ---
 title: "Manufacturing and technicians jobs in Colorado for people with experience"
-description: "92 open jobs at Lockheed Martin, Ursa Major, Voyager Technologies, BAE Systems and others, with stated pay and who may apply. Updated every day."
+description: "90 open jobs at Lockheed Martin, Ursa Major, Voyager Technologies, BAE Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in Colorado for people with experience
 
-**92 open jobs, most at Lockheed Martin, Ursa Major, Voyager Technologies, BAE Systems. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**90 open jobs, most at Lockheed Martin, Ursa Major, Voyager Technologies, BAE Systems. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **US Space Force** | [Heating Ventilation Air Conditioning Equipment Mechanic](https://spacejobs.now/jobs/us-space-force/heating-ventilation-air-conditioning-equipment-mechanic?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $66,179–$77,199/yr | US citizens only | Dec 31 |
+| **Redwire** | [Contractor - Test Engineering Technician (Will Consider All Senior Levels) - Littleton, CO](https://spacejobs.now/jobs/redwire/contractor-test-engineering-technician-will-consider-all-senior-levels-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $28.00–$40.00/hr | US persons, or an export license | Dec 30 |
 | **General Atomics** | [Spacecraft Manufacturng Engineer](https://spacejobs.now/jobs/general-atomics/spacecraft-manufacturng-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $90,500–$155,375/yr | US citizens only | Dec 27 |
 | **General Atomics** | [AI&T Technician](https://spacejobs.now/jobs/general-atomics/ai-t-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $63,000–$105,375/yr | US citizens only | Dec 27 |
 | **Voyager Technologies** | [Staff Manufacturing Engineer](https://spacejobs.now/jobs/voyager/staff-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $135,000–$160,000/yr | US persons, or an export license | Dec 24 |
@@ -29,7 +31,6 @@ description: "92 open jobs at Lockheed Martin, Ursa Major, Voyager Technologies,
 | **Albedo** | [Contract Technician, Harness and EGSE](https://spacejobs.now/jobs/albedo/contract-technician-harness-and-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $38–$46/hr | US persons, green card included | Dec 16 |
 | **BAE Systems** | [Technician IV – Optical](https://spacejobs.now/jobs/bae-systems-space/technician-iv-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $66,017–$105,628/yr | US citizens only | Dec 16 |
 | **Voyager Technologies** | [Mechanical Technician II](https://spacejobs.now/jobs/voyager/mechanical-technician-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO and 1 more | $33–$38/hr | US persons, or an export license | Dec 15 |
-| **Agile Space Industries** | [Senior Additive Manufacturing Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-additive-manufacturing-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Durango, CO | $120,000–$144,000/yr | No citizenship limit stated | Dec 14 |
 | **Lockheed Martin** | [Technician Specialist](https://spacejobs.now/jobs/lockheed-martin/technician-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $56,600–$105,000/yr | US citizens only | Dec 14 |
 | **Voyager Technologies** | [Engineering Manager, Chemicals Manufacturing](https://spacejobs.now/jobs/voyager/engineering-manager-chemicals-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $200,000–$230,000/yr | US persons, or an export license | Dec 14 |
 | **Lockheed Martin** | [Technician Spec - TOP SECRET CLEARANCE REQUIRED](https://spacejobs.now/jobs/lockheed-martin/technician-spec-top-secret-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $56,600–$105,000/yr | US citizens only | Dec 10 |
@@ -41,7 +42,6 @@ description: "92 open jobs at Lockheed Martin, Ursa Major, Voyager Technologies,
 | **BAE Systems** | [Production Planner III - Operations Engineering & Planning](https://spacejobs.now/jobs/bae-systems-space/production-planner-iii-operations-engineering-planning?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $57,319–$91,710/yr | US citizens only | Dec 8 |
 | **BAE Systems** | [Engineer II – Manufacturing – Operational Engineering & Planning](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-manufacturing-operational-engineering-planning?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $79,365–$134,921/yr | US citizens only | Dec 8 |
 | **CesiumAstro** | [Calibration Technician III](https://spacejobs.now/jobs/cesiumastro/calibration-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $34.39–$40.64/hr | US persons, or an export license | Dec 7 |
-| **Agile Space Industries** | [Senior Manufacturing Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-manufacturing-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Durango, CO | $90,000–$132,000/yr | No citizenship limit stated | Dec 4 |
 | **Frontgrade Technologies** | [Supervisor Manufacturing](https://spacejobs.now/jobs/frontgrade/supervisor-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $65,000–$80,000/yr | Ask about citizenship | Dec 3 |
 | **Voyager Technologies** | [Mechatronics Engineer](https://spacejobs.now/jobs/voyager/mechatronics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $90,000–$115,000/yr | US persons, or an export license | Dec 2 |
 | **Lockheed Martin** | [Manufacturing Support Team Member Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/manufacturing-support-team-member-sr-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $72,500–$151,300/yr | US citizens only | Dec 1 |
@@ -75,7 +75,6 @@ description: "92 open jobs at Lockheed Martin, Ursa Major, Voyager Technologies,
 | **York Space Systems** | [Industrial Engineer III](https://spacejobs.now/jobs/york-space-systems/industrial-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $140,000–$160,000/yr | US citizens only | Oct 27 |
 | **ispace** | [Manager, Spacecraft Manufacturing](https://spacejobs.now/jobs/ispace/manager-spacecraft-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, Colorado | $133,000–$200,000/yr | US persons, or an export license | Oct 23 |
 | **Ursa Major** | [Manufacturing Engineer II, SRM](https://spacejobs.now/jobs/ursa-major/manufacturing-engineer-ii-srm?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $86,000–$108,000/yr | US citizens only | Oct 16 |
-| **Frontgrade Technologies** | [Temporary CCA Semi-Conductor Assembler](https://spacejobs.now/jobs/frontgrade/temporary-cca-semi-conductor-assembler?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $20–$22/hr | Ask about citizenship | Oct 15 |
 | **York Space Systems** | [Industrial Engineer II](https://spacejobs.now/jobs/york-space-systems/industrial-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $95,000–$136,000/yr | US citizens only | Oct 15 |
 | **Lockheed Martin** | [Industrial Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $79,300–$147,300/yr | US citizens only | Oct 8 |
 | **Lockheed Martin** | [Industrial Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/industrial-engineer-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $79,300–$147,300/yr | US citizens only | Oct 8 |
@@ -87,7 +86,6 @@ description: "92 open jobs at Lockheed Martin, Ursa Major, Voyager Technologies,
 | **Ursa Major** | [Development Technician II, Inerts](https://spacejobs.now/jobs/ursa-major/development-technician-ii-inerts?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $30.46–$38.07/hr | US citizens only | Sep 22 |
 | **Voyager Technologies** | [Production Technology Development Engineering Manager](https://spacejobs.now/jobs/voyager/production-technology-development-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $145,000–$170,000/yr | US persons, or an export license | Sep 22 |
 | **Lockheed Martin** | [Machinist - Experimental Spec - N3](https://spacejobs.now/jobs/lockheed-martin/machinist-experimental-spec-n3?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $56,600–$105,000/yr | US citizens only | Sep 16 |
-| **Agile Space Industries** | [Manufacturing Engineer II](https://spacejobs.now/jobs/agile-space-industries/manufacturing-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Durango, CO | $84,000–$110,000/yr | No citizenship limit stated | Sep 15 |
 | **CesiumAstro** | [Test Technician III - RF](https://spacejobs.now/jobs/cesiumastro/test-technician-iii-rf?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $34.39–$40.64/hr | US persons, or an export license | Sep 2 |
 | **CesiumAstro** | [Test Technician II - Antenna](https://spacejobs.now/jobs/cesiumastro/test-technician-ii-antenna?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $29.91–$35.34/hr | US persons, or an export license | Sep 2 |
 | **Ursa Major** | [Director of Operations](https://spacejobs.now/jobs/ursa-major/director-of-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $180,000–$220,000/yr | US citizens only | Aug 31 |

@@ -1,16 +1,28 @@
 ---
 title: "Quality and mission assurance jobs for people with experience, part 2"
-description: "600 open jobs at SpaceX, Lockheed Martin, Relativity Space, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "611 open jobs at SpaceX, Lockheed Martin, Relativity Space, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs for people with experience, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 313 to 600 of 600 | Part [1](quality-safety.md), 2
+[The whole list](../README.md) | Jobs 314 to 611 of 611 | Part [1](quality-safety.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **X-Bow Systems** | [Safety Specialist](https://spacejobs.now/jobs/x-bow-systems/safety-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Nov 9 |
+| **Bastion Technologies** | [System Safety Engineer, Subject Matter Expert (BT-26078)](https://spacejobs.now/jobs/bastion-technologies/system-safety-engineer-subject-matter-expert-bt-26078?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $160,000–$175,000/yr | US citizens only | Nov 9 |
+| **Bastion Technologies** | [System Safety Engineer (BT-26215)](https://spacejobs.now/jobs/bastion-technologies/system-safety-engineer-bt-26215?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Nov 9 |
+| **Bastion Technologies** | [Software Quality Assurance Engineer (BT-26196)](https://spacejobs.now/jobs/bastion-technologies/software-quality-assurance-engineer-bt-26196?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $125,000–$200,000/yr | US citizens only | Nov 9 |
+| **Bastion Technologies** | [Senior Components Engineer (BT-26217)](https://spacejobs.now/jobs/bastion-technologies/senior-components-engineer-bt-26217?utm_source=github&utm_medium=aerospace-engineering-list) | Cypress, CA and 1 more | $140,000–$165,000/yr | US persons, green card included | Nov 9 |
+| **Bastion Technologies** | [Senior Components Engineer (BT-26216)](https://spacejobs.now/jobs/bastion-technologies/senior-components-engineer-bt-26216?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $140,000–$165,000/yr | US persons, green card included | Nov 9 |
+| **Bastion Technologies** | [Reliability Engineer, Sr. (BT-26075)](https://spacejobs.now/jobs/bastion-technologies/reliability-engineer-sr-bt-26075?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
+| **Bastion Technologies** | [Quality Engineer (BT-26107)](https://spacejobs.now/jobs/bastion-technologies/quality-engineer-bt-26107?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Nov 9 |
+| **Bastion Technologies** | [Quality Assurance Specialist (BT-26139)](https://spacejobs.now/jobs/bastion-technologies/quality-assurance-specialist-bt-26139?utm_source=github&utm_medium=aerospace-engineering-list) | FL |  | US citizens only | Nov 9 |
+| **Bastion Technologies** | [Quality Assurance Engineer/Inspector (BT-26212)](https://spacejobs.now/jobs/bastion-technologies/quality-assurance-engineer-inspector-bt-26212?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $114,000–$145,000/yr | US persons, green card included | Nov 9 |
+| **Bastion Technologies** | [Quality Assurance Engineer (BT-26188)](https://spacejobs.now/jobs/bastion-technologies/quality-assurance-engineer-bt-26188?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $75,000–$200,000/yr | US persons, green card included | Nov 9 |
+| **Bastion Technologies** | [Industrial Safety Test Engineer (BT-26158)](https://spacejobs.now/jobs/bastion-technologies/industrial-safety-test-engineer-bt-26158?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Nov 9 |
 | **Bastion Technologies** | [Health Physicist (BT-26208)](https://spacejobs.now/jobs/bastion-technologies/health-physicist-bt-26208?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA | $160,000–$180,000/yr | US persons, green card included | Nov 9 |
 | **Bastion Technologies** | [Electrical Engineer - OSPO (BT-26211)](https://spacejobs.now/jobs/bastion-technologies/electrical-engineer-ospo-bt-26211?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $135,000–$160,000/yr | US persons, green card included | Nov 9 |
 | **Barrios Technology** | [Receiving Inspection Quality Technician III](https://spacejobs.now/jobs/barrios-technology/receiving-inspection-quality-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
@@ -65,7 +77,6 @@ Updated Dec 31, 2026.
 | **Viasat** | [Senior Supplier Quality Engineer](https://spacejobs.now/jobs/viasat/senior-supplier-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Duluth, GA | $117,500–$185,500/yr | No citizenship limit stated | Oct 30 |
 | **United Launch Alliance** | [System Safety Engineer 3](https://spacejobs.now/jobs/united-launch-alliance/system-safety-engineer-3?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL |  | US persons, green card included | Oct 30 |
 | **United Launch Alliance** | [Quality Engineer 2 (Thursday - Saturday night, 6pm - 6:30am)](https://spacejobs.now/jobs/united-launch-alliance/quality-engineer-2-thursday-saturday-night-6pm-6-30am?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL |  | US persons, green card included | Oct 30 |
-| **Cowboy Space** | [GPU System Reliability Engineer Lead](https://spacejobs.now/jobs/cowboy-space/gpu-system-reliability-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | San Carlos, California | $150,000–$225,000/yr | US persons, or an export license | Oct 30 |
 | **L3Harris** | [Specialist, Systems Engineering - Reliability Engineer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Malabar, FL |  | US citizens only | Oct 30 |
 | **Relativity Space** | [Senior NDE Inspector, Radiography, First Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-radiography-first-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Mississippi | $35.20–$52.80/hr | US persons, or an export license | Oct 29 |
 | **Lockheed Martin** | [Senior Reliability Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Oct 29 |
@@ -77,7 +88,6 @@ Updated Dec 31, 2026.
 | **Relativity Space** | [Build Reliability Engineer II](https://spacejobs.now/jobs/relativity-space/build-reliability-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Oct 28 |
 | **SpaceX** | [Development Test Specialist, Hardware Reliability (Starlink)](https://spacejobs.now/jobs/spacex/development-test-specialist-hardware-reliability-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 28 |
 | **L3Harris** | [Sr. Specialist, Quality Engineer](https://spacejobs.now/jobs/l3harris/sr-specialist-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $96,000–$178,000/yr | US citizens only | Oct 28 |
-| **Apex** | [Receiving Inspector](https://spacejobs.now/jobs/apex/receiving-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $28–$45/hr | US persons, green card included | Oct 27 |
 | **L3Harris** | [Ultrasonic Inspector Level 2](https://spacejobs.now/jobs/l3harris/ultrasonic-inspector-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $33.14–$57.32/hr | Ask about citizenship | Oct 27 |
 | **L3Harris** | [Penetrant Inspector Level 2](https://spacejobs.now/jobs/l3harris/penetrant-inspector-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $33.14–$57.32/hr | Ask about citizenship | Oct 27 |
 | **Ursa Major** | [Senior SRM Quality Engineer - Energetics](https://spacejobs.now/jobs/ursa-major/senior-srm-quality-engineer-energetics?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $107,000–$133,000/yr | US citizens only | Oct 26 |
@@ -131,6 +141,7 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Sr. Environmental Engineer, Business Operations](https://spacejobs.now/jobs/spacex/sr-environmental-engineer-business-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 4 more |  | US persons, or an export license | Oct 9 |
 | **SpaceX** | [Environmental Health & Safety Specialist (Raptor/Starship)](https://spacejobs.now/jobs/spacex/environmental-health-safety-specialist-raptor-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $33.00–$39.00/hr | US persons, or an export license | Oct 9 |
 | **Johns Hopkins APL** | [System Safety Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/system-safety-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $105,000/yr | US citizens only | Oct 9 |
+| **Relativity Space** | [Senior EHS Specialist (Cape)](https://spacejobs.now/jobs/relativity-space/senior-ehs-specialist-cape?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $102,000–$154,000/yr | US persons, or an export license | Oct 9 |
 | **Relativity Space** | [Senior EH&S Specialist (LB)](https://spacejobs.now/jobs/relativity-space/senior-eh-s-specialist-lb?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $102,000–$154,000/yr | US persons, or an export license | Oct 9 |
 | **Relativity Space** | [Senior NDE Inspector, Radiography, Second Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-radiography-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $35.20–$52.80/hr | US persons, or an export license | Oct 8 |
 | **Enjet Aero** | [Quality Control Inspector - First Piece Inspector](https://spacejobs.now/jobs/enjet-aero/quality-control-inspector-first-piece-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | New Britain, CT | $25–$42/hr | No citizenship limit stated | Oct 8 |
@@ -143,7 +154,6 @@ Updated Dec 31, 2026.
 | **Busek** | [Electrical Quality Engineer (PCB experience)](https://spacejobs.now/jobs/busek/electrical-quality-engineer-pcb-experience?utm_source=github&utm_medium=aerospace-engineering-list) | Natick, MA | $100,000–$130,000/yr | US citizens only | Oct 7 |
 | **Lockheed Martin** | [Inspector Spec - N3](https://spacejobs.now/jobs/lockheed-martin/inspector-spec-n3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $56,600–$105,000/yr | US citizens only | Oct 6 |
 | **SpaceX** | [Environmental Health & Safety Engineer (Construction)](https://spacejobs.now/jobs/spacex/environmental-health-safety-engineer-construction?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Oct 6 |
-| **Firefly Aerospace** | [Quality Specialist III - CMM Programming](https://spacejobs.now/jobs/firefly-aerospace/quality-specialist-iii-cmm-programming?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 6 |
 | **CACI** | [Reliability Engineer](https://spacejobs.now/jobs/caci/reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Danbury, CT | $94,400–$198,200/yr | US citizens only | Oct 6 |
 | **CACI** | [Program Quality Manager](https://spacejobs.now/jobs/caci/program-quality-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $90,800–$199,700/yr | No citizenship limit stated | Oct 6 |
 | **Amazon Leo** | [Principal Supplier Quality Engineer, Leo Quality](https://spacejobs.now/jobs/amazon-leo/principal-supplier-quality-engineer-leo-quality?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $163,400–$221,000/yr | US persons, green card included | Oct 6 |

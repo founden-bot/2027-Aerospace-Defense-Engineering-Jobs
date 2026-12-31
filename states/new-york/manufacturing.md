@@ -12,7 +12,7 @@ description: "18 open jobs at Beyond Reach Labs, Frontgrade Technologies, SpaceX
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **L3Harris** | [Tool Maker (Rochester, NY)](https://spacejobs.now/jobs/l3harris/tool-maker-rochester-ny?utm_source=github&utm_medium=aerospace-engineering-list) | Rochester, NY |  | US citizens only | Dec 16 |
-| **Beyond Reach Labs** | [Integration & Test Technician](https://spacejobs.now/jobs/beyond-reach-labs/integration-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $32–$45/hr | US persons, or an export license | Dec 9 |
+| **Beyond Reach Labs** | [Integration & Test Technician](https://spacejobs.now/jobs/beyond-reach-labs/integration-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $30–$42/hr | US persons, or an export license | Dec 9 |
 | **Beyond Reach Labs** | [Senior Manufacturing Engineer](https://spacejobs.now/jobs/beyond-reach-labs/senior-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY | $120,000–$160,000/yr | US persons, or an export license | Nov 18 |
 | **Frontgrade Technologies** | [Machinist V](https://spacejobs.now/jobs/frontgrade/machinist-v?utm_source=github&utm_medium=aerospace-engineering-list) | Hauppauge, NY | $43.79–$54.74/hr | Ask about citizenship | Nov 17 |
 | **SpaceX** | [Engineering Technician (Starlink/Akoustis)](https://spacejobs.now/jobs/spacex/engineering-technician-starlink-akoustis?utm_source=github&utm_medium=aerospace-engineering-list) | Canandaigua, NY | $22.00–$43.00/hr | US persons, or an export license | Nov 17 |

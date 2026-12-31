@@ -1,29 +1,28 @@
 ---
 title: "Quality and mission assurance jobs in Colorado for people with experience"
-description: "53 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies and others, with stated pay and who may apply. Updated every day."
+description: "52 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Colorado for people with experience
 
-**53 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**52 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Redwire** | [Quality Assurance Engineer (Engineer, Quality Control) - Littleton, CO](https://spacejobs.now/jobs/redwire/quality-assurance-engineer-engineer-quality-control-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $83,000–$115,000/yr |  | Dec 29 |
+| **Redwire** | [Quality Assurance Engineer (Engineer, Quality Control) - Littleton, CO](https://spacejobs.now/jobs/redwire/quality-assurance-engineer-engineer-quality-control-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $83,000–$115,000/yr | US persons, or an export license | Dec 29 |
+| **Millennium Space Systems** | [Mission Assurance Engineer, OPS](https://spacejobs.now/jobs/millennium-space-systems/mission-assurance-engineer-ops?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  |  | Dec 29 |
 | **Voyager Technologies** | [Supplier Quality Engineer III](https://spacejobs.now/jobs/voyager/supplier-quality-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 3 more | $110,000–$135,000/yr | US persons, or an export license | Dec 24 |
 | **Voyager Technologies** | [Staff Hardware Quality Engineer](https://spacejobs.now/jobs/voyager/staff-hardware-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $135,000–$160,000/yr | US persons, or an export license | Dec 24 |
 | **Voyager Technologies** | [Senior Hardware Quality Engineer](https://spacejobs.now/jobs/voyager/senior-hardware-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,000–$135,000/yr | US persons, or an export license | Dec 24 |
 | **Lockheed Martin** | [Software Quality Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/software-quality-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Highlands Ranch, CO and 2 more | $70,500–$147,300/yr | US citizens only | Dec 22 |
-| **Agile Space Industries** | [Senior Quality Engineer II](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Durango, CO and 1 more | $130,000–$165,000/yr | No citizenship limit stated | Dec 21 |
 | **SEAKR Engineering** | [Hardware Quality Assurance Engineer III- Mid Shift](https://spacejobs.now/jobs/seakr/hardware-quality-assurance-engineer-iii-mid-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, Colorado | $95,000–$110,000/yr | US citizens only | Dec 18 |
 | **SEAKR Engineering** | [Hardware Quality Inspector- 2nd shift](https://spacejobs.now/jobs/seakr/hardware-quality-inspector-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, Colorado | $27–$32.40/hr | US citizens only | Dec 18 |
 | **United Launch Alliance** | [System Safety Engineer 4](https://spacejobs.now/jobs/united-launch-alliance/system-safety-engineer-4?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $121,307–$202,178/yr | US persons, green card included | Dec 18 |
 | **York Space Systems** | [Environmental Health and Safety Manager](https://spacejobs.now/jobs/york-space-systems/environmental-health-and-safety-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $115,000–$150,000/yr | US persons, green card included | Dec 17 |
 | **True Anomaly** | [Director, Quality](https://spacejobs.now/jobs/true-anomaly/director-quality?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $190,000–$280,000/yr | US citizens only | Dec 16 |
 | **Ursa Major** | [Senior Quality Control Inspector - 2nd Shift](https://spacejobs.now/jobs/ursa-major/senior-quality-control-inspector-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $33.12–$41.40/hr | US citizens only | Dec 16 |
-| **Agile Space Industries** | [Senior Quality Engineer I](https://spacejobs.now/jobs/agile-space-industries/senior-quality-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Durango, CO | $96,000–$120,000/yr | No citizenship limit stated | Dec 14 |
 | **Lockheed Martin** | [Quality Control Analyst - E2](https://spacejobs.now/jobs/lockheed-martin/quality-control-analyst-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $67,400–$125,200/yr | US citizens only | Dec 11 |
 | **BAE Systems** | [Manager I – Mission Assurance](https://spacejobs.now/jobs/bae-systems-space/manager-i-mission-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $132,962–$226,035/yr | US citizens only | Dec 10 |
 | **Northrop Grumman** | [Quality Engineer Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/quality-engineer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $97,500–$146,000/yr | US citizens only | Dec 10 |

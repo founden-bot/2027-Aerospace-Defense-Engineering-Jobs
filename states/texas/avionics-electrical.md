@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical jobs in Texas for people with experience"
-description: "81 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
+description: "80 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Texas for people with experience
 
-**81 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**80 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
@@ -17,7 +17,6 @@ description: "81 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne I
 | **Southwest Research Institute** | [Research Engineer - Parts Engineer or Components Engineer](https://spacejobs.now/jobs/southwest-research-institute/research-engineer-parts-engineer-or-components-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Antonio, TX |  | US citizens only | Dec 27 |
 | **Southwest Research Institute** | [Engineer - Research Engineer - Spacecraft Avionics Engineer](https://spacejobs.now/jobs/southwest-research-institute/engineer-research-engineer-spacecraft-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Antonio, TX |  | US citizens only | Dec 27 |
 | **Firefly Aerospace** | [Wire Harness Electrical Engineer II](https://spacejobs.now/jobs/firefly-aerospace/wire-harness-electrical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
-| **Firefly Aerospace** | [Senior Hardware Design Engineer](https://spacejobs.now/jobs/firefly-aerospace/senior-hardware-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Manager, Electrical Engineering](https://spacejobs.now/jobs/firefly-aerospace/manager-electrical-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [FPGA Design Engineer II](https://spacejobs.now/jobs/firefly-aerospace/fpga-design-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Chief Engineer - Electrical Engineering](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-electrical-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |

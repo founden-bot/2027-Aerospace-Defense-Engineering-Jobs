@@ -1,11 +1,11 @@
 ---
 title: "Terran Orbital: open jobs for engineers and technicians with experience"
-description: "16 open jobs at Terran Orbital and others, with stated pay and who may apply. Updated every day."
+description: "15 open jobs at Terran Orbital and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Terran Orbital: open jobs for engineers and technicians with experience
 
-**16 open jobs, most at Terran Orbital. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/terran-orbital?utm_source=github&utm_medium=aerospace-engineering-list).
+**15 open jobs, most at Terran Orbital. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/terran-orbital?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -19,7 +19,6 @@ description: "16 open jobs at Terran Orbital and others, with stated pay and who
 | **Terran Orbital** | [Staff FPGA Design Engineer](https://spacejobs.now/jobs/terran-orbital/staff-fpga-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $155,000–$210,000/yr | US citizens only | Oct 28 |
 | **Terran Orbital** | [Flight Software Engineer](https://spacejobs.now/jobs/terran-orbital/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $125,000–$150,000/yr | US citizens only | Oct 23 |
 | **Terran Orbital** | [Manager, Test Systems](https://spacejobs.now/jobs/terran-orbital/manager-test-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $160,000–$190,000/yr | US citizens only | Oct 13 |
-| **Terran Orbital** | [Sr. PCB Design Engineer](https://spacejobs.now/jobs/terran-orbital/sr-pcb-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $130,000–$180,000/yr | US persons, green card included | Oct 9 |
 | **Terran Orbital** | [PLM Administrator](https://spacejobs.now/jobs/terran-orbital/plm-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $100,000–$140,000/yr | US citizens only | Oct 9 |
 | **Terran Orbital** | [Sr. Structural Analysis Engineer](https://spacejobs.now/jobs/terran-orbital/sr-structural-analysis-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $105,000–$155,000/yr | US citizens only | Aug 28 |
 | **Terran Orbital** | [AIT Technician – Vehicle Integration (Weekday Shift)](https://spacejobs.now/jobs/terran-orbital/ait-technician-vehicle-integration-weekday-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $28–$37/hr | US persons, green card included | Aug 24 |

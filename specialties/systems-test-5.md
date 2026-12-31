@@ -1,17 +1,16 @@
 ---
 title: "Systems, integration and test jobs for people with experience, part 5"
-description: "1,306 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "1,305 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs for people with experience, part 5
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 1,224 to 1,306 of 1,306 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), [4](systems-test-4.md), 5
+[The whole list](../README.md) | Jobs 1,225 to 1,305 of 1,305 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), [4](systems-test-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **CesiumAstro** | [Product Test Engineer II](https://spacejobs.now/jobs/cesiumastro/product-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Jun 18 |
 | **Muon Space** | [Senior Software Engineer, Test Infrastructure](https://spacejobs.now/jobs/muon-space/senior-software-engineer-test-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $213,000–$237,000/yr | US persons, or an export license | Jun 17 |
 | **E-Space** | [Systems Engineer](https://spacejobs.now/jobs/e-space/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $190,000–$225,000/yr | US persons, green card included | Jun 15 |
 | **Inversion Space** | [Senior Test Engineer (Avionics)](https://spacejobs.now/jobs/inversion-space/senior-test-engineer-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $137,000–$193,000/yr | US citizens only | Jun 12 |
@@ -24,7 +23,6 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Software Engineer, Hardware Test & Automation (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-hardware-test-automation-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US persons, or an export license | Jun 1 |
 | **Elveo Mobile** | [RF Systems Test Engineer](https://spacejobs.now/jobs/elveo-mobile/rf-systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | May 29 |
 | **Terran Orbital** | [Spacecraft Systems Engineer (II/III)](https://spacejobs.now/jobs/terran-orbital/spacecraft-systems-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $100,000–$140,000/yr | US citizens only | May 27 |
-| **SpaceX** | [Software Engineer, Hardware Test & Automation (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-hardware-test-automation-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$145,000/yr | US persons, or an export license | May 27 |
 | **BlackSky** | [Principal Engineer, Spacecraft Test Development](https://spacejobs.now/jobs/blacksky/principal-engineer-spacecraft-test-development?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, WA | $200,000–$230,000/yr | US persons, or an export license | May 26 |
 | **True Anomaly** | [Software Integration Engineer](https://spacejobs.now/jobs/true-anomaly/software-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $90,000–$225,000/yr | US citizens only | May 22 |
 | **K2 Space** | [Principal Integration & Test Engineer](https://spacejobs.now/jobs/k2-space/principal-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | May 22 |

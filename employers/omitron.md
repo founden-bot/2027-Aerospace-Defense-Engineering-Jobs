@@ -1,16 +1,17 @@
 ---
 title: "Omitron: open jobs for engineers and technicians with experience"
-description: "17 open jobs at Omitron and others, with stated pay and who may apply. Updated every day."
+description: "18 open jobs at Omitron and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Omitron: open jobs for engineers and technicians with experience
 
-**17 open jobs, most at Omitron. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/omitron?utm_source=github&utm_medium=aerospace-engineering-list).
+**18 open jobs, most at Omitron. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/omitron?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Omitron** | [Linux and Windows System Administrator](https://spacejobs.now/jobs/omitron/linux-and-windows-system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Alexandria, VA | $119,000–$149,000/yr |  | Dec 30 |
 | **Omitron** | [Space Situational Awareness (SSA) Engineer](https://spacejobs.now/jobs/omitron/space-situational-awareness-ssa-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | US citizens only | Dec 22 |
 | **Omitron** | [Orbital Safety Analyst](https://spacejobs.now/jobs/omitron/orbital-safety-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | US citizens only | Dec 22 |
 | **Omitron** | [Orbital Analyst Engineer](https://spacejobs.now/jobs/omitron/orbital-analyst-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | US citizens only | Dec 22 |

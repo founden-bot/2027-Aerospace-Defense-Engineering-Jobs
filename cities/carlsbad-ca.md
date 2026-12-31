@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Carlsbad, CA"
-description: "68 open jobs at Viasat, Frontgrade Technologies and others, with stated pay and who may apply. Updated every day."
+description: "67 open jobs at Viasat, Frontgrade Technologies and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Carlsbad, CA
 
-**68 open jobs, most at Viasat, Frontgrade Technologies. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**67 open jobs, most at Viasat, Frontgrade Technologies. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
@@ -14,7 +14,6 @@ description: "68 open jobs at Viasat, Frontgrade Technologies and others, with s
 | **Frontgrade Technologies** | [Production Test Technician II, 2nd Shift](https://spacejobs.now/jobs/frontgrade/production-test-technician-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $22.87–$28.03/hr | US citizens only | Dec 17 |
 | **Viasat** | [Sr Manager, Systems Engineering](https://spacejobs.now/jobs/viasat/sr-manager-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $177,500–$280,000/yr | US citizens only | Dec 15 |
 | **Viasat** | [System Test Lead](https://spacejobs.now/jobs/viasat/system-test-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $153,000–$242,000/yr | US citizens only | Dec 14 |
-| **Frontgrade Technologies** | [Assembler III (Aerospace & Defense)](https://spacejobs.now/jobs/frontgrade/assembler-iii-aerospace-defense?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $22.87–$28.03/hr | Ask about citizenship | Dec 14 |
 | **Viasat** | [Software Engineer](https://spacejobs.now/jobs/viasat/software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $117,000–$221,500/yr | US citizens only | Dec 11 |
 | **Viasat** | [Senior Data Engineer](https://spacejobs.now/jobs/viasat/senior-data-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA and 1 more |  | US citizens only | Dec 10 |
 | **Viasat** | [Manager, Endpoint Engineering & Architecture](https://spacejobs.now/jobs/viasat/manager-endpoint-engineering-architecture?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $144,000–$227,500/yr | No citizenship limit stated | Dec 9 |

@@ -1,17 +1,17 @@
 ---
 title: "Software, data and IT jobs in District of Columbia for people with experience"
-description: "32 open jobs at SpaceX, Bluestaq, Northwood Space, BlackSky and others, with stated pay and who may apply. Updated every day."
+description: "31 open jobs at SpaceX, Bluestaq, Northwood Space, BlackSky and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in District of Columbia for people with experience
 
-**32 open jobs, most at SpaceX, Bluestaq, Northwood Space, BlackSky. Updated Dec 31, 2026.** [All of District of Columbia](../district-of-columbia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**31 open jobs, most at SpaceX, Bluestaq, Northwood Space, BlackSky. Updated Dec 31, 2026.** [All of District of Columbia](../district-of-columbia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **SpaceX** | [Sr. Software Engineer (Starlink Regulatory)](https://spacejobs.now/jobs/spacex/sr-software-engineer-starlink-regulatory?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC | $155,000–$215,000/yr | US persons, or an export license | Dec 28 |
+| **SpaceX** | [Sr. Cyber Assurance Analyst, SOX](https://spacejobs.now/jobs/spacex/sr-cyber-assurance-analyst-sox?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 6 more | $135,000–$195,000/yr | US persons, or an export license | Dec 30 |
 | **SpaceX** | [Software Engineer (Starshield SI)](https://spacejobs.now/jobs/spacex/software-engineer-starshield-si?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC | $125,000–$160,000/yr | US citizens only | Dec 17 |
 | **BlackSky** | [Senior Geospatial Software Developer](https://spacejobs.now/jobs/blacksky/senior-geospatial-software-developer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC | $125,000–$165,000/yr | US citizens only | Dec 16 |
 | **Northwood Space** | [Infrastructure Engineer, Edge/Onprem (Platform)](https://spacejobs.now/jobs/northwood-space/infrastructure-engineer-edge-onprem-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC | $125,000–$162,000/yr | US persons, or an export license | Dec 11 |
@@ -41,5 +41,4 @@ description: "32 open jobs at SpaceX, Bluestaq, Northwood Space, BlackSky and ot
 | **Bluestaq** | [Principal Software Engineer](https://spacejobs.now/jobs/bluestaq/principal-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC | $180,000–$310,000/yr | US citizens only | Sep 1 |
 | **SpaceX** | [Product Security Engineer (Starshield)](https://spacejobs.now/jobs/spacex/product-security-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $130,000–$160,000/yr | US citizens only | Aug 21 |
 | **SpaceX** | [Sr. Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-security-software-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $170,000–$265,000/yr | US citizens only | Aug 21 |
-| **Tomorrow.io** | [Senior DevOps Engineer](https://spacejobs.now/jobs/tomorrow-io/senior-devops-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, District of Columbia | $160,000–$180,000/yr | US persons, or an export license | Jul 22 |
 | **SpaceX** | [Sr. Site Reliability Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 2 more | $165,000–$270,000/yr | US citizens only | Jun 17 |

@@ -1,16 +1,17 @@
 ---
 title: "Vast: open jobs for engineers and technicians with experience"
-description: "145 open jobs at Vast and others, with stated pay and who may apply. Updated every day."
+description: "144 open jobs at Vast and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Vast: open jobs for engineers and technicians with experience
 
-**145 open jobs, most at Vast. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/vast?utm_source=github&utm_medium=aerospace-engineering-list).
+**144 open jobs, most at Vast. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/vast?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Vast** | [Electric Propulsion Specialist](https://spacejobs.now/jobs/vast/electric-propulsion-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $42–$61/hr | US persons, or an export license | Dec 30 |
 | **Vast** | [Manufacturing Planner II, Mechanical Subassembly](https://spacejobs.now/jobs/vast/manufacturing-planner-ii-mechanical-subassembly?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $76,000–$108,000/yr | US persons, or an export license | Dec 29 |
 | **Vast** | [Staff Test Engineer, Thermal Control Systems](https://spacejobs.now/jobs/vast/staff-test-engineer-thermal-control-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $162,360–$230,472/yr | US persons, or an export license | Dec 29 |
 | **Vast** | [Production Manager, Fluid System](https://spacejobs.now/jobs/vast/production-manager-fluid-system?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $132,000–$188,000/yr | US persons, or an export license | Dec 28 |
@@ -52,7 +53,6 @@ description: "145 open jobs at Vast and others, with stated pay and who may appl
 | **Vast** | [Senior Manager, Spacecraft Systems](https://spacejobs.now/jobs/vast/senior-manager-spacecraft-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $170,000–$242,000/yr | US persons, green card included | Nov 5 |
 | **Vast** | [Deburr Technician](https://spacejobs.now/jobs/vast/deburr-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $19.44–$43.73/hr | US persons, or an export license | Nov 4 |
 | **Vast** | [ECAD/Electronics Librarian](https://spacejobs.now/jobs/vast/ecad-electronics-librarian?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $101,000–$190,000/yr | US persons, or an export license | Nov 4 |
-| **Vast** | [Electrical Engineer, Avionics](https://spacejobs.now/jobs/vast/electrical-engineer-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,000–$195,000/yr | US persons, or an export license | Nov 4 |
 | **Vast** | [Senior Avionics Engineer, Lunar](https://spacejobs.now/jobs/vast/senior-avionics-engineer-lunar?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $147,000–$209,000/yr | US persons, or an export license | Nov 3 |
 | **Vast** | [Manufacturing Engineering, Fluid Systems](https://spacejobs.now/jobs/vast/manufacturing-engineering-fluid-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$122,220/yr | US persons, or an export license | Oct 30 |
 | **Vast** | [Senior 3D Concept Artist](https://spacejobs.now/jobs/vast/senior-3d-concept-artist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $137,000–$195,000/yr | US persons, or an export license | Oct 30 |
@@ -67,7 +67,6 @@ description: "145 open jobs at Vast and others, with stated pay and who may appl
 | **Vast** | [IT Support Specialist II](https://spacejobs.now/jobs/vast/it-support-specialist-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27–$39/hr | US persons, or an export license | Oct 16 |
 | **Vast** | [Mission Operations Engineer II - Ground Segment](https://spacejobs.now/jobs/vast/mission-operations-engineer-ii-ground-segment?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $110,000–$195,000/yr | US persons, or an export license | Oct 13 |
 | **Vast** | [Fluid Systems Engineering](https://spacejobs.now/jobs/vast/fluid-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California |  | US persons, or an export license | Oct 13 |
-| **Vast** | [Electric Propulsion Specialist](https://spacejobs.now/jobs/vast/electric-propulsion-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $42.97–$61/hr | US persons, or an export license | Oct 12 |
 | **Vast** | [Mechanical Engineering, Thermal Control Systems](https://spacejobs.now/jobs/vast/mechanical-engineering-thermal-control-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$122,220/yr | US persons, or an export license | Oct 12 |
 | **Vast** | [Mechanical Engineering, Structures](https://spacejobs.now/jobs/vast/mechanical-engineering-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$122,220/yr | US persons, or an export license | Oct 12 |
 | **Vast** | [Mechanical Engineering, Avionics](https://spacejobs.now/jobs/vast/mechanical-engineering-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$122,220/yr | US persons, or an export license | Oct 12 |
@@ -82,9 +81,9 @@ description: "145 open jobs at Vast and others, with stated pay and who may appl
 | **Vast** | [Senior Electronic Parts Engineer](https://spacejobs.now/jobs/vast/senior-electronic-parts-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,340–$230,472/yr | US persons, or an export license | Sep 22 |
 | **Vast** | [Staff HPC Infrastructure Engineer](https://spacejobs.now/jobs/vast/staff-hpc-infrastructure-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $171,000–$243,000/yr | US persons, or an export license | Sep 18 |
 | **Vast** | [Senior Manager, Avionics and Power Systems](https://spacejobs.now/jobs/vast/senior-manager-avionics-and-power-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $184,000–$261,000/yr | US persons, or an export license | Sep 16 |
-| **Vast** | [Orbital Tube Welder](https://spacejobs.now/jobs/vast/orbital-tube-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$58.20/hr | US persons, or an export license | Sep 12 |
+| **Vast** | [2nd shift Orbital Tube Welder](https://spacejobs.now/jobs/vast/2nd-shift-orbital-tube-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$58.20/hr | US persons, or an export license | Sep 12 |
 | **Vast** | [Senior Linux Systems Administrator](https://spacejobs.now/jobs/vast/senior-linux-systems-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $120,000–$170,000/yr | US persons, or an export license | Sep 11 |
-| **Vast** | [2nd shift Production Technician](https://spacejobs.now/jobs/vast/2nd-shift-production-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $22.87–$56.92/hr | US persons, or an export license | Sep 11 |
+| **Vast** | [2nd shift Test Technician](https://spacejobs.now/jobs/vast/2nd-shift-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $22.87–$56.92/hr | US persons, or an export license | Sep 11 |
 | **Vast** | [Avionics System Test Engineer](https://spacejobs.now/jobs/vast/avionics-system-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $121,100–$156,800/yr | US persons, or an export license | Sep 11 |
 | **Vast** | [Supervisor, Environmental Testing](https://spacejobs.now/jobs/vast/supervisor-environmental-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $96,000–$137,000/yr | US persons, or an export license | Sep 8 |
 | **Vast** | [Mechanical Test Engineer II](https://spacejobs.now/jobs/vast/mechanical-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,000–$122,000/yr | US persons, or an export license | Sep 8 |

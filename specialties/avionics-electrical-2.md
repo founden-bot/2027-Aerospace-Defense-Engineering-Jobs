@@ -1,18 +1,16 @@
 ---
 title: "Avionics and electrical jobs for people with experience, part 2"
-description: "770 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "765 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs for people with experience, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 308 to 617 of 770 | Part [1](avionics-electrical.md), 2, [3](avionics-electrical-3.md)
+[The whole list](../README.md) | Jobs 308 to 617 of 765 | Part [1](avionics-electrical.md), 2, [3](avionics-electrical-3.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **BAE Systems** | [Senior Principal Engineer – Electrical Power Systems - $20K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-electrical-power-systems-20k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $132,962–$226,035/yr | US citizens only | Nov 13 |
-| **Northrop Grumman** | [Principal/Engineer Electrical (Level 2 or 3)](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-electrical-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $91,800–$137,600/yr | US citizens only | Nov 13 |
 | **Amazon Leo** | [Electrical Engineer, Satellite Avionics](https://spacejobs.now/jobs/amazon-leo/electrical-engineer-satellite-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Nov 13 |
 | **SpaceX** | [Sr. Electrical Design Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-electrical-design-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$230,000/yr | US persons, or an export license | Nov 12 |
 | **Redwire** | [Electrical Design Engineer (Electrical Engineer, Willing to Consider all Sr. Levels) - Littleton, CO](https://spacejobs.now/jobs/redwire/electrical-design-engineer-electrical-engineer-willing-to-consider-all-sr-levels?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO |  | US persons, or an export license | Nov 12 |
@@ -59,7 +57,6 @@ Updated Dec 31, 2026.
 | **SpaceX** | [Electrical Engineer, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/electrical-engineer-satellites-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $105,000–$145,000/yr | US persons, or an export license | Nov 4 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 4 |
 | **Vast** | [ECAD/Electronics Librarian](https://spacejobs.now/jobs/vast/ecad-electronics-librarian?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $101,000–$190,000/yr | US persons, or an export license | Nov 4 |
-| **Vast** | [Electrical Engineer, Avionics](https://spacejobs.now/jobs/vast/electrical-engineer-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,000–$195,000/yr | US persons, or an export license | Nov 4 |
 | **SpaceX** | [Sr. Avionics Systems Engineer (Special Programs) - Top Secret Clearance](https://spacejobs.now/jobs/spacex/sr-avionics-systems-engineer-special-programs-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$230,000/yr | US citizens only | Nov 3 |
 | **SpaceX** | [Sr. Avionics Systems Engineer (Special Programs)](https://spacejobs.now/jobs/spacex/sr-avionics-systems-engineer-special-programs?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$230,000/yr | US citizens only | Nov 3 |
 | **Vast** | [Senior Avionics Engineer, Lunar](https://spacejobs.now/jobs/vast/senior-avionics-engineer-lunar?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $147,000–$209,000/yr | US persons, or an export license | Nov 3 |
@@ -192,7 +189,6 @@ Updated Dec 31, 2026.
 | **Northrop Grumman** | [Principal/ Sr. Principal Electrical Engineer - 18291](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-electrical-engineer-18291?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $103,600–$163,200/yr | US citizens only | Oct 12 |
 | **Northrop Grumman** | [Principal Electronics Engineer/Senior Principal Electronics Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-electronics-engineer-senior-principal-electronics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Baltimore, MD | $108,800–$163,200/yr | US citizens only | Oct 12 |
 | **SpaceX** | [Sr. ASIC Design Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-asic-design-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 3 more |  | US persons, or an export license | Oct 10 |
-| **Terran Orbital** | [Sr. PCB Design Engineer](https://spacejobs.now/jobs/terran-orbital/sr-pcb-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $130,000–$180,000/yr | US persons, green card included | Oct 9 |
 | **CesiumAstro** | [Wire Harness Design Engineer II](https://spacejobs.now/jobs/cesiumastro/wire-harness-design-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Oct 9 |
 | **Northrop Grumman** | [Facilities Power Systems Electrical Engineer 2/3](https://spacejobs.now/jobs/northrop-grumman/facilities-power-systems-electrical-engineer-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $79,300–$118,900/yr | US citizens only | Oct 9 |
 | **Star Catcher** | [Electrical Engineer - Power Electronics](https://spacejobs.now/jobs/star-catcher/electrical-engineer-power-electronics?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
@@ -321,3 +317,7 @@ Updated Dec 31, 2026.
 | **Northrop Grumman** | [eCad Electrical Engineer - Level 3/4 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/ecad-electrical-engineer-level-3-4-northern-virginia?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA | $114,000–$171,000/yr | US citizens only | Aug 26 |
 | **Amazon Leo** | [Sr. Formal Verification Engineer](https://spacejobs.now/jobs/amazon-leo/sr-formal-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $185,200–$250,000/yr | US persons, green card included | Aug 26 |
 | **Kapta Space** | [Senior FPGA Engineer](https://spacejobs.now/jobs/kapta-space/senior-fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $215,000–$250,000/yr | US persons, green card included | Aug 25 |
+| **K2 Space** | [Radiation Effects Engineer](https://spacejobs.now/jobs/k2-space/radiation-effects-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$150,000/yr | US persons, or an export license | Aug 25 |
+| **Amazon Leo** | [Sr. Harness Design Engineer, Harness Design](https://spacejobs.now/jobs/amazon-leo/sr-harness-design-engineer-harness-design?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Aug 25 |
+| **Amazon Leo** | [Sr. Engineer, Electronics Packaging, , Configuration Management](https://spacejobs.now/jobs/amazon-leo/sr-engineer-electronics-packaging-configuration-management?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
+| **Amazon Leo** | [Senior Electrical Engineer, Satellite Avionics](https://spacejobs.now/jobs/amazon-leo/senior-electrical-engineer-satellite-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |

@@ -1,16 +1,18 @@
 ---
 title: "GNC and flight software jobs for people with experience, part 2"
-description: "568 open jobs at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "569 open jobs at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # GNC and flight software jobs for people with experience, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 297 to 568 of 568 | Part [1](gnc-flight-software.md), 2
+[The whole list](../README.md) | Jobs 296 to 569 of 569 | Part [1](gnc-flight-software.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Apex** | [Senior Flight Software Engineer (TS Cleared)](https://spacejobs.now/jobs/apex/senior-flight-software-engineer-ts-cleared?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $205,000–$300,000/yr | US citizens only | Oct 29 |
+| **Apex** | [Principal Spacecraft GNC Engineer](https://spacejobs.now/jobs/apex/principal-spacecraft-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $200,000–$260,000/yr | US persons, or an export license | Oct 29 |
 | **Apex** | [Flight Software Engineer](https://spacejobs.now/jobs/apex/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $140,000–$200,000/yr | US persons, green card included | Oct 29 |
 | **L3Harris** | [Specialist, Systems Engineering (Space Operations Astrodynamics)](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering-space-operations-astrodynamics?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $80,500–$149,500/yr | US citizens only | Oct 29 |
 | **Kymeta** | [Senior Software Engineer](https://spacejobs.now/jobs/kymeta/senior-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$190,000/yr | Ask about citizenship | Oct 29 |

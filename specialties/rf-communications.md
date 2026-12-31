@@ -1,21 +1,22 @@
 ---
 title: "RF, antennas and satellite communications jobs for people with experience"
-description: "344 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems and others, with stated pay and who may apply. Updated every day."
+description: "342 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs for people with experience
 
-**344 open jobs, most at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/rf-communications?utm_source=github&utm_medium=aerospace-engineering-list).
+**342 open jobs, most at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/rf-communications?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By state:** [California](../states/california/rf-communications.md) (133), [Colorado](../states/colorado/rf-communications.md) (62), [Texas](../states/texas/rf-communications.md) (21), [Washington](../states/washington/rf-communications.md) (46), [Florida](../states/florida/rf-communications.md) (11), [Virginia](../states/virginia/rf-communications.md) (22), [Maryland](../states/maryland/rf-communications.md) (10), [Arizona](../states/arizona/rf-communications.md) (7), [Massachusetts](../states/massachusetts/rf-communications.md) (6)
+**By state:** [California](../states/california/rf-communications.md) (133), [Colorado](../states/colorado/rf-communications.md) (61), [Texas](../states/texas/rf-communications.md) (21), [Washington](../states/washington/rf-communications.md) (45), [Florida](../states/florida/rf-communications.md) (11), [Virginia](../states/virginia/rf-communications.md) (22), [Maryland](../states/maryland/rf-communications.md) (10), [Arizona](../states/arizona/rf-communications.md) (7), [Massachusetts](../states/massachusetts/rf-communications.md) (6)
 
-[The whole list](../README.md) | Jobs 1 to 305 of 344 | Part 1, [2](rf-communications-2.md)
+[The whole list](../README.md) | Jobs 1 to 305 of 342 | Part 1, [2](rf-communications-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA and 1 more | $105,000–$122,500/yr | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Sr. Network Edge Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-network-edge-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more | $165,000–$280,000/yr | US persons, or an export license | Dec 30 |
 | **CesiumAstro** | [Senior RF Engineer](https://spacejobs.now/jobs/cesiumastro/senior-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cambridge, United Kingdom and 5 more |  | Ask about citizenship | Dec 29 |
 | **CesiumAstro** | [Staff RF Engineer](https://spacejobs.now/jobs/cesiumastro/staff-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cambridge, United Kingdom and 3 more |  | Ask about citizenship | Dec 29 |
-| **Relativity Space** | [Sr Avionics RF Test Systems Engineer](https://spacejobs.now/jobs/relativity-space/sr-avionics-rf-test-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $148,000–$222,000/yr | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Principal Wi-Fi Software Engineer (Starlink)](https://spacejobs.now/jobs/spacex/principal-wi-fi-software-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Dec 28 |
 | **General Atomics** | [Space Communications & Electromagnetic Systems Manager](https://spacejobs.now/jobs/general-atomics/space-communications-electromagnetic-systems-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $130,500–$228,375/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Senior RF Engineer](https://spacejobs.now/jobs/general-atomics/senior-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $109,500–$228,375/yr | US citizens only | Dec 27 |
@@ -182,7 +183,6 @@ description: "344 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems 
 | **Impulse Space** | [Software Defined Radio Engineer](https://spacejobs.now/jobs/impulse-space/software-defined-radio-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $130,000–$210,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [RF Test Engineer](https://spacejobs.now/jobs/impulse-space/rf-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $105,000–$130,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [RF Systems Engineer (All levels)](https://spacejobs.now/jobs/impulse-space/rf-systems-engineer-all-levels?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $115,000–$200,000/yr | US persons, or an export license | Oct 30 |
-| **Impulse Space** | [Lead Antenna Engineer](https://spacejobs.now/jobs/impulse-space/lead-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $180,000–$220,000/yr | US persons, or an export license | Oct 30 |
 | **Lunar Outpost** | [RF Communications Engineering IPT Lead](https://spacejobs.now/jobs/lunar-outpost/rf-communications-engineering-ipt-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $140/hr | US persons, green card included | Oct 30 |
 | **Viasat** | [RF Engineer, Frequency Synthesis](https://spacejobs.now/jobs/viasat/rf-engineer-frequency-synthesis?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $141,500–$224,000/yr | No citizenship limit stated | Oct 30 |
 | **Elveo Mobile** | [Senior RF/Electrical Engineer](https://spacejobs.now/jobs/elveo-mobile/senior-rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | Oct 30 |

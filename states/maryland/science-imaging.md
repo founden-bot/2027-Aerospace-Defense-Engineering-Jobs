@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data jobs in Maryland for people with experience"
-description: "8 open jobs at Johns Hopkins APL, AST SpaceMobile, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "7 open jobs at Johns Hopkins APL, AST SpaceMobile, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Science, imaging and Earth data jobs in Maryland for people with experience
 
-**8 open jobs, most at Johns Hopkins APL, AST SpaceMobile, Northrop Grumman. Updated Dec 31, 2026.** [All of Maryland](../maryland.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**7 open jobs, most at Johns Hopkins APL, AST SpaceMobile, Northrop Grumman. Updated Dec 31, 2026.** [All of Maryland](../maryland.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 
@@ -16,6 +16,5 @@ description: "8 open jobs at Johns Hopkins APL, AST SpaceMobile, Northrop Grumma
 | **Johns Hopkins APL** | [PhD Graduate - Postdoctoral Fellow: Planetary Surface and Atmosphere Remote Sensing](https://spacejobs.now/jobs/johns-hopkins-apl/phd-graduate-postdoctoral-fellow-planetary-surface-and-atmosphere-remote-sensing?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $85,300/yr | Ask about citizenship | Dec 4 |
 | **Johns Hopkins APL** | [PhD Graduate - Space Physics Analyst](https://spacejobs.now/jobs/johns-hopkins-apl/phd-graduate-space-physics-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $105,000/yr | US citizens only | Nov 25 |
 | **Johns Hopkins APL** | [Space All-Source Intelligence Analyst](https://spacejobs.now/jobs/johns-hopkins-apl/space-all-source-intelligence-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $100,000/yr | US citizens only | Oct 8 |
-| **AST SpaceMobile** | [Fleet Scheduler Data Scientist](https://spacejobs.now/jobs/ast-spacemobile/fleet-scheduler-data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 25 |
 | **AST SpaceMobile** | [Senior Data Scientist – Payload & SAT-RAN](https://spacejobs.now/jobs/ast-spacemobile/senior-data-scientist-payload-sat-ran?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 15 |
 | **Johns Hopkins APL** | [Radiation Belt Theory & Modeling Researcher](https://spacejobs.now/jobs/johns-hopkins-apl/radiation-belt-theory-modeling-researcher?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $105,000/yr | US citizens only | Mar 2026 |

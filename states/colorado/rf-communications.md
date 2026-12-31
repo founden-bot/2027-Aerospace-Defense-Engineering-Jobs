@@ -1,11 +1,11 @@
 ---
 title: "RF, antennas and satellite communications jobs in Colorado for people with experience"
-description: "62 open jobs at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "61 open jobs at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs in Colorado for people with experience
 
-**62 open jobs, most at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**61 open jobs, most at BAE Systems, Lockheed Martin, CesiumAstro, Northrop Grumman. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 
@@ -71,5 +71,4 @@ description: "62 open jobs at BAE Systems, Lockheed Martin, CesiumAstro, Northro
 | **SciTec** | [Senior Numerical Algorithm Software Engineer](https://spacejobs.now/jobs/scitec/senior-numerical-algorithm-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $156,000–$193,000/yr | US citizens only | Jul 29 |
 | **Lunar Outpost** | [Principal RF Engineer](https://spacejobs.now/jobs/lunar-outpost/principal-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $200/hr | US persons, green card included | Jul 27 |
 | **Tomorrow.io** | [GNSS Payload Engineer](https://spacejobs.now/jobs/tomorrow-io/gnss-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $140,000–$160,000/yr | US persons, or an export license | Jul 1 |
-| **Tomorrow.io** | [Radar Engineer](https://spacejobs.now/jobs/tomorrow-io/radar-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $105,000–$125,000/yr | US persons, or an export license | Jun 30 |
 | **MMA Design** | [RF Engineer](https://spacejobs.now/jobs/mma-design/rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $160,000–$200,000/yr | No citizenship limit stated | Jun 15 |

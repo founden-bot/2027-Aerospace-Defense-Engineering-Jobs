@@ -1,18 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Los Angeles, CA, part 2"
-description: "387 open jobs at K2 Space, Apex, Inversion Space, Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "385 open jobs at K2 Space, Apex, Inversion Space, Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Los Angeles, CA, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 322 to 387 of 387 | Part [1](los-angeles-ca.md), 2
+[The whole list](../README.md) | Jobs 322 to 385 of 385 | Part [1](los-angeles-ca.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **K2 Space** | [Principal Solar Process Engineer](https://spacejobs.now/jobs/k2-space/principal-solar-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | May 5 |
-| **K2 Space** | [Principal Automation & Controls Engineer](https://spacejobs.now/jobs/k2-space/principal-automation-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | May 5 |
 | **K2 Space** | [Senior Automation & Controls Engineer](https://spacejobs.now/jobs/k2-space/senior-automation-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$175,000/yr | US persons, or an export license | May 5 |
 | **K2 Space** | [Automation & Controls Engineer](https://spacejobs.now/jobs/k2-space/automation-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$140,000/yr | US persons, or an export license | May 5 |
 | **Inversion Space** | [Staff Aerothermal CFD Engineer](https://spacejobs.now/jobs/inversion-space/staff-aerothermal-cfd-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $161,000–$221,000/yr | US citizens only | May 5 |

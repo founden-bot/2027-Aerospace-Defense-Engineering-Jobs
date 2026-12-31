@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Melbourne, FL"
-description: "19 open jobs at CesiumAstro, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "18 open jobs at CesiumAstro, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Melbourne, FL
 
-**19 open jobs, most at CesiumAstro, L3Harris. Updated Dec 31, 2026.** [All of Florida](../states/florida.md).
+**18 open jobs, most at CesiumAstro, L3Harris. Updated Dec 31, 2026.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 
@@ -15,7 +15,6 @@ description: "19 open jobs at CesiumAstro, L3Harris and others, with stated pay 
 | **CesiumAstro** | [Senior Production Planner](https://spacejobs.now/jobs/cesiumastro/senior-production-planner?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Dec 18 |
 | **CesiumAstro** | [Senior Staff Embedded Software Engineer](https://spacejobs.now/jobs/cesiumastro/senior-staff-embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Dec 18 |
 | **CesiumAstro** | [Senior Cybersecurity Analyst](https://spacejobs.now/jobs/cesiumastro/senior-cybersecurity-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Dec 18 |
-| **CesiumAstro** | [Launch Services Manager - Synchronicity](https://spacejobs.now/jobs/cesiumastro/launch-services-manager-synchronicity?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Dec 17 |
 | **CesiumAstro** | [Senior Staff GNC Engineer](https://spacejobs.now/jobs/cesiumastro/senior-staff-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Dec 16 |
 | **CesiumAstro** | [Staff GNC Engineer](https://spacejobs.now/jobs/cesiumastro/staff-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Dec 16 |
 | **CesiumAstro** | [Principal Systems Engineer](https://spacejobs.now/jobs/cesiumastro/principal-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US persons, or an export license | Dec 15 |

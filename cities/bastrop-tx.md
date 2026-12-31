@@ -1,16 +1,25 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Bastrop, TX"
-description: "292 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "299 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Bastrop, TX
 
-**292 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
+**299 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Sr. PCB Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/sr-pcb-reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Process Engineer, High Pressure Die Casting](https://spacejobs.now/jobs/spacex/process-engineer-high-pressure-die-casting?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 30 |
+| **SpaceX** | [Sr. Equipment Engineer, High Pressure Die Casting](https://spacejobs.now/jobs/spacex/sr-equipment-engineer-high-pressure-die-casting?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 30 |
+| **SpaceX** | [Sr. Materials Engineer, Packaging (Starmind)](https://spacejobs.now/jobs/spacex/sr-materials-engineer-packaging-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 30 |
+| **SpaceX** | [Hardware Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/hardware-reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 30 |
+| **SpaceX** | [Sr. Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/sr-reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 30 |
+| **SpaceX** | [Production Supervisor, Injection Molding (Starlink)](https://spacejobs.now/jobs/spacex/production-supervisor-injection-molding-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 30 |
+| **SpaceX** | [Sr. Software Engineer (Starlink Regulatory)](https://spacejobs.now/jobs/spacex/sr-software-engineer-starlink-regulatory?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Dec 30 |
 | **SpaceX** | [CNC Programmer (Starlink)](https://spacejobs.now/jobs/spacex/cnc-programmer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 29 |
 | **SpaceX** | [EDM Machinist (Starlink)](https://spacejobs.now/jobs/spacex/edm-machinist-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Supervisor, Tool & Die Machining (Starlink) - 2nd Shift](https://spacejobs.now/jobs/spacex/supervisor-tool-die-machining-starlink-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 29 |
@@ -98,6 +107,7 @@ description: "292 open jobs at SpaceX and others, with stated pay and who may ap
 | **SpaceX** | [Network Security Administrator](https://spacejobs.now/jobs/spacex/network-security-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Nov 24 |
 | **SpaceX** | [CMM Programmer (Tool & Die) - 2nd Shift](https://spacejobs.now/jobs/spacex/cmm-programmer-tool-die-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 24 |
 | **SpaceX** | [Electrical Engineer, Power Systems (Starlink)](https://spacejobs.now/jobs/spacex/electrical-engineer-power-systems-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 23 |
+| **SpaceX** | [Starlink Production Associate](https://spacejobs.now/jobs/spacex/starlink-production-associate?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 23 |
 | **SpaceX** | [Supplier Quality Specialist (SpaceXSI)](https://spacejobs.now/jobs/spacex/supplier-quality-specialist-spacexsi?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 21 |
 | **SpaceX** | [Mechanical Design Engineer, Consumer Hardware (Starlink)](https://spacejobs.now/jobs/spacex/mechanical-design-engineer-consumer-hardware-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 20 |
 | **SpaceX** | [Production Technician, Gateways (Starlink)](https://spacejobs.now/jobs/spacex/production-technician-gateways-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 20 |
@@ -245,7 +255,6 @@ description: "292 open jobs at SpaceX and others, with stated pay and who may ap
 | **SpaceX** | [Sr. Electrical Test Development Engineer, Customer Hardware (Starlink)](https://spacejobs.now/jobs/spacex/sr-electrical-test-development-engineer-customer-hardware-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 12 |
 | **SpaceX** | [Manufacturing Technician](https://spacejobs.now/jobs/spacex/manufacturing-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 12 |
 | **SpaceX** | [Sr. Wet Process Equipment Engineer, Solar Cells (Starlink)](https://spacejobs.now/jobs/spacex/sr-wet-process-equipment-engineer-solar-cells-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 12 |
-| **SpaceX** | [Starlink Production Associate](https://spacejobs.now/jobs/spacex/starlink-production-associate?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 11 |
 | **SpaceX** | [Manufacturing Engineer, AI Satellites (Starmind)](https://spacejobs.now/jobs/spacex/manufacturing-engineer-ai-satellites-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 11 |
 | **SpaceX** | [Production Technician](https://spacejobs.now/jobs/spacex/production-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 7 |
 | **SpaceX** | [Lead Environmental Health & Safety Engineer, Construction Safety](https://spacejobs.now/jobs/spacex/lead-environmental-health-safety-engineer-construction-safety?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Aug 5 |
@@ -289,8 +298,6 @@ description: "292 open jobs at SpaceX and others, with stated pay and who may ap
 | **SpaceX** | [Sr. Process Engineer, Industrial Water Treatment (Starlink)](https://spacejobs.now/jobs/spacex/sr-process-engineer-industrial-water-treatment-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 11 |
 | **SpaceX** | [Process Engineer, Industrial Water Treatment (Starlink)](https://spacejobs.now/jobs/spacex/process-engineer-industrial-water-treatment-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 10 |
 | **SpaceX** | [Water Treatment Engineer (Starlink)](https://spacejobs.now/jobs/spacex/water-treatment-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 10 |
-| **SpaceX** | [Production Supervisor, Injection Molding (Starlink)](https://spacejobs.now/jobs/spacex/production-supervisor-injection-molding-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 9 |
-| **SpaceX** | [Production Supervisor, Injection Molding - Night Shift (Starlink)](https://spacejobs.now/jobs/spacex/production-supervisor-injection-molding-night-shift-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 9 |
 | **SpaceX** | [Chemical Process Specialist, PCB (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/chemical-process-specialist-pcb-starlink-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 2 |
 | **SpaceX** | [Chemical Engineer, PCB (Starlink/Starmind)](https://spacejobs.now/jobs/spacex/chemical-engineer-pcb-starlink-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |
 | **SpaceX** | [Product Development Engineer (Starlink)](https://spacejobs.now/jobs/spacex/product-development-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 1 |

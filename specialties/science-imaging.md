@@ -1,25 +1,29 @@
 ---
 title: "Science, imaging and Earth data jobs for people with experience"
-description: "182 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space and others, with stated pay and who may apply. Updated every day."
+description: "185 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Science, imaging and Earth data jobs for people with experience
 
-**182 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
+**185 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By state:** [California](../states/california/science-imaging.md) (70), [Colorado](../states/colorado/science-imaging.md) (44), [Virginia](../states/virginia/science-imaging.md) (12), [Maryland](../states/maryland/science-imaging.md) (8), [Ohio](../states/ohio/science-imaging.md) (7)
+**By state:** [California](../states/california/science-imaging.md) (70), [Colorado](../states/colorado/science-imaging.md) (45), [Washington](../states/washington/science-imaging.md) (5), [Virginia](../states/virginia/science-imaging.md) (13), [Maryland](../states/maryland/science-imaging.md) (7), [Ohio](../states/ohio/science-imaging.md) (7)
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Mid](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $69,400–$158,000/yr | US citizens only | Dec 31 |
+| **Booz Allen Hamilton** | [GEOINT Systems SME](https://spacejobs.now/jobs/booz-allen/geoint-systems-sme?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $77,600–$176,000/yr | US citizens only | Dec 31 |
+| **Booz Allen Hamilton** | [Cartographer](https://spacejobs.now/jobs/booz-allen/cartographer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC | $77,600–$176,000/yr | US citizens only | Dec 31 |
+| **Booz Allen Hamilton** | [Analytic Methodologist](https://spacejobs.now/jobs/booz-allen/analytic-methodologist?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [GEOINT Source Throughput Analyst](https://spacejobs.now/jobs/booz-allen/geoint-source-throughput-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Data Scientist](https://spacejobs.now/jobs/booz-allen/data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Data Analyst, Lead](https://spacejobs.now/jobs/booz-allen/data-analyst-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Analytic Methodologist, Senior](https://spacejobs.now/jobs/booz-allen/analytic-methodologist-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
-| **Booz Allen Hamilton** | [Analytic Methodologist](https://spacejobs.now/jobs/booz-allen/analytic-methodologist?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
+| **Amazon Leo** | [Data Engineer II, LEO GIS Geospatial Team](https://spacejobs.now/jobs/amazon-leo/data-engineer-ii-leo-gis-geospatial-team?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $132,100–$178,800/yr | US persons, green card included | Dec 30 |
 | **Universities Space Research Association** | [Postdoc Researcher, Science, Visiting](https://spacejobs.now/jobs/usra/postdoc-researcher-science-visiting?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $53,130–$79,695/yr | No citizenship limit stated | Dec 28 |
 | **Booz Allen Hamilton** | [MASINT Analyst, Senior](https://spacejobs.now/jobs/booz-allen/masint-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, OH | $77,500–$176,000/yr | US citizens only | Dec 28 |
 | **Leonardo DRS** | [Senior Principal Algorithm Software Systems Engineer-Target Tracking](https://spacejobs.now/jobs/leonardo-drs/senior-principal-algorithm-software-systems-engineer-target-tracking?utm_source=github&utm_medium=aerospace-engineering-list) | Cypress, CA | $150,452–$233,578/yr | US citizens only | Dec 27 |
@@ -169,7 +173,6 @@ description: "182 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Ma
 | **Observable Space** | [Computer Vision Engineer](https://spacejobs.now/jobs/observable-space/computer-vision-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $190,000–$230,000/yr | No citizenship limit stated | Aug 26 |
 | **SpaceX** | [Principal Optical Engineer (Starfall)](https://spacejobs.now/jobs/spacex/principal-optical-engineer-starfall?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $190,000–$285,000/yr | US persons, or an export license | Aug 26 |
 | **SpaceX** | [Sr. Optical Engineer (Starfall)](https://spacejobs.now/jobs/spacex/sr-optical-engineer-starfall?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Aug 26 |
-| **AST SpaceMobile** | [Fleet Scheduler Data Scientist](https://spacejobs.now/jobs/ast-spacemobile/fleet-scheduler-data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 25 |
 | **Space Kinetic** | [Senior Optics Engineer](https://spacejobs.now/jobs/space-kinetic/senior-optics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $150,000–$190,000/yr | US persons, or an export license | Aug 20 |
 | **Amazon Leo** | [Data Scientist, Automated Vehicle Testing](https://spacejobs.now/jobs/amazon-leo/data-scientist-automated-vehicle-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Aug 20 |
 | **AST SpaceMobile** | [Senior Data Scientist – Payload & SAT-RAN](https://spacejobs.now/jobs/ast-spacemobile/senior-data-scientist-payload-sat-ran?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 15 |

@@ -1,13 +1,13 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Utah"
-description: "88 open jobs at Northrop Grumman, Space Dynamics Laboratory, Karman Space & Defense, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "87 open jobs at Northrop Grumman, Space Dynamics Laboratory, Karman Space & Defense, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Utah
 
-**88 open jobs, most at Northrop Grumman, Space Dynamics Laboratory, Karman Space & Defense, L3Harris. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Utah](https://spacejobs.now/states/utah?utm_source=github&utm_medium=aerospace-engineering-list).
+**87 open jobs, most at Northrop Grumman, Space Dynamics Laboratory, Karman Space & Defense, L3Harris. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Utah](https://spacejobs.now/states/utah?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Manufacturing and technicians](../states/utah/manufacturing.md) (24), [Mechanical, structures and thermal](../states/utah/mechanical-structures.md) (18), [Quality and mission assurance](../states/utah/quality-safety.md) (13), [Systems, integration and test](../states/utah/systems-test.md) (12), [Avionics and electrical](../states/utah/avionics-electrical.md) (5), [Software, data and IT](../states/utah/ground-software.md) (5)
+**By specialty:** [Manufacturing and technicians](../states/utah/manufacturing.md) (23), [Mechanical, structures and thermal](../states/utah/mechanical-structures.md) (18), [Quality and mission assurance](../states/utah/quality-safety.md) (13), [Systems, integration and test](../states/utah/systems-test.md) (12), [Avionics and electrical](../states/utah/avionics-electrical.md) (5), [Software, data and IT](../states/utah/ground-software.md) (5)
 
 **By city:** [Corinne, UT](../cities/corinne-ut.md) (29), [North Logan, UT](../cities/north-logan-ut.md) (20), [Roy, UT](../cities/roy-ut.md) (11), [Salt Lake City, UT](../cities/salt-lake-city-ut.md) (9), [Clearfield, UT](../cities/clearfield-ut.md) (7), [Magna, UT](../cities/magna-ut.md) (6)
 
@@ -72,8 +72,8 @@ description: "88 open jobs at Northrop Grumman, Space Dynamics Laboratory, Karma
 | **Northrop Grumman** | [Principal/ Controls Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Magna, UT | $89,000–$109,000/yr | US citizens only | Nov 25 |
 | **Lockheed Martin** | [Stress Analyst - Clearance Required](https://spacejobs.now/jobs/lockheed-martin/stress-analyst-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Hill AFB, UT | $85,300–$158,300/yr | US citizens only | Nov 13 |
 | **Karman Space & Defense** | [Environmental Health and Safety Manager](https://spacejobs.now/jobs/karman-space-defense/environmental-health-and-safety-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, Utah |  | US persons, green card included | Nov 12 |
-| **Karman Space & Defense** | [CNC Machinist - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, Utah | $22.00–$28.00/hr | US persons, green card included | Nov 12 |
-| **Karman Space & Defense** | [CNC Machinist - 3rd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, Utah | $22.00–$28.00/hr | US persons, green card included | Nov 12 |
+| **Karman Space & Defense** | [CNC Machinist - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, Utah |  | US persons, green card included | Nov 12 |
+| **Karman Space & Defense** | [CNC Machinist - 3rd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, Utah |  | US persons, green card included | Nov 12 |
 | **Lockheed Martin** | [Systems Engineer III (Senior) - Secret clearance](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-iii-senior-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hill AFB, UT | $85,300–$158,300/yr | US citizens only | Nov 9 |
 | **Space Dynamics Laboratory** | [Electro-Optical Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/electro-optical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | North Logan, UT | $126,000–$200,000/yr | US citizens only | Nov 9 |
 | **Northrop Grumman** | [Firefighter 2](https://spacejobs.now/jobs/northrop-grumman/firefighter-2?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $44,400–$74,000/yr | Ask about citizenship | Nov 3 |
@@ -98,7 +98,6 @@ description: "88 open jobs at Northrop Grumman, Space Dynamics Laboratory, Karma
 | **Northrop Grumman** | [Principal/Tool Designer - Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/principal-tool-designer-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Clearfield, UT | $81,000–$99,100/yr | US citizens only | Oct 1 |
 | **Northrop Grumman** | [Aerospace Vehicle Equipment Lead Systems Engineer (T3/4) - 19883](https://spacejobs.now/jobs/northrop-grumman/aerospace-vehicle-equipment-lead-systems-engineer-t3-4-19883?utm_source=github&utm_medium=aerospace-engineering-list) | Roy, UT | $122,800–$184,200/yr | US citizens only | Oct 1 |
 | **Northrop Grumman** | [Milling Machine Machinist 2/3](https://spacejobs.now/jobs/northrop-grumman/milling-machine-machinist-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $52,700–$87,900/yr | US citizens only | Sep 30 |
-| **GE Aerospace** | [AIT Technician (1st Shift)](https://spacejobs.now/jobs/ge-aerospace/ait-technician-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | St. George, UT |  | US persons, green card included | Sep 30 |
 | **Northrop Grumman** | [Principal Engineer Energetics Manufacturing - Weekend shift](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-energetics-manufacturing-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT |  | US citizens only | Sep 29 |
 | **Northrop Grumman** | [Tool Engineer 2/3](https://spacejobs.now/jobs/northrop-grumman/tool-engineer-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Clearfield, UT | $79,300–$118,900/yr | Ask about citizenship | Sep 22 |
 | **Northrop Grumman** | [Non-Destructive Testing (NDT) Engineer 3](https://spacejobs.now/jobs/northrop-grumman/non-destructive-testing-ndt-engineer-3?utm_source=github&utm_medium=aerospace-engineering-list) | Clearfield, UT | $89,400–$134,200/yr | US citizens only | Sep 22 |

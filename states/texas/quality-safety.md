@@ -1,16 +1,25 @@
 ---
 title: "Quality and mission assurance jobs in Texas for people with experience"
-description: "82 open jobs at SpaceX, Barrios Technology, Firefly Aerospace, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
+description: "91 open jobs at SpaceX, Firefly Aerospace, Barrios Technology, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Texas for people with experience
 
-**82 open jobs, most at SpaceX, Barrios Technology, Firefly Aerospace, AST SpaceMobile. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**91 open jobs, most at SpaceX, Firefly Aerospace, Barrios Technology, AST SpaceMobile. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Firefly Aerospace** | [Quality Specialist III - CMM Programming](https://spacejobs.now/jobs/firefly-aerospace/quality-specialist-iii-cmm-programming?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Dec 31 |
+| **Firefly Aerospace** | [NDT Inspector II - Ultrasonic (UT)](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector-ii-ultrasonic-ut?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 31 |
+| **Firefly Aerospace** | [NDT Inspector II - Radiographic Testing (RT)](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector-ii-radiographic-testing-rt?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 31 |
+| **Firefly Aerospace** | [NDT Inspector II – Ground Support Equipment (GSE) / CWI-NDT](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector-ii-ground-support-equipment-gse-cwi-ndt?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  |  | Dec 31 |
+| **SpaceX** | [Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Sr. PCB Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/sr-pcb-reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Hardware Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/hardware-reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 30 |
+| **SpaceX** | [Sr. Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/sr-reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 30 |
+| **SpaceX** | [Metrology Specialist](https://spacejobs.now/jobs/spacex/metrology-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Dec 30 |
 | **SpaceX** | [Lead Environmental Engineer](https://spacejobs.now/jobs/spacex/lead-environmental-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 29 |
 | **Firefly Aerospace** | [NDT Inspector](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 29 |
 | **Firefly Aerospace** | [NDT Engineer](https://spacejobs.now/jobs/firefly-aerospace/ndt-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 29 |
@@ -38,6 +47,7 @@ description: "82 open jobs at SpaceX, Barrios Technology, Firefly Aerospace, AST
 | **CesiumAstro** | [Staff Reliability Engineer](https://spacejobs.now/jobs/cesiumastro/staff-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more |  | US persons, or an export license | Dec 2 |
 | **SpaceX** | [Global Supervisor, Law Enforcement Response Team](https://spacejobs.now/jobs/spacex/global-supervisor-law-enforcement-response-team?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Dec 1 |
 | **SpaceX** | [Supervisor, Hardware Reliability (Starlink)](https://spacejobs.now/jobs/spacex/supervisor-hardware-reliability-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 1 |
+| **SpaceX** | [Sr. Cyber Assurance Analyst - GRC / Third Party Risk Management (TPRM)](https://spacejobs.now/jobs/spacex/sr-cyber-assurance-analyst-grc-third-party-risk-management-tprm?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Nov 30 |
 | **SpaceX** | [Sr. Electrical Safety Engineer](https://spacejobs.now/jobs/spacex/sr-electrical-safety-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 25 |
 | **E-Space** | [Environmental and Safety Coordinator](https://spacejobs.now/jobs/e-space/environmental-and-safety-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Nov 25 |
 | **SpaceX** | [CMM Programmer (Tool & Die) - 2nd Shift](https://spacejobs.now/jobs/spacex/cmm-programmer-tool-die-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 24 |
@@ -70,7 +80,6 @@ description: "82 open jobs at SpaceX, Barrios Technology, Firefly Aerospace, AST
 | **Firefly Aerospace** | [Quality Engineer II Composites](https://spacejobs.now/jobs/firefly-aerospace/quality-engineer-ii-composites?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 19 |
 | **SpaceX** | [Supplier Quality Specialist (Starship)](https://spacejobs.now/jobs/spacex/supplier-quality-specialist-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 16 |
 | **SpaceX** | [Construction Safety Engineer](https://spacejobs.now/jobs/spacex/construction-safety-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Oct 7 |
-| **Firefly Aerospace** | [Quality Specialist III - CMM Programming](https://spacejobs.now/jobs/firefly-aerospace/quality-specialist-iii-cmm-programming?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 6 |
 | **SpaceX** | [Environmental Health & Safety Specialist](https://spacejobs.now/jobs/spacex/environmental-health-safety-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 2 |
 | **SpaceX** | [Operations Engineer, Environmental Health & Safety (Terafab)](https://spacejobs.now/jobs/spacex/operations-engineer-environmental-health-safety-terafab?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX |  | US persons, or an export license | Sep 28 |
 | **SpaceX** | [Environmental Health & Safety Engineer, Contractor Management](https://spacejobs.now/jobs/spacex/environmental-health-safety-engineer-contractor-management?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 3 more |  | US persons, or an export license | Sep 24 |

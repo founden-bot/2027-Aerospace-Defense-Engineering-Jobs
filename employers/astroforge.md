@@ -1,16 +1,17 @@
 ---
 title: "AstroForge: open jobs for engineers and technicians with experience"
-description: "11 open jobs at AstroForge and others, with stated pay and who may apply. Updated every day."
+description: "12 open jobs at AstroForge and others, with stated pay and who may apply. Updated every day."
 ---
 
 # AstroForge: open jobs for engineers and technicians with experience
 
-**11 open jobs, most at AstroForge. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/astroforge?utm_source=github&utm_medium=aerospace-engineering-list).
+**12 open jobs, most at AstroForge. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/astroforge?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **AstroForge** | [Spacecraft Operations Lead](https://spacejobs.now/jobs/astroforge/spacecraft-operations-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Seal Beach | $150,000–$167,000/yr |  | Dec 30 |
 | **AstroForge** | [Data Engineer](https://spacejobs.now/jobs/astroforge/data-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$175,000/yr | US persons, or an export license | Nov 17 |
 | **AstroForge** | [Data Scientist](https://spacejobs.now/jobs/astroforge/data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $145,000–$171,000/yr | US persons, or an export license | Nov 17 |
 | **AstroForge** | [GNC Engineer](https://spacejobs.now/jobs/astroforge/gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seal Beach | $130,000–$145,000/yr | US persons, or an export license | Nov 12 |

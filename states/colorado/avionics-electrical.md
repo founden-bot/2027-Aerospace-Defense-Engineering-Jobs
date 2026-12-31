@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical jobs in Colorado for people with experience"
-description: "142 open jobs at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro and others, with stated pay and who may apply. Updated every day."
+description: "141 open jobs at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Colorado for people with experience
 
-**142 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**141 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
@@ -22,7 +22,6 @@ description: "142 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Cesiu
 | **Lockheed Martin** | [Circuit Design Engineer IV](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 4 more | $135,700–$251,900/yr | No citizenship limit stated | Dec 17 |
 | **Lockheed Martin** | [Circuit Design Engineer II](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $91,200–$169,400/yr | US citizens only | Dec 16 |
 | **York Space Systems** | [FPGA Engineer](https://spacejobs.now/jobs/york-space-systems/fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $95,000–$135,000/yr | US citizens only | Dec 16 |
-| **CesiumAstro** | [Senior FPGA Verification Engineer](https://spacejobs.now/jobs/cesiumastro/senior-fpga-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO and 1 more | $133,000–$168,000/yr | US persons, or an export license | Dec 15 |
 | **Lockheed Martin** | [Circuit Design Engineer V](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-v?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $166,900–$309,900/yr | US citizens only | Dec 15 |
 | **Lockheed Martin** | [Circuit Design Engineer Sr (level III)](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-sr-level-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Dec 15 |
 | **Lockheed Martin** | [Senior Electrical System Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-electrical-system-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Dec 14 |

@@ -1,31 +1,26 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in New Mexico"
-description: "66 open jobs at Virgin Galactic, Peraton, Rocket Lab, Sierra Lobo and others, with stated pay and who may apply. Updated every day."
+description: "60 open jobs at Virgin Galactic, Peraton, Sierra Lobo, Omitron and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in New Mexico
 
-**66 open jobs, most at Virgin Galactic, Peraton, Rocket Lab, Sierra Lobo. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in New Mexico](https://spacejobs.now/states/new-mexico?utm_source=github&utm_medium=aerospace-engineering-list).
+**60 open jobs, most at Virgin Galactic, Peraton, Sierra Lobo, Omitron. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in New Mexico](https://spacejobs.now/states/new-mexico?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Systems, integration and test](../states/new-mexico/systems-test.md) (12), [Manufacturing and technicians](../states/new-mexico/manufacturing.md) (11), [Mechanical, structures and thermal](../states/new-mexico/mechanical-structures.md) (11), [Software, data and IT](../states/new-mexico/ground-software.md) (10), [Quality and mission assurance](../states/new-mexico/quality-safety.md) (7), [Launch and mission operations](../states/new-mexico/launch-mission-ops.md) (6)
+**By specialty:** [Systems, integration and test](../states/new-mexico/systems-test.md) (12), [Mechanical, structures and thermal](../states/new-mexico/mechanical-structures.md) (10), [Software, data and IT](../states/new-mexico/ground-software.md) (9), [Manufacturing and technicians](../states/new-mexico/manufacturing.md) (8), [Launch and mission operations](../states/new-mexico/launch-mission-ops.md) (6), [Quality and mission assurance](../states/new-mexico/quality-safety.md) (6)
 
-**By city:** [Albuquerque, NM](../cities/albuquerque-nm.md) (24), [Las Cruces, NM](../cities/las-cruces-nm.md) (19), [Truth or Consequences, NM](../cities/truth-or-consequences-nm.md) (19)
+**By city:** [Las Cruces, NM](../cities/las-cruces-nm.md) (19), [Truth or Consequences, NM](../cities/truth-or-consequences-nm.md) (19), [Albuquerque, NM](../cities/albuquerque-nm.md) (18)
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Rocket Lab** | [Senior Ops Support Technician](https://spacejobs.now/jobs/rocket-lab/senior-ops-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 30 |
 | **Parsons** | [Software Engineer](https://spacejobs.now/jobs/parsons/software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM | $74,800–$130,900/yr | US citizens only | Dec 28 |
 | **Parsons** | [Aerospace Spacecraft Operations Controller](https://spacejobs.now/jobs/parsons/aerospace-spacecraft-operations-controller?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM | $88,400–$154,700/yr | US citizens only | Dec 27 |
-| **National Radio Astronomy Observatory** | [Software Engineer II - III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/software-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 2 more | $87,000–$121,000/yr | No visa sponsorship | Dec 18 |
-| **Rocket Lab** | [Composite Technician I-Senior](https://spacejobs.now/jobs/rocket-lab/composite-technician-i-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 17 |
 | **BAE Systems** | [Principal Engineer – Space Vehicle](https://spacejobs.now/jobs/bae-systems-space/principal-engineer-space-vehicle?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM | $96,623–$164,259/yr | US citizens only | Dec 15 |
 | **Space Dynamics Laboratory** | [Mission Engineer - Spectrum Management & RF Coordination](https://spacejobs.now/jobs/space-dynamics-laboratory/mission-engineer-spectrum-management-rf-coordination?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 3 more | $123,000–$200,000/yr | US citizens only | Dec 12 |
-| **Rocket Lab** | [Quality Engineer II](https://spacejobs.now/jobs/rocket-lab/quality-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 1 more |  | US persons, or an export license | Dec 11 |
 | **National Radio Astronomy Observatory** | [Systems Engineer II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 3 more | $87,000–$121,000/yr | No visa sponsorship | Dec 11 |
 | **Sierra Lobo** | [Electrical Engineer, Facilities](https://spacejobs.now/jobs/sierra-lobo/electrical-engineer-facilities?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM |  | No citizenship limit stated | Dec 8 |
-| **Rocket Lab** | [Composites Engineer II](https://spacejobs.now/jobs/rocket-lab/composites-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Dec 3 |
 | **Peraton** | [Aerospace Engineer](https://spacejobs.now/jobs/peraton/aerospace-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM |  | US citizens only | Dec 2 |
 | **Virgin Galactic** | [Maintenance Controller I](https://spacejobs.now/jobs/virgin-galactic/maintenance-controller-i?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $69,550–$100,925/yr | US persons, or an export license | Dec 2 |
 | **Boeing** | [Senior Software Engineer – Ground Segment Software Lead](https://spacejobs.now/jobs/boeing/senior-software-engineer-ground-segment-software-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $198,050–$286,350/yr | US citizens only | Nov 25 |
@@ -35,7 +30,6 @@ description: "66 open jobs at Virgin Galactic, Peraton, Rocket Lab, Sierra Lobo 
 | **Omitron** | [Lead Systems Engineer](https://spacejobs.now/jobs/omitron/lead-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US citizens only | Nov 25 |
 | **Omitron** | [Cybersecurity Engineer/Information Assurance (IA) Specialist](https://spacejobs.now/jobs/omitron/cybersecurity-engineer-information-assurance-ia-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US citizens only | Nov 25 |
 | **Omitron** | [Cybersecurity Engineer](https://spacejobs.now/jobs/omitron/cybersecurity-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US citizens only | Nov 25 |
-| **Rocket Lab** | [Panel Program Engineer II](https://spacejobs.now/jobs/rocket-lab/panel-program-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Nov 24 |
 | **National Radio Astronomy Observatory** | [Electronics Engineer II-III, UPDATED](https://spacejobs.now/jobs/national-radio-astronomy-observatory/electronics-engineer-ii-iii-updated?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $87,000–$121,000/yr | No visa sponsorship | Nov 20 |
 | **Space Dynamics Laboratory** | [Senior-Level Multidisciplinary Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/senior-level-multidisciplinary-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $115,000–$180,000/yr | US citizens only | Nov 13 |
 | **Virgin Galactic** | [Sr. Director, Security](https://spacejobs.now/jobs/virgin-galactic/sr-director-security?utm_source=github&utm_medium=aerospace-engineering-list) | Las Cruces, NM | $154,900–$247,750/yr | US persons, or an export license | Nov 11 |

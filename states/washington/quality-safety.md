@@ -1,16 +1,18 @@
 ---
 title: "Quality and mission assurance jobs in Washington for people with experience"
-description: "44 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and others, with stated pay and who may apply. Updated every day."
+description: "46 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Washington for people with experience
 
-**44 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Stoke Space. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**46 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Stoke Space. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Process Safety Engineer, Satellites](https://spacejobs.now/jobs/spacex/process-safety-engineer-satellites?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $105,000–$130,000/yr | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Hardware Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/hardware-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA and 1 more |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Reliability Technician](https://spacejobs.now/jobs/spacex/reliability-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $22.00–$26.50/hr | US persons, or an export license | Dec 28 |
 | **Rocketdyne** | [Associate Quality Analyst (Documentation)](https://spacejobs.now/jobs/rocketdyne/associate-quality-analyst-documentation?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $70,000–$95,000/yr | No citizenship limit stated | Dec 23 |
 | **Amazon Leo** | [Sr. Supplier Quality Engineer, Amazon Leo Supplier Quality Assurance](https://spacejobs.now/jobs/amazon-leo/sr-supplier-quality-engineer-amazon-leo-supplier-quality-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Dec 23 |

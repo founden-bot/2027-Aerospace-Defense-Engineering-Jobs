@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal jobs in Maryland for people with experience"
-description: "21 open jobs at Northrop Grumman, Quantum Space, Lockheed Martin, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
+description: "20 open jobs at Northrop Grumman, Quantum Space, Lockheed Martin, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in Maryland for people with experience
 
-**21 open jobs, most at Northrop Grumman, Quantum Space, Lockheed Martin, AST SpaceMobile. Updated Dec 31, 2026.** [All of Maryland](../maryland.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**20 open jobs, most at Northrop Grumman, Quantum Space, Lockheed Martin, AST SpaceMobile. Updated Dec 31, 2026.** [All of Maryland](../maryland.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 
@@ -29,6 +29,5 @@ description: "21 open jobs at Northrop Grumman, Quantum Space, Lockheed Martin, 
 | **AST SpaceMobile** | [Mechanisms Engineer](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Oct 27 |
 | **Lockheed Martin** | [Senior Thermal Analyst](https://spacejobs.now/jobs/lockheed-martin/senior-thermal-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Severn, MD | $118,000–$219,100/yr | US citizens only | Oct 7 |
 | **Northrop Grumman** | [Principal or Senior Principal Mechanical Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-or-senior-principal-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Annapolis, MD | $98,800–$148,300/yr | US citizens only | Oct 5 |
-| **Rocket Lab** | [Mechanical Engineer II](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Silver Spring, MD and 1 more | $87,000–$126,000/yr | US persons, or an export license | Sep 28 |
 | **Johns Hopkins APL** | [Space Science Instrumentation – Senior Opto-Mechanical Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/space-science-instrumentation-senior-opto-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $105,000/yr | US citizens only | Sep 24 |
 | **Intuitive Machines** | [Sr. Mechanisms Engineer - Surface Mobility](https://spacejobs.now/jobs/intuitive-machines/sr-mechanisms-engineer-surface-mobility?utm_source=github&utm_medium=aerospace-engineering-list) | Glen Burnie, MD | $85,000–$205,000/yr | Ask about citizenship | Sep 21 |

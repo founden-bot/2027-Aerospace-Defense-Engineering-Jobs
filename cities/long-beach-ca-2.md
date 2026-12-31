@@ -1,19 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Long Beach, CA, part 2"
-description: "496 open jobs at Relativity Space, Vast, Rocket Lab, True Anomaly and others, with stated pay and who may apply. Updated every day."
+description: "491 open jobs at Relativity Space, Vast, Rocket Lab, True Anomaly and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Long Beach, CA, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 306 to 496 of 496 | Part [1](long-beach-ca.md), 2
+[The whole list](../README.md) | Jobs 305 to 491 of 491 | Part [1](long-beach-ca.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **True Anomaly** | [Mechanical Spacecraft Technician (I–III)](https://spacejobs.now/jobs/true-anomaly/mechanical-spacecraft-technician-i-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $26.50–$36/hr | US persons, or an export license | Sep 26 |
-| **Relativity Space** | [Senior Laser Technical Specialist](https://spacejobs.now/jobs/relativity-space/senior-laser-technical-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $50.80–$76.20/hr | US persons, or an export license | Sep 25 |
-| **Relativity Space** | [Senior Controls Engineer, Optical Beam Pointing](https://spacejobs.now/jobs/relativity-space/senior-controls-engineer-optical-beam-pointing?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $148,000–$222,000/yr | US persons, or an export license | Sep 24 |
 | **Vast** | [Senior/Staff Avionics Systems Engineer](https://spacejobs.now/jobs/vast/senior-staff-avionics-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $137,000–$230,000/yr | US persons, or an export license | Sep 24 |
 | **Relativity Space** | [Supervisor, Tank Fabrication, Second Shift](https://spacejobs.now/jobs/relativity-space/supervisor-tank-fabrication-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $118,000–$178,000/yr | US persons, or an export license | Sep 23 |
 | **True Anomaly** | [Senior Electrical Engineer, FPGA Development](https://spacejobs.now/jobs/true-anomaly/senior-electrical-engineer-fpga-development?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $150,000–$220,000/yr | US citizens only | Sep 23 |
@@ -31,9 +28,9 @@ Updated Dec 31, 2026.
 | **Vast** | [Senior Manager, Avionics and Power Systems](https://spacejobs.now/jobs/vast/senior-manager-avionics-and-power-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $184,000–$261,000/yr | US persons, or an export license | Sep 16 |
 | **Relativity Space** | [Asset Maintenance Technician II, Second Shift](https://spacejobs.now/jobs/relativity-space/asset-maintenance-technician-ii-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$40.80/hr | US persons, or an export license | Sep 15 |
 | **Relativity Space** | [Senior Mission Design and Navigation Engineer](https://spacejobs.now/jobs/relativity-space/senior-mission-design-and-navigation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $148,000–$222,000/yr | US persons, or an export license | Sep 15 |
-| **Vast** | [Orbital Tube Welder](https://spacejobs.now/jobs/vast/orbital-tube-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$58.20/hr | US persons, or an export license | Sep 12 |
+| **Vast** | [2nd shift Orbital Tube Welder](https://spacejobs.now/jobs/vast/2nd-shift-orbital-tube-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$58.20/hr | US persons, or an export license | Sep 12 |
 | **Vast** | [Senior Linux Systems Administrator](https://spacejobs.now/jobs/vast/senior-linux-systems-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $120,000–$170,000/yr | US persons, or an export license | Sep 11 |
-| **Vast** | [2nd shift Production Technician](https://spacejobs.now/jobs/vast/2nd-shift-production-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $22.87–$56.92/hr | US persons, or an export license | Sep 11 |
+| **Vast** | [2nd shift Test Technician](https://spacejobs.now/jobs/vast/2nd-shift-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $22.87–$56.92/hr | US persons, or an export license | Sep 11 |
 | **Vast** | [Avionics System Test Engineer](https://spacejobs.now/jobs/vast/avionics-system-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $121,100–$156,800/yr | US persons, or an export license | Sep 11 |
 | **Relativity Space** | [Manufacturing Test Engineer II, Vehicle Integration](https://spacejobs.now/jobs/relativity-space/manufacturing-test-engineer-ii-vehicle-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $109,000–$163,000/yr | US persons, or an export license | Sep 10 |
 | **Rocket Lab** | [Supplier Quality Engineer (I, II, Senior I, Senior II) - Harnessing](https://spacejobs.now/jobs/rocket-lab/supplier-quality-engineer-i-ii-senior-i-senior-ii-harnessing?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $70,000–$228,500/yr | US persons, or an export license | Sep 10 |
@@ -126,7 +123,6 @@ Updated Dec 31, 2026.
 | **Vast** | [Avionics Design Reliability Engineer](https://spacejobs.now/jobs/vast/avionics-design-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $188,000–$267,000/yr | US persons, or an export license | Jul 6 |
 | **Relativity Space** | [Additive Manufacturing Engineer II, PBF](https://spacejobs.now/jobs/relativity-space/additive-manufacturing-engineer-ii-pbf?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Jul 2 |
 | **Relativity Space** | [Supervisor, Integration Technicians, Weekend Shift](https://spacejobs.now/jobs/relativity-space/supervisor-integration-technicians-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $118,000–$178,000/yr | US persons, or an export license | Jul 2 |
-| **Relativity Space** | [Supervisor, Machine Shop, Second Shift](https://spacejobs.now/jobs/relativity-space/supervisor-machine-shop-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,000–$168,000/yr | US persons, or an export license | Jul 1 |
 | **Vast** | [Staff Thermal Engineer](https://spacejobs.now/jobs/vast/staff-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $120,000–$286,000/yr | US persons, or an export license | Jun 17 |
 | **Rocket Lab** | [Turbomachinery Engineer II](https://spacejobs.now/jobs/rocket-lab/turbomachinery-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $95,200–$139,005/yr | US persons, or an export license | Jun 17 |
 | **True Anomaly** | [Lead, Facilities Development Planning, Production](https://spacejobs.now/jobs/true-anomaly/lead-facilities-development-planning-production?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $150,000–$240,000/yr | US persons, or an export license | Jun 17 |

@@ -1,16 +1,17 @@
 ---
 title: "Lockheed Martin: open jobs for engineers and technicians with experience, part 2"
-description: "579 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "580 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Lockheed Martin: open jobs for engineers and technicians with experience, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 314 to 579 of 579 | Part [1](lockheed-martin.md), 2
+[The whole list](../README.md) | Jobs 314 to 580 of 580 | Part [1](lockheed-martin.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lockheed Martin** | [Systems Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $118,000–$219,100/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Electronics Engineer III, Avionics Testing](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-avionics-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Circuit Design Engineer III, Avionics](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iii-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $110,300–$227,600/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Technician - Calibration Sr - N2](https://spacejobs.now/jobs/lockheed-martin/technician-calibration-sr-n2?utm_source=github&utm_medium=aerospace-engineering-list) | MS | $41,900–$77,700/yr | US citizens only | Nov 5 |

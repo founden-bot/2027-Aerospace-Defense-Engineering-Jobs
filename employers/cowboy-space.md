@@ -1,11 +1,11 @@
 ---
 title: "Cowboy Space: open jobs for engineers and technicians with experience"
-description: "51 open jobs at Cowboy Space and others, with stated pay and who may apply. Updated every day."
+description: "50 open jobs at Cowboy Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Cowboy Space: open jobs for engineers and technicians with experience
 
-**51 open jobs, most at Cowboy Space. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cowboy-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**50 open jobs, most at Cowboy Space. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cowboy-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -59,6 +59,5 @@ description: "51 open jobs at Cowboy Space and others, with stated pay and who m
 | **Cowboy Space** | [Mechanisms Engineer - Vehicle](https://spacejobs.now/jobs/cowboy-space/mechanisms-engineer-vehicle?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $150,000–$180,000/yr | US persons, green card included | Oct 30 |
 | **Cowboy Space** | [Lead Configurator / Integrator](https://spacejobs.now/jobs/cowboy-space/lead-configurator-integrator?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $160,000–$225,000/yr | US persons, or an export license | Oct 30 |
 | **Cowboy Space** | [Head of Primary Structures](https://spacejobs.now/jobs/cowboy-space/head-of-primary-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $195,000–$235,000/yr | US persons, or an export license | Oct 30 |
-| **Cowboy Space** | [GPU System Reliability Engineer Lead](https://spacejobs.now/jobs/cowboy-space/gpu-system-reliability-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | San Carlos, California | $150,000–$225,000/yr | US persons, or an export license | Oct 30 |
 | **Cowboy Space** | [Flight Software Engineer](https://spacejobs.now/jobs/cowboy-space/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $200,000–$250,000/yr | US persons, or an export license | Oct 30 |
 | **Cowboy Space** | [Controls Software Engineer, Pointing & Tracking](https://spacejobs.now/jobs/cowboy-space/controls-software-engineer-pointing-tracking?utm_source=github&utm_medium=aerospace-engineering-list) | San Carlos, California | $170,000–$192,000/yr | US persons, or an export license | Oct 30 |

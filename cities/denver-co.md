@@ -1,18 +1,19 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Denver, CO"
-description: "130 open jobs at True Anomaly, Quindar, Lockheed Martin, Muon Space and others, with stated pay and who may apply. Updated every day."
+description: "129 open jobs at True Anomaly, Quindar, Muon Space, EnduroSat and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Denver, CO
 
-**130 open jobs, most at True Anomaly, Quindar, Lockheed Martin, Muon Space. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**129 open jobs, most at True Anomaly, Quindar, Muon Space, EnduroSat. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$250,000/yr | US persons, or an export license | Dec 30 |
+| **True Anomaly** | [Mechanical Engineer, Missile Defense III](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $110,000–$165,000/yr | US persons, or an export license | Dec 30 |
 | **EnduroSat** | [Systems Engineer, AI&T](https://spacejobs.now/jobs/endurosat/systems-engineer-ai-t?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $120,000–$150,000/yr | US persons, green card included | Dec 27 |
-| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 7 more | $70,500–$163,700/yr | No citizenship limit stated | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 8 more | $85,300–$198,000/yr | No citizenship limit stated | Dec 23 |
 | **True Anomaly** | [Staff Security Architect, Mission Software Products](https://spacejobs.now/jobs/true-anomaly/staff-security-architect-mission-software-products?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $170,000–$250,000/yr | US citizens only | Dec 22 |
 | **Quindar** | [Sr Backend Software Engineer, Command & Control (Python)](https://spacejobs.now/jobs/quindar/sr-backend-software-engineer-command-control-python?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 4 more | $155,000–$190,000/yr | US persons, or an export license | Dec 22 |
@@ -123,11 +124,9 @@ description: "130 open jobs at True Anomaly, Quindar, Lockheed Martin, Muon Spac
 | **True Anomaly** | [Machine Learning Engineer (II-III), Space Agentic AI](https://spacejobs.now/jobs/true-anomaly/machine-learning-engineer-ii-iii-space-agentic-ai?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $125,000–$220,000/yr | US persons, or an export license | May 15 |
 | **True Anomaly** | [Propulsion Engineer (II - III)](https://spacejobs.now/jobs/true-anomaly/propulsion-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $100,000–$190,000/yr | US persons, or an export license | Apr 29 |
 | **True Anomaly** | [Harness Engineer II-III](https://spacejobs.now/jobs/true-anomaly/harness-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $90,000–$165,000/yr | US citizens only | Apr 21 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$250,000/yr | US persons, or an export license | Apr 16 |
 | **True Anomaly** | [Senior Embedded Security Engineer](https://spacejobs.now/jobs/true-anomaly/senior-embedded-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $170,000–$255,000/yr | US citizens only | Apr 14 |
 | **True Anomaly** | [GNC Engineer, Missile Defense](https://spacejobs.now/jobs/true-anomaly/gnc-engineer-missile-defense?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $115,000–$300,000/yr | US citizens only | Apr 8 |
 | **True Anomaly** | [Senior Manager, Infrastructure Engineering](https://spacejobs.now/jobs/true-anomaly/senior-manager-infrastructure-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $220,000–$320,000/yr | US citizens only | Apr 4 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense III](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $110,000–$165,000/yr | US persons, or an export license | Mar 27 |
 | **True Anomaly** | [Engineering Manager, Mechanisms](https://spacejobs.now/jobs/true-anomaly/engineering-manager-mechanisms?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $155,000–$230,000/yr | US citizens only | Mar 27 |
 | **True Anomaly** | [Staff Electrical Engineer, Systems](https://spacejobs.now/jobs/true-anomaly/staff-electrical-engineer-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $175,000–$255,000/yr | US citizens only | Mar 27 |
 | **True Anomaly** | [Mechanisms Engineer (III or Senior), Motor Control](https://spacejobs.now/jobs/true-anomaly/mechanisms-engineer-iii-or-senior-motor-control?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $115,000–$220,000/yr | US citizens only | Mar 26 |

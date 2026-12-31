@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Lanham, MD"
-description: "28 open jobs at AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
+description: "27 open jobs at AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Lanham, MD
 
-**28 open jobs, most at AST SpaceMobile. Updated Dec 31, 2026.** [All of Maryland](../states/maryland.md).
+**27 open jobs, most at AST SpaceMobile. Updated Dec 31, 2026.** [All of Maryland](../states/maryland.md).
 
 [The whole list](../README.md)
 
@@ -23,7 +23,6 @@ description: "28 open jobs at AST SpaceMobile and others, with stated pay and wh
 | **AST SpaceMobile** | [RAN Wireless NOC Engineer](https://spacejobs.now/jobs/ast-spacemobile/ran-wireless-noc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Sep 23 |
 | **AST SpaceMobile** | [Payload Operations Engineer](https://spacejobs.now/jobs/ast-spacemobile/payload-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland and 1 more |  | US persons, green card included | Sep 22 |
 | **AST SpaceMobile** | [GW Antenna Engineer](https://spacejobs.now/jobs/ast-spacemobile/gw-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Sep 21 |
-| **AST SpaceMobile** | [Fleet Scheduler Data Scientist](https://spacejobs.now/jobs/ast-spacemobile/fleet-scheduler-data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 25 |
 | **AST SpaceMobile** | [Principal FSW Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-fsw-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 24 |
 | **AST SpaceMobile** | [Senior NTN Service Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-ntn-service-validation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 21 |
 | **AST SpaceMobile** | [Automation Developer - Service Enablement](https://spacejobs.now/jobs/ast-spacemobile/automation-developer-service-enablement?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 21 |

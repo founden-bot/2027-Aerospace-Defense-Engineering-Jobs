@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Austin, TX"
-description: "55 open jobs at CesiumAstro, Amazon Leo, SpaceX, York Space Systems and others, with stated pay and who may apply. Updated every day."
+description: "58 open jobs at CesiumAstro, Amazon Leo, SpaceX, York Space Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Austin, TX
 
-**55 open jobs, most at CesiumAstro, Amazon Leo, SpaceX, York Space Systems. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
+**58 open jobs, most at CesiumAstro, Amazon Leo, SpaceX, York Space Systems. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
@@ -39,12 +39,15 @@ description: "55 open jobs at CesiumAstro, Amazon Leo, SpaceX, York Space System
 | **Amazon Leo** | [Satellite Design Verification Engineer](https://spacejobs.now/jobs/amazon-leo/satellite-design-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $153,600–$215,000/yr | US persons, green card included | Dec 2 |
 | **SpaceX** | [Global Supervisor, Law Enforcement Response Team](https://spacejobs.now/jobs/spacex/global-supervisor-law-enforcement-response-team?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Dec 1 |
 | **CesiumAstro** | [Senior Web Developer](https://spacejobs.now/jobs/cesiumastro/senior-web-developer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Dec 1 |
+| **SpaceX** | [Sr. Cyber Assurance Analyst - GRC / Third Party Risk Management (TPRM)](https://spacejobs.now/jobs/spacex/sr-cyber-assurance-analyst-grc-third-party-risk-management-tprm?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Nov 30 |
+| **Amazon Leo** | [Sr. Software Dev Engineer, Amazon Leo Customer Terminal Software](https://spacejobs.now/jobs/amazon-leo/sr-software-dev-engineer-amazon-leo-customer-terminal-software?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $168,100–$227,400/yr | US persons, green card included | Nov 6 |
 | **CesiumAstro** | [Senior Electrical Engineer – Satellite C&DH Subsystem - $10K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/senior-electrical-engineer-satellite-c-dh-subsystem-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 2 more |  | US persons, or an export license | Nov 3 |
 | **CesiumAstro** | [Staff Mission Assurance Engineer](https://spacejobs.now/jobs/cesiumastro/staff-mission-assurance-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Nov 3 |
 | **SpaceX** | [Sr. IC Package Design Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-ic-package-design-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more |  | US persons, or an export license | Oct 23 |
 | **Amazon Leo** | [Network Development Engineer, 5G NTN Network Integration and Test](https://spacejobs.now/jobs/amazon-leo/network-development-engineer-5g-ntn-network-integration-and-test?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $136,000–$184,000/yr | US persons, green card included | Oct 21 |
 | **CesiumAstro** | [Senior Staff Mechanical Engineer - $15K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/senior-staff-mechanical-engineer-15k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Oct 19 |
 | **CesiumAstro** | [Staff Power Electronics Engineer - $10K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/staff-power-electronics-engineer-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more |  | US persons, or an export license | Oct 19 |
+| **Amazon Leo** | [System Architecture Lead, Direct-to-Device](https://spacejobs.now/jobs/amazon-leo/system-architecture-lead-direct-to-device?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $151,200–$204,600/yr | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [RF Systems Engineering Lead, Direct-to-Device](https://spacejobs.now/jobs/amazon-leo/rf-systems-engineering-lead-direct-to-device?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $151,200–$204,600/yr | US persons, green card included | Oct 16 |
 | **CesiumAstro** | [CNC Machinist (2nd Shift)](https://spacejobs.now/jobs/cesiumastro/cnc-machinist-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Oct 9 |
 | **CesiumAstro** | [Wire Harness Design Engineer II](https://spacejobs.now/jobs/cesiumastro/wire-harness-design-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Oct 9 |

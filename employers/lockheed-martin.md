@@ -1,17 +1,18 @@
 ---
 title: "Lockheed Martin: open jobs for engineers and technicians with experience"
-description: "579 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "580 open jobs at Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Lockheed Martin: open jobs for engineers and technicians with experience
 
-**579 open jobs, most at Lockheed Martin. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=aerospace-engineering-list).
+**580 open jobs, most at Lockheed Martin. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=aerospace-engineering-list).
 
-[The whole list](../README.md) | Jobs 1 to 313 of 579 | Part 1, [2](lockheed-martin-2.md)
+[The whole list](../README.md) | Jobs 1 to 313 of 580 | Part 1, [2](lockheed-martin-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 7 more | $70,500–$163,700/yr | No citizenship limit stated | Dec 23 |
+| **Lockheed Martin** | [Senior Orion Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-orion-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr |  | Dec 30 |
+| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 8 more | $70,500–$163,700/yr | US citizens only | Dec 30 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | US citizens only | Dec 23 |
 | **Lockheed Martin** | [Senior Battery Engineer III](https://spacejobs.now/jobs/lockheed-martin/senior-battery-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $95,900–$178,100/yr | US citizens only | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 8 more | $85,300–$198,000/yr | No citizenship limit stated | Dec 23 |
@@ -323,4 +324,3 @@ description: "579 open jobs at Lockheed Martin and others, with stated pay and w
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $118,000–$219,100/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Senior](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 5 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-staff-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | US citizens only | Nov 5 |
-| **Lockheed Martin** | [Systems Engineer Staff (Level IV)](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff-level-iv?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $118,000–$219,100/yr | US citizens only | Nov 5 |

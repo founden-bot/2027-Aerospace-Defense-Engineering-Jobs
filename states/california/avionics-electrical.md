@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical jobs in California for people with experience"
-description: "293 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and others, with stated pay and who may apply. Updated every day."
+description: "289 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in California for people with experience
 
-**293 open jobs, most at SpaceX, Astranis, Amazon Leo, CesiumAstro. Updated Dec 31, 2026.** [All of California](../california.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**289 open jobs, most at SpaceX, Astranis, Amazon Leo, CesiumAstro. Updated Dec 31, 2026.** [All of California](../california.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
@@ -18,7 +18,6 @@ description: "293 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and oth
 | **SpaceX** | [Electrical Engineer (Facilities)](https://spacejobs.now/jobs/spacex/electrical-engineer-facilities?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 1 more |  | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Automation & Controls Engineer (Facilities)](https://spacejobs.now/jobs/spacex/automation-controls-engineer-facilities?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $110,000–$130,000/yr | US persons, or an export license | Dec 28 |
 | **Boeing** | [Satellite Electrical Power and Harness Systems Engineer (Associate)](https://spacejobs.now/jobs/boeing/satellite-electrical-power-and-harness-systems-engineer-associate?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $98,600–$133,400/yr | US citizens only | Dec 28 |
-| **Varda Space Industries** | [Senior Automation & Controls Engineer, Electrical](https://spacejobs.now/jobs/varda/senior-automation-controls-engineer-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$179,314/yr | US persons, green card included | Dec 26 |
 | **CesiumAstro** | [Staff Electrical Engineer](https://spacejobs.now/jobs/cesiumastro/staff-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more |  | US persons, or an export license | Dec 23 |
 | **Amazon Leo** | [FPGA Engineer, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/fpga-engineer-amazon-leo-for-government?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $153,600–$215,000/yr | US citizens only | Dec 23 |
 | **K2 Space** | [FPGA Engineer](https://spacejobs.now/jobs/k2-space/fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $125,000–$160,000/yr | US persons, or an export license | Dec 22 |
@@ -117,7 +116,6 @@ description: "293 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and oth
 | **Voyager Technologies** | [FPGA Engineering Manager](https://spacejobs.now/jobs/voyager/fpga-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $200,000–$265,000/yr | US citizens only | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronics Engineer II (Advanced Electronics Systems and Technologies / 345C)](https://spacejobs.now/jobs/jpl/electronics-engineer-ii-advanced-electronics-systems-and-technologies-345c?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $115,544–$138,008/yr | Most nationalities | Nov 5 |
 | **Vast** | [ECAD/Electronics Librarian](https://spacejobs.now/jobs/vast/ecad-electronics-librarian?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $101,000–$190,000/yr | US persons, or an export license | Nov 4 |
-| **Vast** | [Electrical Engineer, Avionics](https://spacejobs.now/jobs/vast/electrical-engineer-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,000–$195,000/yr | US persons, or an export license | Nov 4 |
 | **SpaceX** | [Sr. Avionics Systems Engineer (Special Programs) - Top Secret Clearance](https://spacejobs.now/jobs/spacex/sr-avionics-systems-engineer-special-programs-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$230,000/yr | US citizens only | Nov 3 |
 | **SpaceX** | [Sr. Avionics Systems Engineer (Special Programs)](https://spacejobs.now/jobs/spacex/sr-avionics-systems-engineer-special-programs?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$230,000/yr | US citizens only | Nov 3 |
 | **Vast** | [Senior Avionics Engineer, Lunar](https://spacejobs.now/jobs/vast/senior-avionics-engineer-lunar?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $147,000–$209,000/yr | US persons, or an export license | Nov 3 |
@@ -170,7 +168,6 @@ description: "293 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and oth
 | **Relativity Space** | [Senior Avionics Hardware Engineer, RF](https://spacejobs.now/jobs/relativity-space/senior-avionics-hardware-engineer-rf?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $148,000–$222,000/yr | US persons, or an export license | Oct 12 |
 | **Vast** | [Mechanical Engineering, Avionics](https://spacejobs.now/jobs/vast/mechanical-engineering-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$122,220/yr | US persons, or an export license | Oct 12 |
 | **SpaceX** | [Sr. ASIC Design Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-asic-design-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 3 more |  | US persons, or an export license | Oct 10 |
-| **Terran Orbital** | [Sr. PCB Design Engineer](https://spacejobs.now/jobs/terran-orbital/sr-pcb-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $130,000–$180,000/yr | US persons, green card included | Oct 9 |
 | **Varda Space Industries** | [Avionics Hardware Development Engineer](https://spacejobs.now/jobs/varda/avionics-hardware-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $131,494–$168,024/yr | US persons, green card included | Oct 7 |
 | **Amazon Leo** | [ASIC Design Verification Engineer](https://spacejobs.now/jobs/amazon-leo/asic-design-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $153,600–$215,000/yr | US persons, green card included | Oct 7 |
 | **Astranis** | [Power Electronics Engineering Manager](https://spacejobs.now/jobs/astranis/power-electronics-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $160,000–$215,000/yr | US persons, green card included | Oct 6 |
@@ -240,7 +237,6 @@ description: "293 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and oth
 | **Logos Space** | [Senior FPGA/ASIC Modem Engineer](https://spacejobs.now/jobs/logos-space/senior-fpga-asic-modem-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA and 1 more | $220,000–$280,000/yr | Ask about citizenship | Jul 20 |
 | **SpaceX** | [Harness Engineering Specialist (Starshield)](https://spacejobs.now/jobs/spacex/harness-engineering-specialist-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $33.00–$39.00/hr | US persons, or an export license | Jul 16 |
 | **SpaceX** | [Sr. RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/sr-rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$205,000/yr | US persons, or an export license | Jul 14 |
-| **SpaceX** | [RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $105,000–$122,500/yr | US persons, or an export license | Jul 14 |
 | **SpaceX** | [Sr. Hardware Design Engineer - Electrical, Satellites Payload (Starlink)](https://spacejobs.now/jobs/spacex/sr-hardware-design-engineer-electrical-satellites-payload-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $150,000–$245,000/yr | US persons, or an export license | Jul 10 |
 | **SpaceX** | [Sr. Electrical Design Engineer, Satellites Payload (Starlink)](https://spacejobs.now/jobs/spacex/sr-electrical-design-engineer-satellites-payload-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $150,000–$245,000/yr | US persons, or an export license | Jul 10 |
 | **SpaceX** | [Sr. SI/PI Engineer - Serdes, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/sr-si-pi-engineer-serdes-satellites-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $115,000–$155,000/yr | US persons, or an export license | Jul 10 |

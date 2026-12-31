@@ -1,22 +1,21 @@
 ---
 title: "Launch and mission operations jobs in California for people with experience"
-description: "80 open jobs at SpaceX, Northrop Grumman, K2 Space, Apex and others, with stated pay and who may apply. Updated every day."
+description: "79 open jobs at SpaceX, Northrop Grumman, K2 Space, Apex and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Launch and mission operations jobs in California for people with experience
 
-**80 open jobs, most at SpaceX, Northrop Grumman, K2 Space, Apex. Updated Dec 31, 2026.** [All of California](../california.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**79 open jobs, most at SpaceX, Northrop Grumman, K2 Space, Apex. Updated Dec 31, 2026.** [All of California](../california.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Varda Space Industries** | [Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](https://spacejobs.now/jobs/varda/spacecraft-mission-operations-and-autonomy-engineer-re-entry-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $109,148–$139,466/yr | US persons, green card included | Dec 30 |
+| **Varda Space Industries** | [Senior Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](https://spacejobs.now/jobs/varda/senior-spacecraft-mission-operations-and-autonomy-engineer-re-entry-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$179,314/yr | US persons, green card included | Dec 30 |
 | **Muon Space** | [Ground Segment Operations Engineer](https://spacejobs.now/jobs/muon-space/ground-segment-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA and 1 more | $147,000–$172,000/yr | US persons, or an export license | Dec 29 |
 | **Parsons** | [Launch Operations Engineer](https://spacejobs.now/jobs/parsons/launch-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $88,400–$154,700/yr | US citizens only | Dec 27 |
 | **Booz Allen Hamilton** | [Future Operations Planner](https://spacejobs.now/jobs/booz-allen/future-operations-planner?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 27 |
-| **Varda Space Industries** | [Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles](https://spacejobs.now/jobs/varda/mission-operations-and-autonomy-engineer-spacecraft-re-entry-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $109,148–$139,466/yr | US persons, green card included | Dec 26 |
-| **Varda Space Industries** | [Senior Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles](https://spacejobs.now/jobs/varda/senior-mission-operations-and-autonomy-engineer-spacecraft-re-entry-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$179,314/yr | US persons, green card included | Dec 26 |
-| **Rocket Lab** | [Head of Spacecraft Operations](https://spacejobs.now/jobs/rocket-lab/head-of-spacecraft-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $180,000–$230,000/yr | US persons, or an export license | Dec 23 |
 | **Millennium Space Systems** | [Mission Operations Systems Engineer](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $99,000–$215,000/yr | US citizens only | Dec 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer II](https://spacejobs.now/jobs/jpl/systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $118,872–$143,000/yr | Most nationalities | Dec 17 |
 | **Loft Orbital** | [Customer Delivery Engineer](https://spacejobs.now/jobs/loft-orbital/customer-delivery-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA and 1 more |  | No citizenship limit stated | Dec 16 |

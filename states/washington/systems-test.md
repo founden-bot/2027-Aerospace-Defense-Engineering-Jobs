@@ -1,17 +1,18 @@
 ---
 title: "Systems, integration and test jobs in Washington for people with experience"
-description: "99 open jobs at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "98 open jobs at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Washington for people with experience
 
-**99 open jobs, most at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**98 open jobs, most at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **SpaceX** | [Sr. Design Verification Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-design-verification-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA and 3 more |  | US persons, or an export license | Dec 29 |
+| **Kymeta** | [Debug Test Engineer](https://spacejobs.now/jobs/kymeta/debug-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $38.46–$64.90/hr |  | Dec 29 |
 | **SpaceX** | [Integration & Test Specialist (Starlink Enterprise Products)](https://spacejobs.now/jobs/spacex/integration-test-specialist-starlink-enterprise-products?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $34.00–$40.00/hr | US persons, or an export license | Dec 28 |
 | **K2 Space** | [Senior Serdes Characterization & Post-Silicon Validation Engineer](https://spacejobs.now/jobs/k2-space/senior-serdes-characterization-post-silicon-validation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $170,000–$250,000/yr | US persons, or an export license | Dec 24 |
 | **K2 Space** | [Senior RF/mmWave Post-Silicon Validation Engineer](https://spacejobs.now/jobs/k2-space/senior-rf-mmwave-post-silicon-validation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $170,000–$250,000/yr | US persons, or an export license | Dec 24 |
@@ -60,7 +61,6 @@ description: "99 open jobs at Amazon Leo, Stoke Space, Karman Space & Defense, S
 | **Amazon Leo** | [EMC/EMI Engineer - Antenna, Hardware Development](https://spacejobs.now/jobs/amazon-leo/emc-emi-engineer-antenna-hardware-development?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Nov 13 |
 | **Karman Space & Defense** | [Electrical Test Engineer II](https://spacejobs.now/jobs/karman-space-defense/electrical-test-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $105,000–$130,000/yr | US persons, green card included | Nov 12 |
 | **Zeno Power** | [Chief Engineer - Space](https://spacejobs.now/jobs/zeno-power/chief-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $195,000–$245,000/yr | US persons, green card included | Nov 9 |
-| **Agile Space Industries** | [Senior Systems Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-systems-engineer-i-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA and 2 more | $116,000–$160,000/yr | No citizenship limit stated | Nov 9 |
 | **Amazon Leo** | [Senior Manufacturing Test Engineer, Amazon Leo OISL](https://spacejobs.now/jobs/amazon-leo/senior-manufacturing-test-engineer-amazon-leo-oisl?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | No citizenship limit stated | Nov 2 |
 | **Cowboy Space** | [Test Engineer](https://spacejobs.now/jobs/cowboy-space/test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $130,000–$190,000/yr | US persons, or an export license | Oct 30 |
 | **Cowboy Space** | [Lead Configurator / Integrator](https://spacejobs.now/jobs/cowboy-space/lead-configurator-integrator?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $160,000–$225,000/yr | US persons, or an export license | Oct 30 |
@@ -103,7 +103,6 @@ description: "99 open jobs at Amazon Leo, Stoke Space, Karman Space & Defense, S
 | **Amazon Leo** | [Senior Systems Engineer, Satellite Avionics](https://spacejobs.now/jobs/amazon-leo/senior-systems-engineer-satellite-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $151,200–$204,600/yr | US persons, green card included | Jul 16 |
 | **SpaceX** | [Optical Test Engineer (Integration & Test)](https://spacejobs.now/jobs/spacex/optical-test-engineer-integration-test?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $100,000–$117,500/yr | US persons, or an export license | Jun 25 |
 | **Amazon Leo** | [Sr. Optical Engineer](https://spacejobs.now/jobs/amazon-leo/sr-optical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Jun 25 |
-| **SpaceX** | [Software Engineer, Hardware Test & Automation (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-hardware-test-automation-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$145,000/yr | US persons, or an export license | May 27 |
 | **BlackSky** | [Principal Engineer, Spacecraft Test Development](https://spacejobs.now/jobs/blacksky/principal-engineer-spacecraft-test-development?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, WA | $200,000–$230,000/yr | US persons, or an export license | May 26 |
 | **Stoke Space** | [EMI/EMC Engineer - Electromagnetic Environmental Effects (E3)](https://spacejobs.now/jobs/stoke-space/emi-emc-engineer-electromagnetic-environmental-effects-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $129,150–$327,810/yr | US persons, green card included | Apr 29 |
 | **Stoke Space** | [Test Ops Manager - Nova Stage 1 & 2](https://spacejobs.now/jobs/stoke-space/test-ops-manager-nova-stage-1-2?utm_source=github&utm_medium=aerospace-engineering-list) | Moses Lake, Washington | $129,150–$252,105/yr | US persons, green card included | Apr 17 |

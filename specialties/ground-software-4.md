@@ -1,16 +1,18 @@
 ---
 title: "Software, data and IT jobs for people with experience, part 4"
-description: "1,303 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "1,304 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs for people with experience, part 4
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 909 to 1,214 of 1,303 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), 4, [5](ground-software-5.md)
+[The whole list](../README.md) | Jobs 910 to 1,215 of 1,304 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), 4, [5](ground-software-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **York Space Systems** | [Information Systems Security Manager - Security](https://spacejobs.now/jobs/york-space-systems/information-systems-security-manager-security?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $130,000–$165,000/yr | US citizens only | Oct 8 |
+| **York Space Systems** | [Ground Software Engineer Senior - Security Clearance; Field-Based) - Grand Forks](https://spacejobs.now/jobs/york-space-systems/ground-software-engineer-senior-security-clearance-field-based-grand-forks?utm_source=github&utm_medium=aerospace-engineering-list) | Grand Forks AFB, ND |  | US citizens only | Oct 8 |
 | **York Space Systems** | [Software Engineering Manager - Simulation](https://spacejobs.now/jobs/york-space-systems/software-engineering-manager-simulation?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO and 1 more | $175,000–$245,000/yr | US persons, green card included | Oct 8 |
 | **Northrop Grumman** | [Software Engineering Lead - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/software-engineering-lead-level-3-or-4-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $114,000–$171,000/yr | US citizens only | Oct 8 |
 | **Lockheed Martin** | [Software Configuration Analyst Sr - Level 3 (Secret)](https://spacejobs.now/jobs/lockheed-martin/software-configuration-analyst-sr-level-3-secret?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 2 more | $95,900–$178,100/yr | US citizens only | Oct 7 |
@@ -38,7 +40,6 @@ Updated Dec 31, 2026.
 | **True Anomaly** | [Senior Software Engineer, Digital Engineering](https://spacejobs.now/jobs/true-anomaly/senior-software-engineer-digital-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $155,000–$215,000/yr | US citizens only | Oct 6 |
 | **True Anomaly** | [Senior Manager, Digital Engineering](https://spacejobs.now/jobs/true-anomaly/senior-manager-digital-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $175,000–$255,000/yr | US citizens only | Oct 6 |
 | **Lockheed Martin** | [Software Systems Architect Manager - Space Protection Programs](https://spacejobs.now/jobs/lockheed-martin/software-systems-architect-manager-space-protection-programs?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $166,900–$309,900/yr | US citizens only | Oct 6 |
-| **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS Clearance](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Oct 6 |
 | **Lockheed Martin** | [Systems Administration Stf - E4](https://spacejobs.now/jobs/lockheed-martin/systems-administration-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO and 1 more | $118,000–$219,100/yr | US citizens only | Oct 5 |
 | **SpaceX** | [Sr. Cybersecurity Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-cybersecurity-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $170,000–$265,000/yr | US citizens only | Oct 5 |
 | **Peraton** | [Mid-level Full Stack Software Engineer - SATCOM](https://spacejobs.now/jobs/peraton/mid-level-full-stack-software-engineer-satcom?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Oct 5 |
@@ -153,7 +154,6 @@ Updated Dec 31, 2026.
 | **Vast** | [Senior Linux Systems Administrator](https://spacejobs.now/jobs/vast/senior-linux-systems-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $120,000–$170,000/yr | US persons, or an export license | Sep 11 |
 | **SpaceX** | [Data Engineer, Ground Network Engineering (Gateway)](https://spacejobs.now/jobs/spacex/data-engineer-ground-network-engineering-gateway?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Sep 11 |
 | **SpaceX** | [Video & Voice Systems Administrator](https://spacejobs.now/jobs/spacex/video-voice-systems-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Sep 10 |
-| **SpaceX** | [Sr. Network Edge Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-network-edge-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $165,000–$270,000/yr | US persons, or an export license | Sep 10 |
 | **SpaceX** | [Network Engineer (Starlink)](https://spacejobs.now/jobs/spacex/network-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Sep 10 |
 | **SpaceX** | [Security Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/security-software-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC and 1 more | $130,000–$160,000/yr | US citizens only | Sep 10 |
 | **Amazon Leo** | [Software Development Engineer II, Amazon Leo Commerce, Amazon Leo Commerce](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ii-amazon-leo-commerce-amazon-leo-commerce?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Sep 10 |
@@ -294,7 +294,7 @@ Updated Dec 31, 2026.
 | **Northwood Space** | [Identity & Endpoint Security Engineer](https://spacejobs.now/jobs/northwood-space/identity-endpoint-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $120,000–$190,000/yr | US citizens only | Jul 24 |
 | **SpaceX** | [Full Stack Software Engineer, Application Software](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-application-software?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN and 1 more |  | US persons, or an export license | Jul 24 |
 | **K2 Space** | [Senior Site Reliability Engineer](https://spacejobs.now/jobs/k2-space/senior-site-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$180,000/yr | US persons, or an export license | Jul 23 |
-| **Tomorrow.io** | [Senior DevOps Engineer](https://spacejobs.now/jobs/tomorrow-io/senior-devops-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, District of Columbia | $160,000–$180,000/yr | US persons, or an export license | Jul 22 |
+| **Tomorrow.io** | [Senior DevOps Engineer](https://spacejobs.now/jobs/tomorrow-io/senior-devops-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Remote (United States) | $160,000–$180,000/yr | US persons, or an export license | Jul 22 |
 | **AST SpaceMobile** | [Sr. Capabilities Developer - Defense Programs](https://spacejobs.now/jobs/ast-spacemobile/sr-capabilities-developer-defense-programs?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | US citizens only | Jul 21 |
 | **AST SpaceMobile** | [Embedded Software Engineer](https://spacejobs.now/jobs/ast-spacemobile/embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | US citizens only | Jul 21 |
 | **Viasat** | [Engineer – Test Data Architecture](https://spacejobs.now/jobs/viasat/engineer-test-data-architecture?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $141,500–$224,000/yr | No citizenship limit stated | Jul 21 |

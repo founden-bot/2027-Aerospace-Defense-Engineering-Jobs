@@ -1,17 +1,18 @@
 ---
 title: "RF, antennas and satellite communications jobs in California for people with experience"
-description: "133 open jobs at Amazon Leo, SpaceX, K2 Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "133 open jobs at SpaceX, Amazon Leo, K2 Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs in California for people with experience
 
-**133 open jobs, most at Amazon Leo, SpaceX, K2 Space, Rocket Lab. Updated Dec 31, 2026.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**133 open jobs, most at SpaceX, Amazon Leo, K2 Space, Rocket Lab. Updated Dec 31, 2026.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Relativity Space** | [Sr Avionics RF Test Systems Engineer](https://spacejobs.now/jobs/relativity-space/sr-avionics-rf-test-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $148,000–$222,000/yr | US persons, or an export license | Dec 29 |
+| **SpaceX** | [RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA and 1 more | $105,000–$122,500/yr | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Sr. Network Edge Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-network-edge-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more | $165,000–$280,000/yr | US persons, or an export license | Dec 30 |
 | **SpaceX** | [Sr. RFIC Design Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/sr-rfic-design-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 2 more | $185,000–$280,000/yr | US persons, or an export license | Dec 23 |
 | **SpaceX** | [RFIC Design Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/rfic-design-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 2 more | $135,000–$165,000/yr | US persons, or an export license | Dec 22 |
 | **TrustPoint** | [Principal GNSS System Architect](https://spacejobs.now/jobs/trustpoint/principal-gnss-system-architect?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco Bay area, CA and 1 more |  | US persons, green card included | Dec 21 |
@@ -56,7 +57,6 @@ description: "133 open jobs at Amazon Leo, SpaceX, K2 Space, Rocket Lab and othe
 | **Impulse Space** | [Software Defined Radio Engineer](https://spacejobs.now/jobs/impulse-space/software-defined-radio-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $130,000–$210,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [RF Test Engineer](https://spacejobs.now/jobs/impulse-space/rf-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $105,000–$130,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [RF Systems Engineer (All levels)](https://spacejobs.now/jobs/impulse-space/rf-systems-engineer-all-levels?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $115,000–$200,000/yr | US persons, or an export license | Oct 30 |
-| **Impulse Space** | [Lead Antenna Engineer](https://spacejobs.now/jobs/impulse-space/lead-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $180,000–$220,000/yr | US persons, or an export license | Oct 30 |
 | **Viasat** | [RF Engineer, Frequency Synthesis](https://spacejobs.now/jobs/viasat/rf-engineer-frequency-synthesis?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $141,500–$224,000/yr | No citizenship limit stated | Oct 30 |
 | **Cowboy Space** | [Optical Engineer, Communications](https://spacejobs.now/jobs/cowboy-space/optical-engineer-communications?utm_source=github&utm_medium=aerospace-engineering-list) | San Carlos, California | $165,000–$220,000/yr | US persons, or an export license | Oct 30 |
 | **Northrop Grumman** | [Principal/Sr. Principal RF Microwave Design Engineer (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-rf-microwave-design-engineer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $114,000–$171,000/yr | US citizens only | Oct 30 |

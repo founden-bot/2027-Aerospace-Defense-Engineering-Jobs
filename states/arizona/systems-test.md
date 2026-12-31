@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test jobs in Arizona for people with experience"
-description: "50 open jobs at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "49 open jobs at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Arizona for people with experience
 
-**50 open jobs, most at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab. Updated Dec 31, 2026.** [All of Arizona](../arizona.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**49 open jobs, most at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab. Updated Dec 31, 2026.** [All of Arizona](../arizona.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
@@ -39,7 +39,6 @@ description: "50 open jobs at Northrop Grumman, General Dynamics Mission Systems
 | **Rocket Lab** | [Lead Systems Engineer](https://spacejobs.now/jobs/rocket-lab/lead-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ |  | US persons, or an export license | Dec 1 |
 | **Northrop Grumman** | [Systems Engineer - Level 3 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-3-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $101,500–$152,500/yr | US citizens only | Dec 1 |
 | **Viasat** | [EMI / TEMPEST Test Technician](https://spacejobs.now/jobs/viasat/emi-tempest-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $27.88–$44.23/hr | US citizens only | Nov 18 |
-| **Qwaltec** | [Solutions Architect](https://spacejobs.now/jobs/qwaltec/solutions-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more |  | US citizens only | Nov 16 |
 | **General Dynamics Mission Systems** | [Space Force - Enterprise Services System Engineer](https://spacejobs.now/jobs/general-dynamics-mission-systems/space-force-enterprise-services-system-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Scottsdale, AZ | $124,397–$166,298/yr | US citizens only | Nov 13 |
 | **Northrop Grumman** | [EMI/C Systems Engineer - Level 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/emi-c-systems-engineer-level-3-or-4-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ and 1 more | $98,400–$171,000/yr | US citizens only | Nov 5 |
 | **Northrop Grumman** | [EMI/C Systems Engineer - Level 2 (AHT)](https://spacejobs.now/jobs/northrop-grumman/emi-c-systems-engineer-level-2-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ | $79,300–$118,900/yr | US citizens only | Nov 5 |

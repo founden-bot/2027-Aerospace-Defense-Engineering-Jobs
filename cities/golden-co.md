@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Golden, CO"
-description: "58 open jobs at Lunar Outpost, Loft Orbital, Rendezvous Robotics, Tomorrow.io and others, with stated pay and who may apply. Updated every day."
+description: "57 open jobs at Lunar Outpost, Loft Orbital, Rendezvous Robotics, PlanetiQ and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Golden, CO
 
-**58 open jobs, most at Lunar Outpost, Loft Orbital, Rendezvous Robotics, Tomorrow.io. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**57 open jobs, most at Lunar Outpost, Loft Orbital, Rendezvous Robotics, PlanetiQ. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
@@ -57,7 +57,6 @@ description: "58 open jobs at Lunar Outpost, Loft Orbital, Rendezvous Robotics, 
 | **Loft Orbital** | [Senior Electrical Engineer](https://spacejobs.now/jobs/loft-orbital/senior-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $150,000–$200,000/yr | No citizenship limit stated | Jul 13 |
 | **Lunar Outpost** | [Lead Software Engineer - Test](https://spacejobs.now/jobs/lunar-outpost/lead-software-engineer-test?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $140/hr | US persons, green card included | Jul 2 |
 | **Tomorrow.io** | [GNSS Payload Engineer](https://spacejobs.now/jobs/tomorrow-io/gnss-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $140,000–$160,000/yr | US persons, or an export license | Jul 1 |
-| **Tomorrow.io** | [Radar Engineer](https://spacejobs.now/jobs/tomorrow-io/radar-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $105,000–$125,000/yr | US persons, or an export license | Jun 30 |
 | **Rendezvous Robotics** | [Manufacturing Engineer](https://spacejobs.now/jobs/rendezvous-robotics/manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $85,000–$135,000/yr | US persons, green card included | Jun 23 |
 | **Rendezvous Robotics** | [GNC Engineer](https://spacejobs.now/jobs/rendezvous-robotics/gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $95,000–$170,000/yr | US persons, or an export license | Jun 23 |
 | **Rendezvous Robotics** | [Senior Perception Engineer](https://spacejobs.now/jobs/rendezvous-robotics/senior-perception-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $145,000–$190,000/yr | US persons, or an export license | Jun 23 |

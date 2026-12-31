@@ -1,11 +1,11 @@
 ---
 title: "Intuitive Machines: open jobs for engineers and technicians with experience"
-description: "53 open jobs at Intuitive Machines and others, with stated pay and who may apply. Updated every day."
+description: "52 open jobs at Intuitive Machines and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Intuitive Machines: open jobs for engineers and technicians with experience
 
-**53 open jobs, most at Intuitive Machines. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/intuitive-machines?utm_source=github&utm_medium=aerospace-engineering-list).
+**52 open jobs, most at Intuitive Machines. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/intuitive-machines?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -26,7 +26,6 @@ description: "53 open jobs at Intuitive Machines and others, with stated pay and
 | **Intuitive Machines** | [Avionics Technician](https://spacejobs.now/jobs/intuitive-machines/avionics-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 19 |
 | **Intuitive Machines** | [Avionics Testbed Technician](https://spacejobs.now/jobs/intuitive-machines/avionics-testbed-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 16 |
 | **Intuitive Machines** | [Simulation Software Engineer](https://spacejobs.now/jobs/intuitive-machines/simulation-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 16 |
-| **Intuitive Machines** | [Network Engineer (Cisco & Extreme / FISMA](https://spacejobs.now/jobs/intuitive-machines/network-engineer-cisco-extreme-fisma?utm_source=github&utm_medium=aerospace-engineering-list) | Greenbelt, MD | $110,000–$120,000/yr | Ask about citizenship | Nov 5 |
 | **Intuitive Machines** | [Mechanical Design Engineer](https://spacejobs.now/jobs/intuitive-machines/mechanical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 2 |
 | **Intuitive Machines** | [Additive Manufacturing Engineer](https://spacejobs.now/jobs/intuitive-machines/additive-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Oct 9 |
 | **Intuitive Machines** | [Mid Level Stress Analyst - Nebula](https://spacejobs.now/jobs/intuitive-machines/mid-level-stress-analyst-nebula?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Oct 8 |

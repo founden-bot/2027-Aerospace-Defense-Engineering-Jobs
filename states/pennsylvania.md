@@ -1,13 +1,13 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Pennsylvania"
-description: "122 open jobs at Lockheed Martin, Voyager Technologies, Frontgrade Technologies, Enjet Aero and others, with stated pay and who may apply. Updated every day."
+description: "120 open jobs at Lockheed Martin, Voyager Technologies, Frontgrade Technologies, Enjet Aero and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Pennsylvania
 
-**122 open jobs, most at Lockheed Martin, Voyager Technologies, Frontgrade Technologies, Enjet Aero. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Pennsylvania](https://spacejobs.now/states/pennsylvania?utm_source=github&utm_medium=aerospace-engineering-list).
+**120 open jobs, most at Lockheed Martin, Voyager Technologies, Frontgrade Technologies, Enjet Aero. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Pennsylvania](https://spacejobs.now/states/pennsylvania?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Software, data and IT](../states/pennsylvania/ground-software.md) (46), [Manufacturing and technicians](../states/pennsylvania/manufacturing.md) (19), [Systems, integration and test](../states/pennsylvania/systems-test.md) (18), [Mechanical, structures and thermal](../states/pennsylvania/mechanical-structures.md) (13), [Avionics and electrical](../states/pennsylvania/avionics-electrical.md) (10)
+**By specialty:** [Software, data and IT](../states/pennsylvania/ground-software.md) (46), [Systems, integration and test](../states/pennsylvania/systems-test.md) (18), [Manufacturing and technicians](../states/pennsylvania/manufacturing.md) (17), [Mechanical, structures and thermal](../states/pennsylvania/mechanical-structures.md) (13), [Avionics and electrical](../states/pennsylvania/avionics-electrical.md) (10)
 
 **By city:** [King of Prussia, PA](../cities/king-of-prussia-pa.md) (90), [Pittsburgh, PA](../cities/pittsburgh-pa.md) (23)
 
@@ -42,9 +42,7 @@ description: "122 open jobs at Lockheed Martin, Voyager Technologies, Frontgrade
 | **Lockheed Martin** | [Cyber Systems Security Engineering Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/cyber-systems-security-engineering-sr-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 1 more | $110,300–$204,900/yr | US citizens only | Dec 15 |
 | **Lockheed Martin** | [Dev Sec Engineering - Level 2](https://spacejobs.now/jobs/lockheed-martin/dev-sec-engineering-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA and 1 more | $91,200–$169,400/yr | US citizens only | Dec 14 |
 | **Lockheed Martin** | [Mechanical Engineer - Loads and Dynamics](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-loads-and-dynamics?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $79,300–$147,300/yr | US citizens only | Dec 14 |
-| **Agile Space Industries** | [Senior Additive Manufacturing Technician](https://spacejobs.now/jobs/agile-space-industries/senior-additive-manufacturing-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Mount Pleasant, PA | $28.50–$43/hr | No citizenship limit stated | Dec 11 |
 | **Lockheed Martin** | [Electro-Mechanical Test Technician - Level 2 (3rd Shift)](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-test-technician-level-2-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $47,100–$87,500/yr | US citizens only | Dec 11 |
-| **Agile Space Industries** | [Additive Manufacturing Technician II](https://spacejobs.now/jobs/agile-space-industries/additive-manufacturing-technician-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Mount Pleasant, PA | $25–$37.50/hr | No citizenship limit stated | Dec 11 |
 | **Lockheed Martin** | [Manufacturing Project Engineer - Level 2](https://spacejobs.now/jobs/lockheed-martin/manufacturing-project-engineer-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $79,300–$147,300/yr | US citizens only | Dec 11 |
 | **Voyager Technologies** | [Propulsion Engineer](https://spacejobs.now/jobs/voyager/propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pittsburgh, PA and 1 more |  | US persons, or an export license | Dec 9 |
 | **Voyager Technologies** | [Cloud Engineer](https://spacejobs.now/jobs/voyager/cloud-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pittsburgh, PA and 2 more | $150,000–$170,000/yr | US persons, green card included | Dec 7 |

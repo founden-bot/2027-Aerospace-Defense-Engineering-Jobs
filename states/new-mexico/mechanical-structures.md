@@ -1,17 +1,16 @@
 ---
 title: "Mechanical, structures and thermal jobs in New Mexico for people with experience"
-description: "11 open jobs at Virgin Galactic, National Radio Astronomy Observatory, Peraton, Redwire and others, with stated pay and who may apply. Updated every day."
+description: "10 open jobs at Virgin Galactic, National Radio Astronomy Observatory, Peraton, Redwire and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in New Mexico for people with experience
 
-**11 open jobs, most at Virgin Galactic, National Radio Astronomy Observatory, Peraton, Redwire. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**10 open jobs, most at Virgin Galactic, National Radio Astronomy Observatory, Peraton, Redwire. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Rocket Lab** | [Panel Program Engineer II](https://spacejobs.now/jobs/rocket-lab/panel-program-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM |  | US persons, or an export license | Nov 24 |
 | **X-Bow Systems** | [Mechanical Engineer (5+ years): Mechanical-Fluidic Systems](https://spacejobs.now/jobs/x-bow-systems/mechanical-engineer-5-years-mechanical-fluidic-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Socorro, NM |  | US citizens only | Nov 9 |
 | **National Radio Astronomy Observatory** | [Engineer Group Lead, VLA](https://spacejobs.now/jobs/national-radio-astronomy-observatory/engineer-group-lead-vla?utm_source=github&utm_medium=aerospace-engineering-list) | Socorro, NM and 1 more | $123,000–$153,000/yr | No visa sponsorship | Nov 6 |
 | **Virgin Galactic** | [Specialist Engineer, Stress](https://spacejobs.now/jobs/virgin-galactic/specialist-engineer-stress?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM and 1 more | $160,544–$244,948/yr | US persons, or an export license | Oct 30 |

@@ -1,16 +1,17 @@
 ---
 title: "Avionics and electrical jobs in Virginia for people with experience"
-description: "21 open jobs at Northrop Grumman, General Atomics, Elveo Mobile, HawkEye 360 and others, with stated pay and who may apply. Updated every day."
+description: "22 open jobs at Northrop Grumman, General Atomics, Elveo Mobile, Booz Allen Hamilton and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Virginia for people with experience
 
-**21 open jobs, most at Northrop Grumman, General Atomics, Elveo Mobile, HawkEye 360. Updated Dec 31, 2026.** [All of Virginia](../virginia.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**22 open jobs, most at Northrop Grumman, General Atomics, Elveo Mobile, Booz Allen Hamilton. Updated Dec 31, 2026.** [All of Virginia](../virginia.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Cryptography Engineer](https://spacejobs.now/jobs/booz-allen/cryptography-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $112,800–$257,000/yr | US citizens only | Dec 31 |
 | **General Atomics** | [Senior FPGA Engineer](https://spacejobs.now/jobs/general-atomics/senior-fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $118,500–$207,750/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Senior Electrical Engineer](https://spacejobs.now/jobs/general-atomics/senior-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $130,500–$228,375/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Electrical Engineering Manager, Space Systems](https://spacejobs.now/jobs/general-atomics/electrical-engineering-manager-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $158,000–$276,500/yr | US citizens only | Dec 27 |

@@ -1,11 +1,11 @@
 ---
 title: "AST SpaceMobile: open jobs for engineers and technicians with experience"
-description: "136 open jobs at AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
+description: "135 open jobs at AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
 ---
 
 # AST SpaceMobile: open jobs for engineers and technicians with experience
 
-**136 open jobs, most at AST SpaceMobile. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/ast-spacemobile?utm_source=github&utm_medium=aerospace-engineering-list).
+**135 open jobs, most at AST SpaceMobile. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/ast-spacemobile?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -71,7 +71,6 @@ description: "136 open jobs at AST SpaceMobile and others, with stated pay and w
 | **AST SpaceMobile** | [GW Antenna Engineer](https://spacejobs.now/jobs/ast-spacemobile/gw-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Sep 21 |
 | **AST SpaceMobile** | [Test Technician, Electrical and Electronics, 1st shift, Site 4](https://spacejobs.now/jobs/ast-spacemobile/test-technician-electrical-and-electronics-1st-shift-site-4?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Sep 3 |
 | **AST SpaceMobile** | [Production Manager](https://spacejobs.now/jobs/ast-spacemobile/production-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | Right to work needed | Sep 2 |
-| **AST SpaceMobile** | [Fleet Scheduler Data Scientist](https://spacejobs.now/jobs/ast-spacemobile/fleet-scheduler-data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 25 |
 | **AST SpaceMobile** | [Principal FSW Engineer](https://spacejobs.now/jobs/ast-spacemobile/principal-fsw-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 24 |
 | **AST SpaceMobile** | [Senior NTN Service Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/senior-ntn-service-validation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 21 |
 | **AST SpaceMobile** | [Automation Developer - Service Enablement](https://spacejobs.now/jobs/ast-spacemobile/automation-developer-service-enablement?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Aug 21 |

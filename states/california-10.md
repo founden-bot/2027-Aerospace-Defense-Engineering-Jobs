@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in California, part 10"
-description: "2,884 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "2,885 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in California, part 10
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 2,742 to 2,884 of 2,884 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), [9](california-9.md), 10
+[The whole list](../README.md) | Jobs 2,742 to 2,885 of 2,885 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), [9](california-9.md), 10
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Relativity Space** | [Director, Supplier Industrialization Engineering](https://spacejobs.now/jobs/relativity-space/director-supplier-industrialization-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $195,000–$293,000/yr | US persons, or an export license | Jan 2026 |
 | **Planet** | [Sr. Satcom Modem Engineer](https://spacejobs.now/jobs/planet/sr-satcom-modem-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $205,800–$257,200/yr | Ask about citizenship | Jan 2026 |
 | **Vast** | [Solar Array Engineer](https://spacejobs.now/jobs/vast/solar-array-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,000–$159,000/yr | US persons, or an export license | Jan 2026 |
 | **Astranis** | [Senior Mechatronics Test Engineer](https://spacejobs.now/jobs/astranis/senior-mechatronics-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$235,000/yr | US persons, green card included | Jan 2026 |

@@ -1,16 +1,17 @@
 ---
 title: "Software, data and IT jobs in Virginia for people with experience"
-description: "66 open jobs at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium and others, with stated pay and who may apply. Updated every day."
+description: "67 open jobs at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in Virginia for people with experience
 
-**66 open jobs, most at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium. Updated Dec 31, 2026.** [All of Virginia](../virginia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**67 open jobs, most at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium. Updated Dec 31, 2026.** [All of Virginia](../virginia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Omitron** | [Linux and Windows System Administrator](https://spacejobs.now/jobs/omitron/linux-and-windows-system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Alexandria, VA | $119,000–$149,000/yr |  | Dec 30 |
 | **Amazon Leo** | [Support Engineer, Amazon Leo Enterprise Customer Support](https://spacejobs.now/jobs/amazon-leo/support-engineer-amazon-leo-enterprise-customer-support?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia and 1 more |  | US persons, green card included | Dec 28 |
 | **Booz Allen Hamilton** | [Software Engineer](https://spacejobs.now/jobs/booz-allen/software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA and 1 more | $69,400–$158,000/yr | US citizens only | Dec 27 |
 | **Amazon Leo** | [Sr. BIE, Leo COSMIC, Leo Global Customer Operations](https://spacejobs.now/jobs/amazon-leo/sr-bie-leo-cosmic-leo-global-customer-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $130,400–$176,300/yr | US persons, green card included | Dec 21 |

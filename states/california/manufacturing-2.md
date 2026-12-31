@@ -1,16 +1,17 @@
 ---
 title: "Manufacturing and technicians jobs in California for people with experience, part 2"
-description: "544 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space and others, with stated pay and who may apply. Updated every day."
+description: "545 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in California for people with experience, part 2
 
 Updated Dec 31, 2026.
 
-[The whole list](../../README.md) | Jobs 307 to 544 of 544 | Part [1](manufacturing.md), 2
+[The whole list](../../README.md) | Jobs 307 to 545 of 545 | Part [1](manufacturing.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Relativity Space** | [Senior Manufacturing Engineer, Mechanical Fluids Assemblies](https://spacejobs.now/jobs/relativity-space/senior-manufacturing-engineer-mechanical-fluids-assemblies?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Oct 26 |
 | **Rocket Lab** | [Senior Manufacturing Engineer I - Assembly & Integration](https://spacejobs.now/jobs/rocket-lab/senior-manufacturing-engineer-i-assembly-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $115,000–$194,000/yr | US persons, or an export license | Oct 23 |
 | **Varda Space Industries** | [Senior Manufacturing Engineer (Propulsion)](https://spacejobs.now/jobs/varda/senior-manufacturing-engineer-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$202,703/yr | US persons, green card included | Oct 23 |
 | **SpaceX** | [CNC Machinist (Raptor) - Level 4/5](https://spacejobs.now/jobs/spacex/cnc-machinist-raptor-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $36.00–$43.00/hr | US persons, or an export license | Oct 23 |
@@ -103,10 +104,10 @@ Updated Dec 31, 2026.
 | **K2 Space** | [Principal Mechanisms Manufacturing Engineer](https://spacejobs.now/jobs/k2-space/principal-mechanisms-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | Sep 15 |
 | **K2 Space** | [Senior Mechanisms Manufacturing Engineer](https://spacejobs.now/jobs/k2-space/senior-mechanisms-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$170,000/yr | US persons, or an export license | Sep 15 |
 | **K2 Space** | [Mechanisms Manufacturing Engineer](https://spacejobs.now/jobs/k2-space/mechanisms-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$140,000/yr | US persons, or an export license | Sep 15 |
-| **Vast** | [Orbital Tube Welder](https://spacejobs.now/jobs/vast/orbital-tube-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$58.20/hr | US persons, or an export license | Sep 12 |
+| **Vast** | [2nd shift Orbital Tube Welder](https://spacejobs.now/jobs/vast/2nd-shift-orbital-tube-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27.20–$58.20/hr | US persons, or an export license | Sep 12 |
 | **Inversion Space** | [Avionics Wire Harness Technician II](https://spacejobs.now/jobs/inversion-space/avionics-wire-harness-technician-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $32–$47/hr | US citizens only | Sep 11 |
 | **SpaceX** | [Test Technician (Falcon)](https://spacejobs.now/jobs/spacex/test-technician-falcon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Sep 11 |
-| **Vast** | [2nd shift Production Technician](https://spacejobs.now/jobs/vast/2nd-shift-production-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $22.87–$56.92/hr | US persons, or an export license | Sep 11 |
+| **Vast** | [2nd shift Test Technician](https://spacejobs.now/jobs/vast/2nd-shift-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $22.87–$56.92/hr | US persons, or an export license | Sep 11 |
 | **SpaceX** | [Propulsion Technician (Raptor Printer Automation & Controls)](https://spacejobs.now/jobs/spacex/propulsion-technician-raptor-printer-automation-controls?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Sep 9 |
 | **Relativity Space** | [Weld Technical Specialist II](https://spacejobs.now/jobs/relativity-space/weld-technical-specialist-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $41.73–$62.60/hr | US persons, or an export license | Sep 9 |
 | **SpaceX** | [Industrial Gases Technician](https://spacejobs.now/jobs/spacex/industrial-gases-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Sep 9 |
@@ -124,6 +125,7 @@ Updated Dec 31, 2026.
 | **Amazon Leo** | [CNC Prototyping Engineer, Amazon Leo OISL](https://spacejobs.now/jobs/amazon-leo/cnc-prototyping-engineer-amazon-leo-oisl?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $122,600–$170,000/yr | US persons, green card included | Aug 28 |
 | **Muon Space** | [Director, Manufacturing Architecture](https://spacejobs.now/jobs/muon-space/director-manufacturing-architecture?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $261,000–$292,000/yr | US citizens only | Aug 27 |
 | **SpaceX** | [Avionics Development Technician](https://spacejobs.now/jobs/spacex/avionics-development-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $24.00–$31.00/hr | US persons, or an export license | Aug 26 |
+| **SpaceX** | [Manufacturing Engineer, Raptor Turbomachinery](https://spacejobs.now/jobs/spacex/manufacturing-engineer-raptor-turbomachinery?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $100,000–$130,000/yr | US persons, or an export license | Aug 26 |
 | **Vast** | [Supervisor, Avionics Manufacturing - Electro Mechanical](https://spacejobs.now/jobs/vast/supervisor-avionics-manufacturing-electro-mechanical?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $96,000–$137,000/yr | US persons, or an export license | Aug 25 |
 | **Relativity Space** | [Integration Technician II, Subassemblies, Second Shift](https://spacejobs.now/jobs/relativity-space/integration-technician-ii-subassemblies-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $28.27–$42.40/hr | US persons, or an export license | Aug 24 |
 | **Apex** | [Spacecraft Mechanisms Build Engineer](https://spacejobs.now/jobs/apex/spacecraft-mechanisms-build-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$190,000/yr | US persons, or an export license | Aug 24 |
@@ -180,7 +182,6 @@ Updated Dec 31, 2026.
 | **Relativity Space** | [Additive Manufacturing Engineer II, PBF](https://spacejobs.now/jobs/relativity-space/additive-manufacturing-engineer-ii-pbf?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $104,000–$156,000/yr | US persons, or an export license | Jul 2 |
 | **Relativity Space** | [Supervisor, Integration Technicians, Weekend Shift](https://spacejobs.now/jobs/relativity-space/supervisor-integration-technicians-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $118,000–$178,000/yr | US persons, or an export license | Jul 2 |
 | **SpaceX** | [Technical Trainer, CNC Machining (Starship Components)](https://spacejobs.now/jobs/spacex/technical-trainer-cnc-machining-starship-components?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $95,000–$120,000/yr | US persons, or an export license | Jul 1 |
-| **Relativity Space** | [Supervisor, Machine Shop, Second Shift](https://spacejobs.now/jobs/relativity-space/supervisor-machine-shop-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,000–$168,000/yr | US persons, or an export license | Jul 1 |
 | **LeoLabs** | [Manufacturing Technician (Independent Contractor)](https://spacejobs.now/jobs/leolabs/manufacturing-technician-independent-contractor?utm_source=github&utm_medium=aerospace-engineering-list) | Menlo Park, CA |  | Ask about citizenship | Jun 18 |
 | **LeoLabs** | [Solder / PCB Rework Technician (Independent Contractor)](https://spacejobs.now/jobs/leolabs/solder-pcb-rework-technician-independent-contractor?utm_source=github&utm_medium=aerospace-engineering-list) | Menlo Park, CA |  | Ask about citizenship | Jun 18 |
 | **SpaceX** | [Software Engineer, C++ (Raptor)](https://spacejobs.now/jobs/spacex/software-engineer-c-raptor?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $120,000–$145,000/yr | US persons, or an export license | Jun 18 |

@@ -1,17 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Boulder, CO"
-description: "124 open jobs at BAE Systems, SciTec, Lockheed Martin, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "125 open jobs at BAE Systems, SciTec, Lockheed Martin, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Boulder, CO
 
-**124 open jobs, most at BAE Systems, SciTec, Lockheed Martin, Impulse Space. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**125 open jobs, most at BAE Systems, SciTec, Lockheed Martin, Impulse Space. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado |  |  | Dec 29 |
+| **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $110,000–$157,000/yr |  | Dec 30 |
+| **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $164,000–$200,000/yr | US citizens only | Dec 29 |
 | **BAE Systems** | [Senior Principal Engineer – Fault Management Lead - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-fault-management-lead-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $130,355–$221,603/yr | US citizens only | Dec 28 |
 | **SciTec** | [Staff Integration & Test Engineer](https://spacejobs.now/jobs/scitec/staff-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $102,000–$124,000/yr | US citizens only | Dec 28 |
 | **Southwest Research Institute** | [Lead Engineer - Principal Engineer - Laser Development Engineer - Boulder, CO](https://spacejobs.now/jobs/southwest-research-institute/lead-engineer-principal-engineer-laser-development-engineer-boulder-co?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO |  | No citizenship limit stated | Dec 27 |

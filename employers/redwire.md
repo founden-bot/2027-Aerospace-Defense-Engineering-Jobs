@@ -1,18 +1,19 @@
 ---
 title: "Redwire: open jobs for engineers and technicians with experience"
-description: "44 open jobs at Redwire and others, with stated pay and who may apply. Updated every day."
+description: "46 open jobs at Redwire and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Redwire: open jobs for engineers and technicians with experience
 
-**44 open jobs, most at Redwire. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/redwire?utm_source=github&utm_medium=aerospace-engineering-list).
+**46 open jobs, most at Redwire. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/redwire?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Redwire** | [Contractor - Test Engineering Technician (Will Consider All Senior Levels) - Littleton, CO](https://spacejobs.now/jobs/redwire/contractor-test-engineering-technician-will-consider-all-senior-levels-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $28.00–$40.00/hr | US persons, or an export license | Dec 30 |
 | **Redwire** | [Contractor, Structural Engineer (Multi-Level) - Goleta, CA](https://spacejobs.now/jobs/redwire/contractor-structural-engineer-multi-level-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $55.00–$85.00/hr | US persons, or an export license | Dec 29 |
-| **Redwire** | [Quality Assurance Engineer (Engineer, Quality Control) - Littleton, CO](https://spacejobs.now/jobs/redwire/quality-assurance-engineer-engineer-quality-control-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $83,000–$115,000/yr |  | Dec 29 |
+| **Redwire** | [Quality Assurance Engineer (Engineer, Quality Control) - Littleton, CO](https://spacejobs.now/jobs/redwire/quality-assurance-engineer-engineer-quality-control-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $83,000–$115,000/yr | US persons, or an export license | Dec 29 |
 | **Redwire** | [Senior RF Engineer - Longmont, CO](https://spacejobs.now/jobs/redwire/senior-rf-engineer-longmont-co?utm_source=github&utm_medium=aerospace-engineering-list) | Longmont, CO | $112,000–$140,000/yr | US persons, or an export license | Dec 22 |
 | **Redwire** | [Staff Structural Engineer - Goleta, CA](https://spacejobs.now/jobs/redwire/staff-structural-engineer-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $147,000–$180,000/yr | US persons, or an export license | Dec 22 |
 | **Redwire** | [Contractor- Systems Engineer, Staff - Goleta, CA](https://spacejobs.now/jobs/redwire/contractor-systems-engineer-staff-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $62.00–$84.00/hr | US persons, or an export license | Dec 21 |
@@ -53,5 +54,6 @@ description: "44 open jobs at Redwire and others, with stated pay and who may ap
 | **Redwire** | [Modeling & Simulation Engineer - Digital Twins - Chantilly, VA](https://spacejobs.now/jobs/redwire/modeling-simulation-engineer-digital-twins-chantilly-va?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $85,000–$150,000/yr | US persons, or an export license | Sep 30 |
 | **Redwire** | [Staff Mechanical Engineer - Goleta, CA](https://spacejobs.now/jobs/redwire/staff-mechanical-engineer-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $135,000–$180,000/yr | US persons, or an export license | Sep 10 |
 | **Redwire** | [Contractor - Sr Quality Engineer (Quality Engineer, Senior) - Goleta, CA](https://spacejobs.now/jobs/redwire/contractor-sr-quality-engineer-quality-engineer-senior-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $52.00–$60.00/hr | US persons, or an export license | Aug 25 |
+| **Redwire** | [Advanced Programs Engineer, Staff (Mechanical Engineer, Staff) - Goleta, CA](https://spacejobs.now/jobs/redwire/advanced-programs-engineer-staff-mechanical-engineer-staff-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $135,000–$175,000/yr | US persons, or an export license | Aug 21 |
 | **Redwire** | [Senior Systems Engineer - Goleta, CA](https://spacejobs.now/jobs/redwire/senior-systems-engineer-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $110,000–$150,000/yr | US persons, or an export license | Aug 19 |
 | **Redwire** | [Contractor - Test Engineering Technician, Level II (Test Technician, 2) - Littleton, CO](https://spacejobs.now/jobs/redwire/contractor-test-engineering-technician-level-ii-test-technician-2-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $26.00–$34.00/hr | US persons, or an export license | Jul 6 |

@@ -1,11 +1,11 @@
 ---
 title: "Propulsion jobs in Washington for people with experience"
-description: "19 open jobs at Amazon Leo, Portal Space Systems, Cowboy Space, Rocketdyne and others, with stated pay and who may apply. Updated every day."
+description: "18 open jobs at Amazon Leo, Portal Space Systems, Cowboy Space, Rocketdyne and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Propulsion jobs in Washington for people with experience
 
-**19 open jobs, most at Amazon Leo, Portal Space Systems, Cowboy Space, Rocketdyne. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**18 open jobs, most at Amazon Leo, Portal Space Systems, Cowboy Space, Rocketdyne. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 
@@ -21,7 +21,6 @@ description: "19 open jobs at Amazon Leo, Portal Space Systems, Cowboy Space, Ro
 | **Cowboy Space** | [Senior Turbomachinery Design Engineer](https://spacejobs.now/jobs/cowboy-space/senior-turbomachinery-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $207,000–$264,500/yr | US persons, green card included | Dec 1 |
 | **Cowboy Space** | [Principal Turbomachinery Hydrodynamics Engineer](https://spacejobs.now/jobs/cowboy-space/principal-turbomachinery-hydrodynamics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $245,000–$313,000/yr | US persons, or an export license | Dec 1 |
 | **Stoke Space** | [Fluid Dynamics Analyst - Propulsion (Internal Flows)](https://spacejobs.now/jobs/stoke-space/fluid-dynamics-analyst-propulsion-internal-flows?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $129,150–$327,810/yr | US persons, green card included | Nov 18 |
-| **Agile Space Industries** | [Staff Propulsion Engineer](https://spacejobs.now/jobs/agile-space-industries/staff-propulsion-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA and 1 more | $144,000–$200,000/yr | No citizenship limit stated | Nov 9 |
 | **Amazon Leo** | [Sr Propulsion Electrical Engineer](https://spacejobs.now/jobs/amazon-leo/sr-propulsion-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Nov 2 |
 | **Portal Space Systems** | [Staff Propulsion Engineer (Test)](https://spacejobs.now/jobs/portal-space-systems/staff-propulsion-engineer-test?utm_source=github&utm_medium=aerospace-engineering-list) | Bothell, WA | $165,000–$215,000/yr | US persons, or an export license | Oct 30 |
 | **Amazon Leo** | [Electric Propulsion Engineer, Amazon Leo, GNC](https://spacejobs.now/jobs/amazon-leo/electric-propulsion-engineer-amazon-leo-gnc?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Oct 21 |

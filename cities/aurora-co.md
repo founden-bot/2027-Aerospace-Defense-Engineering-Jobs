@@ -1,16 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Aurora, CO"
-description: "52 open jobs at Northrop Grumman, RTX, Booz Allen Hamilton, SciTec and others, with stated pay and who may apply. Updated every day."
+description: "54 open jobs at Northrop Grumman, RTX, Booz Allen Hamilton, SciTec and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Aurora, CO
 
-**52 open jobs, most at Northrop Grumman, RTX, Booz Allen Hamilton, SciTec. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**54 open jobs, most at Northrop Grumman, RTX, Booz Allen Hamilton, SciTec. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Mid](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $69,400–$158,000/yr | US citizens only | Dec 31 |
+| **Booz Allen Hamilton** | [Full Stack Developer, Mid](https://spacejobs.now/jobs/booz-allen/full-stack-developer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $69,400–$158,000/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Solution Architect, Lead](https://spacejobs.now/jobs/booz-allen/solution-architect-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |

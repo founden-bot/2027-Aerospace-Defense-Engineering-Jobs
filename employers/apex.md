@@ -1,11 +1,11 @@
 ---
 title: "Apex: open jobs for engineers and technicians with experience"
-description: "89 open jobs at Apex and others, with stated pay and who may apply. Updated every day."
+description: "87 open jobs at Apex and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Apex: open jobs for engineers and technicians with experience
 
-**89 open jobs, most at Apex. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/apex?utm_source=github&utm_medium=aerospace-engineering-list).
+**87 open jobs, most at Apex. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/apex?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -14,13 +14,12 @@ description: "89 open jobs at Apex and others, with stated pay and who may apply
 | **Apex** | [Infrastructure Manager](https://spacejobs.now/jobs/apex/infrastructure-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $130,000–$170,000/yr | US persons, green card included | Dec 30 |
 | **Apex** | [Senior Software Engineer, Embedded](https://spacejobs.now/jobs/apex/senior-software-engineer-embedded?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA and 1 more | $205,000–$300,000/yr | US persons, green card included | Dec 16 |
 | **Apex** | [Senior Flight Software Engineer](https://spacejobs.now/jobs/apex/senior-flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA and 1 more | $205,000–$300,000/yr | US persons, green card included | Dec 16 |
-| **Apex** | [Senior Infrastructure Engineer](https://spacejobs.now/jobs/apex/senior-infrastructure-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $125,000–$180,000/yr | US citizens only | Dec 13 |
 | **Apex** | [Solar Array Production Manager](https://spacejobs.now/jobs/apex/solar-array-production-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $136,000–$187,000/yr | US persons, or an export license | Dec 11 |
 | **Apex** | [Mechanical Engineer, Sensors (Early)](https://spacejobs.now/jobs/apex/mechanical-engineer-sensors-early?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $90,000–$120,000/yr | US persons, green card included | Dec 11 |
 | **Apex** | [IT Support Analyst](https://spacejobs.now/jobs/apex/it-support-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $75,000–$95,000/yr | US persons, green card included | Dec 9 |
-| **Apex** | [Senior Information Technology Engineer](https://spacejobs.now/jobs/apex/senior-information-technology-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $125,000–$180,000/yr | US citizens only | Dec 1 |
 | **Apex** | [Site Design Engineer - Ground Systems](https://spacejobs.now/jobs/apex/site-design-engineer-ground-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $130,000–$170,000/yr | US persons, green card included | Dec 1 |
 | **Apex** | [Spacecraft Production Supervisor (2nd Shift)](https://spacejobs.now/jobs/apex/spacecraft-production-supervisor-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $108,000–$148,500/yr | US persons, or an export license | Nov 25 |
+| **Apex** | [Senior Information Technology & Cloud Engineer](https://spacejobs.now/jobs/apex/senior-information-technology-cloud-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $125,000–$200,000/yr | US citizens only | Nov 24 |
 | **Apex** | [Lead Mission Integration Engineer, Payload I&T](https://spacejobs.now/jobs/apex/lead-mission-integration-engineer-payload-i-t?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $180,000–$210,000/yr | US persons, green card included | Nov 24 |
 | **Apex** | [Spacecraft Environmental Test Technician](https://spacejobs.now/jobs/apex/spacecraft-environmental-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA |  | US persons, green card included | Nov 17 |
 | **Apex** | [Thermal Engineering Lead](https://spacejobs.now/jobs/apex/thermal-engineering-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$230,000/yr | US persons, green card included | Nov 17 |
@@ -55,7 +54,6 @@ description: "89 open jobs at Apex and others, with stated pay and who may apply
 | **Apex** | [Director of Cybersecurity](https://spacejobs.now/jobs/apex/director-of-cybersecurity?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $195,000–$270,000/yr | US persons, green card included | Oct 29 |
 | **Apex** | [Deployed Engineer](https://spacejobs.now/jobs/apex/deployed-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$160,000/yr | US persons, green card included | Oct 29 |
 | **Apex** | [Avionics Engineer](https://spacejobs.now/jobs/apex/avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $125,000–$155,000/yr | US persons, green card included | Oct 29 |
-| **Apex** | [Receiving Inspector](https://spacejobs.now/jobs/apex/receiving-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $28–$45/hr | US persons, green card included | Oct 27 |
 | **Apex** | [Mission Operations Engineer](https://spacejobs.now/jobs/apex/mission-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $110,000–$160,000/yr | US persons, green card included | Oct 26 |
 | **Apex** | [Director of Supplier Quality](https://spacejobs.now/jobs/apex/director-of-supplier-quality?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $190,000–$235,000/yr | US persons, green card included | Oct 20 |
 | **Apex** | [Staff Power Electronics Engineer](https://spacejobs.now/jobs/apex/staff-power-electronics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$215,000/yr | US persons, green card included | Oct 20 |

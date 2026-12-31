@@ -1,16 +1,18 @@
 ---
 title: "Systems, integration and test jobs in Colorado for people with experience"
-description: "275 open jobs at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "277 open jobs at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Colorado for people with experience
 
-**275 open jobs, most at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**277 open jobs, most at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lockheed Martin** | [Senior Orion Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-orion-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr |  | Dec 30 |
+| **Boeing** | [Satellite Systems Engineer (Senior)](https://spacejobs.now/jobs/boeing/satellite-systems-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever SFB, CO | $164,900–$223,100/yr |  | Dec 30 |
 | **BAE Systems** | [Senior Principal Engineer – Fault Management Lead - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-fault-management-lead-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $130,355–$221,603/yr | US citizens only | Dec 28 |
 | **SciTec** | [Staff Integration & Test Engineer](https://spacejobs.now/jobs/scitec/staff-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $102,000–$124,000/yr | US citizens only | Dec 28 |
 | **General Atomics** | [Space Mission Design Systems Engineer](https://spacejobs.now/jobs/general-atomics/space-mission-design-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $118,500–$207,750/yr | US citizens only | Dec 27 |

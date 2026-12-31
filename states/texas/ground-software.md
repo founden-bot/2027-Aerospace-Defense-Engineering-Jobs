@@ -1,16 +1,18 @@
 ---
 title: "Software, data and IT jobs in Texas for people with experience"
-description: "98 open jobs at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology and others, with stated pay and who may apply. Updated every day."
+description: "100 open jobs at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in Texas for people with experience
 
-**98 open jobs, most at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**100 open jobs, most at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Firefly Aerospace** | [DevOps Engineer II](https://spacejobs.now/jobs/firefly-aerospace/devops-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Sr. Software Engineer (Starlink Regulatory)](https://spacejobs.now/jobs/spacex/sr-software-engineer-starlink-regulatory?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Dec 30 |
 | **SpaceX** | [Data Center Technician](https://spacejobs.now/jobs/spacex/data-center-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Operations Systems and Controls Analyst](https://spacejobs.now/jobs/spacex/operations-systems-and-controls-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Sr. Network Security Engineer](https://spacejobs.now/jobs/spacex/sr-network-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 4 more |  | US persons, or an export license | Dec 28 |

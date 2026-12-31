@@ -1,13 +1,13 @@
 ---
 title: "Mechanical, structures and thermal jobs for people with experience, part 4"
-description: "934 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relativity Space and others, with stated pay and who may apply. Updated every day."
+description: "933 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relativity Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs for people with experience, part 4
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 931 to 934 of 934 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), [3](mechanical-structures-3.md), 4
+[The whole list](../README.md) | Jobs 930 to 933 of 933 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), [3](mechanical-structures-3.md), 4
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|

@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Pasadena, CA"
-description: "125 open jobs at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo and others, with stated pay and who may apply. Updated every day."
+description: "128 open jobs at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Pasadena, CA
 
-**125 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**128 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Rocket Lab, Bastion Technologies, Sierra Lobo. Updated Dec 31, 2026.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Senior Production Planning Manager I](https://spacejobs.now/jobs/rocket-lab/senior-production-planning-manager-i?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $95,000–$119,000/yr | US persons, or an export license | Dec 30 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Mechanical Engineer IV](https://spacejobs.now/jobs/jpl/mechanical-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $159,952–$190,632/yr | Most nationalities | Dec 24 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Environmental Development Technician III](https://spacejobs.now/jobs/jpl/environmental-development-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $88,608–$109,200/yr | Most nationalities | Dec 24 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Electronic Cable Technician](https://spacejobs.now/jobs/jpl/electronic-cable-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $60,736–$76,648/yr | Most nationalities | Dec 24 |
@@ -57,6 +58,7 @@ description: "125 open jobs at NASA Jet Propulsion Laboratory (JPL), Rocket Lab,
 | **NASA Jet Propulsion Laboratory (JPL)** | [Group Supervisor I/II (Optical Telecom Systems Group)](https://spacejobs.now/jobs/jpl/group-supervisor-i-ii-optical-telecom-systems-group?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $216,632–$273,000/yr | Most nationalities | Dec 4 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Mechanical Systems Engineer IV](https://spacejobs.now/jobs/jpl/mechanical-systems-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $170,144–$215,800/yr | Most nationalities | Dec 3 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Structural Dynamics Engineer IV](https://spacejobs.now/jobs/jpl/structural-dynamics-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $170,144–$215,800/yr | Most nationalities | Dec 3 |
+| **Rocket Lab** | [Quality Engineer II](https://spacejobs.now/jobs/rocket-lab/quality-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,000–$104,000/yr | US persons, or an export license | Dec 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Robotics Mechanical Engineer III: Machine-Ground Interaction Specialist](https://spacejobs.now/jobs/jpl/robotics-mechanical-engineer-iii-machine-ground-interaction-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $152,360–$189,280/yr | Most nationalities | Dec 2 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer II (EDL)](https://spacejobs.now/jobs/jpl/systems-engineer-ii-edl?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $118,872–$143,000/yr | Most nationalities | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [System Safety Engineer IV](https://spacejobs.now/jobs/jpl/system-safety-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $166,296–$197,704/yr | Ask about citizenship | Dec 1 |
@@ -131,6 +133,7 @@ description: "125 open jobs at NASA Jet Propulsion Laboratory (JPL), Rocket Lab,
 | **NASA Jet Propulsion Laboratory (JPL)** | [Power Electronics Engineer III](https://spacejobs.now/jobs/jpl/power-electronics-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $133,224–$158,704/yr | Ask about citizenship | Sep 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Earth Action](https://spacejobs.now/jobs/jpl/postdoc-earth-action?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Sep 10 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Lead Software Engineer- Uplink Systems](https://spacejobs.now/jobs/jpl/lead-software-engineer-uplink-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $170,872–$215,384/yr | Most nationalities | Sep 1 |
+| **Rocket Lab** | [Mechanical Engineer II](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $100,800–$126,000/yr | US persons, or an export license | Aug 21 |
 | **Rocket Lab** | [Senior Manufacturing Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-manufacturing-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $115,000–$144,000/yr | US persons, or an export license | Aug 19 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Millimeter-Wave Radar Systems, Remote Sensing, and Machine Learning](https://spacejobs.now/jobs/jpl/postdoc-millimeter-wave-radar-systems-remote-sensing-and-machine-learning?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Aug 14 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Software Quality Assurance Engineer III TS/SCI](https://spacejobs.now/jobs/jpl/software-quality-assurance-engineer-iii-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $126,672–$144,040/yr | US citizens only | Jul 23 |

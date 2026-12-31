@@ -1,18 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Colorado, part 4"
-description: "1,209 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major and others, with stated pay and who may apply. Updated every day."
+description: "1,204 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Colorado, part 4
 
 Updated Dec 31, 2026.
 
-[The whole list](../README.md) | Jobs 902 to 1,209 of 1,209 | Part [1](colorado.md), [2](colorado-2.md), [3](colorado-3.md), 4
+[The whole list](../README.md) | Jobs 903 to 1,204 of 1,204 | Part [1](colorado.md), [2](colorado-2.md), [3](colorado-3.md), 4
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [Electronics Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $145,100–$269,500/yr | US citizens only | Oct 5 |
-| **True Anomaly** | [Mechanisms Engineer II](https://spacejobs.now/jobs/true-anomaly/mechanisms-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $90,000–$135,000/yr | US persons, or an export license | Oct 5 |
 | **True Anomaly** | [Senior Motor Control Engineer](https://spacejobs.now/jobs/true-anomaly/senior-motor-control-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$200,000/yr | US citizens only | Oct 5 |
 | **Peraton** | [Mid-level Full Stack Software Engineer - SATCOM](https://spacejobs.now/jobs/peraton/mid-level-full-stack-software-engineer-satcom?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Oct 5 |
 | **SciTec** | [System Security Architect (Clearance Required)](https://spacejobs.now/jobs/scitec/system-security-architect-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $174,000–$219,000/yr | US citizens only | Oct 5 |
@@ -101,7 +99,6 @@ Updated Dec 31, 2026.
 | **Peraton** | [Cyber Operations/Offensive Cyber Planning](https://spacejobs.now/jobs/peraton/cyber-operations-offensive-cyber-planning?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Sep 16 |
 | **Ursa Major** | [Electromechanical Engineer II](https://spacejobs.now/jobs/ursa-major/electromechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Longmont, Colorado | $85,000–$105,000/yr | US citizens only | Sep 15 |
 | **Lockheed Martin** | [Spacecraft Integration & Test Manager](https://spacejobs.now/jobs/lockheed-martin/spacecraft-integration-test-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Sep 15 |
-| **Agile Space Industries** | [Manufacturing Engineer II](https://spacejobs.now/jobs/agile-space-industries/manufacturing-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Durango, CO | $84,000–$110,000/yr | No citizenship limit stated | Sep 15 |
 | **Ursa Major** | [Staff Design Engineer, Solid Rocket Motor Cases](https://spacejobs.now/jobs/ursa-major/staff-design-engineer-solid-rocket-motor-cases?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $143,360–$179,200/yr | US citizens only | Sep 14 |
 | **Loft Federal** | [Senior Electrical Systems Engineer](https://spacejobs.now/jobs/loft-federal/senior-electrical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arvada, Colorado | $131,750–$178,250/yr | US citizens only | Sep 14 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Senior Level 3](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-senior-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | Highlands Ranch, CO and 1 more | $95,900–$178,100/yr | US citizens only | Sep 14 |
@@ -245,7 +242,6 @@ Updated Dec 31, 2026.
 | **Katalyst Space Technologies** | [Mechanical Engineer II, Space Systems](https://spacejobs.now/jobs/katalyst-space/mechanical-engineer-ii-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $110,000–$140,000/yr | Ask about citizenship | Jun 30 |
 | **Katalyst Space Technologies** | [Principal Systems Engineer](https://spacejobs.now/jobs/katalyst-space/principal-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $140,000–$205,000/yr | Ask about citizenship | Jun 30 |
 | **Katalyst Space Technologies** | [Avionics Manager, Spacecraft](https://spacejobs.now/jobs/katalyst-space/avionics-manager-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $177,000–$217,000/yr | Ask about citizenship | Jun 30 |
-| **Tomorrow.io** | [Radar Engineer](https://spacejobs.now/jobs/tomorrow-io/radar-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $105,000–$125,000/yr | US persons, or an export license | Jun 30 |
 | **True Anomaly** | [Electrical Engineer (Principal), Power Systems](https://spacejobs.now/jobs/true-anomaly/electrical-engineer-principal-power-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $200,000–$310,000/yr | US persons, or an export license | Jun 29 |
 | **True Anomaly** | [Propulsion Development Engineer II](https://spacejobs.now/jobs/true-anomaly/propulsion-development-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $100,000/yr | US persons, or an export license | Jun 26 |
 | **True Anomaly** | [Senior Propulsion Development Engineer](https://spacejobs.now/jobs/true-anomaly/senior-propulsion-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO | $165,000/yr | US persons, or an export license | Jun 26 |
@@ -293,11 +289,9 @@ Updated Dec 31, 2026.
 | **Katalyst Space Technologies** | [Senior/Principal Navigation Engineer, Spacecraft](https://spacejobs.now/jobs/katalyst-space/senior-principal-navigation-engineer-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $150,000–$200,000/yr | Ask about citizenship | May 6 |
 | **True Anomaly** | [Propulsion Engineer (II - III)](https://spacejobs.now/jobs/true-anomaly/propulsion-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $100,000–$190,000/yr | US persons, or an export license | Apr 29 |
 | **True Anomaly** | [Harness Engineer II-III](https://spacejobs.now/jobs/true-anomaly/harness-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $90,000–$165,000/yr | US citizens only | Apr 21 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$250,000/yr | US persons, or an export license | Apr 16 |
 | **True Anomaly** | [Senior Embedded Security Engineer](https://spacejobs.now/jobs/true-anomaly/senior-embedded-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $170,000–$255,000/yr | US citizens only | Apr 14 |
 | **True Anomaly** | [GNC Engineer, Missile Defense](https://spacejobs.now/jobs/true-anomaly/gnc-engineer-missile-defense?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $115,000–$300,000/yr | US citizens only | Apr 8 |
 | **True Anomaly** | [Senior Manager, Infrastructure Engineering](https://spacejobs.now/jobs/true-anomaly/senior-manager-infrastructure-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $220,000–$320,000/yr | US citizens only | Apr 4 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense III](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $110,000–$165,000/yr | US persons, or an export license | Mar 27 |
 | **True Anomaly** | [Engineering Manager, Mechanisms](https://spacejobs.now/jobs/true-anomaly/engineering-manager-mechanisms?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $155,000–$230,000/yr | US citizens only | Mar 27 |
 | **True Anomaly** | [Staff Electrical Engineer, Systems](https://spacejobs.now/jobs/true-anomaly/staff-electrical-engineer-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $175,000–$255,000/yr | US citizens only | Mar 27 |
 | **True Anomaly** | [Mechanisms Engineer (III or Senior), Motor Control](https://spacejobs.now/jobs/true-anomaly/mechanisms-engineer-iii-or-senior-motor-control?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $115,000–$220,000/yr | US citizens only | Mar 26 |

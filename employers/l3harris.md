@@ -1,20 +1,25 @@
 ---
 title: "L3Harris: open jobs for engineers and technicians with experience"
-description: "224 open jobs at L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "226 open jobs at L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # L3Harris: open jobs for engineers and technicians with experience
 
-**224 open jobs, most at L3Harris. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/l3harris?utm_source=github&utm_medium=aerospace-engineering-list).
+**226 open jobs, most at L3Harris. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/l3harris?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Lead, Software Engineer - Front-End - Top Secret Clearance](https://spacejobs.now/jobs/l3harris/lead-software-engineer-front-end-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Dec 31 |
+| **L3Harris** | [Specialist, Mechanical Engineer (Structural Analyst)](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-structural-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
+| **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Senior Associate, Test Engineer - Instrumentation](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer-instrumentation?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Dec 30 |
 | **L3Harris** | [Senior Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Dec 30 |
+| **L3Harris** | [Senior Associate, Software/Integration Engineer - TS/SCI](https://spacejobs.now/jobs/l3harris/senior-associate-software-integration-engineer-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  |  | Dec 30 |
 | **L3Harris** | [Senior Associate, Facilities Engineer - Ground Support Equipment (GSE)](https://spacejobs.now/jobs/l3harris/senior-associate-facilities-engineer-ground-support-equipment-gse?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | Ask about citizenship | Dec 30 |
+| **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS Clearance](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Manufacturing Technician C](https://spacejobs.now/jobs/l3harris/manufacturing-technician-c?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more |  | US citizens only | Dec 29 |
 | **L3Harris** | [Manufacturing Technician B](https://spacejobs.now/jobs/l3harris/manufacturing-technician-b?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more |  | US citizens only | Dec 29 |
 | **L3Harris** | [Lead, Systems Engineer - Flight Safety Test Coordinator](https://spacejobs.now/jobs/l3harris/lead-systems-engineer-flight-safety-test-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $127,500–$236,500/yr | US citizens only | Dec 28 |
@@ -228,10 +233,7 @@ description: "224 open jobs at L3Harris and others, with stated pay and who may 
 | **L3Harris** | [Senior Software Engineer (SMES) - Drivers/BSPs and Firmware](https://spacejobs.now/jobs/l3harris/senior-software-engineer-smes-drivers-bsps-and-firmware?utm_source=github&utm_medium=aerospace-engineering-list) | Camden, NJ |  | US citizens only | Oct 13 |
 | **L3Harris** | [Specialist, Systems Engineer- Watch Officer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-watch-officer?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $92,500–$171,500/yr | US citizens only | Oct 10 |
 | **L3Harris** | [Specialist, Systems Engineer - Battlespace Operator](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer-battlespace-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $92,500–$171,500/yr | US citizens only | Oct 10 |
-| **L3Harris** | [Specialist, Integration and Test Software Engineer (Palm Bay, FL - Top Secret Security Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-software-engineer-palm-bay-fl-top-secret-security?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Oct 9 |
 | **L3Harris** | [Lead, Systems Engineering (Ground Segment Engineer)](https://spacejobs.now/jobs/l3harris/lead-systems-engineering-ground-segment-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | Ask about citizenship | Oct 9 |
-| **L3Harris** | [Senior Specialist, Systems Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Oct 7 |
 | **L3Harris** | [Sr. Specialist, Opto-Mechanical Engineer (Space Systems)](https://spacejobs.now/jobs/l3harris/sr-specialist-opto-mechanical-engineer-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Fort Wayne, IN |  | US citizens only | Oct 6 |
-| **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS Clearance](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Oct 6 |
 | **L3Harris** | [Engineering Manager - Military GPS & Position, Navigation, and Timing (PNT)](https://spacejobs.now/jobs/l3harris/engineering-manager-military-gps-position-navigation-and-timing-pnt?utm_source=github&utm_medium=aerospace-engineering-list) | Yorba Linda, CA | $127,500–$236,500/yr | US citizens only | Oct 6 |
 | **L3Harris** | [Senior Specialist, Integration and Test Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-integration-and-test-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Rochester, NY | $88,500–$164,500/yr | US citizens only | Aug 10 |

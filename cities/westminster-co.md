@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Westminster, CO"
-description: "80 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering & Software and others, with stated pay and who may apply. Updated every day."
+description: "79 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering & Software and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Westminster, CO
 
-**80 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**79 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
@@ -15,7 +15,6 @@ description: "80 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering &
 | **BAE Systems** | [Project Engineer II - Electrical](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Dec 23 |
 | **BAE Systems** | [Technician IV – Optical](https://spacejobs.now/jobs/bae-systems-space/technician-iv-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $66,017–$105,628/yr | US citizens only | Dec 16 |
 | **CesiumAstro** | [Senior GNC Engineer](https://spacejobs.now/jobs/cesiumastro/senior-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO and 1 more |  | US persons, or an export license | Dec 16 |
-| **CesiumAstro** | [Senior FPGA Verification Engineer](https://spacejobs.now/jobs/cesiumastro/senior-fpga-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO and 1 more | $133,000–$168,000/yr | US persons, or an export license | Dec 15 |
 | **CesiumAstro** | [Senior Radiation Test Engineer](https://spacejobs.now/jobs/cesiumastro/senior-radiation-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $133,000–$160,000/yr | US persons, or an export license | Dec 14 |
 | **CesiumAstro** | [Senior Spacecraft Systems Engineer - Mechanical Systems](https://spacejobs.now/jobs/cesiumastro/senior-spacecraft-systems-engineer-mechanical-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO and 1 more | $133,000–$168,000/yr | US persons, or an export license | Dec 11 |
 | **CesiumAstro** | [Senior Configuration Management Analyst](https://spacejobs.now/jobs/cesiumastro/senior-configuration-management-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $133,000–$160,000/yr | US persons, or an export license | Dec 10 |
@@ -38,7 +37,7 @@ description: "80 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering &
 | **BAE Systems** | [Technician III - Development Technician](https://spacejobs.now/jobs/bae-systems-space/technician-iii-development-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $57,319–$91,710/yr | US citizens only | Nov 11 |
 | **BAE Systems** | [Engineer II – Embedded Software](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-embedded-software?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO and 1 more | $79,365–$134,921/yr | US citizens only | Nov 10 |
 | **BAE Systems** | [Engineer Senior Principal III – RF](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-iii-rf?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $153,377–$260,743/yr | US citizens only | Nov 5 |
-| **BAE Systems** | [Optical Engineer Senior](https://spacejobs.now/jobs/bae-systems-space/optical-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr |  | Nov 3 |
+| **BAE Systems** | [Optical Engineer Senior](https://spacejobs.now/jobs/bae-systems-space/optical-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr | US citizens only | Nov 3 |
 | **CesiumAstro** | [Senior RF Test Engineer](https://spacejobs.now/jobs/cesiumastro/senior-rf-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $134,000–$161,000/yr | US persons, or an export license | Nov 3 |
 | **BAE Systems** | [Systems Administrator Senior](https://spacejobs.now/jobs/bae-systems-space/systems-administrator-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr | US citizens only | Nov 2 |
 | **BAE Systems** | [EMI/EMC Principal Engineer - $20,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/emi-emc-principal-engineer-20-000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $118,095–$200,762/yr | US citizens only | Oct 31 |

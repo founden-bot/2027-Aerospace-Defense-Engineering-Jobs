@@ -1,16 +1,17 @@
 ---
 title: "Mechanical, structures and thermal jobs in Florida for people with experience"
-description: "50 open jobs at Star Catcher, Relativity Space, SpaceX, Gravitics and others, with stated pay and who may apply. Updated every day."
+description: "51 open jobs at Star Catcher, Relativity Space, SpaceX, Gravitics and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in Florida for people with experience
 
-**50 open jobs, most at Star Catcher, Relativity Space, SpaceX, Gravitics. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**51 open jobs, most at Star Catcher, Relativity Space, SpaceX, Gravitics. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Specialist, Mechanical Engineer (Structural Analyst)](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer-structural-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
 | **SpaceX** | [Maintenance & Reliability Engineer, Thermal Hardware (Starship)](https://spacejobs.now/jobs/spacex/maintenance-reliability-engineer-thermal-hardware-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 28 |
 | **Lockheed Martin** | [Mechanical Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Titusville, FL and 6 more | $104,900–$243,500/yr | US citizens only | Dec 23 |
 | **Stoke Space** | [Launch CAD Designer - Ground System](https://spacejobs.now/jobs/stoke-space/launch-cad-designer-ground-system?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida |  | US persons, green card included | Dec 22 |

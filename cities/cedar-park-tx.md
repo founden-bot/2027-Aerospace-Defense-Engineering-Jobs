@@ -1,23 +1,24 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Cedar Park, TX"
-description: "53 open jobs at Firefly Aerospace and others, with stated pay and who may apply. Updated every day."
+description: "54 open jobs at Firefly Aerospace and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Cedar Park, TX
 
-**53 open jobs, most at Firefly Aerospace. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
+**54 open jobs, most at Firefly Aerospace. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Firefly Aerospace** | [Senior Hardware Design Engineer](https://spacejobs.now/jobs/firefly-aerospace/senior-hardware-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 31 |
+| **Firefly Aerospace** | [DevOps Engineer II](https://spacejobs.now/jobs/firefly-aerospace/devops-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 31 |
 | **Firefly Aerospace** | [Technical Fellow](https://spacejobs.now/jobs/firefly-aerospace/technical-fellow?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 29 |
 | **Firefly Aerospace** | [Senior FPGA Development Engineer](https://spacejobs.now/jobs/firefly-aerospace/senior-fpga-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 29 |
 | **Firefly Aerospace** | [Wire Harness Electrical Engineer II](https://spacejobs.now/jobs/firefly-aerospace/wire-harness-electrical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Systems Engineer V](https://spacejobs.now/jobs/firefly-aerospace/systems-engineer-v?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Spacecraft GNC Engineer III](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-gnc-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Space Coast, Florida - Firefly Aerospace Engineering/Skilled Labor HIRING Event February 4-5th, 2027 INVITE ONLY](https://spacejobs.now/jobs/firefly-aerospace/space-coast-florida-firefly-aerospace-engineering-skilled-labor-hiring-event-february-4?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
-| **Firefly Aerospace** | [Senior Hardware Design Engineer](https://spacejobs.now/jobs/firefly-aerospace/senior-hardware-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Propulsion Engineer II/III (Spacecraft Engine Team)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-ii-iii-spacecraft-engine-team?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Manager, Electrical Engineering](https://spacejobs.now/jobs/firefly-aerospace/manager-electrical-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
 | **Firefly Aerospace** | [Huntsville, Alabama - Firefly Aerospace Engineering HIRING Event (January 14-15th, 2027 INVITE ONLY)](https://spacejobs.now/jobs/firefly-aerospace/huntsville-alabama-firefly-aerospace-engineering-hiring-event-january-14-15th-2027-invite?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 27 |
@@ -35,17 +36,18 @@ description: "53 open jobs at Firefly Aerospace and others, with stated pay and 
 | **Firefly Aerospace** | [Electrical Engineer III (Avionics) Lead](https://spacejobs.now/jobs/firefly-aerospace/electrical-engineer-iii-avionics-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 16 |
 | **Firefly Aerospace** | [Launch Engineer II, Fluid Systems](https://spacejobs.now/jobs/firefly-aerospace/launch-engineer-ii-fluid-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 15 |
 | **Firefly Aerospace** | [Flight Software Manager](https://spacejobs.now/jobs/firefly-aerospace/flight-software-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 9 |
+| **Firefly Aerospace** | [Engine Performance Analyst II/III](https://spacejobs.now/jobs/firefly-aerospace/engine-performance-analyst-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 9 |
 | **Firefly Aerospace** | [Flight Software Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/flight-software-engineer-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 9 |
 | **Firefly Aerospace** | [Spacecraft Thermal Engineer III](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-thermal-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 8 |
 | **Firefly Aerospace** | [Principal Engine Performance Analyst](https://spacejobs.now/jobs/firefly-aerospace/principal-engine-performance-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 3 |
-| **Firefly Aerospace** | [Engine Performance Analyst II/III](https://spacejobs.now/jobs/firefly-aerospace/engine-performance-analyst-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 3 |
 | **Firefly Aerospace** | [CFD Analyst II/III](https://spacejobs.now/jobs/firefly-aerospace/cfd-analyst-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 3 |
 | **Firefly Aerospace** | [Senior Flight Software Engineer](https://spacejobs.now/jobs/firefly-aerospace/senior-flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 2 |
 | **Firefly Aerospace** | [Principal Data Systems Engineer, Spacecraft](https://spacejobs.now/jobs/firefly-aerospace/principal-data-systems-engineer-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US citizens only | Dec 2 |
 | **Firefly Aerospace** | [Firmware Engineer III](https://spacejobs.now/jobs/firefly-aerospace/firmware-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 2 |
+| **Firefly Aerospace** | [Propulsion Engineer III (Valves)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-iii-valves?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Nov 13 |
 | **Firefly Aerospace** | [Systems Engineer III/IV (Launch Vehicles)](https://spacejobs.now/jobs/firefly-aerospace/systems-engineer-iii-iv-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Nov 12 |
-| **Firefly Aerospace** | [Propulsion Engineer III (Valves)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-iii-valves?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Nov 12 |
 | **Firefly Aerospace** | [Spacecraft Mission Manager II / III](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-mission-manager-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 29 |
+| **Firefly Aerospace** | [Launch Engineer, Operations II](https://spacejobs.now/jobs/firefly-aerospace/launch-engineer-operations-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Electrical Engineer - Spacecraft Avionics II / III](https://spacejobs.now/jobs/firefly-aerospace/electrical-engineer-spacecraft-avionics-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Senior Flight Software Engineer, Elytra](https://spacejobs.now/jobs/firefly-aerospace/senior-flight-software-engineer-elytra?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 27 |
 | **Firefly Aerospace** | [Environmental Test Technician II, (2nd Shift)](https://spacejobs.now/jobs/firefly-aerospace/environmental-test-technician-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 27 |
@@ -61,6 +63,5 @@ description: "53 open jobs at Firefly Aerospace and others, with stated pay and 
 | **Firefly Aerospace** | [Mechanisms Engineer III (Spacecraft)](https://spacejobs.now/jobs/firefly-aerospace/mechanisms-engineer-iii-spacecraft?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Mechanical Engineer III - Payload](https://spacejobs.now/jobs/firefly-aerospace/mechanical-engineer-iii-payload?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Manager, Engineering](https://spacejobs.now/jobs/firefly-aerospace/manager-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | No citizenship limit stated | Oct 20 |
-| **Firefly Aerospace** | [Launch Engineer, Operations II](https://spacejobs.now/jobs/firefly-aerospace/launch-engineer-operations-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **Firefly Aerospace** | [Propulsion Engineer II (Valves)](https://spacejobs.now/jobs/firefly-aerospace/propulsion-engineer-ii-valves?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 8 |

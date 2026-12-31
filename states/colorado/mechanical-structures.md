@@ -1,18 +1,19 @@
 ---
 title: "Mechanical, structures and thermal jobs in Colorado for people with experience"
-description: "126 open jobs at Lockheed Martin, Ursa Major, True Anomaly, United Launch Alliance and others, with stated pay and who may apply. Updated every day."
+description: "123 open jobs at Lockheed Martin, Ursa Major, True Anomaly, United Launch Alliance and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in Colorado for people with experience
 
-**126 open jobs, most at Lockheed Martin, Ursa Major, True Anomaly, United Launch Alliance. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**123 open jobs, most at Lockheed Martin, Ursa Major, True Anomaly, United Launch Alliance. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$250,000/yr | US persons, or an export license | Dec 30 |
+| **True Anomaly** | [Mechanical Engineer, Missile Defense III](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $110,000–$165,000/yr | US persons, or an export license | Dec 30 |
 | **General Atomics** | [Spacecraft Mechanical Design Engineer](https://spacejobs.now/jobs/general-atomics/spacecraft-mechanical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $118,500–$207,750/yr | US citizens only | Dec 27 |
-| **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 7 more | $70,500–$163,700/yr | No citizenship limit stated | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineer Sr - E3](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 8 more | $85,300–$198,000/yr | No citizenship limit stated | Dec 23 |
 | **Lockheed Martin** | [Mechanical Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineering-asc-mgr-l4?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 3 more | $118,000–$243,500/yr | US citizens only | Dec 23 |
 | **Voyager Technologies** | [Senior Thermal Engineer](https://spacejobs.now/jobs/voyager/senior-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more |  | US persons, green card included | Dec 22 |
@@ -64,13 +65,11 @@ description: "126 open jobs at Lockheed Martin, Ursa Major, True Anomaly, United
 | **True Anomaly** | [Thermal Engineer (Senior or Staff)](https://spacejobs.now/jobs/true-anomaly/thermal-engineer-senior-or-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $160,000–$285,000/yr | US citizens only | Nov 12 |
 | **True Anomaly** | [Harness Engineer (Senior-Staff)](https://spacejobs.now/jobs/true-anomaly/harness-engineer-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$250,000/yr | US citizens only | Nov 10 |
 | **United Launch Alliance** | [Mechanical Design Engineer 4](https://spacejobs.now/jobs/united-launch-alliance/mechanical-design-engineer-4?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $121,307–$202,178/yr | US persons, green card included | Nov 10 |
-| **Agile Space Industries** | [Senior Mechanical Engineer I/II](https://spacejobs.now/jobs/agile-space-industries/senior-mechanical-engineer-i-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Durango, CO and 1 more | $108,000–$155,000/yr | No citizenship limit stated | Nov 9 |
-| **Agile Space Industries** | [Senior Materials & Process Engineer I/II – Welding](https://spacejobs.now/jobs/agile-space-industries/senior-materials-process-engineer-i-ii-welding?utm_source=github&utm_medium=aerospace-engineering-list) | Durango, CO | $116,000–$192,000/yr | No citizenship limit stated | Nov 9 |
 | **United Launch Alliance** | [Strength Analyst 3](https://spacejobs.now/jobs/united-launch-alliance/strength-analyst-3?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $99,604–$166,007/yr | US persons, green card included | Nov 6 |
 | **Lockheed Martin** | [Sr. Mechanical Engineer](https://spacejobs.now/jobs/lockheed-martin/sr-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 6 |
 | **Starfish Space** | [Aerospace Engineer](https://spacejobs.now/jobs/starfish-space/aerospace-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, Colorado | $100,000–$180,000/yr | US persons, green card included | Nov 4 |
 | **Lockheed Martin** | [Electro Mechanical Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Nov 4 |
-| **BAE Systems** | [Optical Engineer Senior](https://spacejobs.now/jobs/bae-systems-space/optical-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr |  | Nov 3 |
+| **BAE Systems** | [Optical Engineer Senior](https://spacejobs.now/jobs/bae-systems-space/optical-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr | US citizens only | Nov 3 |
 | **Red Canyon Engineering & Software** | [Thermal Design Engineer](https://spacejobs.now/jobs/red-canyon-software/thermal-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Louisville, CO | $60–$100/hr | Ask about citizenship | Nov 3 |
 | **BAE Systems** | [Engineer Senior – Spacecraft Mechanical Design](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-spacecraft-mechanical-design?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $97,008–$164,914/yr | US citizens only | Nov 3 |
 | **Ursa Major** | [Senior Design Engineer, Solid Rocket Motor Nozzles](https://spacejobs.now/jobs/ursa-major/senior-design-engineer-solid-rocket-motor-nozzles?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $105,840–$132,300/yr | US citizens only | Nov 2 |
@@ -131,8 +130,6 @@ description: "126 open jobs at Lockheed Martin, Ursa Major, True Anomaly, United
 | **MMA Design** | [Senior Mechanical Engineer (III)](https://spacejobs.now/jobs/mma-design/senior-mechanical-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $85,000–$158,000/yr | No citizenship limit stated | Jun 24 |
 | **Ursa Major** | [Propulsion Engineer II, In-Space](https://spacejobs.now/jobs/ursa-major/propulsion-engineer-ii-in-space?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $92,000–$115,000/yr | US citizens only | May 29 |
 | **Lunar Outpost** | [Senior Staff Mechanical Analysis Engineer](https://spacejobs.now/jobs/lunar-outpost/senior-staff-mechanical-analysis-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $150/hr | US persons, green card included | May 21 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense (Senior - Staff)](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-senior-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $135,000–$250,000/yr | US persons, or an export license | Apr 16 |
-| **True Anomaly** | [Mechanical Engineer, Missile Defense III](https://spacejobs.now/jobs/true-anomaly/mechanical-engineer-missile-defense-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $110,000–$165,000/yr | US persons, or an export license | Mar 27 |
 | **True Anomaly** | [Engineering Manager, Mechanisms](https://spacejobs.now/jobs/true-anomaly/engineering-manager-mechanisms?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $155,000–$230,000/yr | US citizens only | Mar 27 |
 | **True Anomaly** | [Mechanisms Engineer (III or Senior), Motor Control](https://spacejobs.now/jobs/true-anomaly/mechanisms-engineer-iii-or-senior-motor-control?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $115,000–$220,000/yr | US citizens only | Mar 26 |
 | **Ursa Major** | [Senior Loads & Dynamics Analyst, Solid Missile Systems](https://spacejobs.now/jobs/ursa-major/senior-loads-dynamics-analyst-solid-missile-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $111,000–$138,000/yr | US citizens only | Mar 10 |

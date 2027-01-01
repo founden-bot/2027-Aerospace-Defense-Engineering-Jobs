@@ -1,13 +1,13 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Hawthorne, CA"
-description: "392 open jobs at SpaceX, Astrolab, Reflect Orbital, Vast and others, with stated pay and who may apply. Updated every day."
+description: "390 open jobs at SpaceX, Astrolab, Reflect Orbital, Vast and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Hawthorne, CA
 
-**392 open jobs, most at SpaceX, Astrolab, Reflect Orbital, Vast. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**390 open jobs, most at SpaceX, Astrolab, Reflect Orbital, Vast. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
-[The whole list](../README.md) | Jobs 1 to 314 of 392 | Part 1, [2](hawthorne-ca-2.md)
+[The whole list](../README.md) | Jobs 1 to 313 of 390 | Part 1, [2](hawthorne-ca-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -177,7 +177,6 @@ description: "392 open jobs at SpaceX, Astrolab, Reflect Orbital, Vast and other
 | **Astrolab** | [Staff CNC Programmer](https://spacejobs.now/jobs/astrolab/staff-cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $80–$100/hr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. RF Electrical Engineer](https://spacejobs.now/jobs/astrolab/sr-rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $169,000–$187,000/yr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. Program Systems Engineer](https://spacejobs.now/jobs/astrolab/sr-program-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $150,000–$180,000/yr | No citizenship limit stated | Oct 30 |
-| **Astrolab** | [Sr. Network Engineer](https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $110,000–$160,000/yr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. Integration Engineer](https://spacejobs.now/jobs/astrolab/sr-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $150,000–$200,000/yr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. Engineering Technician](https://spacejobs.now/jobs/astrolab/sr-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $40–$51/hr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. EMC Engineer](https://spacejobs.now/jobs/astrolab/sr-emc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $155,000–$200,000/yr | No citizenship limit stated | Oct 30 |
@@ -199,7 +198,6 @@ description: "392 open jobs at SpaceX, Astrolab, Reflect Orbital, Vast and other
 | **SpaceX** | [Machine Operator (Falcon)](https://spacejobs.now/jobs/spacex/machine-operator-falcon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Oct 27 |
 | **SpaceX** | [Application Software Engineer, Launch Software](https://spacejobs.now/jobs/spacex/application-software-engineer-launch-software?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Oct 26 |
 | **SpaceX** | [CNC Machinist (Raptor) - Level 4/5](https://spacejobs.now/jobs/spacex/cnc-machinist-raptor-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $36.00–$43.00/hr | US persons, or an export license | Oct 23 |
-| **SpaceX** | [AI Software Engineer (Vehicle Engineering)](https://spacejobs.now/jobs/spacex/ai-software-engineer-vehicle-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Oct 23 |
 | **SpaceX** | [Lead Hardware Reliability Engineer (Starshield)](https://spacejobs.now/jobs/spacex/lead-hardware-reliability-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $155,000–$215,000/yr | US persons, or an export license | Oct 23 |
 | **SpaceX** | [Test Specialist, Avionics (Starshield)](https://spacejobs.now/jobs/spacex/test-specialist-avionics-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $33.00–$39.00/hr | US persons, or an export license | Oct 22 |
 | **SpaceX** | [Lead Software Engineer, Application Software (Procurement)](https://spacejobs.now/jobs/spacex/lead-software-engineer-application-software-procurement?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$265,000/yr | US persons, or an export license | Oct 22 |
@@ -325,3 +323,4 @@ description: "392 open jobs at SpaceX, Astrolab, Reflect Orbital, Vast and other
 | **SpaceX** | [Sr. Power Electronics Engineer (Starship)](https://spacejobs.now/jobs/spacex/sr-power-electronics-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$205,000/yr | US persons, or an export license | Aug 9 |
 | **SpaceX** | [Sr. Full Stack Engineer, Finance](https://spacejobs.now/jobs/spacex/sr-full-stack-engineer-finance?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Aug 8 |
 | **SpaceX** | [Principal RF Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/principal-rf-software-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $210,000–$340,000/yr | US persons, or an export license | Aug 6 |
+| **SpaceX** | [Electrical Design Engineer (Starshield)](https://spacejobs.now/jobs/spacex/electrical-design-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $105,000–$140,000/yr | US persons, or an export license | Aug 6 |

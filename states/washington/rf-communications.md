@@ -1,16 +1,17 @@
 ---
 title: "RF, antennas and satellite communications jobs in Washington for people with experience"
-description: "45 open jobs at SpaceX, Amazon Leo, Hubble Network, Kapta Space and others, with stated pay and who may apply. Updated every day."
+description: "46 open jobs at SpaceX, Amazon Leo, Hubble Network, Kapta Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs in Washington for people with experience
 
-**45 open jobs, most at SpaceX, Amazon Leo, Hubble Network, Kapta Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**46 open jobs, most at SpaceX, Amazon Leo, Hubble Network, Kapta Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [RF Characterization Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/rf-characterization-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$165,000/yr | US persons, or an export license | Dec 31 |
 | **SpaceX** | [High-Speed Electro-Optical IC Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/high-speed-electro-optical-ic-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA and 1 more | $135,000–$175,000/yr | US persons, or an export license | Dec 23 |
 | **SpaceX** | [Sr. MMIC Design Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/sr-mmic-design-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $190,000–$270,000/yr | US persons, or an export license | Dec 23 |
 | **SpaceX** | [Antenna Engineer, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/antenna-engineer-satellites-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$165,000/yr | US persons, or an export license | Dec 16 |

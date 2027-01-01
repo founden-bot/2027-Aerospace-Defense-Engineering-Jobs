@@ -1,13 +1,13 @@
 ---
 title: "Systems, integration and test jobs for people with experience, part 2"
-description: "1,305 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "1,296 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs for people with experience, part 2
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 302 to 608 of 1,305 | Part [1](systems-test.md), 2, [3](systems-test-3.md), [4](systems-test-4.md), [5](systems-test-5.md)
+[The whole list](../README.md) | Jobs 302 to 608 of 1,296 | Part [1](systems-test.md), 2, [3](systems-test-3.md), [4](systems-test-4.md), [5](systems-test-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -157,7 +157,6 @@ Updated Jan 1, 2027.
 | **Elveo Mobile** | [Systems Engineer](https://spacejobs.now/jobs/elveo-mobile/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | Dec 1 |
 | **CesiumAstro** | [Senior Test Project Engineer](https://spacejobs.now/jobs/cesiumastro/senior-test-project-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $133,000–$160,000/yr | US persons, or an export license | Dec 1 |
 | **Star Catcher** | [Senior GNC Systems Engineer](https://spacejobs.now/jobs/star-catcher/senior-gnc-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Dec 1 |
-| **Aerodyne Industries** | [Test Director (R0176131) (A)](https://spacejobs.now/jobs/aerodyne-industries/test-director-r0176131-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $83,700–$110,000/yr | Ask about citizenship | Dec 1 |
 | **Impulse Space** | [Test Automation Engineer (Software) (All Levels)](https://spacejobs.now/jobs/impulse-space/test-automation-engineer-software-all-levels?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $105,000–$195,000/yr | US persons, or an export license | Dec 1 |
 | **Boeing** | [Space Systems Engineer (Lead, Senior)](https://spacejobs.now/jobs/boeing/space-systems-engineer-lead-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Seal Beach, CA | $146,200–$197,800/yr | US citizens only | Dec 1 |
 | **Voyager Technologies** | [Systems Engineer – Project Engineer V](https://spacejobs.now/jobs/voyager/systems-engineer-project-engineer-v?utm_source=github&utm_medium=aerospace-engineering-list) | Folsom, CA and 4 more | $153,615–$215,352/yr | US citizens only | Dec 1 |
@@ -269,13 +268,11 @@ Updated Jan 1, 2027.
 | **Rocket Lab** | [Senior Test Engineer I – Stage Fluids and Propulsion Components](https://spacejobs.now/jobs/rocket-lab/senior-test-engineer-i-stage-fluids-and-propulsion-components?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $108,800–$171,675/yr | US persons, or an export license | Nov 18 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf?utm_source=github&utm_medium=aerospace-engineering-list) | FL and 1 more | $104,900–$219,100/yr | US citizens only | Nov 18 |
 | **Lockheed Martin** | [Systems Engineer Senior Staff, Electrical Integration](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-senior-staff-electrical-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA | $161,300–$299,500/yr | US citizens only | Nov 18 |
-| **Aerodyne Industries** | [Electromagnetic Environmental Effects Engineer (R0175369) (A)](https://spacejobs.now/jobs/aerodyne-industries/electromagnetic-environmental-effects-engineer-r0175369-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $115,500+/yr | Ask about citizenship | Nov 18 |
 | **Viasat** | [Systems Engineer - AI / LLM enhancements](https://spacejobs.now/jobs/viasat/systems-engineer-ai-llm-enhancements?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $120,500–$190,000/yr | US citizens only | Nov 17 |
 | **Viasat** | [Systems Engineer - Model Based System Engineering Specialist](https://spacejobs.now/jobs/viasat/systems-engineer-model-based-system-engineering-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $120,500–$190,000/yr | US citizens only | Nov 17 |
 | **Lockheed Martin** | [Software Systems Testing Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/software-systems-testing-engineer-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Nov 17 |
 | **SpaceX** | [Sensors Development Engineer (Starship)](https://spacejobs.now/jobs/spacex/sensors-development-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $105,000–$140,000/yr | US persons, or an export license | Nov 17 |
 | **HawkEye 360** | [Vice President, Engineering - USG Programs](https://spacejobs.now/jobs/hawkeye-360/vice-president-engineering-usg-programs?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $230,000–$275,000/yr | US citizens only | Nov 17 |
-| **Frontgrade Technologies** | [Project Engineer IV](https://spacejobs.now/jobs/frontgrade/project-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA and 1 more | $150,081–$199,152/yr | US citizens only | Nov 17 |
 | **SpaceX** | [Sr. Avionics Test Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-avionics-test-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Nov 17 |
 | **Astrolab** | [Sr. Integration Technician](https://spacejobs.now/jobs/astrolab/sr-integration-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $35–$51/hr | No citizenship limit stated | Nov 17 |
 | **Astrolab** | [Laboratory Test Engineer](https://spacejobs.now/jobs/astrolab/laboratory-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $100,000–$110,000/yr | No citizenship limit stated | Nov 17 |
@@ -318,3 +315,6 @@ Updated Jan 1, 2027.
 | **Firefly Aerospace** | [Systems Engineer III/IV (Launch Vehicles)](https://spacejobs.now/jobs/firefly-aerospace/systems-engineer-iii-iv-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Nov 12 |
 | **Viasat** | [Radiation Effects Engineer](https://spacejobs.now/jobs/viasat/radiation-effects-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | RI) and 1 more | $155,500–$246,000/yr | US citizens only | Nov 11 |
 | **Viasat** | [System Test Automation Engineer- Temp](https://spacejobs.now/jobs/viasat/system-test-automation-engineer-temp?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $120,500–$190,000/yr | US citizens only | Nov 11 |
+| **Lockheed Martin** | [Systems Integration/Test Engineer Stf - CLEARANCE REQUIRED](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-stf-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Nov 11 |
+| **Lockheed Martin** | [Systems Engineer Sr - Level 3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $95,900–$178,100/yr | US citizens only | Nov 11 |
+| **Lockheed Martin** | [Chief Engineer Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/chief-engineer-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 2 more | $166,900–$309,900/yr | Ask about citizenship | Nov 11 |

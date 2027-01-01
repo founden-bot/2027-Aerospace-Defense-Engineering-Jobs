@@ -1,17 +1,16 @@
 ---
 title: "Manufacturing and technicians jobs in California for people with experience, part 2"
-description: "545 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space and others, with stated pay and who may apply. Updated every day."
+description: "538 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in California for people with experience, part 2
 
 Updated Jan 1, 2027.
 
-[The whole list](../../README.md) | Jobs 307 to 545 of 545 | Part [1](manufacturing.md), 2
+[The whole list](../../README.md) | Jobs 307 to 538 of 538 | Part [1](manufacturing.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Relativity Space** | [Senior Manufacturing Engineer, Mechanical Fluids Assemblies](https://spacejobs.now/jobs/relativity-space/senior-manufacturing-engineer-mechanical-fluids-assemblies?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Oct 26 |
 | **Rocket Lab** | [Senior Manufacturing Engineer I - Assembly & Integration](https://spacejobs.now/jobs/rocket-lab/senior-manufacturing-engineer-i-assembly-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $115,000–$194,000/yr | US persons, or an export license | Oct 23 |
 | **Varda Space Industries** | [Senior Manufacturing Engineer (Propulsion)](https://spacejobs.now/jobs/varda/senior-manufacturing-engineer-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$202,703/yr | US persons, green card included | Oct 23 |
 | **SpaceX** | [CNC Machinist (Raptor) - Level 4/5](https://spacejobs.now/jobs/spacex/cnc-machinist-raptor-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $36.00–$43.00/hr | US persons, or an export license | Oct 23 |
@@ -42,11 +41,6 @@ Updated Jan 1, 2027.
 | **Anduril** | [Production Mechanical Engineer, Space](https://spacejobs.now/jobs/anduril/production-mechanical-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Costa Mesa, California | $132,000–$175,000/yr | US citizens only | Oct 14 |
 | **Apex** | [Spacecraft PCBA Manufacturing Engineer](https://spacejobs.now/jobs/apex/spacecraft-pcba-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$195,000/yr | US persons, or an export license | Oct 13 |
 | **Rocket Lab** | [Manufacturing Engineer II - TPA](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineer-ii-tpa?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,000–$156,000/yr | US persons, or an export license | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior (Second Shift)](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $29.42–$47.09/hr | US citizens only | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior First Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $29.42–$47.09/hr | US citizens only | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician B Second Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-b-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $22.58–$33.33/hr | US citizens only | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $29.42–$47.09/hr | US citizens only | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 1st Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $29.42–$47.09/hr | US citizens only | Oct 13 |
 | **Voyager Technologies** | [Electronic Optical Technician](https://spacejobs.now/jobs/voyager/electronic-optical-technician?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $75,000–$110,000/yr | US citizens only | Oct 12 |
 | **Relativity Space** | [Senior Weld Engineer](https://spacejobs.now/jobs/relativity-space/senior-weld-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Oct 10 |
 | **Apex** | [Solar Array Manufacturing Development Engineer](https://spacejobs.now/jobs/apex/solar-array-manufacturing-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$195,000/yr | US persons, or an export license | Oct 9 |
@@ -230,7 +224,6 @@ Updated Jan 1, 2027.
 | **K2 Space** | [Spacecraft Integration Engineering Technician](https://spacejobs.now/jobs/k2-space/spacecraft-integration-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $35–$45/hr | US persons, or an export license | Mar 2026 |
 | **K2 Space** | [Spacecraft Avionics Harness Technician](https://spacejobs.now/jobs/k2-space/spacecraft-avionics-harness-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $30–$42/hr | US persons, or an export license | Mar 2026 |
 | **TRL11** | [Electronics & Assembly Technician](https://spacejobs.now/jobs/trl11/electronics-assembly-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, California |  | Ask about citizenship | Mar 2026 |
-| **Space Kinetic** | [CNC Programmer & Machinist (3- Axis & 5-Axis Okuma)](https://spacejobs.now/jobs/space-kinetic/cnc-programmer-machinist-3-axis-5-axis-okuma?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $30–$50/hr | US citizens only | Feb 2026 |
 | **Vast** | [Avionics PCBA Soldering Technician](https://spacejobs.now/jobs/vast/avionics-pcba-soldering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $24.48–$40.16/hr | US persons, or an export license | Jan 2026 |
 | **Reflect Orbital** | [Composites Engineer](https://spacejobs.now/jobs/reflect-orbital/composites-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $110,000–$180,000/yr | Ask about citizenship | Jan 2026 |
 | **True Anomaly** | [Avionics R&D Technician (III or Senior)](https://spacejobs.now/jobs/true-anomaly/avionics-r-d-technician-iii-or-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $36–$50.50/hr | US persons, or an export license | Jan 2026 |

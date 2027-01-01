@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations jobs in California for people with experience"
-description: "79 open jobs at SpaceX, Northrop Grumman, K2 Space, Apex and others, with stated pay and who may apply. Updated every day."
+description: "78 open jobs at SpaceX, Northrop Grumman, K2 Space, Apex and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Launch and mission operations jobs in California for people with experience
 
-**79 open jobs, most at SpaceX, Northrop Grumman, K2 Space, Apex. Updated Jan 1, 2027.** [All of California](../california.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**78 open jobs, most at SpaceX, Northrop Grumman, K2 Space, Apex. Updated Jan 1, 2027.** [All of California](../california.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 
@@ -20,10 +20,10 @@ description: "79 open jobs at SpaceX, Northrop Grumman, K2 Space, Apex and other
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer II](https://spacejobs.now/jobs/jpl/systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $118,872–$143,000/yr | Most nationalities | Dec 17 |
 | **Loft Orbital** | [Customer Delivery Engineer](https://spacejobs.now/jobs/loft-orbital/customer-delivery-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA and 1 more |  | No citizenship limit stated | Dec 16 |
 | **General Galactic** | [Mission Design Engineer](https://spacejobs.now/jobs/general-galactic/mission-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $120,000–$200,000/yr | US persons, green card included | Dec 16 |
+| **Firefly Aerospace** | [Launch Engineer II, EGSE](https://spacejobs.now/jobs/firefly-aerospace/launch-engineer-ii-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA |  | US persons, or an export license | Dec 9 |
 | **US Space Force** | [Launch Weather Officer, SLD 30 OSS](https://spacejobs.now/jobs/us-space-force/launch-weather-officer-sld-30-oss?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | US citizens only | Dec 9 |
 | **SpaceX** | [Operations Engineer (Starshield)](https://spacejobs.now/jobs/spacex/operations-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $100,000–$130,000/yr | US persons, or an export license | Dec 8 |
 | **Xona Space Systems** | [Director, Mission Management and Launch Integration](https://spacejobs.now/jobs/xona-space/director-mission-management-and-launch-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $200,000–$260,000/yr | US persons, green card included | Dec 4 |
-| **Firefly Aerospace** | [Launch Engineer II, EGSE](https://spacejobs.now/jobs/firefly-aerospace/launch-engineer-ii-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA |  | US persons, or an export license | Dec 4 |
 | **SpaceX** | [Mission Manager, Launch](https://spacejobs.now/jobs/spacex/mission-manager-launch?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $135,000–$200,000/yr | US persons, or an export license | Dec 3 |
 | **US Space Force** | [Airspace and Offshore Manager](https://spacejobs.now/jobs/us-space-force/airspace-and-offshore-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $104,349–$161,313/yr | US citizens only | Dec 1 |
 | **Relativity Space** | [Senior Mission Manager - Commercial](https://spacejobs.now/jobs/relativity-space/senior-mission-manager-commercial?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $143,000–$215,000/yr | US persons, or an export license | Nov 25 |
@@ -63,7 +63,6 @@ description: "79 open jobs at SpaceX, Northrop Grumman, K2 Space, Apex and other
 | **Northrop Grumman** | [Infrastructure Systems Eng. Launch Equipment Manager 2 - 17128](https://spacejobs.now/jobs/northrop-grumman/infrastructure-systems-eng-launch-equipment-manager-2-17128?utm_source=github&utm_medium=aerospace-engineering-list) | Manhattan Beach, CA | $161,100–$241,700/yr | US citizens only | Oct 13 |
 | **Northrop Grumman** | [System Engineer Level 5 - Mission Operations SME](https://spacejobs.now/jobs/northrop-grumman/system-engineer-level-5-mission-operations-sme?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $177,000–$265,600/yr | US citizens only | Oct 7 |
 | **Northrop Grumman** | [System Engineer Level 3/4 - Mission Operations Engineer](https://spacejobs.now/jobs/northrop-grumman/system-engineer-level-3-4-mission-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $114,000–$171,000/yr | US citizens only | Oct 7 |
-| **Rocket Lab** | [Senior Spacecraft Operations Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-operations-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $115,200–$158,400/yr | US citizens only | Oct 1 |
 | **SpaceX** | [Supervisor, Recovery Operations (West Coast Recovery) - 2nd Shift](https://spacejobs.now/jobs/spacex/supervisor-recovery-operations-west-coast-recovery-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $115,000–$155,000/yr | US persons, or an export license | Sep 29 |
 | **Relativity Space** | [Senior Laser Technical Specialist](https://spacejobs.now/jobs/relativity-space/senior-laser-technical-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $50.80–$76.20/hr | US persons, or an export license | Sep 25 |
 | **Viasat** | [Network Operations Center Manager](https://spacejobs.now/jobs/viasat/network-operations-center-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $144,000–$227,500/yr | US citizens only | Sep 17 |

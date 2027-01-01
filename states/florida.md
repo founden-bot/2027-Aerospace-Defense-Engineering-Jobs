@@ -1,17 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Florida"
-description: "403 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher and others, with stated pay and who may apply. Updated every day."
+description: "402 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Florida
 
-**403 open jobs, most at SpaceX, L3Harris, Lockheed Martin, Star Catcher. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Florida](https://spacejobs.now/states/florida?utm_source=github&utm_medium=aerospace-engineering-list).
+**402 open jobs, most at SpaceX, L3Harris, Lockheed Martin, Star Catcher. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Florida](https://spacejobs.now/states/florida?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Manufacturing and technicians](../states/florida/manufacturing.md) (105), [Systems, integration and test](../states/florida/systems-test.md) (66), [Quality and mission assurance](../states/florida/quality-safety.md) (54), [Mechanical, structures and thermal](../states/florida/mechanical-structures.md) (51), [Avionics and electrical](../states/florida/avionics-electrical.md) (34), [Software, data and IT](../states/florida/ground-software.md) (32), [GNC and flight software](../states/florida/gnc-flight-software.md) (23), [Launch and mission operations](../states/florida/launch-mission-ops.md) (20), [RF, antennas and satellite communications](../states/florida/rf-communications.md) (11), [Propulsion](../states/florida/propulsion.md) (6)
+**By specialty:** [Manufacturing and technicians](../states/florida/manufacturing.md) (105), [Systems, integration and test](../states/florida/systems-test.md) (66), [Quality and mission assurance](../states/florida/quality-safety.md) (53), [Mechanical, structures and thermal](../states/florida/mechanical-structures.md) (51), [Avionics and electrical](../states/florida/avionics-electrical.md) (34), [Software, data and IT](../states/florida/ground-software.md) (32), [GNC and flight software](../states/florida/gnc-flight-software.md) (23), [Launch and mission operations](../states/florida/launch-mission-ops.md) (20), [RF, antennas and satellite communications](../states/florida/rf-communications.md) (11), [Propulsion](../states/florida/propulsion.md) (6)
 
-**By city:** [Cape Canaveral, FL](../cities/cape-canaveral-fl.md) (154), [Palm Bay, FL](../cities/palm-bay-fl.md) (54), [Merritt Island, FL](../cities/merritt-island-fl.md) (46), [Jacksonville, FL](../cities/jacksonville-fl.md) (36), [Melbourne, FL](../cities/melbourne-fl.md) (18), [Homestead, FL](../cities/homestead-fl.md) (11), [Titusville, FL](../cities/titusville-fl.md) (10), [Orlando, FL](../cities/orlando-fl.md) (9), [Patrick AFB, FL](../cities/patrick-afb-fl.md) (8), [Jupiter, FL](../cities/jupiter-fl.md) (6)
+**By city:** [Cape Canaveral, FL](../cities/cape-canaveral-fl.md) (153), [Palm Bay, FL](../cities/palm-bay-fl.md) (54), [Merritt Island, FL](../cities/merritt-island-fl.md) (46), [Jacksonville, FL](../cities/jacksonville-fl.md) (36), [Melbourne, FL](../cities/melbourne-fl.md) (18), [Homestead, FL](../cities/homestead-fl.md) (11), [Titusville, FL](../cities/titusville-fl.md) (10), [Orlando, FL](../cities/orlando-fl.md) (9), [Patrick AFB, FL](../cities/patrick-afb-fl.md) (8), [Jupiter, FL](../cities/jupiter-fl.md) (6)
 
-[The whole list](../README.md) | Jobs 1 to 308 of 403 | Part 1, [2](florida-2.md)
+[The whole list](../README.md) | Jobs 1 to 308 of 402 | Part 1, [2](florida-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -311,7 +311,6 @@ description: "403 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher a
 | **Star Catcher** | [Electrical Engineer](https://spacejobs.now/jobs/star-catcher/electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 12 |
 | **Gravitics** | [Lead System Safety Engineer](https://spacejobs.now/jobs/gravitics/lead-system-safety-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $150,000–$190,000/yr | US persons, green card included | Oct 9 |
 | **SpaceX** | [Sr. Environmental Engineer, Business Operations](https://spacejobs.now/jobs/spacex/sr-environmental-engineer-business-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 4 more |  | US persons, or an export license | Oct 9 |
-| **Relativity Space** | [Senior EHS Specialist (Cape)](https://spacejobs.now/jobs/relativity-space/senior-ehs-specialist-cape?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $102,000–$154,000/yr | US persons, or an export license | Oct 9 |
 | **L3Harris** | [Lead, Systems Engineering (Ground Segment Engineer)](https://spacejobs.now/jobs/l3harris/lead-systems-engineering-ground-segment-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | Ask about citizenship | Oct 9 |
 | **Star Catcher** | [Electrical Engineer - Power Electronics](https://spacejobs.now/jobs/star-catcher/electrical-engineer-power-electronics?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
 | **Star Catcher** | [Senior Electrical Engineer - Digital Hardware](https://spacejobs.now/jobs/star-catcher/senior-electrical-engineer-digital-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
@@ -323,3 +322,4 @@ description: "403 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher a
 | **Star Catcher** | [Senior Electrical Engineer - RF & Communications Systems](https://spacejobs.now/jobs/star-catcher/senior-electrical-engineer-rf-communications-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
 | **Star Catcher** | [Electrical Technician](https://spacejobs.now/jobs/star-catcher/electrical-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
 | **ASRC Federal** | [ORION Thermal Protection System (TPS) Technician, Senior](https://spacejobs.now/jobs/asrc-federal/orion-thermal-protection-system-tps-technician-senior?utm_source=github&utm_medium=aerospace-engineering-list) | FL |  | US citizens only | Oct 8 |
+| **CACI** | [Systems Integration Test Engineer (2nd/3rd Shift)](https://spacejobs.now/jobs/caci/systems-integration-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $71,500–$150,200/yr | No citizenship limit stated | Oct 8 |

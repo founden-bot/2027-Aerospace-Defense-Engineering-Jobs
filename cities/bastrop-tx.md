@@ -1,16 +1,19 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Bastrop, TX"
-description: "299 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "302 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Bastrop, TX
 
-**299 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
+**302 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Workplace Health](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-workplace-health?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  |  | Dec 31 |
+| **SpaceX** | [OT Network Engineer](https://spacejobs.now/jobs/spacex/ot-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Construction Safety](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-construction-safety?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Sr. PCB Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/sr-pcb-reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Process Engineer, High Pressure Die Casting](https://spacejobs.now/jobs/spacex/process-engineer-high-pressure-die-casting?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 30 |

@@ -1,19 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Long Beach, CA, part 2"
-description: "491 open jobs at Relativity Space, Vast, Rocket Lab, True Anomaly and others, with stated pay and who may apply. Updated every day."
+description: "485 open jobs at Relativity Space, Vast, Rocket Lab, True Anomaly and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Long Beach, CA, part 2
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 305 to 491 of 491 | Part [1](long-beach-ca.md), 2
+[The whole list](../README.md) | Jobs 305 to 485 of 485 | Part [1](long-beach-ca.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Vast** | [Senior/Staff Avionics Systems Engineer](https://spacejobs.now/jobs/vast/senior-staff-avionics-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $137,000–$230,000/yr | US persons, or an export license | Sep 24 |
-| **Relativity Space** | [Supervisor, Tank Fabrication, Second Shift](https://spacejobs.now/jobs/relativity-space/supervisor-tank-fabrication-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $118,000–$178,000/yr | US persons, or an export license | Sep 23 |
-| **True Anomaly** | [Senior Electrical Engineer, FPGA Development](https://spacejobs.now/jobs/true-anomaly/senior-electrical-engineer-fpga-development?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $150,000–$220,000/yr | US citizens only | Sep 23 |
 | **Relativity Space** | [Software Engineer II (Factory Platform)](https://spacejobs.now/jobs/relativity-space/software-engineer-ii-factory-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $130,000–$196,000/yr | US persons, or an export license | Sep 22 |
 | **Vast** | [Solar Array Test Engineer](https://spacejobs.now/jobs/vast/solar-array-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,000–$230,000/yr | US persons, or an export license | Sep 22 |
 | **Vast** | [Assembly Integration & Test Engineer, Satellites](https://spacejobs.now/jobs/vast/assembly-integration-test-engineer-satellites?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,000–$230,000/yr | US persons, or an export license | Sep 22 |
@@ -48,7 +45,6 @@ Updated Jan 1, 2027.
 | **Vast** | [Avionics Mechanical Design Engineer](https://spacejobs.now/jobs/vast/avionics-mechanical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,340–$159,468/yr | US persons, or an export license | Sep 3 |
 | **Rocket Lab** | [Director, Radar Payload](https://spacejobs.now/jobs/rocket-lab/director-radar-payload?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $198,000–$330,000/yr | US citizens only | Sep 3 |
 | **Rocket Lab** | [Senior RF Radar Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-rf-radar-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $151,500–$252,500/yr | US citizens only | Sep 3 |
-| **Vast** | [NDE Inspector Level II](https://spacejobs.now/jobs/vast/nde-inspector-level-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $38.36–$54.45/hr | US persons, or an export license | Sep 3 |
 | **Vast** | [Supervisor, Machine Shop](https://spacejobs.now/jobs/vast/supervisor-machine-shop?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $99,000–$140,000/yr | US persons, or an export license | Sep 3 |
 | **Rocket Lab** | [RF Engineer II - Radar](https://spacejobs.now/jobs/rocket-lab/rf-engineer-ii-radar?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $88,000–$132,000/yr | US citizens only | Sep 3 |
 | **Relativity Space** | [Senior Avionics Mechanical Engineer](https://spacejobs.now/jobs/relativity-space/senior-avionics-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $129,000–$193,000/yr | US persons, or an export license | Sep 2 |
@@ -63,8 +59,6 @@ Updated Jan 1, 2027.
 | **Rocket Lab** | [Senior Electric Propulsion Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-electric-propulsion-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$220,000/yr | US citizens only | Sep 1 |
 | **Rocket Lab** | [Spacecraft Propulsion Systems Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-propulsion-systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,000–$150,000/yr | US citizens only | Sep 1 |
 | **Rocket Lab** | [Spacecraft Propulsion Components Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-propulsion-components-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,000–$150,000/yr | US citizens only | Sep 1 |
-| **Rocket Lab** | [Senior Systems Engineer I - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-rf-mission-solutions?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $124,000–$171,000/yr | US persons, or an export license | Aug 31 |
-| **Rocket Lab** | [Senior Systems Engineer II - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-rf-mission-solutions?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Aug 31 |
 | **Relativity Space** | [Senior Flight Software Engineer](https://spacejobs.now/jobs/relativity-space/senior-flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $154,000–$230,000/yr | US persons, or an export license | Aug 29 |
 | **Relativity Space** | [Senior Embedded Software Engineer, Linux](https://spacejobs.now/jobs/relativity-space/senior-embedded-software-engineer-linux?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $154,000–$230,000/yr | US persons, or an export license | Aug 28 |
 | **Relativity Space** | [Staff Software Engineer (Factory Platform)](https://spacejobs.now/jobs/relativity-space/staff-software-engineer-factory-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $181,000–$271,000/yr | US persons, or an export license | Aug 28 |

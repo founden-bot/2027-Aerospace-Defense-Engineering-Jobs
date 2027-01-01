@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Cape Canaveral, FL"
-description: "154 open jobs at SpaceX, Lockheed Martin, Relativity Space, Sidus Space and others, with stated pay and who may apply. Updated every day."
+description: "153 open jobs at SpaceX, Lockheed Martin, Relativity Space, Sidus Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Cape Canaveral, FL
 
-**154 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Sidus Space. Updated Jan 1, 2027.** [All of Florida](../states/florida.md).
+**153 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Sidus Space. Updated Jan 1, 2027.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 
@@ -117,7 +117,6 @@ description: "154 open jobs at SpaceX, Lockheed Martin, Relativity Space, Sidus 
 | **Gravitics** | [Tooling Engineer](https://spacejobs.now/jobs/gravitics/tooling-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $110,000–$140,000/yr | US persons, or an export license | Oct 12 |
 | **Gravitics** | [Lead System Safety Engineer](https://spacejobs.now/jobs/gravitics/lead-system-safety-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $150,000–$190,000/yr | US persons, green card included | Oct 9 |
 | **SpaceX** | [Sr. Environmental Engineer, Business Operations](https://spacejobs.now/jobs/spacex/sr-environmental-engineer-business-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 4 more |  | US persons, or an export license | Oct 9 |
-| **Relativity Space** | [Senior EHS Specialist (Cape)](https://spacejobs.now/jobs/relativity-space/senior-ehs-specialist-cape?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $102,000–$154,000/yr | US persons, or an export license | Oct 9 |
 | **SpaceX** | [Thermal Hardware Specialist, Kiln - Level 4/5](https://spacejobs.now/jobs/spacex/thermal-hardware-specialist-kiln-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Oct 7 |
 | **SpaceX** | [Sr. Materials Engineer, Vehicle Refurbishment](https://spacejobs.now/jobs/spacex/sr-materials-engineer-vehicle-refurbishment?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Oct 6 |
 | **Relativity Space** | [Launch Integration Technician II](https://spacejobs.now/jobs/relativity-space/launch-integration-technician-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $27.20–$40.80/hr | US persons, or an export license | Oct 6 |
@@ -152,7 +151,7 @@ description: "154 open jobs at SpaceX, Lockheed Martin, Relativity Space, Sidus 
 | **Relativity Space** | [Staff Launch Fluids Engineer](https://spacejobs.now/jobs/relativity-space/staff-launch-fluids-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $150,000–$226,000/yr | US persons, or an export license | Aug 18 |
 | **SpaceX** | [Launch Engineer, Dragon](https://spacejobs.now/jobs/spacex/launch-engineer-dragon?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Aug 18 |
 | **Sidus Space** | [Quality Analyst/Auditor](https://spacejobs.now/jobs/sidus-space/quality-analyst-auditor?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Aug 17 |
-| **SpaceX** | [Full Stack Engineer (Application Software)](https://spacejobs.now/jobs/spacex/full-stack-engineer-application-software?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 3 more |  | US persons, or an export license | Aug 14 |
+| **SpaceX** | [Full Stack Engineer (Application Software)](https://spacejobs.now/jobs/spacex/full-stack-engineer-application-software?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 2 more |  | US persons, or an export license | Aug 14 |
 | **SpaceX** | [OT Systems Engineer, Mission Systems](https://spacejobs.now/jobs/spacex/ot-systems-engineer-mission-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Aug 12 |
 | **Relativity Space** | [Senior NDE Inspector, ET, Second Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-et-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $35.20–$52.80/hr | US persons, or an export license | Jul 22 |
 | **SpaceX** | [Data & Control Systems Technician (Starship Launch Hardware) - Level 4/5](https://spacejobs.now/jobs/spacex/data-control-systems-technician-starship-launch-hardware-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Jul 16 |

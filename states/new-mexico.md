@@ -1,15 +1,15 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in New Mexico"
-description: "60 open jobs at Virgin Galactic, Peraton, Sierra Lobo, Omitron and others, with stated pay and who may apply. Updated every day."
+description: "59 open jobs at Virgin Galactic, Peraton, Sierra Lobo, Omitron and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in New Mexico
 
-**60 open jobs, most at Virgin Galactic, Peraton, Sierra Lobo, Omitron. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in New Mexico](https://spacejobs.now/states/new-mexico?utm_source=github&utm_medium=aerospace-engineering-list).
+**59 open jobs, most at Virgin Galactic, Peraton, Sierra Lobo, Omitron. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in New Mexico](https://spacejobs.now/states/new-mexico?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Systems, integration and test](../states/new-mexico/systems-test.md) (12), [Mechanical, structures and thermal](../states/new-mexico/mechanical-structures.md) (10), [Software, data and IT](../states/new-mexico/ground-software.md) (9), [Manufacturing and technicians](../states/new-mexico/manufacturing.md) (8), [Launch and mission operations](../states/new-mexico/launch-mission-ops.md) (6), [Quality and mission assurance](../states/new-mexico/quality-safety.md) (6)
+**By specialty:** [Systems, integration and test](../states/new-mexico/systems-test.md) (12), [Mechanical, structures and thermal](../states/new-mexico/mechanical-structures.md) (10), [Software, data and IT](../states/new-mexico/ground-software.md) (9), [Manufacturing and technicians](../states/new-mexico/manufacturing.md) (8), [Launch and mission operations](../states/new-mexico/launch-mission-ops.md) (6), [Quality and mission assurance](../states/new-mexico/quality-safety.md) (5)
 
-**By city:** [Las Cruces, NM](../cities/las-cruces-nm.md) (19), [Truth or Consequences, NM](../cities/truth-or-consequences-nm.md) (19), [Albuquerque, NM](../cities/albuquerque-nm.md) (18)
+**By city:** [Las Cruces, NM](../cities/las-cruces-nm.md) (19), [Albuquerque, NM](../cities/albuquerque-nm.md) (18), [Truth or Consequences, NM](../cities/truth-or-consequences-nm.md) (18)
 
 [The whole list](../README.md)
 
@@ -61,7 +61,6 @@ description: "60 open jobs at Virgin Galactic, Peraton, Sierra Lobo, Omitron and
 | **Virgin Galactic** | [Sr. Avionics Instrumentation Engineer](https://spacejobs.now/jobs/virgin-galactic/sr-avionics-instrumentation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $130,028–$198,302/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Specialist Engineer, Flight Test](https://spacejobs.now/jobs/virgin-galactic/specialist-engineer-flight-test?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $176,598–$269,442/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [SpaceWrench, Avionics Technician](https://spacejobs.now/jobs/virgin-galactic/spacewrench-avionics-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $64,235–$90,235/yr | US persons, or an export license | Oct 30 |
-| **Virgin Galactic** | [Safety Specialist](https://spacejobs.now/jobs/virgin-galactic/safety-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $69,550–$100,925/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Quality Inspector](https://spacejobs.now/jobs/virgin-galactic/quality-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $53,040–$72,665/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Operations Specialist](https://spacejobs.now/jobs/virgin-galactic/operations-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $81,650–$124,600/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Lead Mechanic, GSE](https://spacejobs.now/jobs/virgin-galactic/lead-mechanic-gse?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $72,134–$105,019/yr | US persons, or an export license | Oct 30 |

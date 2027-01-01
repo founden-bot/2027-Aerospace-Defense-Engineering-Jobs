@@ -1,24 +1,26 @@
 ---
 title: "Software, data and IT jobs in Texas for people with experience"
-description: "100 open jobs at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology and others, with stated pay and who may apply. Updated every day."
+description: "101 open jobs at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in Texas for people with experience
 
-**100 open jobs, most at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**101 open jobs, most at SpaceX, AST SpaceMobile, Intuitive Machines, Barrios Technology. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Space System Security Engineer](https://spacejobs.now/jobs/booz-allen/space-system-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $86,900–$198,000/yr | US citizens only | Jan 1 |
+| **SpaceX** | [OT Network Engineer](https://spacejobs.now/jobs/spacex/ot-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **Firefly Aerospace** | [DevOps Engineer II](https://spacejobs.now/jobs/firefly-aerospace/devops-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 31 |
+| **Amazon Leo** | [Sr. Software Development Engineer, Leo Autopilot](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-leo-autopilot?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas and 1 more | $168,100–$227,400/yr | US persons, green card included | Dec 31 |
 | **SpaceX** | [Sr. Software Engineer (Starlink Regulatory)](https://spacejobs.now/jobs/spacex/sr-software-engineer-starlink-regulatory?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Dec 30 |
 | **SpaceX** | [Data Center Technician](https://spacejobs.now/jobs/spacex/data-center-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Operations Systems and Controls Analyst](https://spacejobs.now/jobs/spacex/operations-systems-and-controls-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Sr. Network Security Engineer](https://spacejobs.now/jobs/spacex/sr-network-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 4 more |  | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Sr. Telecommunications Engineer, Data Centers](https://spacejobs.now/jobs/spacex/sr-telecommunications-engineer-data-centers?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 23 |
 | **SpaceX** | [Sr. Fiber Engineer, Data Centers](https://spacejobs.now/jobs/spacex/sr-fiber-engineer-data-centers?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 23 |
-| **Amazon Leo** | [Sr. Software Development Engineer, Leo Autopilot](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-leo-autopilot?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas and 1 more | $168,100–$227,400/yr | US persons, green card included | Dec 16 |
 | **Amazon Leo** | [Software Development Manager](https://spacejobs.now/jobs/amazon-leo/software-development-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas and 1 more | $184,900–$250,200/yr | US persons, green card included | Dec 14 |
 | **SpaceX** | [Security Analyst (Vulnerability Management)](https://spacejobs.now/jobs/spacex/security-analyst-vulnerability-management?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 9 |
 | **SpaceX** | [Sr. Security Engineer (Vulnerability Management)](https://spacejobs.now/jobs/spacex/sr-security-engineer-vulnerability-management?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 9 |
@@ -45,7 +47,6 @@ description: "100 open jobs at SpaceX, AST SpaceMobile, Intuitive Machines, Barr
 | **Oceaneering** | [Part-time C/C++ GUI Developer P1 – Space Systems](https://spacejobs.now/jobs/oceaneering/part-time-c-c-gui-developer-p1-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Nov 16 |
 | **SpaceX** | [Data Engineer (Starship)](https://spacejobs.now/jobs/spacex/data-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 11 |
 | **Barrios Technology** | [Software Engineering Discipline Manager](https://spacejobs.now/jobs/barrios-technology/software-engineering-discipline-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 10 |
-| **SpaceX** | [OT Network Engineer](https://spacejobs.now/jobs/spacex/ot-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX |  | US persons, or an export license | Nov 9 |
 | **Barrios Technology** | [Simulation Software Engineer](https://spacejobs.now/jobs/barrios-technology/simulation-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **SpaceX** | [Sr. Full Stack Software Engineer, Manufacturing Systems](https://spacejobs.now/jobs/spacex/sr-full-stack-software-engineer-manufacturing-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Sr. Full Stack Software Engineer](https://spacejobs.now/jobs/spacex/sr-full-stack-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Nov 9 |

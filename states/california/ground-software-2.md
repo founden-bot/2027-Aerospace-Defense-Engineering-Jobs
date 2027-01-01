@@ -1,19 +1,16 @@
 ---
 title: "Software, data and IT jobs in California for people with experience, part 2"
-description: "445 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and others, with stated pay and who may apply. Updated every day."
+description: "441 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in California for people with experience, part 2
 
 Updated Jan 1, 2027.
 
-[The whole list](../../README.md) | Jobs 313 to 445 of 445 | Part [1](ground-software.md), 2
+[The whole list](../../README.md) | Jobs 313 to 441 of 441 | Part [1](ground-software.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Viasat** | [Senior Business Systems Analyst - Global Time & Attendance](https://spacejobs.now/jobs/viasat/senior-business-systems-analyst-global-time-attendance?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $110,500–$174,500/yr | US citizens only | Oct 1 |
-| **SpaceX** | [Full Stack Software Engineer, Platform](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Oct 1 |
-| **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Advanced Command and Control AI Systems](https://spacejobs.now/jobs/jpl/postdoc-advanced-command-and-control-ai-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Oct 1 |
 | **SpaceX** | [Sr. IT Systems Engineer, DevOps](https://spacejobs.now/jobs/spacex/sr-it-systems-engineer-devops?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $155,000–$215,000/yr | US persons, or an export license | Sep 26 |
 | **SpaceX** | [Sr. Software Engineer, Additive Manufacturing (Raptor)](https://spacejobs.now/jobs/spacex/sr-software-engineer-additive-manufacturing-raptor?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$265,000/yr | US persons, or an export license | Sep 25 |
 | **SpaceX** | [Sr. IT Systems Administrator, Mission Systems](https://spacejobs.now/jobs/spacex/sr-it-systems-administrator-mission-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $95,000–$120,000/yr | US persons, or an export license | Sep 25 |
@@ -62,7 +59,6 @@ Updated Jan 1, 2027.
 | **SpaceX** | [Sr. Full Stack Engineer, Developer Systems](https://spacejobs.now/jobs/spacex/sr-full-stack-engineer-developer-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Sep 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Lead Software Engineer- Uplink Systems](https://spacejobs.now/jobs/jpl/lead-software-engineer-uplink-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $170,872–$215,384/yr | Most nationalities | Sep 1 |
 | **E-Space** | [OSS Telemetry Observability Engineer](https://spacejobs.now/jobs/e-space/oss-telemetry-observability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $160,000–$200,000/yr | No visa sponsorship | Aug 31 |
-| **SpaceX** | [Full Stack Engineer, Employee Experience](https://spacejobs.now/jobs/spacex/full-stack-engineer-employee-experience?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $135,000–$160,000/yr | US persons, or an export license | Aug 30 |
 | **SpaceX** | [Full Stack Software Engineer, Developer Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-developer-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Aug 30 |
 | **Relativity Space** | [Staff Software Engineer (Factory Platform)](https://spacejobs.now/jobs/relativity-space/staff-software-engineer-factory-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $181,000–$271,000/yr | US persons, or an export license | Aug 28 |
 | **Muon Space** | [Senior IT Engineer](https://spacejobs.now/jobs/muon-space/senior-it-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $170,000–$190,000/yr | US persons, or an export license | Aug 27 |

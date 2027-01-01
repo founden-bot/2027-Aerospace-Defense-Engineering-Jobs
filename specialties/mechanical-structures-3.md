@@ -7,11 +7,10 @@ description: "933 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relati
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 616 to 929 of 933 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), 3, [4](mechanical-structures-4.md)
+[The whole list](../README.md) | Jobs 617 to 930 of 933 | Part [1](mechanical-structures.md), [2](mechanical-structures-2.md), 3, [4](mechanical-structures-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Gravitics** | [Structures Analyst](https://spacejobs.now/jobs/gravitics/structures-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $110,000–$140,000/yr | US persons, or an export license | Oct 13 |
 | **Gravitics** | [Senior Mechanisms Engineer](https://spacejobs.now/jobs/gravitics/senior-mechanisms-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $130,000–$165,000/yr | US persons, or an export license | Oct 13 |
 | **Gravitics** | [Staff Thermal Engineer](https://spacejobs.now/jobs/gravitics/staff-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $145,000–$195,000/yr | US persons, or an export license | Oct 13 |
 | **Inversion Space** | [Senior Avionics Mechanical Engineer](https://spacejobs.now/jobs/inversion-space/senior-avionics-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $137,000–$193,000/yr | US citizens only | Oct 13 |
@@ -325,3 +324,4 @@ Updated Jan 1, 2027.
 | **Astranis** | [Thermal Engineer](https://spacejobs.now/jobs/astranis/thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $115,000–$180,000/yr | US persons, green card included | Mar 2024 |
 | **Relativity Space** | [Senior Thermal Engineer](https://spacejobs.now/jobs/relativity-space/senior-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $132,000–$198,000/yr | US persons, or an export license | Feb 2024 |
 | **E-Space** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/e-space/senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $120,000–$210,000/yr | No visa sponsorship | Nov 2023 |
+| **Astranis** | [Mechanical Engineer, Electronics Packaging & RF Components](https://spacejobs.now/jobs/astranis/mechanical-engineer-electronics-packaging-rf-components?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $100,000–$160,000/yr | US persons, green card included | Oct 2023 |

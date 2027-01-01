@@ -1,19 +1,20 @@
 ---
 title: "Quality and mission assurance jobs in Washington for people with experience"
-description: "46 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and others, with stated pay and who may apply. Updated every day."
+description: "47 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Washington for people with experience
 
-**46 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Stoke Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**47 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Stoke Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Hardware Reliability Specialist (Starlink Aviation)](https://spacejobs.now/jobs/spacex/hardware-reliability-specialist-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $34–$44/hr | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Process Safety Engineer, Satellites](https://spacejobs.now/jobs/spacex/process-safety-engineer-satellites?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $105,000–$130,000/yr | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Hardware Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/hardware-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA and 1 more |  | US persons, or an export license | Dec 31 |
-| **SpaceX** | [Reliability Technician](https://spacejobs.now/jobs/spacex/reliability-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $22.00–$26.50/hr | US persons, or an export license | Dec 28 |
+| **SpaceX** | [Reliability Technician](https://spacejobs.now/jobs/spacex/reliability-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $25.00–$29.50/hr | US persons, or an export license | Dec 28 |
 | **Rocketdyne** | [Associate Quality Analyst (Documentation)](https://spacejobs.now/jobs/rocketdyne/associate-quality-analyst-documentation?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $70,000–$95,000/yr | No citizenship limit stated | Dec 23 |
 | **Amazon Leo** | [Sr. Supplier Quality Engineer, Amazon Leo Supplier Quality Assurance](https://spacejobs.now/jobs/amazon-leo/sr-supplier-quality-engineer-amazon-leo-supplier-quality-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Dec 23 |
 | **Amazon Leo** | [ASIC Operations & Reliability Engineer, Silicon, Amazon Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-operations-reliability-engineer-silicon-amazon-leo-supply-chain-procurement?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington and 1 more | $176,600–$287,500/yr | No citizenship limit stated | Dec 23 |
@@ -46,7 +47,7 @@ description: "46 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and ot
 | **Stoke Space** | [Design Reliability Engineer - System Safety](https://spacejobs.now/jobs/stoke-space/design-reliability-engineer-system-safety?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $129,150–$327,810/yr | US persons, green card included | Sep 4 |
 | **Amazon Leo** | [Sr. Quality Engineer](https://spacejobs.now/jobs/amazon-leo/sr-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Everett, Washington | $137,300–$185,700/yr | US persons, green card included | Aug 31 |
 | **SpaceX** | [Aviation Certification Engineer (Starlink)](https://spacejobs.now/jobs/spacex/aviation-certification-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $100,000–$135,000/yr | US persons, or an export license | Aug 24 |
-| **SpaceX** | [Starlink Aviation Specialist](https://spacejobs.now/jobs/spacex/starlink-aviation-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $34.00–$40.00/hr | US persons, or an export license | Aug 21 |
+| **SpaceX** | [Starlink Aviation Specialist](https://spacejobs.now/jobs/spacex/starlink-aviation-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $37.00–$44.00/hr | US persons, or an export license | Aug 21 |
 | **Rocketdyne** | [Associate Manager Quality Engineering](https://spacejobs.now/jobs/rocketdyne/associate-manager-quality-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $84,000–$156,000/yr | No citizenship limit stated | Aug 20 |
 | **SpaceX** | [Sr. Hardware Reliability Engineer (Starlink Aviation)](https://spacejobs.now/jobs/spacex/sr-hardware-reliability-engineer-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $135,000–$210,000/yr | US persons, or an export license | Aug 18 |
 | **Amazon Leo** | [SAP Quality Management](https://spacejobs.now/jobs/amazon-leo/sap-quality-management?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $153,600–$207,800/yr | US persons, green card included | Aug 18 |

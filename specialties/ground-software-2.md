@@ -1,16 +1,21 @@
 ---
 title: "Software, data and IT jobs for people with experience, part 2"
-description: "1,304 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "1,303 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs for people with experience, part 2
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 297 to 600 of 1,304 | Part [1](ground-software.md), 2, [3](ground-software-3.md), [4](ground-software-4.md), [5](ground-software-5.md)
+[The whole list](../README.md) | Jobs 298 to 601 of 1,303 | Part [1](ground-software.md), 2, [3](ground-software-3.md), [4](ground-software-4.md), [5](ground-software-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Software Development Engineer II, Leo Production Engineering Platforms](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ii-leo-production-engineering-platforms?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $143,700–$194,400/yr | US citizens only | Dec 6 |
+| **BAE Systems** | [Engineer Senior – Ground/Application Software](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-ground-application-software?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $97,008–$164,914/yr | US citizens only | Dec 5 |
+| **Amazon Leo** | [Sr. Software Development Engineer, Leo Production Engineering Platforms](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-leo-production-engineering-platforms?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $168,100–$227,400/yr | US citizens only | Dec 5 |
+| **Starfish Space** | [Experienced Software Engineer](https://spacejobs.now/jobs/starfish-space/experienced-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, Washington | $100,000–$180,000/yr | US persons, green card included | Dec 4 |
+| **SpaceX** | [Site Reliability Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/site-reliability-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Dec 4 |
 | **K2 Space** | [Senior Site Reliability Engineer, Classified Systems](https://spacejobs.now/jobs/k2-space/senior-site-reliability-engineer-classified-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $170,000–$290,000/yr | US citizens only | Dec 4 |
 | **K2 Space** | [Senior Systems Administrator, Classified Systems](https://spacejobs.now/jobs/k2-space/senior-systems-administrator-classified-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $150,000–$225,000/yr | US citizens only | Dec 4 |
 | **SpaceX** | [Software Engineer, Network (C++)](https://spacejobs.now/jobs/spacex/software-engineer-network-c?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more | $140,000–$225,000/yr | US persons, or an export license | Dec 4 |
@@ -94,7 +99,6 @@ Updated Jan 1, 2027.
 | **Northrop Grumman** | [DevOps Engineer or Principal DevOps Engineer (AHT) - Position qualifies for sign-on bonus starting at $5k](https://spacejobs.now/jobs/northrop-grumman/devops-engineer-or-principal-devops-engineer-aht-position-qualifies-for-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $94,000–$141,500/yr | US citizens only | Dec 1 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Enterprise Applications Software Engineer III - Alfresco Administrator](https://spacejobs.now/jobs/jpl/enterprise-applications-software-engineer-iii-alfresco-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $132,184–$169,832/yr | Most nationalities | Dec 1 |
 | **Amazon Leo** | [Software Development Engineer, Leo Commerce](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-leo-commerce?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 1 |
-| **Amazon Leo** | [Software Development Engineer, Amazon Leo Trust Services, Amazon Leo Trust Services](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-trust-services-amazon-leo-trust-services?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 1 |
 | **Amazon Leo** | [Software Development Engineer, Amazon Leo for Government](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-for-government?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | No citizenship limit stated | Dec 1 |
 | **SpaceX** | [Manager, Supercomputer Site Reliability Engineering](https://spacejobs.now/jobs/spacex/manager-supercomputer-site-reliability-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Nov 30 |
 | **SpaceX** | [Mobile Android Engineer](https://spacejobs.now/jobs/spacex/mobile-android-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | New York, NY and 1 more | $140,000–$225,000/yr | US persons, or an export license | Nov 30 |
@@ -311,7 +315,3 @@ Updated Jan 1, 2027.
 | **Amazon Leo** | [SAP Procure to Pay Functional , ALEET Procure to Pay](https://spacejobs.now/jobs/amazon-leo/sap-procure-to-pay-functional-aleet-procure-to-pay?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $153,600–$207,800/yr | No citizenship limit stated | Nov 16 |
 | **Amazon Leo** | [Application Security Engineer, Leo Proactive Security, Leo Security - METALS](https://spacejobs.now/jobs/amazon-leo/application-security-engineer-leo-proactive-security-leo-security-metals?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,300–$202,400/yr | US persons, green card included | Nov 16 |
 | **BAE Systems** | [Linux Systems Administrator Principal](https://spacejobs.now/jobs/bae-systems-space/linux-systems-administrator-principal?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $118,095–$200,762/yr | US citizens only | Nov 15 |
-| **SpaceX** | [Sr. Full Stack Software Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-full-stack-software-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $170,000–$280,000/yr | US persons, or an export license | Nov 15 |
-| **Iridium** | [Senior Software Design Engineer](https://spacejobs.now/jobs/iridium/senior-software-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | McLean, VA | $120,000–$165,000/yr | No citizenship limit stated | Nov 14 |
-| **BlackSky** | [Sr SW Engineer, Ground & Control Services](https://spacejobs.now/jobs/blacksky/sr-sw-engineer-ground-control-services?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA and 1 more | $140,000–$160,000/yr | US persons, or an export license | Nov 14 |
-| **Rocket Lab** | [Senior Network Software Engineer I - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-network-software-engineer-i-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Nov 13 |

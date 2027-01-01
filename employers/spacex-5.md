@@ -1,16 +1,18 @@
 ---
 title: "SpaceX: open jobs for engineers and technicians with experience, part 5"
-description: "1,390 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "1,392 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # SpaceX: open jobs for engineers and technicians with experience, part 5
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 1,271 to 1,390 of 1,390 | Part [1](spacex.md), [2](spacex-2.md), [3](spacex-3.md), [4](spacex-4.md), 5
+[The whole list](../README.md) | Jobs 1,271 to 1,392 of 1,392 | Part [1](spacex.md), [2](spacex-2.md), [3](spacex-3.md), [4](spacex-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Hardware Design Engineer - Electrical, Satellites Payload (Starlink)](https://spacejobs.now/jobs/spacex/sr-hardware-design-engineer-electrical-satellites-payload-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $150,000–$245,000/yr | US persons, or an export license | Jul 10 |
+| **SpaceX** | [Sr. Electrical Design Engineer, Satellites Payload (Starlink)](https://spacejobs.now/jobs/spacex/sr-electrical-design-engineer-satellites-payload-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $150,000–$245,000/yr | US persons, or an export license | Jul 10 |
 | **SpaceX** | [Equipment Operator (Starlink/Akoustis)](https://spacejobs.now/jobs/spacex/equipment-operator-starlink-akoustis?utm_source=github&utm_medium=aerospace-engineering-list) | Canandaigua, NY | $20.00/hr | US persons, or an export license | Jul 10 |
 | **SpaceX** | [Sr. SI/PI Engineer - Serdes, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/sr-si-pi-engineer-serdes-satellites-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $115,000–$155,000/yr | US persons, or an export license | Jul 10 |
 | **SpaceX** | [Sr. Signal Integrity Engineer - Serdes, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/sr-signal-integrity-engineer-serdes-satellites-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $115,000–$155,000/yr | US persons, or an export license | Jul 10 |

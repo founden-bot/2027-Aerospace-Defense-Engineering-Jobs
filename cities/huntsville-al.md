@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Huntsville, AL"
-description: "111 open jobs at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
+description: "109 open jobs at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Huntsville, AL
 
-**111 open jobs, most at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries. Updated Jan 1, 2027.** [All of Alabama](../states/alabama.md).
+**109 open jobs, most at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries. Updated Jan 1, 2027.** [All of Alabama](../states/alabama.md).
 
 [The whole list](../README.md)
 
@@ -28,7 +28,6 @@ description: "111 open jobs at Lockheed Martin, TriVector Services, L3Harris, Ae
 | **Aerodyne Industries** | [Thrust Control Engineer (R0173101)(J)](https://spacejobs.now/jobs/aerodyne-industries/thrust-control-engineer-r0173101-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $88,000–$98,000/yr | US citizens only | Dec 18 |
 | **Aerodyne Industries** | [Propulsion Design Engineer (R0172239)(J)](https://spacejobs.now/jobs/aerodyne-industries/propulsion-design-engineer-r0172239-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $88,000–$98,000/yr | US citizens only | Dec 18 |
 | **Aerodyne Industries** | [Electrical Design Engineer - Analog/Digital (R0178767)(A)](https://spacejobs.now/jobs/aerodyne-industries/electrical-design-engineer-analog-digital-r0178767-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $88,000–$98,000/yr | US citizens only | Dec 18 |
-| **US Space Force** | [Supervisory Operations Research Analyst Division Chief](https://spacejobs.now/jobs/us-space-force/supervisory-operations-research-analyst-division-chief?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $130,987–$197,200/yr | US citizens only | Dec 18 |
 | **L3Harris** | [Specialist, Mechanical Engineering - Tool Design Engineering](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineering-tool-design-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Dec 18 |
 | **L3Harris** | [Senior Specialist, Quality Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Dec 18 |
 | **L3Harris** | [Senior Specialist, Mechanical Engineering - Tool Design Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-mechanical-engineering-tool-design-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Dec 18 |
@@ -76,7 +75,6 @@ description: "111 open jobs at Lockheed Martin, TriVector Services, L3Harris, Ae
 | **L3Harris** | [Specialist, Mechanical Engineer](https://spacejobs.now/jobs/l3harris/specialist-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Nov 16 |
 | **Aerodyne Industries** | [Materials Test Engineer (R0175202-3) A](https://spacejobs.now/jobs/aerodyne-industries/materials-test-engineer-r0175202-3-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$100,000/yr | US citizens only | Nov 14 |
 | **X-Bow Systems** | [Concept Development Engineer - Solid Rocket Motors and Launch Vehicles](https://spacejobs.now/jobs/x-bow-systems/concept-development-engineer-solid-rocket-motors-and-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 1 more |  | US citizens only | Nov 14 |
-| **Aerodyne Industries** | [Mechanical Design Engineer (Welding/Manufacturing) (R0175373) A](https://spacejobs.now/jobs/aerodyne-industries/mechanical-design-engineer-welding-manufacturing-r0175373-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$80,000/yr | No citizenship limit stated | Nov 13 |
 | **Lockheed Martin** | [Guidance/Navigation/Control Engineering Sr Stf - E5](https://spacejobs.now/jobs/lockheed-martin/guidance-navigation-control-engineering-sr-stf-e5?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $185,400–$344,400/yr | No citizenship limit stated | Nov 12 |
 | **Lockheed Martin** | [Technician Senior](https://spacejobs.now/jobs/lockheed-martin/technician-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $41,900–$77,700/yr | US citizens only | Nov 11 |
 | **X-Bow Systems** | [Lead Systems Engineer - Solid Rocket Motors (SRM)](https://spacejobs.now/jobs/x-bow-systems/lead-systems-engineer-solid-rocket-motors-srm?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 1 more |  | US citizens only | Nov 11 |

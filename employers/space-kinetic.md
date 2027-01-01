@@ -1,11 +1,11 @@
 ---
 title: "Space Kinetic: open jobs for engineers and technicians with experience"
-description: "35 open jobs at Space Kinetic and others, with stated pay and who may apply. Updated every day."
+description: "34 open jobs at Space Kinetic and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Space Kinetic: open jobs for engineers and technicians with experience
 
-**35 open jobs, most at Space Kinetic. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/space-kinetic?utm_source=github&utm_medium=aerospace-engineering-list).
+**34 open jobs, most at Space Kinetic. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/space-kinetic?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -41,7 +41,6 @@ description: "35 open jobs at Space Kinetic and others, with stated pay and who 
 | **Space Kinetic** | [Electrical Engineer](https://spacejobs.now/jobs/space-kinetic/electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, New Mexico |  | US citizens only | Mar 24 |
 | **Space Kinetic** | [Senior Mechanical Design Engineer](https://spacejobs.now/jobs/space-kinetic/senior-mechanical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $120,000–$160,000/yr | US citizens only | Mar 9 |
 | **Space Kinetic** | [Senior Mechanism Simulation Engineer](https://spacejobs.now/jobs/space-kinetic/senior-mechanism-simulation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,000–$200,000/yr | US citizens only | Mar 2026 |
-| **Space Kinetic** | [CNC Programmer & Machinist (3- Axis & 5-Axis Okuma)](https://spacejobs.now/jobs/space-kinetic/cnc-programmer-machinist-3-axis-5-axis-okuma?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $30–$50/hr | US citizens only | Feb 2026 |
 | **Space Kinetic** | [CMM Inspector](https://spacejobs.now/jobs/space-kinetic/cmm-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $28–$45/hr | US persons, or an export license | Feb 2026 |
 | **Space Kinetic** | [Chief Engineer](https://spacejobs.now/jobs/space-kinetic/chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $220,000–$280,000/yr | US citizens only | Jan 2026 |
 | **Space Kinetic** | [System Administrator](https://spacejobs.now/jobs/space-kinetic/system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $75,000–$95,000/yr | US persons, green card included | Dec 2025 |

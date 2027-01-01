@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Kirkland, WA"
-description: "21 open jobs at Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "20 open jobs at Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Kirkland, WA
 
-**21 open jobs, most at Amazon Leo. Updated Jan 1, 2027.** [All of Washington](../states/washington.md).
+**20 open jobs, most at Amazon Leo. Updated Jan 1, 2027.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 
@@ -26,7 +26,6 @@ description: "21 open jobs at Amazon Leo and others, with stated pay and who may
 | **Amazon Leo** | [Aerospace Manufacturing Engineer - Front Line Support, Amazon Leo Mechanisms](https://spacejobs.now/jobs/amazon-leo/aerospace-manufacturing-engineer-front-line-support-amazon-leo-mechanisms?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $117,300–$160,000/yr | US persons, green card included | Oct 13 |
 | **Amazon Leo** | [Dynamics Test Engineer - 2nd Shift](https://spacejobs.now/jobs/amazon-leo/dynamics-test-engineer-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $117,300–$160,000/yr | US persons, green card included | Oct 12 |
 | **Amazon Leo** | [Aerospace Manufacturing Engineer](https://spacejobs.now/jobs/amazon-leo/aerospace-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $117,300–$160,000/yr | US persons, green card included | Sep 21 |
-| **Amazon Leo** | [Lead Test Technician, Amazon Leo MIST](https://spacejobs.now/jobs/amazon-leo/lead-test-technician-amazon-leo-mist?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $45.19–$58.75/hr | US persons, green card included | Sep 3 |
 | **Amazon Leo** | [Test Engineer](https://spacejobs.now/jobs/amazon-leo/test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $117,300–$160,000/yr | US persons, green card included | Aug 28 |
 | **Amazon Leo** | [Controls Technician](https://spacejobs.now/jobs/amazon-leo/controls-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $39.47–$69.09/hr | US persons, green card included | Aug 25 |
 | **Amazon Leo** | [Systems Dev Engineer - Environmental Testing](https://spacejobs.now/jobs/amazon-leo/systems-dev-engineer-environmental-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $129,200–$174,800/yr | US persons, green card included | Jul 30 |

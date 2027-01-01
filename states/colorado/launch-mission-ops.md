@@ -1,16 +1,17 @@
 ---
 title: "Launch and mission operations jobs in Colorado for people with experience"
-description: "42 open jobs at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "43 open jobs at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Launch and mission operations jobs in Colorado for people with experience
 
-**42 open jobs, most at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**43 open jobs, most at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **ASRC Federal** | [Operations Products Coordinator](https://spacejobs.now/jobs/asrc-federal/operations-products-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO |  |  | Dec 31 |
 | **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
 | **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $110,000–$157,000/yr |  | Dec 30 |
 | **Blue Canyon Technologies** | [Sr. Mission Operations Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/sr-mission-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lafayette, CO | $108,000–$160,000/yr | US citizens only | Dec 24 |

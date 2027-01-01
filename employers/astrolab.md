@@ -1,11 +1,11 @@
 ---
 title: "Astrolab: open jobs for engineers and technicians with experience"
-description: "32 open jobs at Astrolab and others, with stated pay and who may apply. Updated every day."
+description: "31 open jobs at Astrolab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Astrolab: open jobs for engineers and technicians with experience
 
-**32 open jobs, most at Astrolab. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/astrolab?utm_source=github&utm_medium=aerospace-engineering-list).
+**31 open jobs, most at Astrolab. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/astrolab?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -27,7 +27,6 @@ description: "32 open jobs at Astrolab and others, with stated pay and who may a
 | **Astrolab** | [Staff CNC Programmer](https://spacejobs.now/jobs/astrolab/staff-cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $80–$100/hr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. RF Electrical Engineer](https://spacejobs.now/jobs/astrolab/sr-rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $169,000–$187,000/yr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. Program Systems Engineer](https://spacejobs.now/jobs/astrolab/sr-program-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $150,000–$180,000/yr | No citizenship limit stated | Oct 30 |
-| **Astrolab** | [Sr. Network Engineer](https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $110,000–$160,000/yr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. Integration Engineer](https://spacejobs.now/jobs/astrolab/sr-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $150,000–$200,000/yr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. Engineering Technician](https://spacejobs.now/jobs/astrolab/sr-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $40–$51/hr | No citizenship limit stated | Oct 30 |
 | **Astrolab** | [Sr. EMC Engineer](https://spacejobs.now/jobs/astrolab/sr-emc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $155,000–$200,000/yr | No citizenship limit stated | Oct 30 |

@@ -1,11 +1,11 @@
 ---
 title: "Virgin Galactic: open jobs for engineers and technicians with experience"
-description: "44 open jobs at Virgin Galactic and others, with stated pay and who may apply. Updated every day."
+description: "43 open jobs at Virgin Galactic and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Virgin Galactic: open jobs for engineers and technicians with experience
 
-**44 open jobs, most at Virgin Galactic. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/virgin-galactic?utm_source=github&utm_medium=aerospace-engineering-list).
+**43 open jobs, most at Virgin Galactic. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/virgin-galactic?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -44,7 +44,6 @@ description: "44 open jobs at Virgin Galactic and others, with stated pay and wh
 | **Virgin Galactic** | [Specialist Engineer, Flight Test](https://spacejobs.now/jobs/virgin-galactic/specialist-engineer-flight-test?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $176,598–$269,442/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Specialist Engineer, Aerodynamics](https://spacejobs.now/jobs/virgin-galactic/specialist-engineer-aerodynamics?utm_source=github&utm_medium=aerospace-engineering-list) | Tustin, CA | $176,598–$269,442/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [SpaceWrench, Avionics Technician](https://spacejobs.now/jobs/virgin-galactic/spacewrench-avionics-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $64,235–$90,235/yr | US persons, or an export license | Oct 30 |
-| **Virgin Galactic** | [Safety Specialist](https://spacejobs.now/jobs/virgin-galactic/safety-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $69,550–$100,925/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Quality Inspector](https://spacejobs.now/jobs/virgin-galactic/quality-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $53,040–$72,665/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Propulsion Design Engineer II, Combustion](https://spacejobs.now/jobs/virgin-galactic/propulsion-design-engineer-ii-combustion?utm_source=github&utm_medium=aerospace-engineering-list) | Mojave, CA | $118,031–$180,069/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Operations Specialist](https://spacejobs.now/jobs/virgin-galactic/operations-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $81,650–$124,600/yr | US persons, or an export license | Oct 30 |

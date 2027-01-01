@@ -1,18 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Texas, part 4"
-description: "1,039 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
+description: "1,038 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Texas, part 4
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 965 to 1,039 of 1,039 | Part [1](texas.md), [2](texas-2.md), [3](texas-3.md), 4
+[The whole list](../README.md) | Jobs 966 to 1,038 of 1,038 | Part [1](texas.md), [2](texas-2.md), [3](texas-3.md), 4
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **SpaceX** | [Process Engineer, Industrial Water Treatment (Starlink)](https://spacejobs.now/jobs/spacex/process-engineer-industrial-water-treatment-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 10 |
-| **SpaceX** | [Water Treatment Engineer (Starlink)](https://spacejobs.now/jobs/spacex/water-treatment-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 10 |
 | **SpaceX** | [Sr. Trajectory Analysis Engineer (Starship)](https://spacejobs.now/jobs/spacex/sr-trajectory-analysis-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Jun 10 |
 | **SpaceX** | [Test Engineer, Avionics (Starship)](https://spacejobs.now/jobs/spacex/test-engineer-avionics-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jun 8 |
 | **SpaceX** | [NDE Inspector, Certified Welding Inspector (CWI)](https://spacejobs.now/jobs/spacex/nde-inspector-certified-welding-inspector-cwi?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jun 5 |

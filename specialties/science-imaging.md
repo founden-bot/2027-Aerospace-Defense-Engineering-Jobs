@@ -1,18 +1,19 @@
 ---
 title: "Science, imaging and Earth data jobs for people with experience"
-description: "185 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space and others, with stated pay and who may apply. Updated every day."
+description: "184 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Science, imaging and Earth data jobs for people with experience
 
-**185 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space. Updated Jan 1, 2027.** [The same work with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
+**184 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space. Updated Jan 1, 2027.** [The same work with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By state:** [California](../states/california/science-imaging.md) (70), [Colorado](../states/colorado/science-imaging.md) (45), [Washington](../states/washington/science-imaging.md) (5), [Virginia](../states/virginia/science-imaging.md) (13), [Maryland](../states/maryland/science-imaging.md) (7), [Ohio](../states/ohio/science-imaging.md) (7)
+**By state:** [California](../states/california/science-imaging.md) (70), [Colorado](../states/colorado/science-imaging.md) (46), [Washington](../states/washington/science-imaging.md) (5), [Virginia](../states/virginia/science-imaging.md) (13), [Maryland](../states/maryland/science-imaging.md) (7), [Ohio](../states/ohio/science-imaging.md) (6)
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr |  | Dec 31 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Mid](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $69,400–$158,000/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [GEOINT Systems SME](https://spacejobs.now/jobs/booz-allen/geoint-systems-sme?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $77,600–$176,000/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Cartographer](https://spacejobs.now/jobs/booz-allen/cartographer?utm_source=github&utm_medium=aerospace-engineering-list) | Washington, DC | $77,600–$176,000/yr | US citizens only | Dec 31 |
@@ -47,7 +48,6 @@ description: "185 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Ma
 | **Array Labs** | [HRR/ISAR Engineer](https://spacejobs.now/jobs/array-labs/hrr-isar-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redwood City, CA | $150,000–$300,000/yr | US citizens only | Dec 18 |
 | **Lockheed Martin** | [Research Scientist - E2](https://spacejobs.now/jobs/lockheed-martin/research-scientist-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $91,200–$169,400/yr | Ask about citizenship | Dec 18 |
 | **Vantor** | [Machine Learning Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/machine-learning-engineer-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $165,000–$205,700/yr | US citizens only | Dec 18 |
-| **US Space Force** | [Supervisory Operations Research Analyst Division Chief](https://spacejobs.now/jobs/us-space-force/supervisory-operations-research-analyst-division-chief?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $130,987–$197,200/yr | US citizens only | Dec 18 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Researcher in Nonlinear and Collective Phenomena in Rydberg Atomic Systems](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-researcher-in-nonlinear-and-collective-phenomena-in-rydberg-atomic?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $86,320/yr | Most nationalities | Dec 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: Scalable Stereo-Photoclinometry for Planetary Topography](https://spacejobs.now/jobs/jpl/jpl-postdoc-scalable-stereo-photoclinometry-for-planetary-topography?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $86,320/yr | Most nationalities | Dec 17 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoc: NASA Soil Moisture Retrieval Algorithms and Applications](https://spacejobs.now/jobs/jpl/jpl-postdoc-nasa-soil-moisture-retrieval-algorithms-and-applications?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $86,320/yr | Most nationalities | Dec 17 |
@@ -118,7 +118,6 @@ description: "185 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Ma
 | **Space Dynamics Laboratory** | [Electro-Optical Systems Engineer](https://spacejobs.now/jobs/space-dynamics-laboratory/electro-optical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | North Logan, UT | $126,000–$200,000/yr | US citizens only | Nov 9 |
 | **Omitron** | [Conjunction Assessment Analyst](https://spacejobs.now/jobs/omitron/conjunction-assessment-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $100,000–$125,000/yr | US citizens only | Nov 9 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [JPL Postdoctoral Fellow - Photon Counting Detectors for Space Imaging Systems](https://spacejobs.now/jobs/jpl/jpl-postdoctoral-fellow-photon-counting-detectors-for-space-imaging-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Nov 9 |
-| **Booz Allen Hamilton** | [Remote Sensing Software Engineer](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, OH | $69,300–$158,000/yr | US citizens only | Nov 5 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Computer Vision Engineer II](https://spacejobs.now/jobs/jpl/computer-vision-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $122,408–$150,384/yr | Most nationalities | Nov 3 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Satellite-based urban CO2 and air pollutant emissions](https://spacejobs.now/jobs/jpl/postdoc-satellite-based-urban-co2-and-air-pollutant-emissions?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Nov 2 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Senior](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, OH | $86,800–$198,000/yr | US citizens only | Oct 30 |
@@ -194,7 +193,7 @@ description: "185 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Ma
 | **NASA Jet Propulsion Laboratory (JPL)** | [Scientist IV](https://spacejobs.now/jobs/jpl/scientist-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $171,704–$215,072/yr | Most nationalities | Apr 1 |
 | **Universities Space Research Association** | [Scientist, Computer Sciences](https://spacejobs.now/jobs/usra/scientist-computer-sciences?utm_source=github&utm_medium=aerospace-engineering-list) | Cleveland, OH | $79,065–$90,000/yr | US persons, green card included | Mar 19 |
 | **Johns Hopkins APL** | [Radiation Belt Theory & Modeling Researcher](https://spacejobs.now/jobs/johns-hopkins-apl/radiation-belt-theory-modeling-researcher?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $105,000/yr | US citizens only | Mar 2026 |
-| **Umbra** | [Senior Radar Systems Engineer](https://spacejobs.now/jobs/umbra/senior-radar-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia and 1 more | $170,000–$200,000/yr | US persons, or an export license | Jan 2026 |
+| **Umbra** | [Senior Radar Systems Engineer](https://spacejobs.now/jobs/umbra/senior-radar-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $170,000–$200,000/yr | US persons, or an export license | Jan 2026 |
 | **Anduril** | [Computer Vision Engineer, Space](https://spacejobs.now/jobs/anduril/computer-vision-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Costa Mesa, California | $167,000–$222,000/yr | US citizens only | Jan 2026 |
 | **Deimos-One** | [Entry, Descent, and Landing (EDL) Engineer](https://spacejobs.now/jobs/deimos-one/entry-descent-and-landing-edl-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Remote (United States) | $160,000–$175,000/yr | US citizens only | Jan 2025 |
 | **TRL11** | [Sr Algorithms/Video Engineer](https://spacejobs.now/jobs/trl11/sr-algorithms-video-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, California | $150,000–$220,000/yr | Ask about citizenship | Nov 2024 |

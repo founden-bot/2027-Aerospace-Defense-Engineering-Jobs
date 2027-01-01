@@ -1,16 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in California, part 3"
-description: "2,885 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "2,865 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in California, part 3
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 594 to 895 of 2,885 | Part [1](california.md), [2](california-2.md), 3, [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), [9](california-9.md), [10](california-10.md)
+[The whole list](../README.md) | Jobs 594 to 894 of 2,865 | Part [1](california.md), [2](california-2.md), 3, [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), [9](california-9.md), [10](california-10.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **LeoLabs** | [Senior Embedded Software / FPGA Engineer-PIPELINE](https://spacejobs.now/jobs/leolabs/senior-embedded-software-fpga-engineer-pipeline?utm_source=github&utm_medium=aerospace-engineering-list) | Menlo Park, California | up to $177,000/yr | US persons, or an export license | Dec 3 |
+| **LeoLabs** | [Principal Mechanical Engineer-PIPELINE](https://spacejobs.now/jobs/leolabs/principal-mechanical-engineer-pipeline?utm_source=github&utm_medium=aerospace-engineering-list) | Menlo Park, California | up to $229,000/yr | US persons, or an export license | Dec 3 |
 | **LeoLabs** | [Embedded Software Engineer-PIPELINE](https://spacejobs.now/jobs/leolabs/embedded-software-engineer-pipeline?utm_source=github&utm_medium=aerospace-engineering-list) | Menlo Park, California | up to $125,000/yr | US persons, or an export license | Dec 3 |
 | **LeoLabs** | [Senior Electronics PCB & Rework Technician-PIPELINE](https://spacejobs.now/jobs/leolabs/senior-electronics-pcb-rework-technician-pipeline?utm_source=github&utm_medium=aerospace-engineering-list) | Menlo Park, California | up to $93,000/yr | US persons, or an export license | Dec 3 |
 | **Terran Orbital** | [Cable & Harness Technician (Weekday Shift)](https://spacejobs.now/jobs/terran-orbital/cable-harness-technician-weekday-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $30–$38/hr | US persons, green card included | Dec 3 |
@@ -310,6 +312,3 @@ Updated Jan 1, 2027.
 | **Astranis** | [Systems Engineer, Omega](https://spacejobs.now/jobs/astranis/systems-engineer-omega?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $150,000–$230,000/yr | US persons, green card included | Nov 18 |
 | **Karman Space & Defense** | [Manual Torch Operator](https://spacejobs.now/jobs/karman-space-defense/manual-torch-operator?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $22–$25/hr | US persons, green card included | Nov 18 |
 | **CesiumAstro** | [Senior Communications Systems Engineer](https://spacejobs.now/jobs/cesiumastro/senior-communications-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more |  | US persons, or an export license | Nov 18 |
-| **Karman Space & Defense** | [Machine Shop Supervisor - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/machine-shop-supervisor-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $100,000–$130,000/yr | US persons, green card included | Nov 18 |
-| **Rocket Lab** | [Senior Avionics Manufacturing Technician](https://spacejobs.now/jobs/rocket-lab/senior-avionics-manufacturing-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $30–$38.46/hr | Ask about citizenship | Nov 18 |
-| **Rocket Lab** | [Senior Test Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-test-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $108,800–$136,000/yr | Ask about citizenship | Nov 18 |

@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test jobs in Washington for people with experience"
-description: "98 open jobs at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "96 open jobs at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Washington for people with experience
 
-**98 open jobs, most at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**96 open jobs, most at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
@@ -77,7 +77,6 @@ description: "98 open jobs at Amazon Leo, Stoke Space, Karman Space & Defense, S
 | **Amazon Leo** | [Dynamics Test Engineer - 2nd Shift](https://spacejobs.now/jobs/amazon-leo/dynamics-test-engineer-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $117,300–$160,000/yr | US persons, green card included | Oct 12 |
 | **Amazon Leo** | [Hardware Development Engineer II, Development Integration and Test](https://spacejobs.now/jobs/amazon-leo/hardware-development-engineer-ii-development-integration-and-test?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $117,300–$160,000/yr | US persons, green card included | Oct 8 |
 | **Amazon Leo** | [Senior Spacecraft Systems Engineer](https://spacejobs.now/jobs/amazon-leo/senior-spacecraft-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $151,200–$204,600/yr | US persons, green card included | Oct 7 |
-| **Hubble Network** | [Radio Frequency (RF) Test Engineer](https://spacejobs.now/jobs/hubble-network/radio-frequency-rf-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $105,000–$175,000/yr | US persons, green card included | Oct 6 |
 | **BlackSky** | [Senior Assembly, Integration & Test (AI&T) Engineer](https://spacejobs.now/jobs/blacksky/senior-assembly-integration-test-ai-t-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, WA | $135,000–$170,000/yr | US persons, green card included | Oct 2 |
 | **Amazon Leo** | [Sr. Lab Engineer – Photovoltaic Test, Amazon Leo DevOps](https://spacejobs.now/jobs/amazon-leo/sr-lab-engineer-photovoltaic-test-amazon-leo-devops?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,900–$185,200/yr | US persons, green card included | Sep 30 |
 | **Amazon Leo** | [Software Development Engineer, ZeroTouch GSG at Amazon Leo](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-zerotouch-gsg-at-amazon-leo?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Sep 23 |
@@ -95,7 +94,6 @@ description: "98 open jobs at Amazon Leo, Stoke Space, Karman Space & Defense, S
 | **Amazon Leo** | [Phased Array & RAN Validation Engineer, LEO Antenna Test Infrastructure](https://spacejobs.now/jobs/amazon-leo/phased-array-ran-validation-engineer-leo-antenna-test-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 19 |
 | **Amazon Leo** | [Optical Development Manager](https://spacejobs.now/jobs/amazon-leo/optical-development-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $175,100–$236,900/yr | US persons, green card included | Aug 18 |
 | **Amazon Leo** | [Sr. PCBA Manufacturing Test Engineer, Amazon Leo, Electronic Supply Chain](https://spacejobs.now/jobs/amazon-leo/sr-pcba-manufacturing-test-engineer-amazon-leo-electronic-supply-chain?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Aug 11 |
-| **Amazon Leo** | [Sr. PCBA Manufacturing Test Engineer](https://spacejobs.now/jobs/amazon-leo/sr-pcba-manufacturing-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington and 1 more | $137,300–$185,700/yr | US persons, green card included | Aug 11 |
 | **Rocketdyne** | [Senior Associate, Integration/Test Engineering](https://spacejobs.now/jobs/rocketdyne/senior-associate-integration-test-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $76,500–$141,500/yr | US citizens only | Aug 4 |
 | **BlackSky** | [Assembly, Integration & Test (AI&T) Engineer](https://spacejobs.now/jobs/blacksky/assembly-integration-test-ai-t-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, WA | $110,000–$140,000/yr | US persons, green card included | Aug 3 |
 | **Amazon Leo** | [Systems Dev Engineer - Environmental Testing](https://spacejobs.now/jobs/amazon-leo/systems-dev-engineer-environmental-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $129,200–$174,800/yr | US persons, green card included | Jul 30 |

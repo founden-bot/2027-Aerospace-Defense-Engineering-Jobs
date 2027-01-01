@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Truth or Consequences, NM"
-description: "19 open jobs at Virgin Galactic and others, with stated pay and who may apply. Updated every day."
+description: "18 open jobs at Virgin Galactic and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Truth or Consequences, NM
 
-**19 open jobs, most at Virgin Galactic. Updated Jan 1, 2027.** [All of New Mexico](../states/new-mexico.md).
+**18 open jobs, most at Virgin Galactic. Updated Jan 1, 2027.** [All of New Mexico](../states/new-mexico.md).
 
 [The whole list](../README.md)
 
@@ -26,7 +26,6 @@ description: "19 open jobs at Virgin Galactic and others, with stated pay and wh
 | **Virgin Galactic** | [Sr. Avionics Instrumentation Engineer](https://spacejobs.now/jobs/virgin-galactic/sr-avionics-instrumentation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $130,028–$198,302/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Specialist Engineer, Flight Test](https://spacejobs.now/jobs/virgin-galactic/specialist-engineer-flight-test?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $176,598–$269,442/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [SpaceWrench, Avionics Technician](https://spacejobs.now/jobs/virgin-galactic/spacewrench-avionics-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $64,235–$90,235/yr | US persons, or an export license | Oct 30 |
-| **Virgin Galactic** | [Safety Specialist](https://spacejobs.now/jobs/virgin-galactic/safety-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $69,550–$100,925/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Quality Inspector](https://spacejobs.now/jobs/virgin-galactic/quality-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $53,040–$72,665/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Operations Specialist](https://spacejobs.now/jobs/virgin-galactic/operations-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $81,650–$124,600/yr | US persons, or an export license | Oct 30 |
 | **Virgin Galactic** | [Lead Mechanic, GSE](https://spacejobs.now/jobs/virgin-galactic/lead-mechanic-gse?utm_source=github&utm_medium=aerospace-engineering-list) | Truth or Consequences, NM | $72,134–$105,019/yr | US persons, or an export license | Oct 30 |

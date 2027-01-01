@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing and technicians jobs in Arizona for people with experience"
-description: "21 open jobs at Rocket Lab, Northrop Grumman, Solestial, Viasat and others, with stated pay and who may apply. Updated every day."
+description: "20 open jobs at Rocket Lab, Solestial, Viasat, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in Arizona for people with experience
 
-**21 open jobs, most at Rocket Lab, Northrop Grumman, Solestial, Viasat. Updated Jan 1, 2027.** [All of Arizona](../arizona.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**20 open jobs, most at Rocket Lab, Solestial, Viasat, Northrop Grumman. Updated Jan 1, 2027.** [All of Arizona](../arizona.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 
@@ -21,7 +21,6 @@ description: "21 open jobs at Rocket Lab, Northrop Grumman, Solestial, Viasat an
 | **Solestial** | [Fabrication Technician – Wet Process Equipment](https://spacejobs.now/jobs/solestial/fabrication-technician-wet-process-equipment?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ |  | No citizenship limit stated | Dec 16 |
 | **Planet** | [Senior Manufacturing Production Manager, Optical Payloads](https://spacejobs.now/jobs/planet/senior-manufacturing-production-manager-optical-payloads?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ | $142,800–$178,500/yr | Ask about citizenship | Dec 10 |
 | **Northrop Grumman** | [Engineering Technician Level 2 or Level 3 (2nd shift only)](https://spacejobs.now/jobs/northrop-grumman/engineering-technician-level-2-or-level-3-2nd-shift-only?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ | $49,900–$83,100/yr | US citizens only | Dec 10 |
-| **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $49,900–$83,100/yr | US citizens only | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $49,900–$83,100/yr | US citizens only | Dec 9 |
 | **Viasat** | [Engineering Technician](https://spacejobs.now/jobs/viasat/engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $23.80–$50.96/hr | No citizenship limit stated | Dec 7 |
 | **Viasat** | [Automation Engineer](https://spacejobs.now/jobs/viasat/automation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ and 1 more | $109,000–$185,000/yr | US citizens only | Dec 7 |

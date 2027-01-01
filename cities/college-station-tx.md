@@ -1,17 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in College Station, TX"
-description: "6 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "5 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in College Station, TX
 
-**6 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
+**5 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **SpaceX** | [OT Network Engineer](https://spacejobs.now/jobs/spacex/ot-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Telecommunications Engineer, Fiber](https://spacejobs.now/jobs/spacex/telecommunications-engineer-fiber?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX |  | US persons, or an export license | Nov 8 |
 | **SpaceX** | [Process Safety Engineer](https://spacejobs.now/jobs/spacex/process-safety-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX |  | US persons, or an export license | Nov 7 |
 | **SpaceX** | [Fiber Supervisor](https://spacejobs.now/jobs/spacex/fiber-supervisor?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX and 1 more |  | US persons, or an export license | Nov 6 |

@@ -1,16 +1,23 @@
 ---
 title: "SpaceX: open jobs for engineers and technicians with experience, part 2"
-description: "1,390 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "1,392 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # SpaceX: open jobs for engineers and technicians with experience, part 2
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 323 to 637 of 1,390 | Part [1](spacex.md), 2, [3](spacex-3.md), [4](spacex-4.md), [5](spacex-5.md)
+[The whole list](../README.md) | Jobs 323 to 637 of 1,392 | Part [1](spacex.md), 2, [3](spacex-3.md), [4](spacex-4.md), [5](spacex-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Electrical Engineer, Data Center Infrastructure](https://spacejobs.now/jobs/spacex/sr-electrical-engineer-data-center-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 2 |
+| **SpaceX** | [Lead Electrical Engineer, Facilities Engineering](https://spacejobs.now/jobs/spacex/lead-electrical-engineer-facilities-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 2 |
+| **SpaceX** | [Critical Lift Technician - Crane & Rigging (Starship)](https://spacejobs.now/jobs/spacex/critical-lift-technician-crane-rigging-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 1 |
+| **SpaceX** | [Lead Hardware Development Engineer (Starlink)](https://spacejobs.now/jobs/spacex/lead-hardware-development-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 1 |
+| **SpaceX** | [Sr. Vehicle Engineer, Aviation (Starlink)](https://spacejobs.now/jobs/spacex/sr-vehicle-engineer-aviation-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $135,000–$220,000/yr | US persons, or an export license | Dec 1 |
+| **SpaceX** | [Global Supervisor, Law Enforcement Response Team](https://spacejobs.now/jobs/spacex/global-supervisor-law-enforcement-response-team?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Dec 1 |
+| **SpaceX** | [Supervisor, Hardware Reliability (Starlink)](https://spacejobs.now/jobs/spacex/supervisor-hardware-reliability-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 1 |
 | **SpaceX** | [Flight Software Engineer (Starlink Mobile)](https://spacejobs.now/jobs/spacex/flight-software-engineer-starlink-mobile?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$165,000/yr | US persons, or an export license | Dec 1 |
 | **SpaceX** | [Fiber Furnace Technician (Starship) - Multiple Shifts](https://spacejobs.now/jobs/spacex/fiber-furnace-technician-starship-multiple-shifts?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 1 |
 | **SpaceX** | [Microelectronics Technician](https://spacejobs.now/jobs/spacex/microelectronics-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $30.00–$36.00/hr | US persons, or an export license | Dec 1 |
@@ -252,7 +259,7 @@ Updated Jan 1, 2027.
 | **SpaceX** | [Supplier Quality Specialist, Data Center (Starlink)](https://spacejobs.now/jobs/spacex/supplier-quality-specialist-data-center-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Nov 16 |
 | **SpaceX** | [Supplier Quality Specialist III, Data Center (Starlink)](https://spacejobs.now/jobs/spacex/supplier-quality-specialist-iii-data-center-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 16 |
 | **SpaceX** | [Sr. Electrical Construction Manager (Power Plant)](https://spacejobs.now/jobs/spacex/sr-electrical-construction-manager-power-plant?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 16 |
-| **SpaceX** | [Manufacturing Specialist - 2nd Shift](https://spacejobs.now/jobs/spacex/manufacturing-specialist-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $37.00–$44.00/hr | US persons, or an export license | Nov 16 |
+| **SpaceX** | [Manufacturing Specialist (PCBA) - 2nd Shift](https://spacejobs.now/jobs/spacex/manufacturing-specialist-pcba-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $37.00–$44.00/hr | US persons, or an export license | Nov 16 |
 | **SpaceX** | [Propulsion Technician (Raptor Foundry)](https://spacejobs.now/jobs/spacex/propulsion-technician-raptor-foundry?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Nov 16 |
 | **SpaceX** | [Power Systems Engineer](https://spacejobs.now/jobs/spacex/power-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Nov 16 |
 | **SpaceX** | [Senior Manufacturing Engineer, Injection Molding (Starlink)](https://spacejobs.now/jobs/spacex/senior-manufacturing-engineer-injection-molding-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 16 |
@@ -309,7 +316,6 @@ Updated Jan 1, 2027.
 | **SpaceX** | [Design Criteria Engineer (Starshield)](https://spacejobs.now/jobs/spacex/design-criteria-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $100,000–$130,000/yr | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Sr. PCB Designer (Starlink)](https://spacejobs.now/jobs/spacex/sr-pcb-designer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [PCB Designer (Starlink)](https://spacejobs.now/jobs/spacex/pcb-designer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Nov 9 |
-| **SpaceX** | [OT Network Engineer](https://spacejobs.now/jobs/spacex/ot-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Electrical Hardware Engineer, AI Satellites (Starmind)](https://spacejobs.now/jobs/spacex/electrical-hardware-engineer-ai-satellites-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Hardware Reliability Technician (Starlink)](https://spacejobs.now/jobs/spacex/hardware-reliability-technician-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Lead Electrical Hardware Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/lead-electrical-hardware-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
@@ -320,9 +326,3 @@ Updated Jan 1, 2027.
 | **SpaceX** | [Sr. Full Stack Software Engineer, Manufacturing Systems](https://spacejobs.now/jobs/spacex/sr-full-stack-software-engineer-manufacturing-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Sr. Full Stack Software Engineer](https://spacejobs.now/jobs/spacex/sr-full-stack-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Full Stack Software Engineer, Manufacturing Systems](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-manufacturing-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 2 more |  | US persons, or an export license | Nov 9 |
-| **SpaceX** | [Full Stack Software Engineer, Internal Platforms](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-internal-platforms?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Nov 9 |
-| **SpaceX** | [Telecommunications Engineer, Fiber](https://spacejobs.now/jobs/spacex/telecommunications-engineer-fiber?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX |  | US persons, or an export license | Nov 8 |
-| **SpaceX** | [Process Safety Engineer](https://spacejobs.now/jobs/spacex/process-safety-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX |  | US persons, or an export license | Nov 7 |
-| **SpaceX** | [Sr. Environmental Engineer, Wetlands & Regulatory Compliance](https://spacejobs.now/jobs/spacex/sr-environmental-engineer-wetlands-regulatory-compliance?utm_source=github&utm_medium=aerospace-engineering-list) | Pecan Island, LA and 1 more |  | US persons, or an export license | Nov 7 |
-| **SpaceX** | [Sr. Automation & Controls Engineer, Insource Manufacturing (Starlink)](https://spacejobs.now/jobs/spacex/sr-automation-controls-engineer-insource-manufacturing-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 6 |
-| **SpaceX** | [Sr. Mechanical Engineer, Insource Manufacturing (Starlink)](https://spacejobs.now/jobs/spacex/sr-mechanical-engineer-insource-manufacturing-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 6 |

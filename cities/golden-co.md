@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Golden, CO"
-description: "57 open jobs at Lunar Outpost, Loft Orbital, Rendezvous Robotics, PlanetiQ and others, with stated pay and who may apply. Updated every day."
+description: "58 open jobs at Lunar Outpost, Loft Orbital, Rendezvous Robotics, PlanetiQ and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Golden, CO
 
-**57 open jobs, most at Lunar Outpost, Loft Orbital, Rendezvous Robotics, PlanetiQ. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
+**58 open jobs, most at Lunar Outpost, Loft Orbital, Rendezvous Robotics, PlanetiQ. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lunar Outpost** | [Senior Space Robotics Engineer – Swarm Perception](https://spacejobs.now/jobs/lunar-outpost/senior-space-robotics-engineer-swarm-perception?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $135/hr | US citizens only | Dec 31 |
 | **PlanetiQ** | [Software Engineer, Weather Forecast Verification](https://spacejobs.now/jobs/planetiq/software-engineer-weather-forecast-verification?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $120,000–$160,000/yr | Right to work needed | Dec 23 |
 | **PlanetiQ** | [Senior Embedded Software Engineer](https://spacejobs.now/jobs/planetiq/senior-embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $150,000–$190,000/yr | US persons, green card included | Dec 23 |
 | **PlanetiQ** | [Senior Atmospheric Scientist](https://spacejobs.now/jobs/planetiq/senior-atmospheric-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $150,000–$190,000/yr | Right to work needed | Dec 23 |

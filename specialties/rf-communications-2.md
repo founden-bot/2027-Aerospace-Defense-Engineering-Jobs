@@ -1,22 +1,16 @@
 ---
 title: "RF, antennas and satellite communications jobs for people with experience, part 2"
-description: "342 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems and others, with stated pay and who may apply. Updated every day."
+description: "336 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs for people with experience, part 2
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 306 to 342 of 342 | Part [1](rf-communications.md), 2
+[The whole list](../README.md) | Jobs 307 to 336 of 336 | Part [1](rf-communications.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Inversion Space** | [Senior Antenna Engineer](https://spacejobs.now/jobs/inversion-space/senior-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $161,000–$221,000/yr | US citizens only | Jul 13 |
-| **HawkEye 360** | [Senior RF Electrical Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $130,000–$175,000/yr | US persons, green card included | Jul 10 |
-| **SpaceX** | [Sr. RF Software Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-rf-software-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 10 |
-| **SpaceX** | [Sr. RF Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-rf-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 10 |
-| **Logos Space** | [Lead Phased Array Antenna Engineer](https://spacejobs.now/jobs/logos-space/lead-phased-array-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View and 2 more | $180,000–$260,000/yr | Ask about citizenship | Jul 8 |
-| **Logos Space** | [Lead RF Engineer, Reflector Antenna](https://spacejobs.now/jobs/logos-space/lead-rf-engineer-reflector-antenna?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA and 2 more | $180,000–$260,000/yr | Ask about citizenship | Jul 8 |
 | **K2 Space** | [Mission Payload Engineer (Commercial)](https://spacejobs.now/jobs/k2-space/mission-payload-engineer-commercial?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$135,000/yr | US persons, or an export license | Jul 8 |
 | **BlackSky** | [Staff Electro-Optical Payload Engineer](https://spacejobs.now/jobs/blacksky/staff-electro-optical-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, WA | $155,000–$180,000/yr | US citizens only | Jul 6 |
 | **Tomorrow.io** | [GNSS Payload Engineer](https://spacejobs.now/jobs/tomorrow-io/gnss-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $140,000–$160,000/yr | US persons, or an export license | Jul 1 |
@@ -34,7 +28,6 @@ Updated Jan 1, 2027.
 | **Anduril** | [Senior Signal Processing Engineer, Space](https://spacejobs.now/jobs/anduril/senior-signal-processing-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Lake Forest, California | $167,000–$222,000/yr | US citizens only | May 4 |
 | **Xona Space Systems** | [Communications / DSP Engineer](https://spacejobs.now/jobs/xona-space/communications-dsp-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $160,000–$210,000/yr | US persons, green card included | Apr 14 |
 | **Anduril** | [Senior RF Communications Engineer, Space](https://spacejobs.now/jobs/anduril/senior-rf-communications-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Costa Mesa, California | $167,000–$222,000/yr | US citizens only | Mar 12 |
-| **Comtech** | [Senior SATCOM DSP Engineering Manager (Technical Lead)](https://spacejobs.now/jobs/comtech/senior-satcom-dsp-engineering-manager-technical-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ |  | Ask about citizenship | Feb 2026 |
 | **Planet** | [Sr. Satcom Modem Engineer](https://spacejobs.now/jobs/planet/sr-satcom-modem-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $205,800–$257,200/yr | Ask about citizenship | Jan 2026 |
 | **E-Space** | [Senior Antenna Design Engineer - Phased Array Antenna & RF Front-End Electronics](https://spacejobs.now/jobs/e-space/senior-antenna-design-engineer-phased-array-antenna-rf-front-end-electronics?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Jan 2026 |
 | **Vast** | [RF Systems Engineer](https://spacejobs.now/jobs/vast/rf-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $147,000–$249,000/yr | US persons, or an export license | Jan 2026 |

@@ -1,16 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in California, part 4"
-description: "2,885 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "2,865 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in California, part 4
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 896 to 1,201 of 2,885 | Part [1](california.md), [2](california-2.md), [3](california-3.md), 4, [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), [9](california-9.md), [10](california-10.md)
+[The whole list](../README.md) | Jobs 895 to 1,200 of 2,865 | Part [1](california.md), [2](california-2.md), [3](california-3.md), 4, [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), [9](california-9.md), [10](california-10.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Senior Avionics Manufacturing Technician](https://spacejobs.now/jobs/rocket-lab/senior-avionics-manufacturing-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $30–$38.46/hr | Ask about citizenship | Nov 18 |
+| **Rocket Lab** | [Senior Test Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-test-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $108,800–$136,000/yr | Ask about citizenship | Nov 18 |
 | **Rocket Lab** | [Test Engineer II – Stage Fluids and Propulsion Components](https://spacejobs.now/jobs/rocket-lab/test-engineer-ii-stage-fluids-and-propulsion-components?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $95,200–$136,625/yr | US persons, or an export license | Nov 18 |
 | **Rocket Lab** | [Senior Test Engineer I – Stage Fluids and Propulsion Components](https://spacejobs.now/jobs/rocket-lab/senior-test-engineer-i-stage-fluids-and-propulsion-components?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $108,800–$171,675/yr | US persons, or an export license | Nov 18 |
 | **Lockheed Martin** | [ASIC & FPGA Design Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/asic-fpga-design-engineer-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 1 more | $135,700–$280,000/yr | US citizens only | Nov 18 |
@@ -50,7 +52,6 @@ Updated Jan 1, 2027.
 | **Xona Space Systems** | [GNC Sensor and Calibration Engineer](https://spacejobs.now/jobs/xona-space/gnc-sensor-and-calibration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $165,000–$190,000/yr | US persons, green card included | Nov 17 |
 | **Rocket Lab** | [Propulsion Assembly Technician III - B Shift](https://spacejobs.now/jobs/rocket-lab/propulsion-assembly-technician-iii-b-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $30–$40/hr | US persons, or an export license | Nov 17 |
 | **Viasat** | [Network Engineer Global Network Operations](https://spacejobs.now/jobs/viasat/network-engineer-global-network-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $121,000–$191,000/yr | US citizens only | Nov 17 |
-| **Frontgrade Technologies** | [Project Engineer IV](https://spacejobs.now/jobs/frontgrade/project-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA and 1 more | $150,081–$199,152/yr | US citizens only | Nov 17 |
 | **SpaceX** | [Hardware Reliability Engineer, Electrical (Starshield)](https://spacejobs.now/jobs/spacex/hardware-reliability-engineer-electrical-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $115,000–$140,000/yr | US persons, or an export license | Nov 17 |
 | **SpaceX** | [Electrical Engineer, Hardware Reliability (Starshield)](https://spacejobs.now/jobs/spacex/electrical-engineer-hardware-reliability-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $115,000–$140,000/yr | US persons, or an export license | Nov 17 |
 | **SpaceX** | [Sr. Avionics Test Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-avionics-test-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Nov 17 |
@@ -156,7 +157,6 @@ Updated Jan 1, 2027.
 | **Peraton** | [Spacecraft Communications RF Equipment Technician](https://spacejobs.now/jobs/peraton/spacecraft-communications-rf-equipment-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Fort Irwin, CA |  | No citizenship limit stated | Nov 12 |
 | **Karman Space & Defense** | [Assembly Technician](https://spacejobs.now/jobs/karman-space-defense/assembly-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Brea, California | $18–$20/hr | US persons, green card included | Nov 12 |
 | **Northwood Space** | [Mechanical Engineer (Prism)](https://spacejobs.now/jobs/northwood-space/mechanical-engineer-prism?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $92,000–$115,000/yr | US persons, or an export license | Nov 12 |
-| **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California and 1 more | $30–$50/hr | US citizens only | Nov 12 |
 | **Karman Space & Defense** | [CNC Programmer - Supervisor](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer-supervisor?utm_source=github&utm_medium=aerospace-engineering-list) | Huntington Beach, California | $100,000–$135,000/yr | US persons, green card included | Nov 12 |
 | **Karman Space & Defense** | [Deburr Technician - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/deburr-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $24–$34/hr | US persons, green card included | Nov 12 |
 | **Northwood Space** | [PCB Designer](https://spacejobs.now/jobs/northwood-space/pcb-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $95,000–$130,000/yr | US persons, or an export license | Nov 12 |

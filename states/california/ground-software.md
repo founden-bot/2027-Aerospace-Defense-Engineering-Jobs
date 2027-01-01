@@ -1,13 +1,13 @@
 ---
 title: "Software, data and IT jobs in California for people with experience"
-description: "445 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and others, with stated pay and who may apply. Updated every day."
+description: "441 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in California for people with experience
 
-**445 open jobs, most at SpaceX, Northrop Grumman, Viasat, K2 Space. Updated Jan 1, 2027.** [All of California](../california.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**441 open jobs, most at SpaceX, Northrop Grumman, Viasat, K2 Space. Updated Jan 1, 2027.** [All of California](../california.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
-[The whole list](../../README.md) | Jobs 1 to 312 of 445 | Part 1, [2](ground-software-2.md)
+[The whole list](../../README.md) | Jobs 1 to 312 of 441 | Part 1, [2](ground-software-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -254,7 +254,6 @@ description: "445 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and ot
 | **Rocket Lab** | [Senior Cybersecurity Engineer I -Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-cybersecurity-engineer-i-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Network Architect](https://spacejobs.now/jobs/booz-allen/network-architect?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $77,600–$176,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Software Systems Engineer](https://spacejobs.now/jobs/booz-allen/software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Oct 30 |
-| **Astrolab** | [Sr. Network Engineer](https://spacejobs.now/jobs/astrolab/sr-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $110,000–$160,000/yr | No citizenship limit stated | Oct 30 |
 | **Impulse Space** | [Network Engineer (Test Engineering)](https://spacejobs.now/jobs/impulse-space/network-engineer-test-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $125,000–$155,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Network Engineer (Corporate IT)](https://spacejobs.now/jobs/impulse-space/network-engineer-corporate-it?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $125,000–$155,000/yr | US persons, or an export license | Oct 30 |
 | **Impulse Space** | [Manager, IT Engineering & Infrastructure (AI&T)](https://spacejobs.now/jobs/impulse-space/manager-it-engineering-infrastructure-ai-t?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $155,000–$180,000/yr | US persons, or an export license | Oct 30 |
@@ -286,7 +285,6 @@ description: "445 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and ot
 | **Anduril** | [System Security Engineer, Space](https://spacejobs.now/jobs/anduril/system-security-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Costa Mesa, California | $183,000–$243,000/yr | US citizens only | Oct 26 |
 | **Xona Space Systems** | [Sr. Software Engineer - Build & Release](https://spacejobs.now/jobs/xona-space/sr-software-engineer-build-release?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $165,000–$185,000/yr | US persons, green card included | Oct 26 |
 | **SpaceX** | [Application Software Engineer, Launch Software](https://spacejobs.now/jobs/spacex/application-software-engineer-launch-software?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Oct 26 |
-| **SpaceX** | [AI Software Engineer (Vehicle Engineering)](https://spacejobs.now/jobs/spacex/ai-software-engineer-vehicle-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Oct 23 |
 | **Muon Space** | [Principal Software Engineer, Mission Design](https://spacejobs.now/jobs/muon-space/principal-software-engineer-mission-design?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $266,000–$298,000/yr | US persons, or an export license | Oct 22 |
 | **True Anomaly** | [Network Engineer](https://spacejobs.now/jobs/true-anomaly/network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $105,000–$140,000/yr | US persons, or an export license | Oct 22 |
 | **SpaceX** | [Lead Software Engineer, Application Software (Procurement)](https://spacejobs.now/jobs/spacex/lead-software-engineer-application-software-procurement?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$265,000/yr | US persons, or an export license | Oct 22 |
@@ -298,7 +296,6 @@ description: "445 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and ot
 | **Relativity Space** | [Cybersecurity Engineer II](https://spacejobs.now/jobs/relativity-space/cybersecurity-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $111,000–$167,000/yr | US persons, or an export license | Oct 19 |
 | **K2 Space** | [Principal Security Engineer, Operations](https://spacejobs.now/jobs/k2-space/principal-security-engineer-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $180,000–$250,000/yr | US persons, or an export license | Oct 19 |
 | **K2 Space** | [Senior Integration Engineer, Top Secret Clearance](https://spacejobs.now/jobs/k2-space/senior-integration-engineer-top-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $160,000–$200,000/yr | US persons, or an export license | Oct 19 |
-| **Vast** | [IT Support Specialist II](https://spacejobs.now/jobs/vast/it-support-specialist-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $27–$39/hr | US persons, or an export license | Oct 16 |
 | **Muon Space** | [Software Engineering Manager, Information Systems](https://spacejobs.now/jobs/muon-space/software-engineering-manager-information-systems?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $196,000–$217,000/yr | US citizens only | Oct 15 |
 | **Viasat** | [Principal Systems Security Engineer](https://spacejobs.now/jobs/viasat/principal-systems-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $200,000–$315,500/yr | US citizens only | Oct 15 |
 | **RTX** | [Senior Platform Software Engineer (Onsite)](https://spacejobs.now/jobs/rtx/senior-platform-software-engineer-onsite?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $95,500–$181,700/yr | US citizens only | Oct 15 |
@@ -323,3 +320,6 @@ description: "445 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and ot
 | **K2 Space** | [Platform Engineer (DevX)](https://spacejobs.now/jobs/k2-space/platform-engineer-devx?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $123,000–$160,000/yr | US persons, or an export license | Oct 2 |
 | **SpaceX** | [Sr. Software Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/sr-software-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 3 more | $165,000–$270,000/yr | US citizens only | Oct 1 |
 | **SpaceX** | [Sr. Software Engineer, Platform](https://spacejobs.now/jobs/spacex/sr-software-engineer-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Oct 1 |
+| **Viasat** | [Senior Business Systems Analyst - Global Time & Attendance](https://spacejobs.now/jobs/viasat/senior-business-systems-analyst-global-time-attendance?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $110,500–$174,500/yr | US citizens only | Oct 1 |
+| **SpaceX** | [Full Stack Software Engineer, Platform](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$160,000/yr | US persons, or an export license | Oct 1 |
+| **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Advanced Command and Control AI Systems](https://spacejobs.now/jobs/jpl/postdoc-advanced-command-and-control-ai-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Oct 1 |

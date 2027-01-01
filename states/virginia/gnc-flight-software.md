@@ -1,11 +1,11 @@
 ---
 title: "GNC and flight software jobs in Virginia for people with experience"
-description: "29 open jobs at Northrop Grumman, Shield AI, Elveo Mobile, Booz Allen Hamilton and others, with stated pay and who may apply. Updated every day."
+description: "28 open jobs at Northrop Grumman, Shield AI, Elveo Mobile, Redwire and others, with stated pay and who may apply. Updated every day."
 ---
 
 # GNC and flight software jobs in Virginia for people with experience
 
-**29 open jobs, most at Northrop Grumman, Shield AI, Elveo Mobile, Booz Allen Hamilton. Updated Jan 1, 2027.** [All of Virginia](../virginia.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**28 open jobs, most at Northrop Grumman, Shield AI, Elveo Mobile, Redwire. Updated Jan 1, 2027.** [All of Virginia](../virginia.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 
@@ -21,7 +21,6 @@ description: "29 open jobs at Northrop Grumman, Shield AI, Elveo Mobile, Booz Al
 | **Northrop Grumman** | [Embedded Software Engineer – Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/embedded-software-engineer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | McLean, VA and 1 more | $114,000–$176,500/yr | US citizens only | Dec 9 |
 | **Rocket Lab** | [Senior Embedded Software Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-embedded-software-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA and 1 more |  | US citizens only | Nov 23 |
 | **Elveo Mobile** | [Embedded Linux Platform Engineer](https://spacejobs.now/jobs/elveo-mobile/embedded-linux-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | Nov 21 |
-| **Booz Allen Hamilton** | [Astrodynamics Software Engineer](https://spacejobs.now/jobs/booz-allen/astrodynamics-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $86,800–$198,000/yr | US citizens only | Oct 30 |
 | **Northrop Grumman** | [Systems Engineer - Fault Management and System Autonomy *](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-fault-management-and-system-autonomy?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA | $91,800–$137,600/yr | US citizens only | Oct 30 |
 | **Elveo Mobile** | [Flight Software Engineer](https://spacejobs.now/jobs/elveo-mobile/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | Oct 30 |
 | **TrustPoint** | [Embedded Software Engineer](https://spacejobs.now/jobs/trustpoint/embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA | $123,000–$151,000/yr | US persons, green card included | Oct 27 |

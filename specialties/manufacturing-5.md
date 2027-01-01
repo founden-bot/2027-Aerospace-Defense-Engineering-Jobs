@@ -1,24 +1,16 @@
 ---
 title: "Manufacturing and technicians jobs for people with experience, part 5"
-description: "1,583 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "1,574 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs for people with experience, part 5
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 1,263 to 1,579 of 1,583 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), 5, [6](manufacturing-6.md)
+[The whole list](../README.md) | Jobs 1,263 to 1,574 of 1,574 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **SpaceX** | [Test Stand Maintenance Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/test-stand-maintenance-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Aug 27 |
-| **SpaceX** | [Avionics Development Technician](https://spacejobs.now/jobs/spacex/avionics-development-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $24.00–$31.00/hr | US persons, or an export license | Aug 26 |
-| **SpaceX** | [Manufacturing Engineer, Raptor Turbomachinery](https://spacejobs.now/jobs/spacex/manufacturing-engineer-raptor-turbomachinery?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $100,000–$130,000/yr | US persons, or an export license | Aug 26 |
-| **SpaceX** | [Electrician, Facilities (Multiple Shifts)](https://spacejobs.now/jobs/spacex/electrician-facilities-multiple-shifts?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Aug 25 |
-| **Vast** | [Supervisor, Avionics Manufacturing - Electro Mechanical](https://spacejobs.now/jobs/vast/supervisor-avionics-manufacturing-electro-mechanical?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $96,000–$137,000/yr | US persons, or an export license | Aug 25 |
-| **Amazon Leo** | [Manufacturing Engineer](https://spacejobs.now/jobs/amazon-leo/manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $96,600–$184,000/yr | US persons, green card included | Aug 25 |
-| **Amazon Leo** | [Controls Technician](https://spacejobs.now/jobs/amazon-leo/controls-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $39.47–$69.09/hr | US persons, green card included | Aug 25 |
-| **Relativity Space** | [Integration Technician II, Subassemblies, Second Shift](https://spacejobs.now/jobs/relativity-space/integration-technician-ii-subassemblies-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $28.27–$42.40/hr | US persons, or an export license | Aug 24 |
 | **Apex** | [Spacecraft Mechanisms Build Engineer](https://spacejobs.now/jobs/apex/spacecraft-mechanisms-build-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$190,000/yr | US persons, or an export license | Aug 24 |
 | **Vast** | [CNC Machinist](https://spacejobs.now/jobs/vast/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $34.61–$49.13/hr | US persons, or an export license | Aug 24 |
 | **Terran Orbital** | [AIT Technician – Vehicle Integration (Weekday Shift)](https://spacejobs.now/jobs/terran-orbital/ait-technician-vehicle-integration-weekday-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $28–$37/hr | US persons, green card included | Aug 24 |
@@ -286,7 +278,6 @@ Updated Jan 1, 2027.
 | **TRL11** | [Electronics & Assembly Technician](https://spacejobs.now/jobs/trl11/electronics-assembly-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, California |  | Ask about citizenship | Mar 2026 |
 | **AST SpaceMobile** | [Machinist- Satellite Components](https://spacejobs.now/jobs/ast-spacemobile/machinist-satellite-components?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
 | **AST SpaceMobile** | [Senior CNC Programmer](https://spacejobs.now/jobs/ast-spacemobile/senior-cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
-| **Space Kinetic** | [CNC Programmer & Machinist (3- Axis & 5-Axis Okuma)](https://spacejobs.now/jobs/space-kinetic/cnc-programmer-machinist-3-axis-5-axis-okuma?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $30–$50/hr | US citizens only | Feb 2026 |
 | **AST SpaceMobile** | [Satellite Manufacturing Engineer](https://spacejobs.now/jobs/ast-spacemobile/satellite-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Feb 2026 |
 | **Rocket Lab** | [Mechanical Technician - all levels](https://spacejobs.now/jobs/rocket-lab/mechanical-technician-all-levels?utm_source=github&utm_medium=aerospace-engineering-list) | Middle River, MD | $22–$50/hr | US persons, or an export license | Feb 2026 |
 | **Amazon Leo** | [Sr Process Engineer, Continuous Improvement](https://spacejobs.now/jobs/amazon-leo/sr-process-engineer-continuous-improvement?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Feb 2026 |
@@ -328,3 +319,7 @@ Updated Jan 1, 2027.
 | **Relativity Space** | [Senior Mechanical Engineer, Factory Automation](https://spacejobs.now/jobs/relativity-space/senior-mechanical-engineer-factory-automation?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Jun 2025 |
 | **Rocket Lab** | [Production Supervisor, Composites](https://spacejobs.now/jobs/rocket-lab/production-supervisor-composites?utm_source=github&utm_medium=aerospace-engineering-list) | Middle River, MD | $77,600–$154,675/yr | US persons, or an export license | May 2025 |
 | **Astranis** | [PCBA Manufacturing Engineer](https://spacejobs.now/jobs/astranis/pcba-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $100,000–$160,000/yr | US persons, green card included | Feb 2024 |
+| **Astranis** | [Propulsion Manufacturing Engineer](https://spacejobs.now/jobs/astranis/propulsion-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $115,000–$145,000/yr | US persons, green card included | Oct 2023 |
+| **Astranis** | [PCBA Electronics Rework Technician](https://spacejobs.now/jobs/astranis/pcba-electronics-rework-technician?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $30–$60/hr | US persons, green card included | Mar 2023 |
+| **Astranis** | [Environmental Test Technician](https://spacejobs.now/jobs/astranis/environmental-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $25–$56/hr | US persons, green card included | Jan 2023 |
+| **Astranis** | [Harness Manufacturing Engineer](https://spacejobs.now/jobs/astranis/harness-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $110,000–$130,000/yr | US persons, green card included | Jan 2023 |

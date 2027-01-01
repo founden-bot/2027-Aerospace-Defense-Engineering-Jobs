@@ -1,18 +1,17 @@
 ---
 title: "Quality and mission assurance jobs in Utah for people with experience"
-description: "13 open jobs at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory and others, with stated pay and who may apply. Updated every day."
+description: "12 open jobs at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Utah for people with experience
 
-**13 open jobs, most at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory. Updated Jan 1, 2027.** [All of Utah](../utah.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**12 open jobs, most at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory. Updated Jan 1, 2027.** [All of Utah](../utah.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **Northrop Grumman** | [Environmental Health & Safety Engineer Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/environmental-health-safety-engineer-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $72,100–$108,100/yr | US citizens only | Dec 22 |
-| **Northrop Grumman** | [Mission Assurance Engineer - Level 7](https://spacejobs.now/jobs/northrop-grumman/mission-assurance-engineer-level-7?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $188,000–$282,000/yr | US citizens only | Dec 14 |
 | **Northrop Grumman** | [Hazards Analysis Engineer Level 3](https://spacejobs.now/jobs/northrop-grumman/hazards-analysis-engineer-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $92,500–$138,500/yr | US citizens only | Dec 14 |
 | **Northrop Grumman** | [Energetics Safety Officer Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/energetics-safety-officer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | Magna, UT | $92,500–$138,500/yr | US citizens only | Dec 14 |
 | **Northrop Grumman** | [EHS Energetic Safety Officer Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/ehs-energetic-safety-officer-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Magna, UT | $74,000–$111,000/yr | US citizens only | Dec 11 |

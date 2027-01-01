@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Reston, VA"
-description: "22 open jobs at Umbra, Iridium, ASRC Federal, Scout Space and others, with stated pay and who may apply. Updated every day."
+description: "21 open jobs at Umbra, Iridium, ASRC Federal, Scout Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Reston, VA
 
-**22 open jobs, most at Umbra, Iridium, ASRC Federal, Scout Space. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
+**21 open jobs, most at Umbra, Iridium, ASRC Federal, Scout Space. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 
@@ -27,9 +27,8 @@ description: "22 open jobs at Umbra, Iridium, ASRC Federal, Scout Space and othe
 | **Umbra** | [Senior Flight Software Engineer (Rust)](https://spacejobs.now/jobs/umbra/senior-flight-software-engineer-rust?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $155,000–$185,000/yr | US persons, or an export license | Sep 21 |
 | **Umbra** | [Flight Software Engineer (Rust)](https://spacejobs.now/jobs/umbra/flight-software-engineer-rust?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $135,000–$165,000/yr | US persons, or an export license | Sep 21 |
 | **Umbra** | [Senior Cryptographic Systems Engineer](https://spacejobs.now/jobs/umbra/senior-cryptographic-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $190,000–$220,000/yr | US citizens only | Jul 21 |
-| **Umbra** | [Systems Engineering Manager](https://spacejobs.now/jobs/umbra/systems-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $185,000–$225,000/yr | US citizens only | Jul 9 |
 | **Umbra** | [Senior/Staff Mechanical Engineer - Mechanisms](https://spacejobs.now/jobs/umbra/senior-staff-mechanical-engineer-mechanisms?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $180,000–$220,000/yr | US persons, or an export license | Jun 25 |
 | **Umbra** | [Senior Software Engineer (Remote Sensing)](https://spacejobs.now/jobs/umbra/senior-software-engineer-remote-sensing?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $155,000–$185,000/yr | US persons, or an export license | Jun 25 |
 | **Scout Space** | [Director of Engineering](https://spacejobs.now/jobs/scout-space/director-of-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, VA | $175,000–$230,000/yr | US citizens only | May 5 |
 | **Umbra** | [Staff Space Mission Systems Engineer](https://spacejobs.now/jobs/umbra/staff-space-mission-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $200,000–$230,000/yr | US citizens only | Mar 23 |
-| **Umbra** | [Senior Radar Systems Engineer](https://spacejobs.now/jobs/umbra/senior-radar-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia and 1 more | $170,000–$200,000/yr | US persons, or an export license | Jan 2026 |
+| **Umbra** | [Senior Radar Systems Engineer](https://spacejobs.now/jobs/umbra/senior-radar-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $170,000–$200,000/yr | US persons, or an export license | Jan 2026 |

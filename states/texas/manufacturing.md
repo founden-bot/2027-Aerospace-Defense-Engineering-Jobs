@@ -1,13 +1,13 @@
 ---
 title: "Manufacturing and technicians jobs in Texas for people with experience"
-description: "391 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Space and others, with stated pay and who may apply. Updated every day."
+description: "390 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in Texas for people with experience
 
-**391 open jobs, most at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Space. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**390 open jobs, most at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Space. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
-[The whole list](../../README.md) | Jobs 1 to 331 of 391 | Part 1, [2](manufacturing-2.md)
+[The whole list](../../README.md) | Jobs 1 to 330 of 390 | Part 1, [2](manufacturing-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -129,9 +129,9 @@ description: "391 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Spa
 | **SpaceX** | [Test Equipment Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/test-equipment-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Nov 12 |
 | **SpaceX** | [Instrumentation Fitter - 2nd Shift](https://spacejobs.now/jobs/spacex/instrumentation-fitter-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Nov 12 |
 | **SpaceX** | [Fabrication Technician - 2nd Shift](https://spacejobs.now/jobs/spacex/fabrication-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX and 1 more |  | US persons, or an export license | Nov 12 |
+| **Firefly Aerospace** | [Weld & Tube Shop Operations Manager](https://spacejobs.now/jobs/firefly-aerospace/weld-tube-shop-operations-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 12 |
 | **SpaceX** | [Electrician (Starship Launch Pad) - Night Shift](https://spacejobs.now/jobs/spacex/electrician-starship-launch-pad-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Nov 11 |
 | **SpaceX** | [Electrician (Starship Launch Pad)](https://spacejobs.now/jobs/spacex/electrician-starship-launch-pad?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 11 |
-| **Firefly Aerospace** | [Weld & Tube Shop Operations Manager](https://spacejobs.now/jobs/firefly-aerospace/weld-tube-shop-operations-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 11 |
 | **Barrios Technology** | [Avionics Technician](https://spacejobs.now/jobs/barrios-technology/avionics-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **SpaceX** | [Hardware Reliability Technician (Starlink)](https://spacejobs.now/jobs/spacex/hardware-reliability-technician-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **Firefly Aerospace** | [Supervisor, Composites (Weekend-2nd Shift)](https://spacejobs.now/jobs/firefly-aerospace/supervisor-composites-weekend-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 8 |
@@ -147,10 +147,10 @@ description: "391 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Spa
 | **SpaceX** | [Equipment Engineer, Solar Cell Metallization (Starlink)](https://spacejobs.now/jobs/spacex/equipment-engineer-solar-cell-metallization-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 5 |
 | **SpaceX** | [Wet Etch Equipment Engineer, Solar Cells (Starlink)](https://spacejobs.now/jobs/spacex/wet-etch-equipment-engineer-solar-cells-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 5 |
 | **SpaceX** | [Equipment Engineer, Wet Process (Solar Cells)](https://spacejobs.now/jobs/spacex/equipment-engineer-wet-process-solar-cells?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 5 |
+| **Firefly Aerospace** | [Components Manufacturing Technician ll](https://spacejobs.now/jobs/firefly-aerospace/components-manufacturing-technician-ll?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 5 |
 | **SpaceX** | [Manufacturing Specialist, Silicon Assembly (Starlink)](https://spacejobs.now/jobs/spacex/manufacturing-specialist-silicon-assembly-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 4 |
 | **SpaceX** | [Lead Welder, Pipe (Starship Launch Fabrication)](https://spacejobs.now/jobs/spacex/lead-welder-pipe-starship-launch-fabrication?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 4 |
 | **SpaceX** | [Laser Tracker Toolmaker (Starship) - Night Shift](https://spacejobs.now/jobs/spacex/laser-tracker-toolmaker-starship-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 4 |
-| **Firefly Aerospace** | [Components Manufacturing Technician ll](https://spacejobs.now/jobs/firefly-aerospace/components-manufacturing-technician-ll?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 4 |
 | **SpaceX** | [Manager, Starlink Manufacturing Engineering](https://spacejobs.now/jobs/spacex/manager-starlink-manufacturing-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 3 |
 | **SpaceX** | [Build Supervisor (Starship)](https://spacejobs.now/jobs/spacex/build-supervisor-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Nov 3 |
 | **AST SpaceMobile** | [Production Control Associate, 4th Shift, Site 2 (BSAT, CSAT, PLM, Bldgs 8/9/10/12)](https://spacejobs.now/jobs/ast-spacemobile/production-control-associate-4th-shift-site-2-bsat-csat-plm-bldgs-8-9-10-12?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Nov 3 |
@@ -172,6 +172,7 @@ description: "391 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Spa
 | **SpaceX** | [Automation & Controls Specialist, Assembly Manufacturing (Starlink)](https://spacejobs.now/jobs/spacex/automation-controls-specialist-assembly-manufacturing-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 29 |
 | **SpaceX** | [Lead Manufacturing Engineer, Mesh Optical (Starmind)](https://spacejobs.now/jobs/spacex/lead-manufacturing-engineer-mesh-optical-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Vehicle Integration Technician III](https://spacejobs.now/jobs/firefly-aerospace/vehicle-integration-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
+| **Firefly Aerospace** | [Program Operations Manager - Alpha](https://spacejobs.now/jobs/firefly-aerospace/program-operations-manager-alpha?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Flight Tig Welder](https://spacejobs.now/jobs/firefly-aerospace/flight-tig-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Composites Technician III-2nd Shift](https://spacejobs.now/jobs/firefly-aerospace/composites-technician-iii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Composite Technician II-2nd Shift](https://spacejobs.now/jobs/firefly-aerospace/composite-technician-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
@@ -194,7 +195,6 @@ description: "391 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Spa
 | **SpaceX** | [CVD Equipment Engineer, Solar Cells (Starlink)](https://spacejobs.now/jobs/spacex/cvd-equipment-engineer-solar-cells-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 28 |
 | **SpaceX** | [Sr. CVD Equipment Engineer, Solar Cells (Starlink)](https://spacejobs.now/jobs/spacex/sr-cvd-equipment-engineer-solar-cells-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 28 |
 | **SpaceX** | [IT Network Infrastructure Technician (Night Shift)](https://spacejobs.now/jobs/spacex/it-network-infrastructure-technician-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 28 |
-| **Firefly Aerospace** | [Program Operations Manager - Alpha](https://spacejobs.now/jobs/firefly-aerospace/program-operations-manager-alpha?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 28 |
 | **SpaceX** | [Lead Network Infrastructure Technician](https://spacejobs.now/jobs/spacex/lead-network-infrastructure-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 27 |
 | **Firefly Aerospace** | [Environmental Test Technician II, (2nd Shift)](https://spacejobs.now/jobs/firefly-aerospace/environmental-test-technician-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 27 |
 | **AST SpaceMobile** | [CNC Machinist - 5 Axis 3rd shift, Site 2](https://spacejobs.now/jobs/ast-spacemobile/cnc-machinist-5-axis-3rd-shift-site-2?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 26 |
@@ -216,7 +216,6 @@ description: "391 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Spa
 | **Firefly Aerospace** | [Composites Manufacturing Engineer II-Alternate Shift Option](https://spacejobs.now/jobs/firefly-aerospace/composites-manufacturing-engineer-ii-alternate-shift-option?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 21 |
 | **E-Space** | [Senior Robotics Engineer](https://spacejobs.now/jobs/e-space/senior-robotics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Oct 20 |
 | **SpaceX** | [Sr. Supplier Development Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-supplier-development-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 20 |
-| **SpaceX** | [Welding Technical Trainer](https://spacejobs.now/jobs/spacex/welding-technical-trainer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 20 |
 | **AST SpaceMobile** | [Mechanisms Technician 4th shift](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-technician-4th-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 20 |
 | **AST SpaceMobile** | [Mechanisms Technician 3rd shift](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-technician-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 20 |
 | **AST SpaceMobile** | [Mechanisms Technician 2nd shift](https://spacejobs.now/jobs/ast-spacemobile/mechanisms-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 20 |

@@ -1,11 +1,11 @@
 ---
 title: "RF, antennas and satellite communications jobs in California for people with experience"
-description: "133 open jobs at SpaceX, Amazon Leo, K2 Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "128 open jobs at SpaceX, Amazon Leo, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs in California for people with experience
 
-**133 open jobs, most at SpaceX, Amazon Leo, K2 Space, Rocket Lab. Updated Jan 1, 2027.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**128 open jobs, most at SpaceX, Amazon Leo, K2 Space, Impulse Space. Updated Jan 1, 2027.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 
@@ -61,8 +61,6 @@ description: "133 open jobs at SpaceX, Amazon Leo, K2 Space, Rocket Lab and othe
 | **Cowboy Space** | [Optical Engineer, Communications](https://spacejobs.now/jobs/cowboy-space/optical-engineer-communications?utm_source=github&utm_medium=aerospace-engineering-list) | San Carlos, California | $165,000–$220,000/yr | US persons, or an export license | Oct 30 |
 | **Northrop Grumman** | [Principal/Sr. Principal RF Microwave Design Engineer (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-rf-microwave-design-engineer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $114,000–$171,000/yr | US citizens only | Oct 30 |
 | **Northwood Space** | [Senior RF Electrical Engineer (Prism)](https://spacejobs.now/jobs/northwood-space/senior-rf-electrical-engineer-prism?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $140,000–$226,000/yr | US citizens only | Oct 29 |
-| **Boeing** | [Space RF and Digital Payload Systems and Design Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-rf-and-digital-payload-systems-and-design-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $98,600–$133,400/yr | US citizens only | Oct 29 |
-| **Boeing** | [Space Payload RF Communications Analysis and Design Engineer (Experienced, Lead, or Senior)](https://spacejobs.now/jobs/boeing/space-payload-rf-communications-analysis-and-design-engineer-experienced-lead-or-senior?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$162,150/yr | US citizens only | Oct 29 |
 | **Rocket Lab** | [Senior RF Digital Payload Engineer I Pipeline](https://spacejobs.now/jobs/rocket-lab/senior-rf-digital-payload-engineer-i-pipeline?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Oct 28 |
 | **Rocket Lab** | [Senior RF Digital Payload Engineer II Pipeline](https://spacejobs.now/jobs/rocket-lab/senior-rf-digital-payload-engineer-ii-pipeline?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $151,500–$252,500/yr | US citizens only | Oct 28 |
 | **Rocket Lab** | [RF Phased Array Engineer II](https://spacejobs.now/jobs/rocket-lab/rf-phased-array-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $108,000–$162,000/yr | US citizens only | Oct 28 |
@@ -73,7 +71,6 @@ description: "133 open jobs at SpaceX, Amazon Leo, K2 Space, Rocket Lab and othe
 | **K2 Space** | [Senior Photonics Engineer, Free-Space Optics](https://spacejobs.now/jobs/k2-space/senior-photonics-engineer-free-space-optics?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $150,000–$220,000/yr | US persons, or an export license | Oct 23 |
 | **Xona Space Systems** | [RF Engineer](https://spacejobs.now/jobs/xona-space/rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $160,000–$180,000/yr | US persons, green card included | Oct 23 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Postdoc: Microwave Remote Sensing and Radar Instrumentation for Atmospheric Observations](https://spacejobs.now/jobs/jpl/postdoc-microwave-remote-sensing-and-radar-instrumentation-for-atmospheric-observations?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $83,820/yr | Most nationalities | Oct 22 |
-| **Boeing** | [Space Communications Payload Systems Engineer (Associate, Experienced, or Lead)](https://spacejobs.now/jobs/boeing/space-communications-payload-systems-engineer-associate-experienced-or-lead?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $98,600–$133,400/yr | US citizens only | Oct 22 |
 | **Xona Space Systems** | [GNSS Engineer](https://spacejobs.now/jobs/xona-space/gnss-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California and 1 more |  | US persons, green card included | Oct 19 |
 | **L3Harris** | [Senior Specialist, Electrical Engineer- Mixed-Signal DSP Hardware Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-electrical-engineer-mixed-signal-dsp-hardware-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $106,500–$197,500/yr | US citizens only | Oct 19 |
 | **Space Kinetic** | [Signal Chain Processing Engineer](https://spacejobs.now/jobs/space-kinetic/signal-chain-processing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $135,000–$192,000/yr | US persons, or an export license | Oct 14 |
@@ -105,8 +102,6 @@ description: "133 open jobs at SpaceX, Amazon Leo, K2 Space, Rocket Lab and othe
 | **Rocket Lab** | [Director, Radar Payload](https://spacejobs.now/jobs/rocket-lab/director-radar-payload?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $198,000–$330,000/yr | US citizens only | Sep 3 |
 | **Rocket Lab** | [Senior RF Radar Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-rf-radar-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $151,500–$252,500/yr | US citizens only | Sep 3 |
 | **Rocket Lab** | [RF Engineer II - Radar](https://spacejobs.now/jobs/rocket-lab/rf-engineer-ii-radar?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $88,000–$132,000/yr | US citizens only | Sep 3 |
-| **Rocket Lab** | [Senior Systems Engineer I - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-rf-mission-solutions?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $124,000–$171,000/yr | US persons, or an export license | Aug 31 |
-| **Rocket Lab** | [Senior Systems Engineer II - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-rf-mission-solutions?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Aug 31 |
 | **K2 Space** | [Principal Mission Payload Engineer](https://spacejobs.now/jobs/k2-space/principal-mission-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$230,000/yr | US persons, or an export license | Aug 28 |
 | **SpaceX** | [Optical Engineer (Starfall)](https://spacejobs.now/jobs/spacex/optical-engineer-starfall?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $135,000–$170,000/yr | US persons, or an export license | Aug 26 |
 | **Muon Space** | [FPGA RF Signal Processing Engineer](https://spacejobs.now/jobs/muon-space/fpga-rf-signal-processing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $190,000–$212,000/yr | US citizens only | Aug 17 |

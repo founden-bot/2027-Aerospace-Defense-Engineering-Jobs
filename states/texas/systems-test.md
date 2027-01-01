@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test jobs in Texas for people with experience"
-description: "119 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "117 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Texas for people with experience
 
-**119 open jobs, most at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**117 open jobs, most at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
@@ -47,7 +47,6 @@ description: "119 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazo
 | **SpaceX** | [Test Specialist, Compute Payload (Starmind)](https://spacejobs.now/jobs/spacex/test-specialist-compute-payload-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 2 |
 | **Barrios Technology** | [Systems Engineer](https://spacejobs.now/jobs/barrios-technology/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Dec 2 |
 | **Amazon Leo** | [Satellite Design Verification Engineer](https://spacejobs.now/jobs/amazon-leo/satellite-design-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $153,600–$215,000/yr | US persons, green card included | Dec 2 |
-| **Aerodyne Industries** | [Test Director (R0176131) (A)](https://spacejobs.now/jobs/aerodyne-industries/test-director-r0176131-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $83,700–$110,000/yr | Ask about citizenship | Dec 1 |
 | **AST SpaceMobile** | [Senior RAN Integration and Validation Engineer (Non-Terrestrial Networks)](https://spacejobs.now/jobs/ast-spacemobile/senior-ran-integration-and-validation-engineer-non-terrestrial-networks?utm_source=github&utm_medium=aerospace-engineering-list) | Dallas, Texas |  | No citizenship limit stated | Nov 30 |
 | **AST SpaceMobile** | [RAN Integration and Validation Engineer (Non-Terrestrial Networks)](https://spacejobs.now/jobs/ast-spacemobile/ran-integration-and-validation-engineer-non-terrestrial-networks?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Nov 30 |
 | **AST SpaceMobile** | [RAN Test Manager, Non-Terrestrial Networks](https://spacejobs.now/jobs/ast-spacemobile/ran-test-manager-non-terrestrial-networks?utm_source=github&utm_medium=aerospace-engineering-list) | Dallas, Texas |  | No citizenship limit stated | Nov 30 |
@@ -58,7 +57,6 @@ description: "119 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazo
 | **SpaceX** | [Test Engineer (Falcon Test)](https://spacejobs.now/jobs/spacex/test-engineer-falcon-test?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Nov 24 |
 | **Firefly Aerospace** | [Spacecraft Mission Testbed Engineer, Lead](https://spacejobs.now/jobs/firefly-aerospace/spacecraft-mission-testbed-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Nov 23 |
 | **AST SpaceMobile** | [Device Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/device-validation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dallas, Texas |  | No citizenship limit stated | Nov 20 |
-| **Aerodyne Industries** | [Electromagnetic Environmental Effects Engineer (R0175369) (A)](https://spacejobs.now/jobs/aerodyne-industries/electromagnetic-environmental-effects-engineer-r0175369-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $115,500+/yr | Ask about citizenship | Nov 18 |
 | **AST SpaceMobile** | [Integration & Test Systems Engineer (Epsilon3 Developer)](https://spacejobs.now/jobs/ast-spacemobile/integration-test-systems-engineer-epsilon3-developer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | US persons, green card included | Nov 16 |
 | **Oceaneering** | [Mechatronics Mechanical Design Engineer P3 – Space Systems](https://spacejobs.now/jobs/oceaneering/mechatronics-mechanical-design-engineer-p3-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Nov 16 |
 | **AST SpaceMobile** | [Solar Panel Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/solar-panel-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | Right to work needed | Nov 13 |
@@ -75,6 +73,7 @@ description: "119 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazo
 | **AST SpaceMobile** | [Sr. Principal Device Validation Engineer](https://spacejobs.now/jobs/ast-spacemobile/sr-principal-device-validation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dallas, Texas |  | No citizenship limit stated | Oct 30 |
 | **CACI** | [NASA Space Vehicle Electromagnetic Interference (EMI) / Electromagnetic Compatibility (EMC) / Electrostatic Discharge (ESD) Systems Engineer](https://spacejobs.now/jobs/caci/nasa-space-vehicle-electromagnetic-interference-emi-electromagnetic-compatibility-emc?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Oct 30 |
 | **AST SpaceMobile** | [Principle Systems Engineering- Software](https://spacejobs.now/jobs/ast-spacemobile/principle-systems-engineering-software?utm_source=github&utm_medium=aerospace-engineering-list) | Dallas, Texas |  | No citizenship limit stated | Oct 29 |
+| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 29 |
 | **AST SpaceMobile** | [RF Test Engineer](https://spacejobs.now/jobs/ast-spacemobile/rf-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Oct 28 |
 | **SpaceX** | [Test Engineer (Dragon)](https://spacejobs.now/jobs/spacex/test-engineer-dragon?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX and 1 more |  | US persons, or an export license | Oct 28 |
 | **SpaceX** | [Sr. Engineering Commissioning Manager (Power Plant)](https://spacejobs.now/jobs/spacex/sr-engineering-commissioning-manager-power-plant?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 27 |
@@ -89,7 +88,6 @@ description: "119 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazo
 | **SpaceX** | [Principal Test Engineer, Compute Payload (Starmind)](https://spacejobs.now/jobs/spacex/principal-test-engineer-compute-payload-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 21 |
 | **Amazon Leo** | [Network Development Engineer, 5G NTN Network Integration and Test](https://spacejobs.now/jobs/amazon-leo/network-development-engineer-5g-ntn-network-integration-and-test?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $136,000–$184,000/yr | US persons, green card included | Oct 21 |
 | **Firefly Aerospace** | [Test Engineer, IV Propulsion](https://spacejobs.now/jobs/firefly-aerospace/test-engineer-iv-propulsion?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
-| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **Oceaneering** | [Project Engineer P2 – Space Systems](https://spacejobs.now/jobs/oceaneering/project-engineer-p2-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 19 |
 | **Oceaneering** | [Spacesuit Project Engineer P1 – Space Systems](https://spacejobs.now/jobs/oceaneering/spacesuit-project-engineer-p1-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [System Architecture Lead, Direct-to-Device](https://spacejobs.now/jobs/amazon-leo/system-architecture-lead-direct-to-device?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $151,200–$204,600/yr | US persons, green card included | Oct 16 |

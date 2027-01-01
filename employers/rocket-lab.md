@@ -1,11 +1,11 @@
 ---
 title: "Rocket Lab: open jobs for engineers and technicians with experience"
-description: "249 open jobs at Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "244 open jobs at Rocket Lab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Rocket Lab: open jobs for engineers and technicians with experience
 
-**249 open jobs, most at Rocket Lab. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/rocket-lab?utm_source=github&utm_medium=aerospace-engineering-list).
+**244 open jobs, most at Rocket Lab. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/rocket-lab?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -55,7 +55,6 @@ description: "249 open jobs at Rocket Lab and others, with stated pay and who ma
 | **Rocket Lab** | [Senior Quality Technician](https://spacejobs.now/jobs/rocket-lab/senior-quality-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ and 1 more |  | US persons, or an export license | Dec 17 |
 | **Rocket Lab** | [Senior Mechanical Technician](https://spacejobs.now/jobs/rocket-lab/senior-mechanical-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Wallops Island, VA | $38–$45/hr | US persons, or an export license | Dec 17 |
 | **Rocket Lab** | [Senior HITL Engineer I: Development and Test](https://spacejobs.now/jobs/rocket-lab/senior-hitl-engineer-i-development-and-test?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $124,000–$170,500/yr | US citizens only | Dec 17 |
-| **Rocket Lab** | [HITL Engineer II: Development and Test](https://spacejobs.now/jobs/rocket-lab/hitl-engineer-ii-development-and-test?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,800–$138,600/yr | US citizens only | Dec 17 |
 | **Rocket Lab** | [Senior Supplier Quality Engineer II - Mechanical](https://spacejobs.now/jobs/rocket-lab/senior-supplier-quality-engineer-ii-mechanical?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $124,800–$156,000/yr | US persons, or an export license | Dec 17 |
 | **Rocket Lab** | [Senior Harness Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-harness-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $151,500–$252,500/yr | US citizens only | Dec 17 |
 | **Rocket Lab** | [Senior Harness Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-harness-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Dec 17 |
@@ -190,7 +189,6 @@ description: "249 open jobs at Rocket Lab and others, with stated pay and who ma
 | **Rocket Lab** | [Senior Spacecraft Propulsion Test Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-propulsion-test-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $115,200–$172,800/yr | US persons, or an export license | Oct 28 |
 | **Rocket Lab** | [Harness Engineer II](https://spacejobs.now/jobs/rocket-lab/harness-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $108,000–$162,000/yr | US citizens only | Oct 28 |
 | **Rocket Lab** | [Senior Systems Engineer I - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $124,000–$170,500/yr | US citizens only | Oct 28 |
-| **Rocket Lab** | [Senior Systems Engineer II - Secret Clearance](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Oct 28 |
 | **Rocket Lab** | [Senior Thermal Engineer Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-thermal-engineer-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ |  | US persons, or an export license | Oct 28 |
 | **Rocket Lab** | [Senior Software Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-software-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$233,675/yr | US citizens only | Oct 27 |
 | **Rocket Lab** | [Principal Systems Engineer - Mission Architecture](https://spacejobs.now/jobs/rocket-lab/principal-systems-engineer-mission-architecture?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $173,000–$260,000/yr | US citizens only | Oct 27 |
@@ -216,7 +214,6 @@ description: "249 open jobs at Rocket Lab and others, with stated pay and who ma
 | **Rocket Lab** | [Vehicle Integration Engineer II](https://spacejobs.now/jobs/rocket-lab/vehicle-integration-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Middle River, MD and 1 more | $87,000–$136,000/yr | US persons, or an export license | Oct 8 |
 | **Rocket Lab** | [Manufacturing Engineer II](https://spacejobs.now/jobs/rocket-lab/manufacturing-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Middle River, MD and 1 more | $87,000–$136,625/yr | US persons, or an export license | Oct 8 |
 | **Rocket Lab** | [Supplier Quality Engineer (I, II, Senior I, Senior II) - Mechanical](https://spacejobs.now/jobs/rocket-lab/supplier-quality-engineer-i-ii-senior-i-senior-ii-mechanical?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $70,000–$228,500/yr | US persons, or an export license | Oct 7 |
-| **Rocket Lab** | [Senior Spacecraft Operations Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-spacecraft-operations-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $115,200–$158,400/yr | US citizens only | Oct 1 |
 | **Rocket Lab** | [Propulsion Systems Analyst II](https://spacejobs.now/jobs/rocket-lab/propulsion-systems-analyst-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,800–$138,475/yr | US persons, or an export license | Sep 30 |
 | **Rocket Lab** | [IT Support Specialist](https://spacejobs.now/jobs/rocket-lab/it-support-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 1 more |  | US persons, or an export license | Sep 29 |
 | **Rocket Lab** | [Senior Combustion Devices Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-combustion-devices-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$217,475/yr | US persons, or an export license | Sep 28 |
@@ -233,8 +230,6 @@ description: "249 open jobs at Rocket Lab and others, with stated pay and who ma
 | **Rocket Lab** | [Senior Electric Propulsion Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-electric-propulsion-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$220,000/yr | US citizens only | Sep 1 |
 | **Rocket Lab** | [Spacecraft Propulsion Systems Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-propulsion-systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,000–$150,000/yr | US citizens only | Sep 1 |
 | **Rocket Lab** | [Spacecraft Propulsion Components Engineer II](https://spacejobs.now/jobs/rocket-lab/spacecraft-propulsion-components-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,000–$150,000/yr | US citizens only | Sep 1 |
-| **Rocket Lab** | [Senior Systems Engineer I - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-i-rf-mission-solutions?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $124,000–$171,000/yr | US persons, or an export license | Aug 31 |
-| **Rocket Lab** | [Senior Systems Engineer II - RF Mission Solutions](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii-rf-mission-solutions?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $132,000–$198,000/yr | US citizens only | Aug 31 |
 | **Rocket Lab** | [Mechanical Engineer II](https://spacejobs.now/jobs/rocket-lab/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $100,800–$126,000/yr | US persons, or an export license | Aug 21 |
 | **Rocket Lab** | [Senior Manufacturing Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-manufacturing-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $115,000–$144,000/yr | US persons, or an export license | Aug 19 |
 | **Rocket Lab** | [Composite Technician, all levels - Evening Shift](https://spacejobs.now/jobs/rocket-lab/composite-technician-all-levels-evening-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Middle River, MD | $22–$55/hr | US persons, or an export license | Aug 14 |

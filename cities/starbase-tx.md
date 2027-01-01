@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Starbase, TX"
-description: "224 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "223 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Starbase, TX
 
-**224 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
+**223 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
@@ -133,7 +133,6 @@ description: "224 open jobs at SpaceX and others, with stated pay and who may ap
 | **SpaceX** | [Launch Operations Engineer (Starship)](https://spacejobs.now/jobs/spacex/launch-operations-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Oct 22 |
 | **SpaceX** | [Meteorologist (Launch Operations)](https://spacejobs.now/jobs/spacex/meteorologist-launch-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 21 |
 | **SpaceX** | [Field Engineer (Gas/Steam Turbines)](https://spacejobs.now/jobs/spacex/field-engineer-gas-steam-turbines?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 21 |
-| **SpaceX** | [Welding Technical Trainer](https://spacejobs.now/jobs/spacex/welding-technical-trainer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 20 |
 | **SpaceX** | [Supplier Quality Specialist (Starship)](https://spacejobs.now/jobs/spacex/supplier-quality-specialist-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 16 |
 | **SpaceX** | [Corrosion Control Technician](https://spacejobs.now/jobs/spacex/corrosion-control-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Oct 16 |
 | **SpaceX** | [Security Engineer (OT)](https://spacejobs.now/jobs/spacex/security-engineer-ot?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Oct 16 |

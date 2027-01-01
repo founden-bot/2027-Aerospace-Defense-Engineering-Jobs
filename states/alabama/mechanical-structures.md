@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal jobs in Alabama for people with experience"
-description: "28 open jobs at United Launch Alliance, Lockheed Martin, Aerodyne Industries, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "27 open jobs at United Launch Alliance, Lockheed Martin, L3Harris, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in Alabama for people with experience
 
-**28 open jobs, most at United Launch Alliance, Lockheed Martin, Aerodyne Industries, L3Harris. Updated Jan 1, 2027.** [All of Alabama](../alabama.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**27 open jobs, most at United Launch Alliance, Lockheed Martin, L3Harris, Aerodyne Industries. Updated Jan 1, 2027.** [All of Alabama](../alabama.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 
@@ -24,7 +24,6 @@ description: "28 open jobs at United Launch Alliance, Lockheed Martin, Aerodyne 
 | **L3Harris** | [Lead, Mechanical Engineer (Tool Design)](https://spacejobs.now/jobs/l3harris/lead-mechanical-engineer-tool-design?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Dec 1 |
 | **Lockheed Martin** | [Electro Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/electro-mechanical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $70,500–$130,900/yr | US citizens only | Nov 17 |
 | **Aerodyne Industries** | [Materials Test Engineer (R0175202-3) A](https://spacejobs.now/jobs/aerodyne-industries/materials-test-engineer-r0175202-3-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$100,000/yr | US citizens only | Nov 14 |
-| **Aerodyne Industries** | [Mechanical Design Engineer (Welding/Manufacturing) (R0175373) A](https://spacejobs.now/jobs/aerodyne-industries/mechanical-design-engineer-welding-manufacturing-r0175373-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$80,000/yr | No citizenship limit stated | Nov 13 |
 | **United Launch Alliance** | [Mechanical Design Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/mechanical-design-engineer-2?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL and 1 more |  | US persons, green card included | Nov 10 |
 | **Aerodyne Industries** | [Space Launch Systems Stress Analyst Engineer (R0177600)A](https://spacejobs.now/jobs/aerodyne-industries/space-launch-systems-stress-analyst-engineer-r0177600-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $68,000–$73,000/yr | US citizens only | Nov 9 |
 | **United Launch Alliance** | [Mechanical Engineer 4](https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-4?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL |  | US persons, green card included | Nov 8 |

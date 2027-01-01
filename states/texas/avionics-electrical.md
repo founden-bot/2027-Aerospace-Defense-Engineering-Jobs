@@ -1,16 +1,17 @@
 ---
 title: "Avionics and electrical jobs in Texas for people with experience"
-description: "80 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
+description: "80 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Bastion Technologies and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Texas for people with experience
 
-**80 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne Industries. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**80 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Bastion Technologies. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Firefly Aerospace** | [Senior Hardware Design Engineer](https://spacejobs.now/jobs/firefly-aerospace/senior-hardware-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 31 |
 | **METECS** | [Moon Base Avionics Engineer](https://spacejobs.now/jobs/metecs/moon-base-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 29 |
 | **Firefly Aerospace** | [Senior FPGA Development Engineer](https://spacejobs.now/jobs/firefly-aerospace/senior-fpga-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 29 |
 | **Southwest Research Institute** | [Research Engineer - Sr. Research Engineer - PCB Layout Engineer](https://spacejobs.now/jobs/southwest-research-institute/research-engineer-sr-research-engineer-pcb-layout-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Antonio, TX and 1 more |  | US citizens only | Dec 27 |
@@ -31,7 +32,6 @@ description: "80 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Aerodyne I
 | **Firefly Aerospace** | [Electrical Engineer II](https://spacejobs.now/jobs/firefly-aerospace/electrical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 17 |
 | **Firefly Aerospace** | [Electrical Engineer III (Avionics) Lead](https://spacejobs.now/jobs/firefly-aerospace/electrical-engineer-iii-avionics-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Dec 16 |
 | **SpaceX** | [Automation & Controls Engineer (Power Generation & Utilities)](https://spacejobs.now/jobs/spacex/automation-controls-engineer-power-generation-utilities?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 11 |
-| **Aerodyne Industries** | [Remote PCB Designer - NASA Avionics Systems (R0173086) (A)](https://spacejobs.now/jobs/aerodyne-industries/remote-pcb-designer-nasa-avionics-systems-r0173086-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $39.68+/hr | Ask about citizenship | Dec 10 |
 | **METECS** | [Electrical Engineer](https://spacejobs.now/jobs/metecs/electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 10 |
 | **SpaceX** | [Sr. Power Electronics Engineer, Consumer Hardware & Gateways (Starlink)](https://spacejobs.now/jobs/spacex/sr-power-electronics-engineer-consumer-hardware-gateways-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 9 |
 | **Aerodyne Industries** | [Electrical Design and Test Engineer (R0176139) (A)](https://spacejobs.now/jobs/aerodyne-industries/electrical-design-and-test-engineer-r0176139-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $83,700–$103,700/yr | Ask about citizenship | Dec 9 |

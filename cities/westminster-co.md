@@ -1,16 +1,18 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Westminster, CO"
-description: "79 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering & Software and others, with stated pay and who may apply. Updated every day."
+description: "80 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering & Software and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Westminster, CO
 
-**79 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
+**80 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr |  | Dec 31 |
+| **CesiumAstro** | [Staff Wire Harness Engineer](https://spacejobs.now/jobs/cesiumastro/staff-wire-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $158,000–$189,000/yr | US persons, or an export license | Dec 30 |
 | **BAE Systems** | [Project Engineer II – Electrical Harness](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-electrical-harness?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Dec 23 |
 | **BAE Systems** | [Project Engineer II - Electrical](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Dec 23 |
 | **BAE Systems** | [Technician IV – Optical](https://spacejobs.now/jobs/bae-systems-space/technician-iv-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $66,017–$105,628/yr | US citizens only | Dec 16 |
@@ -70,7 +72,6 @@ description: "79 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering &
 | **CesiumAstro** | [Senior Staff Electrical Engineer - Payload](https://spacejobs.now/jobs/cesiumastro/senior-staff-electrical-engineer-payload?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $184,000–$225,000/yr | US persons, or an export license | Oct 2 |
 | **CesiumAstro** | [Senior Electronics Test Engineer](https://spacejobs.now/jobs/cesiumastro/senior-electronics-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $133,000–$161,000/yr | US persons, or an export license | Sep 29 |
 | **CesiumAstro** | [Embedded Software Engineer II - Satcom](https://spacejobs.now/jobs/cesiumastro/embedded-software-engineer-ii-satcom?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $113,000–$136,000/yr | US persons, or an export license | Sep 24 |
-| **CesiumAstro** | [Systems Engineer II](https://spacejobs.now/jobs/cesiumastro/systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $113,000–$136,000/yr | US persons, or an export license | Sep 24 |
 | **CesiumAstro** | [FPGA Verification Engineer II](https://spacejobs.now/jobs/cesiumastro/fpga-verification-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $113,000–$136,000/yr | US persons, or an export license | Sep 23 |
 | **CesiumAstro** | [Senior Software Engineer - Fullstack](https://spacejobs.now/jobs/cesiumastro/senior-software-engineer-fullstack?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO and 1 more |  | US citizens only | Sep 21 |
 | **CesiumAstro** | [RF Communication System Architect](https://spacejobs.now/jobs/cesiumastro/rf-communication-system-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO and 1 more | $218,000–$279,000/yr | US persons, or an export license | Sep 12 |

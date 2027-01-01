@@ -1,16 +1,17 @@
 ---
 title: "GNC and flight software jobs in Colorado for people with experience"
-description: "91 open jobs at True Anomaly, Lockheed Martin, Impulse Space, Katalyst Space Technologies and others, with stated pay and who may apply. Updated every day."
+description: "92 open jobs at True Anomaly, Lockheed Martin, Impulse Space, Katalyst Space Technologies and others, with stated pay and who may apply. Updated every day."
 ---
 
 # GNC and flight software jobs in Colorado for people with experience
 
-**91 open jobs, most at True Anomaly, Lockheed Martin, Impulse Space, Katalyst Space Technologies. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**92 open jobs, most at True Anomaly, Lockheed Martin, Impulse Space, Katalyst Space Technologies. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lunar Outpost** | [Senior Space Robotics Engineer – Swarm Perception](https://spacejobs.now/jobs/lunar-outpost/senior-space-robotics-engineer-swarm-perception?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $135/hr | US citizens only | Dec 31 |
 | **Voyager Technologies** | [Embedded Software Engineering Manager](https://spacejobs.now/jobs/voyager/embedded-software-engineering-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $115,000–$190,000/yr | US persons, or an export license | Dec 24 |
 | **Blue Canyon Technologies** | [Guidance Navigation Controls (GNC) Engineer II](https://spacejobs.now/jobs/blue-canyon-technologies/guidance-navigation-controls-gnc-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $90,000–$140,000/yr | No citizenship limit stated | Dec 24 |
 | **PlanetiQ** | [Senior Embedded Software Engineer](https://spacejobs.now/jobs/planetiq/senior-embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $150,000–$190,000/yr | US persons, green card included | Dec 23 |

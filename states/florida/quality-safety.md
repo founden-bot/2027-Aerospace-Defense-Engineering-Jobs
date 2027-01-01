@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance jobs in Florida for people with experience"
-description: "54 open jobs at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
+description: "53 open jobs at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Florida for people with experience
 
-**54 open jobs, most at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile. Updated Jan 1, 2027.** [All of Florida](../florida.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**53 open jobs, most at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile. Updated Jan 1, 2027.** [All of Florida](../florida.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
@@ -47,7 +47,6 @@ description: "54 open jobs at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMo
 | **Lockheed Martin** | [Environmental Health & Safety Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/environmental-health-safety-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $59,900–$111,300/yr | US citizens only | Oct 12 |
 | **Gravitics** | [Lead System Safety Engineer](https://spacejobs.now/jobs/gravitics/lead-system-safety-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $150,000–$190,000/yr | US persons, green card included | Oct 9 |
 | **SpaceX** | [Sr. Environmental Engineer, Business Operations](https://spacejobs.now/jobs/spacex/sr-environmental-engineer-business-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 4 more |  | US persons, or an export license | Oct 9 |
-| **Relativity Space** | [Senior EHS Specialist (Cape)](https://spacejobs.now/jobs/relativity-space/senior-ehs-specialist-cape?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $102,000–$154,000/yr | US persons, or an export license | Oct 9 |
 | **CACI** | [Quality Engineer](https://spacejobs.now/jobs/caci/quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $65,000–$136,500/yr | US citizens only | Oct 7 |
 | **SpaceX** | [Environmental Health & Safety Engineer (Construction)](https://spacejobs.now/jobs/spacex/environmental-health-safety-engineer-construction?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Oct 6 |
 | **CACI** | [Program Quality Manager](https://spacejobs.now/jobs/caci/program-quality-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $90,800–$199,700/yr | No citizenship limit stated | Oct 6 |

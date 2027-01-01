@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Carlsbad, CA"
-description: "67 open jobs at Viasat, Frontgrade Technologies and others, with stated pay and who may apply. Updated every day."
+description: "65 open jobs at Viasat, Frontgrade Technologies and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Carlsbad, CA
 
-**67 open jobs, most at Viasat, Frontgrade Technologies. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**65 open jobs, most at Viasat, Frontgrade Technologies. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
@@ -36,7 +36,6 @@ description: "67 open jobs at Viasat, Frontgrade Technologies and others, with s
 | **Viasat** | [Systems Engineer - AI / LLM enhancements](https://spacejobs.now/jobs/viasat/systems-engineer-ai-llm-enhancements?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $120,500–$190,000/yr | US citizens only | Nov 17 |
 | **Viasat** | [Systems Engineer - Model Based System Engineering Specialist](https://spacejobs.now/jobs/viasat/systems-engineer-model-based-system-engineering-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $120,500–$190,000/yr | US citizens only | Nov 17 |
 | **Viasat** | [Network Engineer Global Network Operations](https://spacejobs.now/jobs/viasat/network-engineer-global-network-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $121,000–$191,000/yr | US citizens only | Nov 17 |
-| **Frontgrade Technologies** | [Project Engineer IV](https://spacejobs.now/jobs/frontgrade/project-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA and 1 more | $150,081–$199,152/yr | US citizens only | Nov 17 |
 | **Viasat** | [Sr. Staff Systems Architect - RF Sensing & Mission (Active TS clearance required)](https://spacejobs.now/jobs/viasat/sr-staff-systems-architect-rf-sensing-mission-active-ts-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $180,500–$285,000/yr | US citizens only | Nov 11 |
 | **Viasat** | [System Test Automation Engineer- Temp](https://spacejobs.now/jobs/viasat/system-test-automation-engineer-temp?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $120,500–$190,000/yr | US citizens only | Nov 11 |
 | **Viasat** | [System Test Engineer (Temp)](https://spacejobs.now/jobs/viasat/system-test-engineer-temp?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $141,500–$224,000/yr | US citizens only | Nov 11 |
@@ -72,7 +71,6 @@ description: "67 open jobs at Viasat, Frontgrade Technologies and others, with s
 | **Viasat** | [Network Operations Center Manager](https://spacejobs.now/jobs/viasat/network-operations-center-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $144,000–$227,500/yr | US citizens only | Sep 17 |
 | **Viasat** | [Cloud Engineer (Containers Focus)](https://spacejobs.now/jobs/viasat/cloud-engineer-containers-focus?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $121,000–$191,000/yr | US citizens only | Sep 3 |
 | **Frontgrade Technologies** | [PWB Designer V](https://spacejobs.now/jobs/frontgrade/pwb-designer-v?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $48.35–$60.44/hr | Ask about citizenship | Aug 27 |
-| **Frontgrade Technologies** | [Systems Engineer IV](https://spacejobs.now/jobs/frontgrade/systems-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $133,000–$175,000/yr | Ask about citizenship | Aug 26 |
 | **Viasat** | [DWDM Optical Network Engineer](https://spacejobs.now/jobs/viasat/dwdm-optical-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA and 1 more |  | No citizenship limit stated | Aug 18 |
 | **Viasat** | [Principal Communications Engineer](https://spacejobs.now/jobs/viasat/principal-communications-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $180,500–$285,000/yr | US citizens only | Aug 12 |
 | **Viasat** | [Senior Spectrum Engineer, Regulatory Affairs](https://spacejobs.now/jobs/viasat/senior-spectrum-engineer-regulatory-affairs?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $180,500–$285,000/yr | US citizens only | Jul 23 |

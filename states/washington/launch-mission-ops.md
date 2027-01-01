@@ -1,11 +1,11 @@
 ---
 title: "Launch and mission operations jobs in Washington for people with experience"
-description: "27 open jobs at Amazon Leo, SpaceX, BlackSky, Cowboy Space and others, with stated pay and who may apply. Updated every day."
+description: "26 open jobs at Amazon Leo, SpaceX, BlackSky, Cowboy Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Launch and mission operations jobs in Washington for people with experience
 
-**27 open jobs, most at Amazon Leo, SpaceX, BlackSky, Cowboy Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**26 open jobs, most at Amazon Leo, SpaceX, BlackSky, Cowboy Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 
@@ -14,7 +14,6 @@ description: "27 open jobs at Amazon Leo, SpaceX, BlackSky, Cowboy Space and oth
 | **Amazon Leo** | [Satellite Payload Operations Engineer, Leo Networking Software](https://spacejobs.now/jobs/amazon-leo/satellite-payload-operations-engineer-leo-networking-software?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $80,200–$174,800/yr | US persons, green card included | Dec 28 |
 | **Kymeta** | [Senior NOC Support Engineer](https://spacejobs.now/jobs/kymeta/senior-noc-support-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $40.87–$67.31/hr | US citizens only | Dec 22 |
 | **Amazon Leo** | [Flight Director, Amazon LEO - Mission Operations](https://spacejobs.now/jobs/amazon-leo/flight-director-amazon-leo-mission-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $129,200–$174,800/yr | US persons, green card included | Dec 17 |
-| **Amazon Leo** | [Sr Technical Incident Manager](https://spacejobs.now/jobs/amazon-leo/sr-technical-incident-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $148,700–$201,200/yr | US persons, green card included | Dec 14 |
 | **Amazon Leo** | [SDE, Constellation Operations](https://spacejobs.now/jobs/amazon-leo/sde-constellation-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 11 |
 | **SpaceX** | [Network Operations Engineer (Starlink Mobile)](https://spacejobs.now/jobs/spacex/network-operations-engineer-starlink-mobile?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $105,000–$145,000/yr | US persons, or an export license | Dec 8 |
 | **Cowboy Space** | [Test & Launch Operations Engineer](https://spacejobs.now/jobs/cowboy-space/test-launch-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $162,000–$207,000/yr | US persons, or an export license | Dec 2 |

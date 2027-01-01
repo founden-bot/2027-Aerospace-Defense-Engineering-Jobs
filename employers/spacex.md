@@ -1,16 +1,23 @@
 ---
 title: "SpaceX: open jobs for engineers and technicians with experience"
-description: "1,390 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "1,392 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # SpaceX: open jobs for engineers and technicians with experience
 
-**1,390 open jobs, most at SpaceX. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/spacex?utm_source=github&utm_medium=aerospace-engineering-list).
+**1,392 open jobs, most at SpaceX. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/spacex?utm_source=github&utm_medium=aerospace-engineering-list).
 
-[The whole list](../README.md) | Jobs 1 to 322 of 1,390 | Part 1, [2](spacex-2.md), [3](spacex-3.md), [4](spacex-4.md), [5](spacex-5.md)
+[The whole list](../README.md) | Jobs 1 to 322 of 1,392 | Part 1, [2](spacex-2.md), [3](spacex-3.md), [4](spacex-4.md), [5](spacex-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Data Engineer, Ground Network Engineering (Gateway)](https://spacejobs.now/jobs/spacex/data-engineer-ground-network-engineering-gateway?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$165,000/yr | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Workplace Health](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-workplace-health?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  |  | Dec 31 |
+| **SpaceX** | [Sr. Storage Reliability Engineer](https://spacejobs.now/jobs/spacex/sr-storage-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 31 |
+| **SpaceX** | [OT Network Engineer](https://spacejobs.now/jobs/spacex/ot-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Hardware Reliability Specialist (Starlink Aviation)](https://spacejobs.now/jobs/spacex/hardware-reliability-specialist-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $34–$44/hr | US persons, or an export license | Dec 31 |
+| **SpaceX** | [RF Characterization Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/rf-characterization-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$165,000/yr | US persons, or an export license | Dec 31 |
+| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Construction Safety](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-construction-safety?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Travel Combo Welder](https://spacejobs.now/jobs/spacex/travel-combo-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Process Safety Engineer, Satellites](https://spacejobs.now/jobs/spacex/process-safety-engineer-satellites?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $105,000–$130,000/yr | US persons, or an export license | Dec 31 |
 | **SpaceX** | [RFIC Layout Designer (Starshield Silicon)](https://spacejobs.now/jobs/spacex/rfic-layout-designer-starshield-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA and 1 more | $105,000–$122,500/yr | US persons, or an export license | Dec 31 |
@@ -54,7 +61,7 @@ description: "1,390 open jobs at SpaceX and others, with stated pay and who may 
 | **SpaceX** | [Principal Wi-Fi Software Engineer (Starlink)](https://spacejobs.now/jobs/spacex/principal-wi-fi-software-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX and 1 more |  | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Starlink Production Technician](https://spacejobs.now/jobs/spacex/starlink-production-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $25.00–$29.50/hr | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Laser Production Technician](https://spacejobs.now/jobs/spacex/laser-production-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $25.00–$29.50/hr | US persons, or an export license | Dec 28 |
-| **SpaceX** | [Reliability Technician](https://spacejobs.now/jobs/spacex/reliability-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $22.00–$26.50/hr | US persons, or an export license | Dec 28 |
+| **SpaceX** | [Reliability Technician](https://spacejobs.now/jobs/spacex/reliability-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $25.00–$29.50/hr | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Sr. Security Engineer (Virtualization)](https://spacejobs.now/jobs/spacex/sr-security-engineer-virtualization?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $190,000–$270,000/yr | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Sr. IT Network Engineer](https://spacejobs.now/jobs/spacex/sr-it-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 4 more |  | US persons, or an export license | Dec 28 |
 | **SpaceX** | [Security Engineer (Blue Team)](https://spacejobs.now/jobs/spacex/security-engineer-blue-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$165,000/yr | US persons, or an export license | Dec 28 |
@@ -326,10 +333,3 @@ description: "1,390 open jobs at SpaceX and others, with stated pay and who may 
 | **SpaceX** | [Sr. Software Engineer, Ads Serving](https://spacejobs.now/jobs/spacex/sr-software-engineer-ads-serving?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $180,000–$330,000/yr | US persons, or an export license | Dec 2 |
 | **SpaceX** | [Sr. GNC Software Engineer (Starship)](https://spacejobs.now/jobs/spacex/sr-gnc-software-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 2 |
 | **SpaceX** | [Software Engineer, Ads Serving](https://spacejobs.now/jobs/spacex/software-engineer-ads-serving?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $140,000–$225,000/yr | US persons, or an export license | Dec 2 |
-| **SpaceX** | [Sr. Electrical Engineer, Data Center Infrastructure](https://spacejobs.now/jobs/spacex/sr-electrical-engineer-data-center-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 2 |
-| **SpaceX** | [Lead Electrical Engineer, Facilities Engineering](https://spacejobs.now/jobs/spacex/lead-electrical-engineer-facilities-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 2 |
-| **SpaceX** | [Critical Lift Technician - Crane & Rigging (Starship)](https://spacejobs.now/jobs/spacex/critical-lift-technician-crane-rigging-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Dec 1 |
-| **SpaceX** | [Lead Hardware Development Engineer (Starlink)](https://spacejobs.now/jobs/spacex/lead-hardware-development-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 1 |
-| **SpaceX** | [Sr. Vehicle Engineer, Aviation (Starlink)](https://spacejobs.now/jobs/spacex/sr-vehicle-engineer-aviation-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $135,000–$220,000/yr | US persons, or an export license | Dec 1 |
-| **SpaceX** | [Global Supervisor, Law Enforcement Response Team](https://spacejobs.now/jobs/spacex/global-supervisor-law-enforcement-response-team?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Dec 1 |
-| **SpaceX** | [Supervisor, Hardware Reliability (Starlink)](https://spacejobs.now/jobs/spacex/supervisor-hardware-reliability-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 1 |

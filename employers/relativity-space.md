@@ -1,11 +1,11 @@
 ---
 title: "Relativity Space: open jobs for engineers and technicians with experience"
-description: "226 open jobs at Relativity Space and others, with stated pay and who may apply. Updated every day."
+description: "225 open jobs at Relativity Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Relativity Space: open jobs for engineers and technicians with experience
 
-**226 open jobs, most at Relativity Space. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/relativity-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**225 open jobs, most at Relativity Space. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/relativity-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -133,7 +133,6 @@ description: "226 open jobs at Relativity Space and others, with stated pay and 
 | **Relativity Space** | [Senior Build Reliability Engineer, Weekend Shift](https://spacejobs.now/jobs/relativity-space/senior-build-reliability-engineer-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Oct 9 |
 | **Relativity Space** | [Vehicle Integration Test Specialist](https://spacejobs.now/jobs/relativity-space/vehicle-integration-test-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $38.40–$57.60/hr | US persons, or an export license | Oct 9 |
 | **Relativity Space** | [Senior Factory Test Operations Engineer](https://spacejobs.now/jobs/relativity-space/senior-factory-test-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Oct 9 |
-| **Relativity Space** | [Senior EHS Specialist (Cape)](https://spacejobs.now/jobs/relativity-space/senior-ehs-specialist-cape?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $102,000–$154,000/yr | US persons, or an export license | Oct 9 |
 | **Relativity Space** | [Senior EH&S Specialist (LB)](https://spacejobs.now/jobs/relativity-space/senior-eh-s-specialist-lb?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $102,000–$154,000/yr | US persons, or an export license | Oct 9 |
 | **Relativity Space** | [Senior Mechanical Integration Engineer](https://spacejobs.now/jobs/relativity-space/senior-mechanical-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $129,000–$193,000/yr | US persons, or an export license | Oct 9 |
 | **Relativity Space** | [Senior NDE Inspector, Radiography, Second Shift](https://spacejobs.now/jobs/relativity-space/senior-nde-inspector-radiography-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $35.20–$52.80/hr | US persons, or an export license | Oct 8 |

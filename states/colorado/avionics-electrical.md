@@ -1,16 +1,17 @@
 ---
 title: "Avionics and electrical jobs in Colorado for people with experience"
-description: "141 open jobs at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro and others, with stated pay and who may apply. Updated every day."
+description: "142 open jobs at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Colorado for people with experience
 
-**141 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**142 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **CesiumAstro** | [Staff Wire Harness Engineer](https://spacejobs.now/jobs/cesiumastro/staff-wire-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $158,000–$189,000/yr | US persons, or an export license | Dec 30 |
 | **General Atomics** | [Space Electrical Chief Engineer](https://spacejobs.now/jobs/general-atomics/space-electrical-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $158,000–$276,500/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Space Avionics Manager](https://spacejobs.now/jobs/general-atomics/space-avionics-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $130,500–$228,375/yr | US citizens only | Dec 27 |
 | **General Atomics** | [Electrical Power, Interconnect & Test Manager](https://spacejobs.now/jobs/general-atomics/electrical-power-interconnect-test-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $130,500–$228,375/yr | US citizens only | Dec 27 |
@@ -122,7 +123,7 @@ description: "141 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Cesiu
 | **York Space Systems** | [Senior Electrical Design Engineer](https://spacejobs.now/jobs/york-space-systems/senior-electrical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $130,000–$205,000/yr | US citizens only | Sep 18 |
 | **Lockheed Martin** | [Component Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/component-engineer-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Sep 17 |
 | **Ursa Major** | [Electromechanical Engineer II](https://spacejobs.now/jobs/ursa-major/electromechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Longmont, Colorado | $85,000–$105,000/yr | US citizens only | Sep 15 |
-| **Loft Federal** | [Senior Electrical Systems Engineer](https://spacejobs.now/jobs/loft-federal/senior-electrical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arvada, Colorado | $131,750–$178,250/yr | US citizens only | Sep 14 |
+| **Loft Federal** | [Senior Electrical Systems Engineer](https://spacejobs.now/jobs/loft-federal/senior-electrical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arvada, Colorado | $131,750–$178,250/yr |  | Sep 14 |
 | **Lockheed Martin** | [Circuit Design Engineer IV, Responsible Engineer, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv-responsible-engineer-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $135,700–$251,900/yr | US citizens only | Sep 9 |
 | **Lockheed Martin** | [Responsible Electronics Product Engineer IV, Hypersonics](https://spacejobs.now/jobs/lockheed-martin/responsible-electronics-product-engineer-iv-hypersonics?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Sep 8 |
 | **Lockheed Martin** | [Electronics Engineer III, Interim Secret](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-interim-secret?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | US citizens only | Sep 8 |

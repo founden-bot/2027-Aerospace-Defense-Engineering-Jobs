@@ -1,16 +1,17 @@
 ---
 title: "Manufacturing and technicians jobs in California for people with experience"
-description: "545 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space and others, with stated pay and who may apply. Updated every day."
+description: "538 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in California for people with experience
 
-**545 open jobs, most at SpaceX, Relativity Space, Impulse Space, K2 Space. Updated Jan 1, 2027.** [All of California](../california.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**538 open jobs, most at SpaceX, Relativity Space, Impulse Space, K2 Space. Updated Jan 1, 2027.** [All of California](../california.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
-[The whole list](../../README.md) | Jobs 1 to 306 of 545 | Part 1, [2](manufacturing-2.md)
+[The whole list](../../README.md) | Jobs 1 to 306 of 538 | Part 1, [2](manufacturing-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Vast** | [Manufacturing Planner, ECLSS/TCS](https://spacejobs.now/jobs/vast/manufacturing-planner-eclss-tcs?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $67,000–$108,000/yr | US persons, or an export license | Dec 31 |
 | **Impulse Space** | [Materials Technician](https://spacejobs.now/jobs/impulse-space/materials-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $35–$45/hr | US persons, or an export license | Dec 31 |
 | **Varda Space Industries** | [Senior Mechanical Controls Engineer, Industrial Automation](https://spacejobs.now/jobs/varda/senior-mechanical-controls-engineer-industrial-automation?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$179,314/yr | US persons, green card included | Dec 30 |
 | **Varda Space Industries** | [Senior Electrical Controls Engineer, Industrial Automation](https://spacejobs.now/jobs/varda/senior-electrical-controls-engineer-industrial-automation?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$179,314/yr | US persons, green card included | Dec 30 |
@@ -148,7 +149,6 @@ description: "545 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space
 | **Relativity Space** | [Sr Orbital Tube Welder Technician, First Shift](https://spacejobs.now/jobs/relativity-space/sr-orbital-tube-welder-technician-first-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $34.42–$51.63/hr | US persons, or an export license | Nov 19 |
 | **Relativity Space** | [Lead, Manufacturing Engineer, Machining](https://spacejobs.now/jobs/relativity-space/lead-manufacturing-engineer-machining?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $128,000–$192,000/yr | US persons, or an export license | Nov 19 |
 | **Karman Space & Defense** | [Manual Torch Operator](https://spacejobs.now/jobs/karman-space-defense/manual-torch-operator?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $22–$25/hr | US persons, green card included | Nov 18 |
-| **Karman Space & Defense** | [Machine Shop Supervisor - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/machine-shop-supervisor-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $100,000–$130,000/yr | US persons, green card included | Nov 18 |
 | **Rocket Lab** | [Senior Avionics Manufacturing Technician](https://spacejobs.now/jobs/rocket-lab/senior-avionics-manufacturing-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $30–$38.46/hr | Ask about citizenship | Nov 18 |
 | **Rocket Lab** | [Lead Assembly Integration & Test Technician](https://spacejobs.now/jobs/rocket-lab/lead-assembly-integration-test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $40–$50/hr | Ask about citizenship | Nov 18 |
 | **Northrop Grumman** | [(Skillbridge) Mechanical Technician (Level 2)](https://spacejobs.now/jobs/northrop-grumman/skillbridge-mechanical-technician-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $24.71–$41.15/hr | US citizens only | Nov 18 |
@@ -195,7 +195,6 @@ description: "545 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space
 | **Karman Space & Defense** | [Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Brea, California | $150,000–$180,000/yr | US citizens only | Nov 12 |
 | **Peraton** | [Spacecraft Communications RF Equipment Technician](https://spacejobs.now/jobs/peraton/spacecraft-communications-rf-equipment-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Fort Irwin, CA |  | No citizenship limit stated | Nov 12 |
 | **Karman Space & Defense** | [Assembly Technician](https://spacejobs.now/jobs/karman-space-defense/assembly-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Brea, California | $18–$20/hr | US persons, green card included | Nov 12 |
-| **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California and 1 more | $30–$50/hr | US citizens only | Nov 12 |
 | **Karman Space & Defense** | [CNC Programmer - Supervisor](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer-supervisor?utm_source=github&utm_medium=aerospace-engineering-list) | Huntington Beach, California | $100,000–$135,000/yr | US persons, green card included | Nov 12 |
 | **Karman Space & Defense** | [Deburr Technician - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/deburr-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $24–$34/hr | US persons, green card included | Nov 12 |
 | **Karman Space & Defense** | [Director of Manufacturing Engineering](https://spacejobs.now/jobs/karman-space-defense/director-of-manufacturing-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Brea, California and 11 more | $200,000–$225,000/yr | US persons, green card included | Nov 12 |
@@ -317,3 +316,4 @@ description: "545 open jobs at SpaceX, Relativity Space, Impulse Space, K2 Space
 | **Varda Space Industries** | [Principal Manufacturing Engineer (Avionics / Electromechanical / Harnessing)](https://spacejobs.now/jobs/varda/principal-manufacturing-engineer-avionics-electromechanical-harnessing?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $181,913–$262,763/yr | US persons, green card included | Oct 26 |
 | **Varda Space Industries** | [Senior Manufacturing Engineer (Avionics / Electromechanical / Harnessing)](https://spacejobs.now/jobs/varda/senior-manufacturing-engineer-avionics-electromechanical-harnessing?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$202,703/yr | US persons, green card included | Oct 26 |
 | **Xona Space Systems** | [Production Line Lead](https://spacejobs.now/jobs/xona-space/production-line-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $35–$55/hr | US persons, green card included | Oct 26 |
+| **Relativity Space** | [Senior Manufacturing Engineer, Mechanical Fluids Assemblies](https://spacejobs.now/jobs/relativity-space/senior-manufacturing-engineer-mechanical-fluids-assemblies?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Oct 26 |

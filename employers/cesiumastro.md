@@ -1,16 +1,17 @@
 ---
 title: "CesiumAstro: open jobs for engineers and technicians with experience"
-description: "167 open jobs at CesiumAstro and others, with stated pay and who may apply. Updated every day."
+description: "166 open jobs at CesiumAstro and others, with stated pay and who may apply. Updated every day."
 ---
 
 # CesiumAstro: open jobs for engineers and technicians with experience
 
-**167 open jobs, most at CesiumAstro. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cesiumastro?utm_source=github&utm_medium=aerospace-engineering-list).
+**166 open jobs, most at CesiumAstro. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cesiumastro?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **CesiumAstro** | [Staff Wire Harness Engineer](https://spacejobs.now/jobs/cesiumastro/staff-wire-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $158,000–$189,000/yr | US persons, or an export license | Dec 30 |
 | **CesiumAstro** | [Senior Embedded Software Engineer](https://spacejobs.now/jobs/cesiumastro/senior-embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Milton Keynes, United Kingdom and 4 more |  | Ask about citizenship | Dec 29 |
 | **CesiumAstro** | [Senior RF Engineer](https://spacejobs.now/jobs/cesiumastro/senior-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cambridge, United Kingdom and 5 more |  | Ask about citizenship | Dec 29 |
 | **CesiumAstro** | [Senior PCB Designer](https://spacejobs.now/jobs/cesiumastro/senior-pcb-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Cambridge, United Kingdom and 1 more |  | Ask about citizenship | Dec 29 |
@@ -71,7 +72,6 @@ description: "167 open jobs at CesiumAstro and others, with stated pay and who m
 | **CesiumAstro** | [Senior PCB Design Engineer](https://spacejobs.now/jobs/cesiumastro/senior-pcb-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $126,000–$154,000/yr | US citizens only | Dec 5 |
 | **CesiumAstro** | [Principal Verification Engineer](https://spacejobs.now/jobs/cesiumastro/principal-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Aliso Viejo, CA | $148,000–$182,000/yr | US persons, or an export license | Dec 5 |
 | **CesiumAstro** | [Principal Signal and Power Integrity Simulation Engineer](https://spacejobs.now/jobs/cesiumastro/principal-signal-and-power-integrity-simulation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $203,000–$253,000/yr | US persons, or an export license | Dec 5 |
-| **CesiumAstro** | [Staff FPGA Engineer](https://spacejobs.now/jobs/cesiumastro/staff-fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 1 more | $158,000–$199,000/yr | US persons, or an export license | Dec 4 |
 | **CesiumAstro** | [Staff Thermal Engineer](https://spacejobs.now/jobs/cesiumastro/staff-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $165,000–$199,000/yr | US persons, or an export license | Dec 4 |
 | **CesiumAstro** | [Senior Structural & Stress Analyst](https://spacejobs.now/jobs/cesiumastro/senior-structural-stress-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $140,000–$168,000/yr | US persons, or an export license | Dec 4 |
 | **CesiumAstro** | [Quality Assurance Associate II](https://spacejobs.now/jobs/cesiumastro/quality-assurance-associate-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 1 more |  | US persons, or an export license | Dec 3 |
@@ -134,7 +134,6 @@ description: "167 open jobs at CesiumAstro and others, with stated pay and who m
 | **CesiumAstro** | [Senior FPGA Engineer](https://spacejobs.now/jobs/cesiumastro/senior-fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more |  | US persons, or an export license | Sep 24 |
 | **CesiumAstro** | [Embedded Software Engineer II - Satcom](https://spacejobs.now/jobs/cesiumastro/embedded-software-engineer-ii-satcom?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $113,000–$136,000/yr | US persons, or an export license | Sep 24 |
 | **CesiumAstro** | [Embedded Software Engineer II](https://spacejobs.now/jobs/cesiumastro/embedded-software-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 2 more |  | US persons, or an export license | Sep 24 |
-| **CesiumAstro** | [Systems Engineer II](https://spacejobs.now/jobs/cesiumastro/systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $113,000–$136,000/yr | US persons, or an export license | Sep 24 |
 | **CesiumAstro** | [Test Technician III](https://spacejobs.now/jobs/cesiumastro/test-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Sep 23 |
 | **CesiumAstro** | [Senior Product Test Engineer](https://spacejobs.now/jobs/cesiumastro/senior-product-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Sep 23 |
 | **CesiumAstro** | [Senior Environmental Test Engineer](https://spacejobs.now/jobs/cesiumastro/senior-environmental-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Sep 23 |

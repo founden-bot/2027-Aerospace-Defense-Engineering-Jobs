@@ -1,16 +1,17 @@
 ---
 title: "BAE Systems: open jobs for engineers and technicians with experience"
-description: "121 open jobs at BAE Systems and others, with stated pay and who may apply. Updated every day."
+description: "122 open jobs at BAE Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # BAE Systems: open jobs for engineers and technicians with experience
 
-**121 open jobs, most at BAE Systems. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/bae-systems-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**122 open jobs, most at BAE Systems. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/bae-systems-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr |  | Dec 31 |
 | **BAE Systems** | [Senior Principal Engineer – Fault Management Lead - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-fault-management-lead-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $130,355–$221,603/yr | US citizens only | Dec 28 |
 | **BAE Systems** | [Engineer II – Space Vehicle Networking](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-space-vehicle-networking?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $79,365–$134,921/yr | US citizens only | Dec 23 |
 | **BAE Systems** | [Senior Project Engineer – Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/senior-project-engineer-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $149,603–$254,317/yr | US citizens only | Dec 23 |

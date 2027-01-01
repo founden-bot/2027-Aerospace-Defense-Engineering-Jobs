@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Bellevue, WA"
-description: "58 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stated pay and who may apply. Updated every day."
+description: "57 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Bellevue, WA
 
-**58 open jobs, most at Amazon Leo, SpaceX, K2 Space. Updated Jan 1, 2027.** [All of Washington](../states/washington.md).
+**57 open jobs, most at Amazon Leo, SpaceX, K2 Space. Updated Jan 1, 2027.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 
@@ -60,7 +60,6 @@ description: "58 open jobs at Amazon Leo, SpaceX, K2 Space and others, with stat
 | **Amazon Leo** | [Sr SDE - MES, Amazon Leo, Manufacturing Execution Systems](https://spacejobs.now/jobs/amazon-leo/sr-sde-mes-amazon-leo-manufacturing-execution-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $168,100–$227,400/yr | US persons, green card included | Aug 14 |
 | **Amazon Leo** | [Sr PLM Solution Architect](https://spacejobs.now/jobs/amazon-leo/sr-plm-solution-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $153,600–$207,800/yr | US citizens only | Aug 13 |
 | **Amazon Leo** | [Sr. PCBA Manufacturing Test Engineer, Amazon Leo, Electronic Supply Chain](https://spacejobs.now/jobs/amazon-leo/sr-pcba-manufacturing-test-engineer-amazon-leo-electronic-supply-chain?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $137,300–$185,700/yr | US persons, green card included | Aug 11 |
-| **Amazon Leo** | [Sr. PCBA Manufacturing Test Engineer](https://spacejobs.now/jobs/amazon-leo/sr-pcba-manufacturing-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington and 1 more | $137,300–$185,700/yr | US persons, green card included | Aug 11 |
 | **Amazon Leo** | [SDE- MES, Amazon Leo, Manufacturing Execution Systems](https://spacejobs.now/jobs/amazon-leo/sde-mes-amazon-leo-manufacturing-execution-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $143,700–$194,400/yr | US citizens only | Aug 11 |
 | **Amazon Leo** | [System Development Engineer - Productivity Tools, Amazon Leo Productivity Engineering Application Services (ALPEAS)](https://spacejobs.now/jobs/amazon-leo/system-development-engineer-productivity-tools-amazon-leo-productivity-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $129,200–$174,800/yr | US citizens only | Jul 28 |
 | **Amazon Leo** | [Sr Tools Applications Engineer](https://spacejobs.now/jobs/amazon-leo/sr-tools-applications-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $151,200–$204,600/yr | US citizens only | Jul 20 |

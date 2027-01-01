@@ -7,10 +7,11 @@ description: "933 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relati
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 302 to 615 of 933 | Part [1](mechanical-structures.md), 2, [3](mechanical-structures-3.md), [4](mechanical-structures-4.md)
+[The whole list](../README.md) | Jobs 302 to 616 of 933 | Part [1](mechanical-structures.md), 2, [3](mechanical-structures-3.md), [4](mechanical-structures-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Cowboy Space** | [Senior Tooling Design Engineer](https://spacejobs.now/jobs/cowboy-space/senior-tooling-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $207,000–$264,500/yr | US persons, or an export license | Nov 26 |
 | **Cowboy Space** | [Mechanical Design Engineer, Valves](https://spacejobs.now/jobs/cowboy-space/mechanical-design-engineer-valves?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $207,000–$264,500/yr | US persons, or an export license | Nov 26 |
 | **Cowboy Space** | [Mechanical Design Engineer, Fluid Systems-Mid Career](https://spacejobs.now/jobs/cowboy-space/mechanical-design-engineer-fluid-systems-mid-career?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $162,000–$207,000/yr | US persons, or an export license | Nov 26 |
 | **Cowboy Space** | [Fluids Analysis Engineer - Senior](https://spacejobs.now/jobs/cowboy-space/fluids-analysis-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $207,000–$264,500/yr | US persons, green card included | Nov 26 |
@@ -85,7 +86,6 @@ Updated Jan 1, 2027.
 | **Astrolab** | [Sr. CAD Designer](https://spacejobs.now/jobs/astrolab/sr-cad-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $70–$85/hr | No citizenship limit stated | Nov 14 |
 | **Voyager Technologies** | [Mechanical Engineer III - Design](https://spacejobs.now/jobs/voyager/mechanical-engineer-iii-design?utm_source=github&utm_medium=aerospace-engineering-list) | Reno, NV and 3 more | $108,800–$155,300/yr | US citizens only | Nov 13 |
 | **Lockheed Martin** | [Stress Analyst - Clearance Required](https://spacejobs.now/jobs/lockheed-martin/stress-analyst-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Hill AFB, UT | $85,300–$158,300/yr | US citizens only | Nov 13 |
-| **Aerodyne Industries** | [Mechanical Design Engineer (Welding/Manufacturing) (R0175373) A](https://spacejobs.now/jobs/aerodyne-industries/mechanical-design-engineer-welding-manufacturing-r0175373-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$80,000/yr | No citizenship limit stated | Nov 13 |
 | **Sierra Lobo** | [Structural Systems Engineer](https://spacejobs.now/jobs/sierra-lobo/structural-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA |  | No citizenship limit stated | Nov 13 |
 | **SpaceX** | [Sr. Mechanical Design Engineer, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/sr-mechanical-design-engineer-satellites-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $135,000–$220,000/yr | US persons, or an export license | Nov 13 |
 | **Northrop Grumman** | [Aeronautical Engineer (Level 3 or 4)](https://spacejobs.now/jobs/northrop-grumman/aeronautical-engineer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $114,000–$171,000/yr | US citizens only | Nov 13 |
@@ -325,3 +325,4 @@ Updated Jan 1, 2027.
 | **E-Space** | [Senior Mechanical Systems Designer](https://spacejobs.now/jobs/e-space/senior-mechanical-systems-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, TX |  | No visa sponsorship | Oct 14 |
 | **Northrop Grumman** | [Electromechanical Engineer - Level 3/4](https://spacejobs.now/jobs/northrop-grumman/electromechanical-engineer-level-3-4?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $114,000–$171,000/yr | US citizens only | Oct 14 |
 | **Northrop Grumman** | [Electromechanical Engineer - Level 2](https://spacejobs.now/jobs/northrop-grumman/electromechanical-engineer-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $91,800–$137,600/yr | US citizens only | Oct 14 |
+| **Gravitics** | [Structures Analyst](https://spacejobs.now/jobs/gravitics/structures-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $110,000–$140,000/yr | US persons, or an export license | Oct 13 |

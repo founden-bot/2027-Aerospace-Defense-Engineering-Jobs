@@ -1,13 +1,13 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Los Angeles, CA"
-description: "385 open jobs at K2 Space, Apex, Inversion Space, Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "386 open jobs at K2 Space, Apex, Inversion Space, Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Los Angeles, CA
 
-**385 open jobs, most at K2 Space, Apex, Inversion Space, Amazon Leo. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**386 open jobs, most at K2 Space, Apex, Inversion Space, Amazon Leo. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
-[The whole list](../README.md) | Jobs 1 to 321 of 385 | Part 1, [2](los-angeles-ca-2.md)
+[The whole list](../README.md) | Jobs 1 to 321 of 386 | Part 1, [2](los-angeles-ca-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -35,6 +35,7 @@ description: "385 open jobs at K2 Space, Apex, Inversion Space, Amazon Leo and o
 | **Observable Space** | [Embedded Controls Engineer](https://spacejobs.now/jobs/observable-space/embedded-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$160,000/yr | No citizenship limit stated | Dec 15 |
 | **EnduroSat** | [Quality Inspector](https://spacejobs.now/jobs/endurosat/quality-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $75,000–$95,000/yr | No citizenship limit stated | Dec 15 |
 | **L3Harris** | [Milling Machinist- 2nd Shift](https://spacejobs.now/jobs/l3harris/milling-machinist-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $33.14–$57.32/hr | Ask about citizenship | Dec 14 |
+| **EnduroSat** | [Senior Systems Engineer](https://spacejobs.now/jobs/endurosat/senior-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more |  | US persons, green card included | Dec 14 |
 | **K2 Space** | [RF Hardware Engineer, Integration](https://spacejobs.now/jobs/k2-space/rf-hardware-engineer-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $115,000–$200,000/yr | US persons, or an export license | Dec 12 |
 | **Apex** | [Solar Array Production Manager](https://spacejobs.now/jobs/apex/solar-array-production-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $136,000–$187,000/yr | US persons, or an export license | Dec 11 |
 | **Apex** | [Mechanical Engineer, Sensors (Early)](https://spacejobs.now/jobs/apex/mechanical-engineer-sensors-early?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $90,000–$120,000/yr | US persons, green card included | Dec 11 |
@@ -331,4 +332,3 @@ description: "385 open jobs at K2 Space, Apex, Inversion Space, Amazon Leo and o
 | **K2 Space** | [Software Development Engineer, Test Platform](https://spacejobs.now/jobs/k2-space/software-development-engineer-test-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $123,000–$175,000/yr | US persons, or an export license | May 5 |
 | **K2 Space** | [Senior Solar Process Engineer](https://spacejobs.now/jobs/k2-space/senior-solar-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$175,000/yr | US persons, or an export license | May 5 |
 | **K2 Space** | [Principal Solar Process Engineer](https://spacejobs.now/jobs/k2-space/principal-solar-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | May 5 |
-| **K2 Space** | [Principal Automation & Controls Engineer](https://spacejobs.now/jobs/k2-space/principal-automation-controls-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $175,000–$200,000/yr | US persons, or an export license | May 5 |

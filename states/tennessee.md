@@ -1,20 +1,21 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Tennessee"
-description: "63 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "64 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Tennessee
 
-**63 open jobs, most at SpaceX. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Tennessee](https://spacejobs.now/states/tennessee?utm_source=github&utm_medium=aerospace-engineering-list).
+**64 open jobs, most at SpaceX. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Tennessee](https://spacejobs.now/states/tennessee?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Software, data and IT](../states/tennessee/ground-software.md) (21), [Manufacturing and technicians](../states/tennessee/manufacturing.md) (14), [Quality and mission assurance](../states/tennessee/quality-safety.md) (12), [Avionics and electrical](../states/tennessee/avionics-electrical.md) (10)
+**By specialty:** [Software, data and IT](../states/tennessee/ground-software.md) (22), [Manufacturing and technicians](../states/tennessee/manufacturing.md) (14), [Quality and mission assurance](../states/tennessee/quality-safety.md) (12), [Avionics and electrical](../states/tennessee/avionics-electrical.md) (10)
 
-**By city:** [Memphis, TN](../cities/memphis-tn.md) (63)
+**By city:** [Memphis, TN](../cities/memphis-tn.md) (64)
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Storage Reliability Engineer](https://spacejobs.now/jobs/spacex/sr-storage-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Environmental Engineer (AI Supercomputer)](https://spacejobs.now/jobs/spacex/environmental-engineer-ai-supercomputer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 29 |
 | **SpaceX** | [Sr. Electrical Safety Engineer (AI Supercomputer)](https://spacejobs.now/jobs/spacex/sr-electrical-safety-engineer-ai-supercomputer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 16 |
 | **SpaceX** | [IT Operations Technician (OT)](https://spacejobs.now/jobs/spacex/it-operations-technician-ot?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 16 |

@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Palo Alto, CA"
-description: "83 open jobs at SpaceX, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "82 open jobs at SpaceX, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Palo Alto, CA
 
-**83 open jobs, most at SpaceX, Lockheed Martin. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**82 open jobs, most at SpaceX, Lockheed Martin. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
@@ -80,7 +80,6 @@ description: "83 open jobs at SpaceX, Lockheed Martin and others, with stated pa
 | **SpaceX** | [Sr. ASIC Design Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-asic-design-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 3 more |  | US persons, or an export license | Oct 10 |
 | **SpaceX** | [Sr. Site Reliability Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 3 more | $165,000–$270,000/yr | US citizens only | Sep 22 |
 | **SpaceX** | [Sr. Network Engineer, AI Infrastructure (Starshield)](https://spacejobs.now/jobs/spacex/sr-network-engineer-ai-infrastructure-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 3 more | $165,000–$270,000/yr | US citizens only | Sep 22 |
-| **SpaceX** | [Full Stack Engineer, Employee Experience](https://spacejobs.now/jobs/spacex/full-stack-engineer-employee-experience?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $135,000–$160,000/yr | US persons, or an export license | Aug 30 |
 | **SpaceX** | [Sr. Wi-Fi Software Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-wi-fi-software-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more |  | US persons, or an export license | Aug 25 |
 | **SpaceX** | [Software Engineer, Inference (AI Data Engineering)](https://spacejobs.now/jobs/spacex/software-engineer-inference-ai-data-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $135,000–$175,000/yr | US persons, or an export license | Aug 19 |
 | **SpaceX** | [Sr. DSP Systems Engineer (Silicon Engineering)](https://spacejobs.now/jobs/spacex/sr-dsp-systems-engineer-silicon-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 1 more | $165,000–$280,000/yr | US persons, or an export license | Aug 13 |

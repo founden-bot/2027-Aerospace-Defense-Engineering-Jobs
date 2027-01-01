@@ -1,11 +1,11 @@
 ---
 title: "Millennium Space Systems: open jobs for engineers and technicians with experience"
-description: "42 open jobs at Millennium Space Systems and others, with stated pay and who may apply. Updated every day."
+description: "37 open jobs at Millennium Space Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Millennium Space Systems: open jobs for engineers and technicians with experience
 
-**42 open jobs, most at Millennium Space Systems. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/millennium-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
+**37 open jobs, most at Millennium Space Systems. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/millennium-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -48,8 +48,3 @@ description: "42 open jobs at Millennium Space Systems and others, with stated p
 | **Millennium Space Systems** | [Spacecraft Thermal Engineer (Mid to Senior Career)](https://spacejobs.now/jobs/millennium-space-systems/spacecraft-thermal-engineer-mid-to-senior-career?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $102,000–$182,500/yr | US citizens only | Nov 24 |
 | **Millennium Space Systems** | [Mission Operations Engineer (Mid Level)](https://spacejobs.now/jobs/millennium-space-systems/mission-operations-engineer-mid-level?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $99,000–$215,000/yr | US citizens only | Nov 24 |
 | **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $111,000–$165,000/yr | US citizens only | Nov 22 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior (Second Shift)](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $29.42–$47.09/hr | US citizens only | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician Senior First Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-senior-first-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $29.42–$47.09/hr | US citizens only | Oct 13 |
-| **Millennium Space Systems** | [Environmental Test Technician B Second Shift](https://spacejobs.now/jobs/millennium-space-systems/environmental-test-technician-b-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $22.58–$33.33/hr | US citizens only | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 2nd Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $29.42–$47.09/hr | US citizens only | Oct 13 |
-| **Millennium Space Systems** | [Aerospace Vehicle Technician Senior 1st Shift](https://spacejobs.now/jobs/millennium-space-systems/aerospace-vehicle-technician-senior-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $29.42–$47.09/hr | US citizens only | Oct 13 |

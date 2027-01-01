@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Corinne, UT"
-description: "29 open jobs at Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "28 open jobs at Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Corinne, UT
 
-**29 open jobs, most at Northrop Grumman. Updated Jan 1, 2027.** [All of Utah](../states/utah.md).
+**28 open jobs, most at Northrop Grumman. Updated Jan 1, 2027.** [All of Utah](../states/utah.md).
 
 [The whole list](../README.md)
 
@@ -16,7 +16,6 @@ description: "29 open jobs at Northrop Grumman and others, with stated pay and w
 | **Northrop Grumman** | [Principal Adhesives and Coatings Research Scientist - 3](https://spacejobs.now/jobs/northrop-grumman/principal-adhesives-and-coatings-research-scientist-3?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $101,500–$152,500/yr | US citizens only | Dec 17 |
 | **Northrop Grumman** | [Principal/Process Engineer](https://spacejobs.now/jobs/northrop-grumman/principal-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $91,000–$111,650/yr | US citizens only | Dec 15 |
 | **Northrop Grumman** | [Sr/Principal Process Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $114,300–$170,000/yr | US citizens only | Dec 14 |
-| **Northrop Grumman** | [Mission Assurance Engineer - Level 7](https://spacejobs.now/jobs/northrop-grumman/mission-assurance-engineer-level-7?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $188,000–$282,000/yr | US citizens only | Dec 14 |
 | **Northrop Grumman** | [Hazards Analysis Engineer Level 3](https://spacejobs.now/jobs/northrop-grumman/hazards-analysis-engineer-level-3?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $92,500–$138,500/yr | US citizens only | Dec 14 |
 | **Northrop Grumman** | [Tool Designer / Checker](https://spacejobs.now/jobs/northrop-grumman/tool-designer-checker?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $92,500–$138,500/yr | US citizens only | Dec 11 |
 | **Northrop Grumman** | [Non Destructive Test Technician (NDT) - Tech 2/3](https://spacejobs.now/jobs/northrop-grumman/non-destructive-test-technician-ndt-tech-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $49,900–$83,100/yr | US citizens only | Dec 10 |

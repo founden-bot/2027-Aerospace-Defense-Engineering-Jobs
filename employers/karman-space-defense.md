@@ -1,11 +1,11 @@
 ---
 title: "Karman Space & Defense: open jobs for engineers and technicians with experience"
-description: "73 open jobs at Karman Space & Defense and others, with stated pay and who may apply. Updated every day."
+description: "71 open jobs at Karman Space & Defense and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Karman Space & Defense: open jobs for engineers and technicians with experience
 
-**73 open jobs, most at Karman Space & Defense. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/karman-space-defense?utm_source=github&utm_medium=aerospace-engineering-list).
+**71 open jobs, most at Karman Space & Defense. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/karman-space-defense?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -37,7 +37,6 @@ description: "73 open jobs at Karman Space & Defense and others, with stated pay
 | **Karman Space & Defense** | [Manager, Data Architect](https://spacejobs.now/jobs/karman-space-defense/manager-data-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $164,000–$246,000/yr | US persons, green card included | Nov 19 |
 | **Karman Space & Defense** | [Quality Inspector - CMM - Weekend 1st Shift](https://spacejobs.now/jobs/karman-space-defense/quality-inspector-cmm-weekend-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Wilsonville, Oregon |  | US persons, green card included | Nov 19 |
 | **Karman Space & Defense** | [Manual Torch Operator](https://spacejobs.now/jobs/karman-space-defense/manual-torch-operator?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $22–$25/hr | US persons, green card included | Nov 18 |
-| **Karman Space & Defense** | [Machine Shop Supervisor - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/machine-shop-supervisor-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $100,000–$130,000/yr | US persons, green card included | Nov 18 |
 | **Karman Space & Defense** | [Chief Engineer - Composites & Nozzles Systems](https://spacejobs.now/jobs/karman-space-defense/chief-engineer-composites-nozzles-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $185,000–$215,000/yr | US persons, green card included | Nov 18 |
 | **Karman Space & Defense** | [Systems Engineer II](https://spacejobs.now/jobs/karman-space-defense/systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $100,000–$135,000/yr | US citizens only | Nov 16 |
 | **Karman Space & Defense** | [Senior Test Development Engineer](https://spacejobs.now/jobs/karman-space-defense/senior-test-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $135,000–$180,000/yr | US citizens only | Nov 16 |
@@ -55,10 +54,9 @@ description: "73 open jobs at Karman Space & Defense and others, with stated pay
 | **Karman Space & Defense** | [Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Brea, California | $150,000–$180,000/yr | US citizens only | Nov 12 |
 | **Karman Space & Defense** | [CNC Machinist - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, Utah |  | US persons, green card included | Nov 12 |
 | **Karman Space & Defense** | [CNC Machinist - 3rd Shift](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, Utah |  | US persons, green card included | Nov 12 |
-| **Karman Space & Defense** | [CNC Machinist III](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Washington | $45–$55/hr | US persons, green card included | Nov 12 |
 | **Karman Space & Defense** | [CNC Machinist](https://spacejobs.now/jobs/karman-space-defense/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Washington | $35–$40/hr | US persons, green card included | Nov 12 |
 | **Karman Space & Defense** | [Assembly Technician](https://spacejobs.now/jobs/karman-space-defense/assembly-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Brea, California | $18–$20/hr | US persons, green card included | Nov 12 |
-| **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California and 1 more | $30–$50/hr | US citizens only | Nov 12 |
+| **Karman Space & Defense** | [CNC Programmer](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, Utah and 2 more |  | US citizens only | Nov 12 |
 | **Karman Space & Defense** | [CNC Programmer - Supervisor](https://spacejobs.now/jobs/karman-space-defense/cnc-programmer-supervisor?utm_source=github&utm_medium=aerospace-engineering-list) | Huntington Beach, California | $100,000–$135,000/yr | US persons, green card included | Nov 12 |
 | **Karman Space & Defense** | [Composites Chief Engineer](https://spacejobs.now/jobs/karman-space-defense/composites-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $165,000–$220,000/yr | US citizens only | Nov 12 |
 | **Karman Space & Defense** | [Deburr Technician - 2nd Shift](https://spacejobs.now/jobs/karman-space-defense/deburr-technician-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | South El Monte, California | $24–$34/hr | US persons, green card included | Nov 12 |

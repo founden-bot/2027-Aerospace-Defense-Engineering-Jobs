@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Chandler, AZ"
-description: "35 open jobs at Northrop Grumman, Comtech, Iridium and others, with stated pay and who may apply. Updated every day."
+description: "32 open jobs at Northrop Grumman, Comtech, Iridium and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Chandler, AZ
 
-**35 open jobs, most at Northrop Grumman, Comtech, Iridium. Updated Jan 1, 2027.** [All of Arizona](../states/arizona.md).
+**32 open jobs, most at Northrop Grumman, Comtech, Iridium. Updated Jan 1, 2027.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 
@@ -31,7 +31,6 @@ description: "35 open jobs at Northrop Grumman, Comtech, Iridium and others, wit
 | **Northrop Grumman** | [GNC Engineer: Autopilot (Secret) – Level 3/4 (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-autopilot-secret-level-3-4-chandler?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $101,500–$152,500/yr | US citizens only | Dec 10 |
 | **Northrop Grumman** | [GNC Engineer: Aerodynamics (Secret) Level 3/4 Chandler](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-aerodynamics-secret-level-3-4-chandler?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $101,500–$152,500/yr | US citizens only | Dec 10 |
 | **Northrop Grumman** | [GNC Engineer: Actuators (Secret) - Level 3/4 (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-actuators-secret-level-3-4-chandler?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $101,500–$152,500/yr | US citizens only | Dec 10 |
-| **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $49,900–$83,100/yr | US citizens only | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $49,900–$83,100/yr | US citizens only | Dec 9 |
 | **Northrop Grumman** | [Systems Engineer - Level 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-level-4-space-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ and 1 more | $127,000–$203,600/yr | US citizens only | Dec 7 |
 | **Northrop Grumman** | [Sr. Principal Electrical Engineer](https://spacejobs.now/jobs/northrop-grumman/sr-principal-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $118,600–$178,000/yr | US citizens only | Dec 7 |
@@ -44,5 +43,3 @@ description: "35 open jobs at Northrop Grumman, Comtech, Iridium and others, wit
 | **Northrop Grumman** | [GNC Engineering Mgr 2 - Secret (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineering-mgr-2-secret-chandler?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $139,100–$208,700/yr | US citizens only | Oct 22 |
 | **Northrop Grumman** | [Embedded Software Manager – Level 2 (Secret) Chandler](https://spacejobs.now/jobs/northrop-grumman/embedded-software-manager-level-2-secret-chandler?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $139,100–$208,700/yr | US citizens only | Oct 8 |
 | **Northrop Grumman** | [Embedded Software Manager – Level 1 (Secret) Chandler](https://spacejobs.now/jobs/northrop-grumman/embedded-software-manager-level-1-secret-chandler?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $114,900–$172,300/yr | US citizens only | Oct 8 |
-| **Comtech** | [Staff Quality Assurance Engineer](https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ |  | No citizenship limit stated | Aug 11 |
-| **Comtech** | [Senior SATCOM DSP Engineering Manager (Technical Lead)](https://spacejobs.now/jobs/comtech/senior-satcom-dsp-engineering-manager-technical-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ |  | Ask about citizenship | Feb 2026 |

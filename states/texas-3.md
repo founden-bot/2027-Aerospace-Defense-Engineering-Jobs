@@ -1,18 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Texas, part 3"
-description: "1,039 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
+description: "1,038 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Texas, part 3
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 639 to 964 of 1,039 | Part [1](texas.md), [2](texas-2.md), 3, [4](texas-4.md)
+[The whole list](../README.md) | Jobs 639 to 965 of 1,038 | Part [1](texas.md), [2](texas-2.md), 3, [4](texas-4.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **Firefly Aerospace** | [Flight OTW Welder II](https://spacejobs.now/jobs/firefly-aerospace/flight-otw-welder-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 20 |
-| **Firefly Aerospace** | [Chief Engineer, Launch Vehicles](https://spacejobs.now/jobs/firefly-aerospace/chief-engineer-launch-vehicles?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 20 |
 | **CesiumAstro** | [Senior Staff Mechanical Engineer - $15K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/senior-staff-mechanical-engineer-15k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX |  | US persons, or an export license | Oct 19 |
 | **CesiumAstro** | [Staff Power Electronics Engineer - $10K Sign On Bonus](https://spacejobs.now/jobs/cesiumastro/staff-power-electronics-engineer-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, TX and 1 more |  | US persons, or an export license | Oct 19 |
 | **Oceaneering** | [Systems Engineer III](https://spacejobs.now/jobs/oceaneering/systems-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Oct 19 |
@@ -337,3 +336,5 @@ Updated Jan 1, 2027.
 | **Intuitive Machines** | [Propulsion Technician – Build & Test](https://spacejobs.now/jobs/intuitive-machines/propulsion-technician-build-test?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Jun 16 |
 | **Intuitive Machines** | [Space Communications Engineer](https://spacejobs.now/jobs/intuitive-machines/space-communications-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Jun 15 |
 | **SpaceX** | [Sr. Process Engineer, Industrial Water Treatment (Starlink)](https://spacejobs.now/jobs/spacex/sr-process-engineer-industrial-water-treatment-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 11 |
+| **SpaceX** | [Process Engineer, Industrial Water Treatment (Starlink)](https://spacejobs.now/jobs/spacex/process-engineer-industrial-water-treatment-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 10 |
+| **SpaceX** | [Water Treatment Engineer (Starlink)](https://spacejobs.now/jobs/spacex/water-treatment-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jun 10 |

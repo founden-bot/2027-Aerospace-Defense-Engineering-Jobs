@@ -1,11 +1,11 @@
 ---
 title: "Logos Space: open jobs for engineers and technicians with experience"
-description: "23 open jobs at Logos Space and others, with stated pay and who may apply. Updated every day."
+description: "22 open jobs at Logos Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Logos Space: open jobs for engineers and technicians with experience
 
-**23 open jobs, most at Logos Space. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/logos-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**22 open jobs, most at Logos Space. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/logos-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -22,7 +22,6 @@ description: "23 open jobs at Logos Space and others, with stated pay and who ma
 | **Logos Space** | [Lead Security Engineering - Terminals](https://spacejobs.now/jobs/logos-space/lead-security-engineering-terminals?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View and 1 more | $220,000–$280,000/yr | Ask about citizenship | Aug 19 |
 | **Logos Space** | [Lead Product Security Engineer – Supply Chain & Hardware](https://spacejobs.now/jobs/logos-space/lead-product-security-engineer-supply-chain-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View and 1 more | $190,000–$270,000/yr | US citizens only | Aug 5 |
 | **Logos Space** | [Senior FPGA/ASIC Modem Engineer](https://spacejobs.now/jobs/logos-space/senior-fpga-asic-modem-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA and 1 more | $220,000–$280,000/yr | Ask about citizenship | Jul 20 |
-| **Logos Space** | [Lead Phased Array Antenna Engineer](https://spacejobs.now/jobs/logos-space/lead-phased-array-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View and 2 more | $180,000–$260,000/yr | Ask about citizenship | Jul 8 |
 | **Logos Space** | [Lead RF Engineer, Reflector Antenna](https://spacejobs.now/jobs/logos-space/lead-rf-engineer-reflector-antenna?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA and 2 more | $180,000–$260,000/yr | Ask about citizenship | Jul 8 |
 | **Logos Space** | [Lead, Control Plane Software](https://spacejobs.now/jobs/logos-space/lead-control-plane-software?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View, CA and 1 more | $220,000–$280,000/yr | Ask about citizenship | Jun 9 |
 | **Logos Space** | [Senior GNC Software Engineer](https://spacejobs.now/jobs/logos-space/senior-gnc-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Mountain View and 1 more | $190,000–$220,000/yr | Ask about citizenship | Jun 9 |

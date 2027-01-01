@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Colorado Springs, CO"
-description: "122 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "120 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Colorado Springs, CO
 
-**122 open jobs, most at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
+**120 open jobs, most at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
@@ -47,7 +47,6 @@ description: "122 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, 
 | **Lockheed Martin** | [Information Systems Security Officer - E4 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e4-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 1 more | $104,900–$219,100/yr | No citizenship limit stated | Dec 10 |
 | **Omitron** | [SOLACE - Software Test Engineer](https://spacejobs.now/jobs/omitron/solace-software-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $115,000–$145,000/yr | US citizens only | Dec 10 |
 | **Northrop Grumman** | [Radar Signal Processing Engineer - level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/radar-signal-processing-engineer-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $85,500–$128,500/yr | US citizens only | Dec 10 |
-| **Northrop Grumman** | [Quality Engineer Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/quality-engineer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $97,500–$146,000/yr | US citizens only | Dec 10 |
 | **Northrop Grumman** | [Principal Radar Software Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-radar-software-engineer-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $107,000–$160,500/yr | US citizens only | Dec 10 |
 | **Lockheed Martin** | [Systems Engineer Staff - E4](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-staff-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more | $104,900–$219,100/yr | US citizens only | Dec 9 |
 | **Northrop Grumman** | [Orbital Analyst/Principal Orbital Analyst (TS/SCI & Poly req)](https://spacejobs.now/jobs/northrop-grumman/orbital-analyst-principal-orbital-analyst-ts-sci-poly-req?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $85,500–$128,500/yr | US citizens only | Dec 9 |
@@ -86,7 +85,6 @@ description: "122 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, 
 | **Bluestaq** | [Senior Database Engineer](https://spacejobs.now/jobs/bluestaq/senior-database-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $115,000–$140,000/yr | US citizens only | Nov 6 |
 | **Booz Allen Hamilton** | [Orbital Warfare Expert](https://spacejobs.now/jobs/booz-allen/orbital-warfare-expert?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $86,800–$198,000/yr | US citizens only | Nov 6 |
 | **Northrop Grumman** | [Principal / Sr Principal Computer Aided Design and Modeling Engineer (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-computer-aided-design-and-modeling-engineer-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $94,200–$141,200/yr | US citizens only | Nov 2 |
-| **Boeing** | [Systems Engineer (Experienced or Lead)](https://spacejobs.now/jobs/boeing/systems-engineer-experienced-or-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 1 more | $112,200–$151,800/yr | US citizens only | Oct 31 |
 | **Lockheed Martin** | [Systems Engineer-IT - E2](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $70,500–$130,900/yr | No citizenship limit stated | Oct 30 |
 | **Lockheed Martin** | [Systems Engineer-IT Sr - E3](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-it-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 1 more | $85,300–$178,100/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Cloud Infrastructure Engineer](https://spacejobs.now/jobs/booz-allen/cloud-infrastructure-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $86,800–$198,000/yr | US citizens only | Oct 30 |

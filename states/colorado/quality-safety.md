@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance jobs in Colorado for people with experience"
-description: "52 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies and others, with stated pay and who may apply. Updated every day."
+description: "51 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Colorado for people with experience
 
-**52 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**51 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
@@ -25,7 +25,6 @@ description: "52 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager 
 | **Ursa Major** | [Senior Quality Control Inspector - 2nd Shift](https://spacejobs.now/jobs/ursa-major/senior-quality-control-inspector-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $33.12–$41.40/hr | US citizens only | Dec 16 |
 | **Lockheed Martin** | [Quality Control Analyst - E2](https://spacejobs.now/jobs/lockheed-martin/quality-control-analyst-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $67,400–$125,200/yr | US citizens only | Dec 11 |
 | **BAE Systems** | [Manager I – Mission Assurance](https://spacejobs.now/jobs/bae-systems-space/manager-i-mission-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $132,962–$226,035/yr | US citizens only | Dec 10 |
-| **Northrop Grumman** | [Quality Engineer Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/quality-engineer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $97,500–$146,000/yr | US citizens only | Dec 10 |
 | **Blue Canyon Technologies** | [Quality Inspector II](https://spacejobs.now/jobs/blue-canyon-technologies/quality-inspector-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Lafayette, CO | $25.00–$38.00/hr | No citizenship limit stated | Dec 10 |
 | **Ursa Major** | [Director, Systems Engineering and Mission Assurance](https://spacejobs.now/jobs/ursa-major/director-systems-engineering-and-mission-assurance?utm_source=github&utm_medium=aerospace-engineering-list) | Berthoud, Colorado | $208,160–$260,200/yr | US citizens only | Dec 9 |
 | **BAE Systems** | [Mission Assurance Manager II](https://spacejobs.now/jobs/bae-systems-space/mission-assurance-manager-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $149,603–$254,317/yr | US citizens only | Dec 9 |

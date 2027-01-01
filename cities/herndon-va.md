@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Herndon, VA"
-description: "46 open jobs at HawkEye 360, General Atomics, Lockheed Martin, Vantor and others, with stated pay and who may apply. Updated every day."
+description: "45 open jobs at HawkEye 360, General Atomics, Lockheed Martin, Vantor and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Herndon, VA
 
-**46 open jobs, most at HawkEye 360, General Atomics, Lockheed Martin, Vantor. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
+**45 open jobs, most at HawkEye 360, General Atomics, Lockheed Martin, Vantor. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 
@@ -46,7 +46,6 @@ description: "46 open jobs at HawkEye 360, General Atomics, Lockheed Martin, Van
 | **Vantor** | [Storage Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/storage-engineer-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $160,000–$176,000/yr | US citizens only | Nov 3 |
 | **HawkEye 360** | [Software Integration & Test Engineer - ELINT Systems](https://spacejobs.now/jobs/hawkeye-360/software-integration-test-engineer-elint-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $110,000–$145,000/yr | US persons, green card included | Nov 2 |
 | **HawkEye 360** | [Principal ELINT Processing Engineer](https://spacejobs.now/jobs/hawkeye-360/principal-elint-processing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $170,000–$220,000/yr | US persons, green card included | Nov 2 |
-| **Booz Allen Hamilton** | [Astrodynamics Software Engineer](https://spacejobs.now/jobs/booz-allen/astrodynamics-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $86,800–$198,000/yr | US citizens only | Oct 30 |
 | **HawkEye 360** | [Director, Enterprise IT & Applications](https://spacejobs.now/jobs/hawkeye-360/director-enterprise-it-applications?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $155,000–$200,000/yr | US persons, green card included | Oct 26 |
 | **Lockheed Martin** | [Database Administration Sr - E3](https://spacejobs.now/jobs/lockheed-martin/database-administration-sr-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA and 2 more | $95,900–$178,100/yr | US citizens only | Oct 21 |
 | **HawkEye 360** | [Principal RF Electrical Engineer](https://spacejobs.now/jobs/hawkeye-360/principal-rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $170,000–$200,000/yr | US persons, green card included | Oct 20 |

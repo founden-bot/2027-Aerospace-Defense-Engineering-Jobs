@@ -1,16 +1,18 @@
 ---
 title: "Quality and mission assurance jobs in Texas for people with experience"
-description: "91 open jobs at SpaceX, Firefly Aerospace, Barrios Technology, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
+description: "92 open jobs at SpaceX, Firefly Aerospace, Barrios Technology, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Texas for people with experience
 
-**91 open jobs, most at SpaceX, Firefly Aerospace, Barrios Technology, AST SpaceMobile. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**92 open jobs, most at SpaceX, Firefly Aerospace, Barrios Technology, AST SpaceMobile. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Workplace Health](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-workplace-health?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  |  | Dec 31 |
+| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Construction Safety](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-construction-safety?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **Firefly Aerospace** | [Quality Specialist III - CMM Programming](https://spacejobs.now/jobs/firefly-aerospace/quality-specialist-iii-cmm-programming?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Dec 31 |
 | **Firefly Aerospace** | [NDT Inspector II - Ultrasonic (UT)](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector-ii-ultrasonic-ut?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 31 |
 | **Firefly Aerospace** | [NDT Inspector II - Radiographic Testing (RT)](https://spacejobs.now/jobs/firefly-aerospace/ndt-inspector-ii-radiographic-testing-rt?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, green card included | Dec 31 |
@@ -60,7 +62,6 @@ description: "91 open jobs at SpaceX, Firefly Aerospace, Barrios Technology, AST
 | **Barrios Technology** | [Quality Engineer IV](https://spacejobs.now/jobs/barrios-technology/quality-engineer-iv?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **Barrios Technology** | [Quality Engineer III](https://spacejobs.now/jobs/barrios-technology/quality-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **Barrios Technology** | [Quality Engineer II](https://spacejobs.now/jobs/barrios-technology/quality-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
-| **Aerodyne Industries** | [Flight Safety System Engineer (R0174912) (A)](https://spacejobs.now/jobs/aerodyne-industries/flight-safety-system-engineer-r0174912-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500+/yr | Ask about citizenship | Nov 9 |
 | **SpaceX** | [Lead Electrical Hardware Reliability Engineer (Starlink)](https://spacejobs.now/jobs/spacex/lead-electrical-hardware-reliability-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Sr. Electrical Engineer, Hardware Reliability (Starlink)](https://spacejobs.now/jobs/spacex/sr-electrical-engineer-hardware-reliability-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **SpaceX** | [Hardware Reliability Specialist (Starlink)](https://spacejobs.now/jobs/spacex/hardware-reliability-specialist-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |

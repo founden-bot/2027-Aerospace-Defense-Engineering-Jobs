@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical jobs in California for people with experience"
-description: "289 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and others, with stated pay and who may apply. Updated every day."
+description: "288 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in California for people with experience
 
-**289 open jobs, most at SpaceX, Astranis, Amazon Leo, CesiumAstro. Updated Jan 1, 2027.** [All of California](../california.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**288 open jobs, most at SpaceX, Astranis, Amazon Leo, CesiumAstro. Updated Jan 1, 2027.** [All of California](../california.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
@@ -57,7 +57,6 @@ description: "289 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and oth
 | **CesiumAstro** | [Staff Package Design Engineer](https://spacejobs.now/jobs/cesiumastro/staff-package-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $148,000–$182,000/yr | US citizens only | Dec 5 |
 | **CesiumAstro** | [Senior PCB Design Engineer](https://spacejobs.now/jobs/cesiumastro/senior-pcb-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $126,000–$154,000/yr | US citizens only | Dec 5 |
 | **CesiumAstro** | [Principal Signal and Power Integrity Simulation Engineer](https://spacejobs.now/jobs/cesiumastro/principal-signal-and-power-integrity-simulation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $203,000–$253,000/yr | US persons, or an export license | Dec 5 |
-| **CesiumAstro** | [Staff FPGA Engineer](https://spacejobs.now/jobs/cesiumastro/staff-fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 1 more | $158,000–$199,000/yr | US persons, or an export license | Dec 4 |
 | **LeoLabs** | [Staff Electrical Engineer, EMI/EMC](https://spacejobs.now/jobs/leolabs/staff-electrical-engineer-emi-emc?utm_source=github&utm_medium=aerospace-engineering-list) | Menlo Park, CA | $205,000/yr | US citizens only | Dec 4 |
 | **LeoLabs** | [PCB Layout / ECAD Engineer](https://spacejobs.now/jobs/leolabs/pcb-layout-ecad-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Menlo Park, CA | $157,000/yr | US persons, or an export license | Dec 4 |
 | **Varda Space Industries** | [Principal Space Avionics Hardware Development Engineer](https://spacejobs.now/jobs/varda/principal-space-avionics-hardware-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $219,161–$280,040/yr | US persons, green card included | Dec 3 |

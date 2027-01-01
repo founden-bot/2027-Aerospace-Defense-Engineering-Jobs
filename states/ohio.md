@@ -1,15 +1,15 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Ohio"
-description: "63 open jobs at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "62 open jobs at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Ohio
 
-**63 open jobs, most at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grumman. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Ohio](https://spacejobs.now/states/ohio?utm_source=github&utm_medium=aerospace-engineering-list).
+**62 open jobs, most at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grumman. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Ohio](https://spacejobs.now/states/ohio?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Manufacturing and technicians](../states/ohio/manufacturing.md) (27), [Software, data and IT](../states/ohio/ground-software.md) (8), [Science, imaging and Earth data](../states/ohio/science-imaging.md) (7), [Systems, integration and test](../states/ohio/systems-test.md) (6), [Avionics and electrical](../states/ohio/avionics-electrical.md) (5), [Quality and mission assurance](../states/ohio/quality-safety.md) (5)
+**By specialty:** [Manufacturing and technicians](../states/ohio/manufacturing.md) (27), [Software, data and IT](../states/ohio/ground-software.md) (8), [Science, imaging and Earth data](../states/ohio/science-imaging.md) (6), [Systems, integration and test](../states/ohio/systems-test.md) (6), [Avionics and electrical](../states/ohio/avionics-electrical.md) (5), [Quality and mission assurance](../states/ohio/quality-safety.md) (5)
 
-**By city:** [Huber Heights, OH](../cities/huber-heights-oh.md) (15), [Mason, OH](../cities/mason-oh.md) (13), [Cleveland, OH](../cities/cleveland-oh.md) (11), [Dayton, OH](../cities/dayton-oh.md) (7), [Sandusky, OH](../cities/sandusky-oh.md) (6)
+**By city:** [Huber Heights, OH](../cities/huber-heights-oh.md) (15), [Mason, OH](../cities/mason-oh.md) (13), [Cleveland, OH](../cities/cleveland-oh.md) (11), [Dayton, OH](../cities/dayton-oh.md) (6), [Sandusky, OH](../cities/sandusky-oh.md) (6)
 
 [The whole list](../README.md)
 
@@ -64,7 +64,6 @@ description: "63 open jobs at Sierra Lobo, Enjet Aero, Rocketdyne, Northrop Grum
 | **Sierra Lobo** | [Journeyman Electrician - Wind Tunnel Drives](https://spacejobs.now/jobs/sierra-lobo/journeyman-electrician-wind-tunnel-drives?utm_source=github&utm_medium=aerospace-engineering-list) | Cleveland, OH |  | No citizenship limit stated | Nov 9 |
 | **Sierra Lobo** | [Electronics Technician (NEAT/D-Site)](https://spacejobs.now/jobs/sierra-lobo/electronics-technician-neat-d-site?utm_source=github&utm_medium=aerospace-engineering-list) | Sandusky, OH |  | No citizenship limit stated | Nov 9 |
 | **SciTec** | [Senior Software Engineer](https://spacejobs.now/jobs/scitec/senior-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, Ohio | $142,000–$174,000/yr | US citizens only | Nov 9 |
-| **Booz Allen Hamilton** | [Remote Sensing Software Engineer](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, OH | $69,300–$158,000/yr | US citizens only | Nov 5 |
 | **Rocketdyne** | [Manufacturing Engineer - Electronics Manufacturing (PCBA/SMT)](https://spacejobs.now/jobs/rocketdyne/manufacturing-engineer-electronics-manufacturing-pcba-smt?utm_source=github&utm_medium=aerospace-engineering-list) | Mason, OH | $115,000–$150,000/yr | US citizens only | Nov 3 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Senior](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, OH | $86,800–$198,000/yr | US citizens only | Oct 30 |
 | **SciTec** | [Senior Staff / Senior Algorithm Engineer](https://spacejobs.now/jobs/scitec/senior-staff-senior-algorithm-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, Ohio | $114,000–$174,000/yr | US citizens only | Oct 26 |

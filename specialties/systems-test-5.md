@@ -1,25 +1,16 @@
 ---
 title: "Systems, integration and test jobs for people with experience, part 5"
-description: "1,305 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "1,296 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs for people with experience, part 5
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 1,225 to 1,305 of 1,305 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), [4](systems-test-4.md), 5
+[The whole list](../README.md) | Jobs 1,225 to 1,296 of 1,296 | Part [1](systems-test.md), [2](systems-test-2.md), [3](systems-test-3.md), [4](systems-test-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Muon Space** | [Senior Software Engineer, Test Infrastructure](https://spacejobs.now/jobs/muon-space/senior-software-engineer-test-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $213,000–$237,000/yr | US persons, or an export license | Jun 17 |
-| **E-Space** | [Systems Engineer](https://spacejobs.now/jobs/e-space/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $190,000–$225,000/yr | US persons, green card included | Jun 15 |
-| **Inversion Space** | [Senior Test Engineer (Avionics)](https://spacejobs.now/jobs/inversion-space/senior-test-engineer-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $137,000–$193,000/yr | US citizens only | Jun 12 |
-| **SpaceX** | [Electromagnetic Effects Test Engineer](https://spacejobs.now/jobs/spacex/electromagnetic-effects-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $105,000–$122,500/yr | US persons, or an export license | Jun 10 |
-| **Loft Orbital** | [Product Systems Engineer](https://spacejobs.now/jobs/loft-orbital/product-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO and 1 more | $125,000–$195,000/yr | No citizenship limit stated | Jun 9 |
-| **SpaceX** | [Test Engineer, Avionics (Starship)](https://spacejobs.now/jobs/spacex/test-engineer-avionics-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jun 8 |
-| **Loft Orbital** | [Senior Product Systems Engineer](https://spacejobs.now/jobs/loft-orbital/senior-product-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA and 1 more | $160,000–$230,000/yr | No citizenship limit stated | Jun 5 |
-| **SpaceX** | [Sr. Sensor Development Engineer (Starship)](https://spacejobs.now/jobs/spacex/sr-sensor-development-engineer-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $140,000–$205,000/yr | US persons, or an export license | Jun 4 |
-| **Amazon Leo** | [Lead ASIC Design Verification Engineer](https://spacejobs.now/jobs/amazon-leo/lead-asic-design-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $185,200–$250,000/yr | US persons, green card included | Jun 2 |
 | **SpaceX** | [Software Engineer, Hardware Test & Automation (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-hardware-test-automation-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US persons, or an export license | Jun 1 |
 | **Elveo Mobile** | [RF Systems Test Engineer](https://spacejobs.now/jobs/elveo-mobile/rf-systems-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | May 29 |
 | **Terran Orbital** | [Spacecraft Systems Engineer (II/III)](https://spacejobs.now/jobs/terran-orbital/spacecraft-systems-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $100,000–$140,000/yr | US citizens only | May 27 |

@@ -1,19 +1,16 @@
 ---
 title: "Northrop Grumman: open jobs for engineers and technicians with experience, part 2"
-description: "404 open jobs at Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "400 open jobs at Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Northrop Grumman: open jobs for engineers and technicians with experience, part 2
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 293 to 404 of 404 | Part [1](northrop-grumman.md), 2
+[The whole list](../README.md) | Jobs 292 to 400 of 400 | Part [1](northrop-grumman.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Northrop Grumman** | [Simulation Software Engineer Level 3 or 4](https://spacejobs.now/jobs/northrop-grumman/simulation-software-engineer-level-3-or-4?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA | $114,000–$171,000/yr | US citizens only | Oct 29 |
-| **Northrop Grumman** | [Simulation Software Engineer Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/simulation-software-engineer-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA | $91,800–$137,600/yr | US citizens only | Oct 29 |
-| **Northrop Grumman** | [Principal Engineer Mechanical (AHT)](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-mechanical-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $103,600–$155,400/yr | US citizens only | Oct 29 |
 | **Northrop Grumman** | [Mechanical Engineer - Additive Tank Product Design & Development Technical Lead - Level 5](https://spacejobs.now/jobs/northrop-grumman/mechanical-engineer-additive-tank-product-design-development-technical-lead-level-5?utm_source=github&utm_medium=aerospace-engineering-list) | Commerce, CA | $161,000–$241,400/yr | US citizens only | Oct 29 |
 | **Northrop Grumman** | [Flight Inspector Level 2 /3](https://spacejobs.now/jobs/northrop-grumman/flight-inspector-level-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Oxnard, CA | $61,100–$101,800/yr | US citizens only | Oct 29 |
 | **Northrop Grumman** | [Engineer Electrical - Level 3 or 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-3-or-4-space-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $108,800–$163,200/yr | US citizens only | Oct 29 |

@@ -1,16 +1,17 @@
 ---
 title: "Science, imaging and Earth data jobs in Colorado for people with experience"
-description: "45 open jobs at Lockheed Martin, Booz Allen Hamilton, True Anomaly, SciTec and others, with stated pay and who may apply. Updated every day."
+description: "46 open jobs at Lockheed Martin, Booz Allen Hamilton, True Anomaly, SciTec and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Science, imaging and Earth data jobs in Colorado for people with experience
 
-**45 open jobs, most at Lockheed Martin, Booz Allen Hamilton, True Anomaly, SciTec. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**46 open jobs, most at Lockheed Martin, Booz Allen Hamilton, True Anomaly, SciTec. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr |  | Dec 31 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Mid](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $69,400–$158,000/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |

@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Sunnyvale, CA"
-description: "66 open jobs at Lockheed Martin, Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "67 open jobs at Lockheed Martin, Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Sunnyvale, CA
 
-**66 open jobs, most at Lockheed Martin, Amazon Leo. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**67 open jobs, most at Lockheed Martin, Amazon Leo. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Sr. PCBA Manufacturing Test Engineer](https://spacejobs.now/jobs/amazon-leo/sr-pcba-manufacturing-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California and 2 more | $137,300–$213,600/yr | US persons, green card included | Jan 1 |
 | **Amazon Leo** | [ASIC Failure Analysis and Reliability Engineer, Silicon Operations, AMZ Leo Supply Chain & Procurement](https://spacejobs.now/jobs/amazon-leo/asic-failure-analysis-and-reliability-engineer-silicon-operations-amz-leo-supply-chain?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $213,000–$287,500/yr | No citizenship limit stated | Dec 29 |
 | **Amazon Leo** | [ASIC Characterization Engineer, Silicon Operations](https://spacejobs.now/jobs/amazon-leo/asic-characterization-engineer-silicon-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, California | $213,000–$287,500/yr | No citizenship limit stated | Dec 29 |
 | **Lockheed Martin** | [Opto-Mechanical Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/opto-mechanical-engineer-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 1 more | $135,700–$251,900/yr | US citizens only | Dec 23 |

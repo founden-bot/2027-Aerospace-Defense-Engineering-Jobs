@@ -1,36 +1,16 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in California, part 10"
-description: "2,885 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "2,865 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in California, part 10
 
 Updated Jan 1, 2027.
 
-[The whole list](../README.md) | Jobs 2,742 to 2,885 of 2,885 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), [9](california-9.md), 10
+[The whole list](../README.md) | Jobs 2,742 to 2,865 of 2,865 | Part [1](california.md), [2](california-2.md), [3](california-3.md), [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), [9](california-9.md), 10
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Relativity Space** | [Director, Supplier Industrialization Engineering](https://spacejobs.now/jobs/relativity-space/director-supplier-industrialization-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $195,000–$293,000/yr | US persons, or an export license | Jan 2026 |
-| **Planet** | [Sr. Satcom Modem Engineer](https://spacejobs.now/jobs/planet/sr-satcom-modem-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $205,800–$257,200/yr | Ask about citizenship | Jan 2026 |
-| **Vast** | [Solar Array Engineer](https://spacejobs.now/jobs/vast/solar-array-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,000–$159,000/yr | US persons, or an export license | Jan 2026 |
-| **Astranis** | [Senior Mechatronics Test Engineer](https://spacejobs.now/jobs/astranis/senior-mechatronics-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$235,000/yr | US persons, green card included | Jan 2026 |
-| **Relativity Space** | [Senior Supplier Industrialization Engineer](https://spacejobs.now/jobs/relativity-space/senior-supplier-industrialization-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$167,000/yr | US persons, or an export license | Jan 2026 |
-| **Relativity Space** | [Senior Supplier Development Engineer](https://spacejobs.now/jobs/relativity-space/senior-supplier-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$167,000/yr | US persons, or an export license | Jan 2026 |
-| **Reflect Orbital** | [Composites Engineer](https://spacejobs.now/jobs/reflect-orbital/composites-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $110,000–$180,000/yr | Ask about citizenship | Jan 2026 |
-| **True Anomaly** | [Avionics R&D Technician (III or Senior)](https://spacejobs.now/jobs/true-anomaly/avionics-r-d-technician-iii-or-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $36–$50.50/hr | US persons, or an export license | Jan 2026 |
-| **Rocket Lab** | [Structural Analyst II](https://spacejobs.now/jobs/rocket-lab/structural-analyst-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $100,800–$138,425/yr | US persons, or an export license | Jan 2026 |
-| **Xona Space Systems** | [Sr. Flight Dynamics Engineer](https://spacejobs.now/jobs/xona-space/sr-flight-dynamics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $160,000–$200,000/yr | US persons, green card included | Jan 2026 |
-| **E-Space** | [Senior PCB Layout Engineer](https://spacejobs.now/jobs/e-space/senior-pcb-layout-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$200,000/yr | No visa sponsorship | Jan 2026 |
-| **Vast** | [Turbomachinery Engineer II](https://spacejobs.now/jobs/vast/turbomachinery-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, California | $112,000–$159,000/yr | US persons, or an export license | Jan 2026 |
-| **Vast** | [Combustion Devices Engineer II](https://spacejobs.now/jobs/vast/combustion-devices-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, California | $112,000–$159,000/yr | US persons, or an export license | Jan 2026 |
-| **Muon Space** | [Senior Software Engineer, Flight Software](https://spacejobs.now/jobs/muon-space/senior-software-engineer-flight-software?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $213,000–$237,000/yr | US persons, or an export license | Jan 2026 |
-| **Space Kinetic** | [Chief Engineer](https://spacejobs.now/jobs/space-kinetic/chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $220,000–$280,000/yr | US citizens only | Jan 2026 |
-| **Vast** | [RF Systems Engineer](https://spacejobs.now/jobs/vast/rf-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $147,000–$249,000/yr | US persons, or an export license | Jan 2026 |
-| **Muon Space** | [Software Engineer, Flight Software](https://spacejobs.now/jobs/muon-space/software-engineer-flight-software?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $190,000–$212,000/yr | US persons, or an export license | Jan 2026 |
-| **Relativity Space** | [Senior Mechanical Engineer, Tooling](https://spacejobs.now/jobs/relativity-space/senior-mechanical-engineer-tooling?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $122,000–$182,000/yr | US persons, or an export license | Jan 2026 |
-| **Anduril** | [Computer Vision Engineer, Space](https://spacejobs.now/jobs/anduril/computer-vision-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Costa Mesa, California | $167,000–$222,000/yr | US citizens only | Jan 2026 |
-| **Relativity Space** | [Director, Supplier Development Engineering](https://spacejobs.now/jobs/relativity-space/director-supplier-development-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $195,000–$293,000/yr | US persons, or an export license | Jan 2026 |
 | **K2 Space** | [Electrical Engineer](https://spacejobs.now/jobs/k2-space/electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $105,000–$200,000/yr | US persons, or an export license | Dec 2025 |
 | **K2 Space** | [Senior Development Test Engineer](https://spacejobs.now/jobs/k2-space/senior-development-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $140,000–$175,000/yr | US persons, or an export license | Dec 2025 |
 | **K2 Space** | [Development Test Engineer](https://spacejobs.now/jobs/k2-space/development-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$140,000/yr | US persons, or an export license | Dec 2025 |

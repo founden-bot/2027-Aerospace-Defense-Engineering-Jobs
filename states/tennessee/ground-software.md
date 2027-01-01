@@ -1,16 +1,17 @@
 ---
 title: "Software, data and IT jobs in Tennessee for people with experience"
-description: "21 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "22 open jobs at SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in Tennessee for people with experience
 
-**21 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Tennessee](../tennessee.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**22 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Tennessee](../tennessee.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Storage Reliability Engineer](https://spacejobs.now/jobs/spacex/sr-storage-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [IT Operations Technician (OT)](https://spacejobs.now/jobs/spacex/it-operations-technician-ot?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 16 |
 | **SpaceX** | [OT Technician (Operational Technology)](https://spacejobs.now/jobs/spacex/ot-technician-operational-technology?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 16 |
 | **SpaceX** | [Sr. Network Security Engineer (Firewalls)](https://spacejobs.now/jobs/spacex/sr-network-security-engineer-firewalls?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 9 |

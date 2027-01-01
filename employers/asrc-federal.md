@@ -1,16 +1,17 @@
 ---
 title: "ASRC Federal: open jobs for engineers and technicians with experience"
-description: "41 open jobs at ASRC Federal and others, with stated pay and who may apply. Updated every day."
+description: "42 open jobs at ASRC Federal and others, with stated pay and who may apply. Updated every day."
 ---
 
 # ASRC Federal: open jobs for engineers and technicians with experience
 
-**41 open jobs, most at ASRC Federal. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/asrc-federal?utm_source=github&utm_medium=aerospace-engineering-list).
+**42 open jobs, most at ASRC Federal. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/asrc-federal?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **ASRC Federal** | [Operations Products Coordinator](https://spacejobs.now/jobs/asrc-federal/operations-products-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO |  |  | Dec 31 |
 | **ASRC Federal** | [Solution Architect](https://spacejobs.now/jobs/asrc-federal/solution-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Suitland-Silver Hill, MD |  | US citizens only | Dec 29 |
 | **ASRC Federal** | [Network Engineer Senior II](https://spacejobs.now/jobs/asrc-federal/network-engineer-senior-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Aberdeen Proving Ground, MD |  | US citizens only | Dec 23 |
 | **ASRC Federal** | [ORION Quality Inspector, Senior](https://spacejobs.now/jobs/asrc-federal/orion-quality-inspector-senior?utm_source=github&utm_medium=aerospace-engineering-list) | FL and 1 more |  | US citizens only | Dec 22 |

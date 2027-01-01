@@ -1,15 +1,15 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Arizona"
-description: "152 open jobs at Northrop Grumman, Viasat, Rocket Lab, General Dynamics Mission Systems and others, with stated pay and who may apply. Updated every day."
+description: "149 open jobs at Northrop Grumman, Viasat, Rocket Lab, General Dynamics Mission Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Arizona
 
-**152 open jobs, most at Northrop Grumman, Viasat, Rocket Lab, General Dynamics Mission Systems. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Arizona](https://spacejobs.now/states/arizona?utm_source=github&utm_medium=aerospace-engineering-list).
+**149 open jobs, most at Northrop Grumman, Viasat, Rocket Lab, General Dynamics Mission Systems. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Arizona](https://spacejobs.now/states/arizona?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By specialty:** [Systems, integration and test](../states/arizona/systems-test.md) (49), [Avionics and electrical](../states/arizona/avionics-electrical.md) (22), [Manufacturing and technicians](../states/arizona/manufacturing.md) (21), [Mechanical, structures and thermal](../states/arizona/mechanical-structures.md) (17), [GNC and flight software](../states/arizona/gnc-flight-software.md) (12), [Software, data and IT](../states/arizona/ground-software.md) (9), [RF, antennas and satellite communications](../states/arizona/rf-communications.md) (7), [Quality and mission assurance](../states/arizona/quality-safety.md) (6), [Launch and mission operations](../states/arizona/launch-mission-ops.md) (5)
+**By specialty:** [Systems, integration and test](../states/arizona/systems-test.md) (49), [Avionics and electrical](../states/arizona/avionics-electrical.md) (22), [Manufacturing and technicians](../states/arizona/manufacturing.md) (20), [Mechanical, structures and thermal](../states/arizona/mechanical-structures.md) (17), [GNC and flight software](../states/arizona/gnc-flight-software.md) (12), [Software, data and IT](../states/arizona/ground-software.md) (9), [RF, antennas and satellite communications](../states/arizona/rf-communications.md) (6), [Launch and mission operations](../states/arizona/launch-mission-ops.md) (5), [Quality and mission assurance](../states/arizona/quality-safety.md) (5)
 
-**By city:** [Tempe, AZ](../cities/tempe-az.md) (61), [Chandler, AZ](../cities/chandler-az.md) (35), [Gilbert, AZ](../cities/gilbert-az.md) (19), [Scottsdale, AZ](../cities/scottsdale-az.md) (15), [Tucson, AZ](../cities/tucson-az.md) (12)
+**By city:** [Tempe, AZ](../cities/tempe-az.md) (61), [Chandler, AZ](../cities/chandler-az.md) (32), [Gilbert, AZ](../cities/gilbert-az.md) (19), [Scottsdale, AZ](../cities/scottsdale-az.md) (15), [Tucson, AZ](../cities/tucson-az.md) (12)
 
 [The whole list](../README.md)
 
@@ -69,7 +69,6 @@ description: "152 open jobs at Northrop Grumman, Viasat, Rocket Lab, General Dyn
 | **Northrop Grumman** | [GNC Engineer: Actuators (Secret) - Level 3/4 (Chandler)](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-actuators-secret-level-3-4-chandler?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $101,500–$152,500/yr | US citizens only | Dec 10 |
 | **Northrop Grumman** | [Engineering Technician Level 2 or Level 3 (2nd shift only)](https://spacejobs.now/jobs/northrop-grumman/engineering-technician-level-2-or-level-3-2nd-shift-only?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ | $49,900–$83,100/yr | US citizens only | Dec 10 |
 | **Northrop Grumman** | [Payload Interface Systems Engineer – Level 4.](https://spacejobs.now/jobs/northrop-grumman/payload-interface-systems-engineer-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ and 1 more | $127,000–$191,000/yr | US citizens only | Dec 9 |
-| **Northrop Grumman** | [Calibration Technician Level 2 or 3](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2-or-3?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $49,900–$83,100/yr | US citizens only | Dec 9 |
 | **Northrop Grumman** | [Calibration Technician Level 2](https://spacejobs.now/jobs/northrop-grumman/calibration-technician-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $49,900–$83,100/yr | US citizens only | Dec 9 |
 | **Rocket Lab** | [Chief Engineer, Space Payloads](https://spacejobs.now/jobs/rocket-lab/chief-engineer-space-payloads?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ |  | US citizens only | Dec 8 |
 | **Rocket Lab** | [Senior Systems Engineer II](https://spacejobs.now/jobs/rocket-lab/senior-systems-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Tucson, AZ and 2 more |  | US persons, or an export license | Dec 7 |
@@ -162,8 +161,6 @@ description: "152 open jobs at Northrop Grumman, Viasat, Rocket Lab, General Dyn
 | **Northrop Grumman** | [Principal Engineer Electrical](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | Gilbert, AZ | $98,400–$147,600/yr | Ask about citizenship | Sep 17 |
 | **Solestial** | [Process Technician - Solar Cell Manufacturing (Night Shift)](https://spacejobs.now/jobs/solestial/process-technician-solar-cell-manufacturing-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ |  | No citizenship limit stated | Aug 21 |
 | **Viasat** | [Hardware Design Engineer](https://spacejobs.now/jobs/viasat/hardware-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $132,500–$209,500/yr | US citizens only | Aug 14 |
-| **Comtech** | [Staff Quality Assurance Engineer](https://spacejobs.now/jobs/comtech/staff-quality-assurance-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ |  | No citizenship limit stated | Aug 11 |
 | **Viasat** | [AI&T Test Engineer – STE/EGSE](https://spacejobs.now/jobs/viasat/ai-t-test-engineer-ste-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $120,500–$190,000/yr | US citizens only | Aug 6 |
 | **Viasat** | [Senior PCB Designer](https://spacejobs.now/jobs/viasat/senior-pcb-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $99,500–$157,000/yr | US citizens only | Jul 24 |
 | **Viasat** | [Engineer – Test Data Architecture](https://spacejobs.now/jobs/viasat/engineer-test-data-architecture?utm_source=github&utm_medium=aerospace-engineering-list) | Tempe, AZ | $141,500–$224,000/yr | No citizenship limit stated | Jul 21 |
-| **Comtech** | [Senior SATCOM DSP Engineering Manager (Technical Lead)](https://spacejobs.now/jobs/comtech/senior-satcom-dsp-engineering-manager-technical-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ |  | Ask about citizenship | Feb 2026 |

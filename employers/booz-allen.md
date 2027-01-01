@@ -1,16 +1,17 @@
 ---
 title: "Booz Allen Hamilton: open jobs for engineers and technicians with experience"
-description: "60 open jobs at Booz Allen Hamilton and others, with stated pay and who may apply. Updated every day."
+description: "59 open jobs at Booz Allen Hamilton and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Booz Allen Hamilton: open jobs for engineers and technicians with experience
 
-**60 open jobs, most at Booz Allen Hamilton. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/booz-allen?utm_source=github&utm_medium=aerospace-engineering-list).
+**59 open jobs, most at Booz Allen Hamilton. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/booz-allen?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Space System Security Engineer](https://spacejobs.now/jobs/booz-allen/space-system-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $86,900–$198,000/yr | US citizens only | Jan 1 |
 | **Booz Allen Hamilton** | [Systems Engineer](https://spacejobs.now/jobs/booz-allen/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $62,000–$198,000/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Mid](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $69,400–$158,000/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Integration and Risk Engineer](https://spacejobs.now/jobs/booz-allen/integration-and-risk-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 31 |
@@ -53,7 +54,6 @@ description: "60 open jobs at Booz Allen Hamilton and others, with stated pay an
 | **Booz Allen Hamilton** | [Cyber Warfare Engineer](https://spacejobs.now/jobs/booz-allen/cyber-warfare-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Dec 27 |
 | **Booz Allen Hamilton** | [Orbital Warfare Expert](https://spacejobs.now/jobs/booz-allen/orbital-warfare-expert?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $86,800–$198,000/yr | US citizens only | Nov 6 |
 | **Booz Allen Hamilton** | [Systems Engineer, Senior](https://spacejobs.now/jobs/booz-allen/systems-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $86,800–$198,000/yr | US citizens only | Nov 5 |
-| **Booz Allen Hamilton** | [Remote Sensing Software Engineer](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, OH | $69,300–$158,000/yr | US citizens only | Nov 5 |
 | **Booz Allen Hamilton** | [Test Engineer](https://spacejobs.now/jobs/booz-allen/test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $86,900–$198,000/yr | US citizens only | Nov 3 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Senior](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Dayton, OH | $86,800–$198,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Digital Engineer](https://spacejobs.now/jobs/booz-allen/digital-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $62,000–$141,000/yr | US citizens only | Oct 30 |
@@ -66,7 +66,6 @@ description: "60 open jobs at Booz Allen Hamilton and others, with stated pay an
 | **Booz Allen Hamilton** | [Space Electronic Warfare and Counterspace Specialist](https://spacejobs.now/jobs/booz-allen/space-electronic-warfare-and-counterspace-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Fort Belvoir, VA | $77,600–$176,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Software Systems Engineer](https://spacejobs.now/jobs/booz-allen/software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [PNT Chief Engineer](https://spacejobs.now/jobs/booz-allen/pnt-chief-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Oct 30 |
-| **Booz Allen Hamilton** | [Astrodynamics Software Engineer](https://spacejobs.now/jobs/booz-allen/astrodynamics-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $86,800–$198,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Space Vehicle Systems Engineer](https://spacejobs.now/jobs/booz-allen/space-vehicle-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $99,000–$225,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Space Vehicle Chief Architect, Lead](https://spacejobs.now/jobs/booz-allen/space-vehicle-chief-architect-lead?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Oct 30 |
 | **Booz Allen Hamilton** | [Satellite Integration Engineer](https://spacejobs.now/jobs/booz-allen/satellite-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $86,800–$198,000/yr | US citizens only | Oct 30 |

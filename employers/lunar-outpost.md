@@ -1,16 +1,17 @@
 ---
 title: "Lunar Outpost: open jobs for engineers and technicians with experience"
-description: "20 open jobs at Lunar Outpost and others, with stated pay and who may apply. Updated every day."
+description: "21 open jobs at Lunar Outpost and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Lunar Outpost: open jobs for engineers and technicians with experience
 
-**20 open jobs, most at Lunar Outpost. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lunar-outpost?utm_source=github&utm_medium=aerospace-engineering-list).
+**21 open jobs, most at Lunar Outpost. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lunar-outpost?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lunar Outpost** | [Senior Space Robotics Engineer – Swarm Perception](https://spacejobs.now/jobs/lunar-outpost/senior-space-robotics-engineer-swarm-perception?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $135/hr | US citizens only | Dec 31 |
 | **Lunar Outpost** | [Principal Mechanical Engineer - Mechanical Team Lead](https://spacejobs.now/jobs/lunar-outpost/principal-mechanical-engineer-mechanical-team-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $180/hr | US citizens only | Dec 15 |
 | **Lunar Outpost** | [Mechanical Drafter](https://spacejobs.now/jobs/lunar-outpost/mechanical-drafter?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $105/hr | US persons, green card included | Dec 14 |
 | **Lunar Outpost** | [Senior Staff Mobility Systems Analysis Engineer](https://spacejobs.now/jobs/lunar-outpost/senior-staff-mobility-systems-analysis-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $150/hr | US persons, green card included | Nov 25 |

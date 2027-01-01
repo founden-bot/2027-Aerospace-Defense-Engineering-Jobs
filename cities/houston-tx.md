@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Houston, TX"
-description: "182 open jobs at Intuitive Machines, Barrios Technology, CACI, Oceaneering and others, with stated pay and who may apply. Updated every day."
+description: "179 open jobs at Intuitive Machines, Barrios Technology, CACI, Oceaneering and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Houston, TX
 
-**182 open jobs, most at Intuitive Machines, Barrios Technology, CACI, Oceaneering. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
+**179 open jobs, most at Intuitive Machines, Barrios Technology, CACI, Oceaneering. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Booz Allen Hamilton** | [Space System Security Engineer](https://spacejobs.now/jobs/booz-allen/space-system-security-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $86,900–$198,000/yr | US citizens only | Jan 1 |
 | **Booz Allen Hamilton** | [Test & Integration Engineer](https://spacejobs.now/jobs/booz-allen/test-integration-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $61,900–$141,000/yr | US citizens only | Dec 30 |
 | **METECS** | [Terramechanics Engineer](https://spacejobs.now/jobs/metecs/terramechanics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 29 |
 | **METECS** | [Moon Base Avionics Engineer](https://spacejobs.now/jobs/metecs/moon-base-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 29 |
@@ -40,7 +41,6 @@ description: "182 open jobs at Intuitive Machines, Barrios Technology, CACI, Oce
 | **Intuitive Machines** | [Sr. Structural Dynamics Engineer](https://spacejobs.now/jobs/intuitive-machines/sr-structural-dynamics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Dec 14 |
 | **Intuitive Machines** | [Structural Dynamics Analyst](https://spacejobs.now/jobs/intuitive-machines/structural-dynamics-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Dec 14 |
 | **METECS** | [Simulation Software Engineer](https://spacejobs.now/jobs/metecs/simulation-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 14 |
-| **Aerodyne Industries** | [Remote PCB Designer - NASA Avionics Systems (R0173086) (A)](https://spacejobs.now/jobs/aerodyne-industries/remote-pcb-designer-nasa-avionics-systems-r0173086-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $39.68+/hr | Ask about citizenship | Dec 10 |
 | **Barrios Technology** | [Spaceflight Hardware Systems Engineer - Power Systems Branch](https://spacejobs.now/jobs/barrios-technology/spaceflight-hardware-systems-engineer-power-systems-branch?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Dec 10 |
 | **Oceaneering** | [Systems Engineering and Integration Engineer P3](https://spacejobs.now/jobs/oceaneering/systems-engineering-and-integration-engineer-p3?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | US persons, green card included | Dec 10 |
 | **Oceaneering** | [Soft Goods Designer II](https://spacejobs.now/jobs/oceaneering/soft-goods-designer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | No citizenship limit stated | Dec 10 |
@@ -68,7 +68,6 @@ description: "182 open jobs at Intuitive Machines, Barrios Technology, CACI, Oce
 | **Venus Aerospace** | [Quality Inspector](https://spacejobs.now/jobs/venus-aerospace/quality-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 3 |
 | **Aerodyne Industries** | [Thermal/Fluids Analysis Engineer (R0176170) (A)](https://spacejobs.now/jobs/aerodyne-industries/thermal-fluids-analysis-engineer-r0176170-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500–$120,000/yr | Ask about citizenship | Dec 2 |
 | **Barrios Technology** | [Systems Engineer](https://spacejobs.now/jobs/barrios-technology/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Dec 2 |
-| **Aerodyne Industries** | [Test Director (R0176131) (A)](https://spacejobs.now/jobs/aerodyne-industries/test-director-r0176131-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $83,700–$110,000/yr | Ask about citizenship | Dec 1 |
 | **Intuitive Machines** | [GN&C Engineer – Rendezvous & Proximity Operations (RPO)](https://spacejobs.now/jobs/intuitive-machines/gn-c-engineer-rendezvous-proximity-operations-rpo?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 30 |
 | **Bastion Technologies** | [Rarefied Gas Dynamics Engineer (BT-26230)](https://spacejobs.now/jobs/bastion-technologies/rarefied-gas-dynamics-engineer-bt-26230?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Nov 25 |
 | **Bastion Technologies** | [EMI/EMC Engineer (BT-26229)](https://spacejobs.now/jobs/bastion-technologies/emi-emc-engineer-bt-26229?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Nov 25 |
@@ -76,7 +75,6 @@ description: "182 open jobs at Intuitive Machines, Barrios Technology, CACI, Oce
 | **Bastion Technologies** | [Fracture Control Engineer (BT-26226)](https://spacejobs.now/jobs/bastion-technologies/fracture-control-engineer-bt-26226?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Nov 20 |
 | **Bastion Technologies** | [Electronics Design Engineer (BT-26225)](https://spacejobs.now/jobs/bastion-technologies/electronics-design-engineer-bt-26225?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Nov 20 |
 | **Intuitive Machines** | [Avionics Technician](https://spacejobs.now/jobs/intuitive-machines/avionics-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 19 |
-| **Aerodyne Industries** | [Electromagnetic Environmental Effects Engineer (R0175369) (A)](https://spacejobs.now/jobs/aerodyne-industries/electromagnetic-environmental-effects-engineer-r0175369-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $115,500+/yr | Ask about citizenship | Nov 18 |
 | **Barrios Technology** | [Lead Geomicrobiology Scientist](https://spacejobs.now/jobs/barrios-technology/lead-geomicrobiology-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 18 |
 | **Intuitive Machines** | [Avionics Testbed Technician](https://spacejobs.now/jobs/intuitive-machines/avionics-testbed-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 16 |
 | **Intuitive Machines** | [Simulation Software Engineer](https://spacejobs.now/jobs/intuitive-machines/simulation-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 16 |
@@ -109,7 +107,6 @@ description: "182 open jobs at Intuitive Machines, Barrios Technology, CACI, Oce
 | **Barrios Technology** | [Assembly, Integration, and Test Engineer](https://spacejobs.now/jobs/barrios-technology/assembly-integration-and-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **Aerodyne Industries** | [Structural Dynamics Engineer (R0174105) (A)](https://spacejobs.now/jobs/aerodyne-industries/structural-dynamics-engineer-r0174105-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $64,600–$70,000/yr | Ask about citizenship | Nov 9 |
 | **Aerodyne Industries** | [Fracture Control Engineer (R0174099) (A)](https://spacejobs.now/jobs/aerodyne-industries/fracture-control-engineer-r0174099-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $64,600–$110,000/yr | Ask about citizenship | Nov 9 |
-| **Aerodyne Industries** | [Flight Safety System Engineer (R0174912) (A)](https://spacejobs.now/jobs/aerodyne-industries/flight-safety-system-engineer-r0174912-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500+/yr | Ask about citizenship | Nov 9 |
 | **Aerodyne Industries** | [Avionics Radiation Hardness Assurance Engineer (R0173089) (A)](https://spacejobs.now/jobs/aerodyne-industries/avionics-radiation-hardness-assurance-engineer-r0173089-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500+/yr | Ask about citizenship | Nov 9 |
 | **CACI** | [NASA Spacecraft Data Services Web Software Developer](https://spacejobs.now/jobs/caci/nasa-spacecraft-data-services-web-software-developer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Nov 9 |
 | **The Exploration Company** | [Software Verification Engineer](https://spacejobs.now/jobs/the-exploration-company/software-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX and 1 more |  | No citizenship limit stated | Nov 7 |

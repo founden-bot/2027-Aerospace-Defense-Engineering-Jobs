@@ -5,7 +5,7 @@ description: "10 open jobs at Voyager Technologies and others, with stated pay a
 
 # Experienced aerospace and defense engineering jobs in Reno, NV
 
-**10 open jobs, most at Voyager Technologies. Updated Dec 31, 2026.** [All of Nevada](../states/nevada.md).
+**10 open jobs, most at Voyager Technologies. Updated Jan 1, 2027.** [All of Nevada](../states/nevada.md).
 
 [The whole list](../README.md)
 

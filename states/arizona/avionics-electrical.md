@@ -5,7 +5,7 @@ description: "22 open jobs at Viasat, Northrop Grumman, Rocket Lab, Comtech and 
 
 # Avionics and electrical jobs in Arizona for people with experience
 
-**22 open jobs, most at Viasat, Northrop Grumman, Rocket Lab, Comtech. Updated Dec 31, 2026.** [All of Arizona](../arizona.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**22 open jobs, most at Viasat, Northrop Grumman, Rocket Lab, Comtech. Updated Jan 1, 2027.** [All of Arizona](../arizona.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

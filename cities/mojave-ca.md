@@ -5,7 +5,7 @@ description: "30 open jobs at Voyager Technologies, Vast, Impulse Space, Virgin 
 
 # Experienced aerospace and defense engineering jobs in Mojave, CA
 
-**30 open jobs, most at Voyager Technologies, Vast, Impulse Space, Virgin Galactic. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**30 open jobs, most at Voyager Technologies, Vast, Impulse Space, Virgin Galactic. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

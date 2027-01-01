@@ -5,7 +5,7 @@ description: "135 open jobs at AST SpaceMobile and others, with stated pay and w
 
 # AST SpaceMobile: open jobs for engineers and technicians with experience
 
-**135 open jobs, most at AST SpaceMobile. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/ast-spacemobile?utm_source=github&utm_medium=aerospace-engineering-list).
+**135 open jobs, most at AST SpaceMobile. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/ast-spacemobile?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

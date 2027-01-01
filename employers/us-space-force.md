@@ -5,7 +5,7 @@ description: "7 open jobs at US Space Force and others, with stated pay and who 
 
 # US Space Force: open jobs for engineers and technicians with experience
 
-**7 open jobs, most at US Space Force. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/us-space-force?utm_source=github&utm_medium=aerospace-engineering-list).
+**7 open jobs, most at US Space Force. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/us-space-force?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

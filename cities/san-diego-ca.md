@@ -5,7 +5,7 @@ description: "54 open jobs at Amazon Leo, Voyager Technologies, Northrop Grumman
 
 # Experienced aerospace and defense engineering jobs in San Diego, CA
 
-**54 open jobs, most at Amazon Leo, Voyager Technologies, Northrop Grumman, L3Harris. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**54 open jobs, most at Amazon Leo, Voyager Technologies, Northrop Grumman, L3Harris. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

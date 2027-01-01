@@ -5,7 +5,7 @@ description: "18 open jobs at Frontgrade Technologies and others, with stated pa
 
 # Manufacturing and technicians jobs in New Hampshire for people with experience
 
-**18 open jobs, most at Frontgrade Technologies. Updated Dec 31, 2026.** [All of New Hampshire](../new-hampshire.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**18 open jobs, most at Frontgrade Technologies. Updated Jan 1, 2027.** [All of New Hampshire](../new-hampshire.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "8 open jobs at Hubble Network and others, with stated pay and who 
 
 # Hubble Network: open jobs for engineers and technicians with experience
 
-**8 open jobs, most at Hubble Network. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/hubble-network?utm_source=github&utm_medium=aerospace-engineering-list).
+**8 open jobs, most at Hubble Network. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/hubble-network?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

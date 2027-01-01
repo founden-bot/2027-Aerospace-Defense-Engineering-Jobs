@@ -5,7 +5,7 @@ description: "10 open jobs at Reflect Orbital and others, with stated pay and wh
 
 # Reflect Orbital: open jobs for engineers and technicians with experience
 
-**10 open jobs, most at Reflect Orbital. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/reflect-orbital?utm_source=github&utm_medium=aerospace-engineering-list).
+**10 open jobs, most at Reflect Orbital. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/reflect-orbital?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

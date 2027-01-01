@@ -5,7 +5,7 @@ description: "25 open jobs at L3Harris and others, with stated pay and who may a
 
 # Experienced aerospace and defense engineering jobs in Fort Wayne, IN
 
-**25 open jobs, most at L3Harris. Updated Dec 31, 2026.** [All of Indiana](../states/indiana.md).
+**25 open jobs, most at L3Harris. Updated Jan 1, 2027.** [All of Indiana](../states/indiana.md).
 
 [The whole list](../README.md)
 

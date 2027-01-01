@@ -5,7 +5,7 @@ description: "45 open jobs at Lockheed Martin, Booz Allen Hamilton, True Anomaly
 
 # Science, imaging and Earth data jobs in Colorado for people with experience
 
-**45 open jobs, most at Lockheed Martin, Booz Allen Hamilton, True Anomaly, SciTec. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**45 open jobs, most at Lockheed Martin, Booz Allen Hamilton, True Anomaly, SciTec. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "11 open jobs at Viasat and others, with stated pay and who may app
 
 # Experienced aerospace and defense engineering jobs in Duluth, GA
 
-**11 open jobs, most at Viasat. Updated Dec 31, 2026.** [All of Georgia](../states/georgia.md).
+**11 open jobs, most at Viasat. Updated Jan 1, 2027.** [All of Georgia](../states/georgia.md).
 
 [The whole list](../README.md)
 

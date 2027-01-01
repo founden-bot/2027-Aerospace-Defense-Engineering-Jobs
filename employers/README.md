@@ -1,6 +1,6 @@
 # Experienced aerospace and defense engineering jobs, by employer
 
-With 5 open jobs or more, the most first. Updated Dec 31, 2026. [The whole list](../README.md)
+With 5 open jobs or more, the most first. Updated Jan 1, 2027. [The whole list](../README.md)
 
 - [SpaceX](spacex.md) (1,390)
 - [Lockheed Martin](lockheed-martin.md) (580)

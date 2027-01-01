@@ -5,7 +5,7 @@ description: "14 open jobs at Ursa Major, Redwire and others, with stated pay an
 
 # Experienced aerospace and defense engineering jobs in Longmont, CO
 
-**14 open jobs, most at Ursa Major, Redwire. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**14 open jobs, most at Ursa Major, Redwire. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "1,304 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop G
 
 # Software, data and IT jobs for people with experience, part 4
 
-Updated Dec 31, 2026.
+Updated Jan 1, 2027.
 
 [The whole list](../README.md) | Jobs 910 to 1,215 of 1,304 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), 4, [5](ground-software-5.md)
 

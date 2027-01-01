@@ -5,7 +5,7 @@ description: "16 open jobs at Lockheed Martin and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Highlands Ranch, CO
 
-**16 open jobs, most at Lockheed Martin. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**16 open jobs, most at Lockheed Martin. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

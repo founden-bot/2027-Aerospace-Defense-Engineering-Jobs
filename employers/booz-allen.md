@@ -5,7 +5,7 @@ description: "60 open jobs at Booz Allen Hamilton and others, with stated pay an
 
 # Booz Allen Hamilton: open jobs for engineers and technicians with experience
 
-**60 open jobs, most at Booz Allen Hamilton. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/booz-allen?utm_source=github&utm_medium=aerospace-engineering-list).
+**60 open jobs, most at Booz Allen Hamilton. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/booz-allen?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

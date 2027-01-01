@@ -5,7 +5,7 @@ description: "1,304 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop G
 
 # Software, data and IT jobs for people with experience
 
-**1,304 open jobs, most at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/ground-software?utm_source=github&utm_medium=aerospace-engineering-list).
+**1,304 open jobs, most at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman. Updated Jan 1, 2027.** [The same work with filters](https://spacejobs.now/roles/ground-software?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/ground-software.md) (445), [Colorado](../states/colorado/ground-software.md) (231), [Texas](../states/texas/ground-software.md) (100), [Washington](../states/washington/ground-software.md) (204), [Florida](../states/florida/ground-software.md) (32), [Virginia](../states/virginia/ground-software.md) (67), [Alabama](../states/alabama/ground-software.md) (12), [Maryland](../states/maryland/ground-software.md) (16), [Arizona](../states/arizona/ground-software.md) (9), [Pennsylvania](../states/pennsylvania/ground-software.md) (46), [Utah](../states/utah/ground-software.md) (5), [Ohio](../states/ohio/ground-software.md) (8), [Tennessee](../states/tennessee/ground-software.md) (21), [New Mexico](../states/new-mexico/ground-software.md) (9), [New York](../states/new-york/ground-software.md) (9), [District of Columbia](../states/district-of-columbia/ground-software.md) (31), [North Carolina](../states/north-carolina/ground-software.md) (7)
 

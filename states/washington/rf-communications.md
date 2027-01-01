@@ -5,7 +5,7 @@ description: "45 open jobs at SpaceX, Amazon Leo, Hubble Network, Kapta Space an
 
 # RF, antennas and satellite communications jobs in Washington for people with experience
 
-**45 open jobs, most at SpaceX, Amazon Leo, Hubble Network, Kapta Space. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**45 open jobs, most at SpaceX, Amazon Leo, Hubble Network, Kapta Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

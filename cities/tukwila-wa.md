@@ -5,7 +5,7 @@ description: "18 open jobs at BlackSky, Starfish Space and others, with stated p
 
 # Experienced aerospace and defense engineering jobs in Tukwila, WA
 
-**18 open jobs, most at BlackSky, Starfish Space. Updated Dec 31, 2026.** [All of Washington](../states/washington.md).
+**18 open jobs, most at BlackSky, Starfish Space. Updated Jan 1, 2027.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 

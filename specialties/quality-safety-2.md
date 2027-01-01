@@ -5,7 +5,7 @@ description: "611 open jobs at SpaceX, Lockheed Martin, Relativity Space, Northr
 
 # Quality and mission assurance jobs for people with experience, part 2
 
-Updated Dec 31, 2026.
+Updated Jan 1, 2027.
 
 [The whole list](../README.md) | Jobs 314 to 611 of 611 | Part [1](quality-safety.md), 2
 

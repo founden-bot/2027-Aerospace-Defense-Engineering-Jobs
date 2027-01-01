@@ -5,7 +5,7 @@ description: "7 open jobs at Booz Allen Hamilton, SciTec, Universities Space Res
 
 # Science, imaging and Earth data jobs in Ohio for people with experience
 
-**7 open jobs, most at Booz Allen Hamilton, SciTec, Universities Space Research Association. Updated Dec 31, 2026.** [All of Ohio](../ohio.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**7 open jobs, most at Booz Allen Hamilton, SciTec, Universities Space Research Association. Updated Jan 1, 2027.** [All of Ohio](../ohio.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 

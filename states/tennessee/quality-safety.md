@@ -5,7 +5,7 @@ description: "12 open jobs at SpaceX and others, with stated pay and who may app
 
 # Quality and mission assurance jobs in Tennessee for people with experience
 
-**12 open jobs, most at SpaceX. Updated Dec 31, 2026.** [All of Tennessee](../tennessee.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**12 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Tennessee](../tennessee.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

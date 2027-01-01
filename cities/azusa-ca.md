@@ -5,7 +5,7 @@ description: "5 open jobs at Northrop Grumman and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Azusa, CA
 
-**5 open jobs, most at Northrop Grumman. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**5 open jobs, most at Northrop Grumman. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

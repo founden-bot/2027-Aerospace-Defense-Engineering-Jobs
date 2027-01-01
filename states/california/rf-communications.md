@@ -5,7 +5,7 @@ description: "133 open jobs at SpaceX, Amazon Leo, K2 Space, Rocket Lab and othe
 
 # RF, antennas and satellite communications jobs in California for people with experience
 
-**133 open jobs, most at SpaceX, Amazon Leo, K2 Space, Rocket Lab. Updated Dec 31, 2026.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**133 open jobs, most at SpaceX, Amazon Leo, K2 Space, Rocket Lab. Updated Jan 1, 2027.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

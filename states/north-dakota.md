@@ -5,7 +5,7 @@ description: "7 open jobs at Iridium, York Space Systems, Lockheed Martin, North
 
 # Experienced aerospace and defense engineering jobs in North Dakota
 
-**7 open jobs, most at Iridium, York Space Systems, Lockheed Martin, Northrop Grumman. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in North Dakota](https://spacejobs.now/states/north-dakota?utm_source=github&utm_medium=aerospace-engineering-list).
+**7 open jobs, most at Iridium, York Space Systems, Lockheed Martin, Northrop Grumman. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in North Dakota](https://spacejobs.now/states/north-dakota?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By city:** [Grand Forks AFB, ND](../cities/grand-forks-afb-nd.md) (5)
 

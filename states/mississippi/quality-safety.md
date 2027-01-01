@@ -5,7 +5,7 @@ description: "13 open jobs at L3Harris, Lockheed Martin, Relativity Space, X-Bow
 
 # Quality and mission assurance jobs in Mississippi for people with experience
 
-**13 open jobs, most at L3Harris, Lockheed Martin, Relativity Space, X-Bow Systems. Updated Dec 31, 2026.** [All of Mississippi](../mississippi.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**13 open jobs, most at L3Harris, Lockheed Martin, Relativity Space, X-Bow Systems. Updated Jan 1, 2027.** [All of Mississippi](../mississippi.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

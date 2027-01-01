@@ -5,7 +5,7 @@ description: "765 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo 
 
 # Avionics and electrical jobs for people with experience, part 3
 
-Updated Dec 31, 2026.
+Updated Jan 1, 2027.
 
 [The whole list](../README.md) | Jobs 618 to 765 of 765 | Part [1](avionics-electrical.md), [2](avionics-electrical-2.md), 3
 

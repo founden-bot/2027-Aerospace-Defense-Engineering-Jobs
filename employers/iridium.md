@@ -5,7 +5,7 @@ description: "26 open jobs at Iridium and others, with stated pay and who may ap
 
 # Iridium: open jobs for engineers and technicians with experience
 
-**26 open jobs, most at Iridium. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/iridium?utm_source=github&utm_medium=aerospace-engineering-list).
+**26 open jobs, most at Iridium. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/iridium?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

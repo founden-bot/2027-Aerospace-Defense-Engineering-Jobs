@@ -5,7 +5,7 @@ description: "5 open jobs at Antares and others, with stated pay and who may app
 
 # Antares: open jobs for engineers and technicians with experience
 
-**5 open jobs, most at Antares. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/antares?utm_source=github&utm_medium=aerospace-engineering-list).
+**5 open jobs, most at Antares. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/antares?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

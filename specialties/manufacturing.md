@@ -5,7 +5,7 @@ description: "1,583 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rock
 
 # Manufacturing and technicians jobs for people with experience
 
-**1,583 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/manufacturing?utm_source=github&utm_medium=aerospace-engineering-list).
+**1,583 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab. Updated Jan 1, 2027.** [The same work with filters](https://spacejobs.now/roles/manufacturing?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **Starting without experience?** [Paid shop training without a college degree](../paid-aerospace-training.md) lists first jobs separately, with pay and the classes each requires.
 

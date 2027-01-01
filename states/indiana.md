@@ -5,7 +5,7 @@ description: "28 open jobs at L3Harris, Enjet Aero and others, with stated pay a
 
 # Experienced aerospace and defense engineering jobs in Indiana
 
-**28 open jobs, most at L3Harris, Enjet Aero. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Indiana](https://spacejobs.now/states/indiana?utm_source=github&utm_medium=aerospace-engineering-list).
+**28 open jobs, most at L3Harris, Enjet Aero. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Indiana](https://spacejobs.now/states/indiana?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Mechanical, structures and thermal](../states/indiana/mechanical-structures.md) (7), [Systems, integration and test](../states/indiana/systems-test.md) (6), [Avionics and electrical](../states/indiana/avionics-electrical.md) (5)
 

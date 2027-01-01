@@ -5,7 +5,7 @@ description: "18 open jobs at Omitron and others, with stated pay and who may ap
 
 # Omitron: open jobs for engineers and technicians with experience
 
-**18 open jobs, most at Omitron. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/omitron?utm_source=github&utm_medium=aerospace-engineering-list).
+**18 open jobs, most at Omitron. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/omitron?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

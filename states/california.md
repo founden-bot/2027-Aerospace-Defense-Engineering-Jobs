@@ -5,7 +5,7 @@ description: "2,885 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Spa
 
 # Experienced aerospace and defense engineering jobs in California
 
-**2,885 open jobs, most at SpaceX, Relativity Space, K2 Space, Impulse Space. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in California](https://spacejobs.now/states/california?utm_source=github&utm_medium=aerospace-engineering-list).
+**2,885 open jobs, most at SpaceX, Relativity Space, K2 Space, Impulse Space. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in California](https://spacejobs.now/states/california?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/california/manufacturing.md) (545), [Software, data and IT](../states/california/ground-software.md) (445), [Systems, integration and test](../states/california/systems-test.md) (431), [Mechanical, structures and thermal](../states/california/mechanical-structures.md) (349), [Avionics and electrical](../states/california/avionics-electrical.md) (289), [Quality and mission assurance](../states/california/quality-safety.md) (219), [GNC and flight software](../states/california/gnc-flight-software.md) (218), [RF, antennas and satellite communications](../states/california/rf-communications.md) (133), [Propulsion](../states/california/propulsion.md) (107), [Launch and mission operations](../states/california/launch-mission-ops.md) (79), [Science, imaging and Earth data](../states/california/science-imaging.md) (70)
 

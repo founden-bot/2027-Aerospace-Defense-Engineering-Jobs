@@ -5,7 +5,7 @@ description: "54 open jobs at Northrop Grumman, RTX, Booz Allen Hamilton, SciTec
 
 # Experienced aerospace and defense engineering jobs in Aurora, CO
 
-**54 open jobs, most at Northrop Grumman, RTX, Booz Allen Hamilton, SciTec. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**54 open jobs, most at Northrop Grumman, RTX, Booz Allen Hamilton, SciTec. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

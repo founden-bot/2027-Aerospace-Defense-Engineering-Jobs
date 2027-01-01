@@ -5,7 +5,7 @@ description: "129 open jobs at True Anomaly, Quindar, Muon Space, EnduroSat and 
 
 # Experienced aerospace and defense engineering jobs in Denver, CO
 
-**129 open jobs, most at True Anomaly, Quindar, Muon Space, EnduroSat. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**129 open jobs, most at True Anomaly, Quindar, Muon Space, EnduroSat. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

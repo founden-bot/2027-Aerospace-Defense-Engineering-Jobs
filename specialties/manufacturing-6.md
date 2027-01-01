@@ -5,7 +5,7 @@ description: "1,583 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rock
 
 # Manufacturing and technicians jobs for people with experience, part 6
 
-Updated Dec 31, 2026.
+Updated Jan 1, 2027.
 
 [The whole list](../README.md) | Jobs 1,580 to 1,583 of 1,583 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md), 6
 

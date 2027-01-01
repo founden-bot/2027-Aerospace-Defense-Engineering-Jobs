@@ -5,7 +5,7 @@ description: "144 open jobs at SpaceX, Amazon Leo, Cowboy Space, Karman Space & 
 
 # Manufacturing and technicians jobs in Washington for people with experience
 
-**144 open jobs, most at SpaceX, Amazon Leo, Cowboy Space, Karman Space & Defense. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**144 open jobs, most at SpaceX, Amazon Leo, Cowboy Space, Karman Space & Defense. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

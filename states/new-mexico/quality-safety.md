@@ -5,7 +5,7 @@ description: "6 open jobs at Virgin Galactic, Sierra Lobo and others, with state
 
 # Quality and mission assurance jobs in New Mexico for people with experience
 
-**6 open jobs, most at Virgin Galactic, Sierra Lobo. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**6 open jobs, most at Virgin Galactic, Sierra Lobo. Updated Jan 1, 2027.** [All of New Mexico](../new-mexico.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

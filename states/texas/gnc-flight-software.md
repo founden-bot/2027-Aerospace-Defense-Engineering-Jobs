@@ -5,7 +5,7 @@ description: "46 open jobs at CACI, Firefly Aerospace, SpaceX, Intuitive Machine
 
 # GNC and flight software jobs in Texas for people with experience
 
-**46 open jobs, most at CACI, Firefly Aerospace, SpaceX, Intuitive Machines. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**46 open jobs, most at CACI, Firefly Aerospace, SpaceX, Intuitive Machines. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "6 open jobs at CACI and others, with stated pay and who may apply.
 
 # Mechanical, structures and thermal jobs in Connecticut for people with experience
 
-**6 open jobs, most at CACI. Updated Dec 31, 2026.** [All of Connecticut](../connecticut.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**6 open jobs, most at CACI. Updated Jan 1, 2027.** [All of Connecticut](../connecticut.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

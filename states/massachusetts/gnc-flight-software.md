@@ -5,7 +5,7 @@ description: "8 open jobs at MIT Lincoln Laboratory, L3Harris, Redwire, Viasat a
 
 # GNC and flight software jobs in Massachusetts for people with experience
 
-**8 open jobs, most at MIT Lincoln Laboratory, L3Harris, Redwire, Viasat. Updated Dec 31, 2026.** [All of Massachusetts](../massachusetts.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**8 open jobs, most at MIT Lincoln Laboratory, L3Harris, Redwire, Viasat. Updated Jan 1, 2027.** [All of Massachusetts](../massachusetts.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 

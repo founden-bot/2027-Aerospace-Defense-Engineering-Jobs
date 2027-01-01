@@ -5,7 +5,7 @@ description: "24 open jobs at Northrop Grumman, Rocket Lab, Umbra, Elveo Mobile 
 
 # Mechanical, structures and thermal jobs in Virginia for people with experience
 
-**24 open jobs, most at Northrop Grumman, Rocket Lab, Umbra, Elveo Mobile. Updated Dec 31, 2026.** [All of Virginia](../virginia.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**24 open jobs, most at Northrop Grumman, Rocket Lab, Umbra, Elveo Mobile. Updated Jan 1, 2027.** [All of Virginia](../virginia.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

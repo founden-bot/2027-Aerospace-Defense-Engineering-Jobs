@@ -5,7 +5,7 @@ description: "2,885 open jobs at SpaceX, Relativity Space, K2 Space, Impulse Spa
 
 # Experienced aerospace and defense engineering jobs in California, part 3
 
-Updated Dec 31, 2026.
+Updated Jan 1, 2027.
 
 [The whole list](../README.md) | Jobs 594 to 895 of 2,885 | Part [1](california.md), [2](california-2.md), 3, [4](california-4.md), [5](california-5.md), [6](california-6.md), [7](california-7.md), [8](california-8.md), [9](california-9.md), [10](california-10.md)
 

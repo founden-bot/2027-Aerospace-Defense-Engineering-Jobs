@@ -5,7 +5,7 @@ description: "143 open jobs at True Anomaly and others, with stated pay and who 
 
 # True Anomaly: open jobs for engineers and technicians with experience
 
-**143 open jobs, most at True Anomaly. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/true-anomaly?utm_source=github&utm_medium=aerospace-engineering-list).
+**143 open jobs, most at True Anomaly. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/true-anomaly?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "9 open jobs at Omitron, Peraton, Boeing, Parsons and others, with 
 
 # Software, data and IT jobs in New Mexico for people with experience
 
-**9 open jobs, most at Omitron, Peraton, Boeing, Parsons. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**9 open jobs, most at Omitron, Peraton, Boeing, Parsons. Updated Jan 1, 2027.** [All of New Mexico](../new-mexico.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

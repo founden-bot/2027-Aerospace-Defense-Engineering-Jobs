@@ -5,7 +5,7 @@ description: "15 open jobs at Orbion Space Technology, CACI, Observable Space an
 
 # Experienced aerospace and defense engineering jobs in Michigan
 
-**15 open jobs, most at Orbion Space Technology, CACI, Observable Space. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Michigan](https://spacejobs.now/states/michigan?utm_source=github&utm_medium=aerospace-engineering-list).
+**15 open jobs, most at Orbion Space Technology, CACI, Observable Space. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Michigan](https://spacejobs.now/states/michigan?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Propulsion](../states/michigan/propulsion.md) (5)
 

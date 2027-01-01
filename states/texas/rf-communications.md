@@ -5,7 +5,7 @@ description: "21 open jobs at SpaceX, AST SpaceMobile, E-Space, Amazon Leo and o
 
 # RF, antennas and satellite communications jobs in Texas for people with experience
 
-**21 open jobs, most at SpaceX, AST SpaceMobile, E-Space, Amazon Leo. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**21 open jobs, most at SpaceX, AST SpaceMobile, E-Space, Amazon Leo. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

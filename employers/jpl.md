@@ -5,7 +5,7 @@ description: "88 open jobs at NASA Jet Propulsion Laboratory (JPL) and others, w
 
 # NASA Jet Propulsion Laboratory (JPL): open jobs for engineers and technicians with experience
 
-**88 open jobs, most at NASA Jet Propulsion Laboratory (JPL). Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/jpl?utm_source=github&utm_medium=aerospace-engineering-list).
+**88 open jobs, most at NASA Jet Propulsion Laboratory (JPL). Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/jpl?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

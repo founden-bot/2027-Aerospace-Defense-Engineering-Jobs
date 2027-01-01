@@ -5,7 +5,7 @@ description: "7 open jobs at Comtech and others, with stated pay and who may app
 
 # Comtech: open jobs for engineers and technicians with experience
 
-**7 open jobs, most at Comtech. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/comtech?utm_source=github&utm_medium=aerospace-engineering-list).
+**7 open jobs, most at Comtech. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/comtech?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

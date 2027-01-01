@@ -5,7 +5,7 @@ description: "29 open jobs at Amazon Leo, Sedaro, Shield AI, Planet and others, 
 
 # Experienced aerospace and defense engineering jobs in Arlington, VA
 
-**29 open jobs, most at Amazon Leo, Sedaro, Shield AI, Planet. Updated Dec 31, 2026.** [All of Virginia](../states/virginia.md).
+**29 open jobs, most at Amazon Leo, Sedaro, Shield AI, Planet. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

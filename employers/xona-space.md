@@ -5,7 +5,7 @@ description: "46 open jobs at Xona Space Systems and others, with stated pay and
 
 # Xona Space Systems: open jobs for engineers and technicians with experience
 
-**46 open jobs, most at Xona Space Systems. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/xona-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**46 open jobs, most at Xona Space Systems. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/xona-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

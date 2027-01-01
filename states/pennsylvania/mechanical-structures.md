@@ -5,7 +5,7 @@ description: "13 open jobs at Lockheed Martin, Voyager Technologies and others, 
 
 # Mechanical, structures and thermal jobs in Pennsylvania for people with experience
 
-**13 open jobs, most at Lockheed Martin, Voyager Technologies. Updated Dec 31, 2026.** [All of Pennsylvania](../pennsylvania.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**13 open jobs, most at Lockheed Martin, Voyager Technologies. Updated Jan 1, 2027.** [All of Pennsylvania](../pennsylvania.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

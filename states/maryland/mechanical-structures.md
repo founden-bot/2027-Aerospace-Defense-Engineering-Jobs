@@ -5,7 +5,7 @@ description: "20 open jobs at Northrop Grumman, Quantum Space, Lockheed Martin, 
 
 # Mechanical, structures and thermal jobs in Maryland for people with experience
 
-**20 open jobs, most at Northrop Grumman, Quantum Space, Lockheed Martin, AST SpaceMobile. Updated Dec 31, 2026.** [All of Maryland](../maryland.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**20 open jobs, most at Northrop Grumman, Quantum Space, Lockheed Martin, AST SpaceMobile. Updated Jan 1, 2027.** [All of Maryland](../maryland.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

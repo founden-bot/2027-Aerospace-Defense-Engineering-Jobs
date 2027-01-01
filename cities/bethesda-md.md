@@ -5,7 +5,7 @@ description: "7 open jobs at Lockheed Martin, Telesat and others, with stated pa
 
 # Experienced aerospace and defense engineering jobs in Bethesda, MD
 
-**7 open jobs, most at Lockheed Martin, Telesat. Updated Dec 31, 2026.** [All of Maryland](../states/maryland.md).
+**7 open jobs, most at Lockheed Martin, Telesat. Updated Jan 1, 2027.** [All of Maryland](../states/maryland.md).
 
 [The whole list](../README.md)
 

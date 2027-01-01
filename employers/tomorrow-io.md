@@ -5,7 +5,7 @@ description: "9 open jobs at Tomorrow.io and others, with stated pay and who may
 
 # Tomorrow.io: open jobs for engineers and technicians with experience
 
-**9 open jobs, most at Tomorrow.io. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/tomorrow-io?utm_source=github&utm_medium=aerospace-engineering-list).
+**9 open jobs, most at Tomorrow.io. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/tomorrow-io?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

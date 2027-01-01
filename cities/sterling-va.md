@@ -5,7 +5,7 @@ description: "8 open jobs at CACI, SES, Northrop Grumman and others, with stated
 
 # Experienced aerospace and defense engineering jobs in Sterling, VA
 
-**8 open jobs, most at CACI, SES, Northrop Grumman. Updated Dec 31, 2026.** [All of Virginia](../states/virginia.md).
+**8 open jobs, most at CACI, SES, Northrop Grumman. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

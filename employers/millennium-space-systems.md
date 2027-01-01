@@ -5,7 +5,7 @@ description: "42 open jobs at Millennium Space Systems and others, with stated p
 
 # Millennium Space Systems: open jobs for engineers and technicians with experience
 
-**42 open jobs, most at Millennium Space Systems. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/millennium-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
+**42 open jobs, most at Millennium Space Systems. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/millennium-space-systems?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "219 open jobs at SpaceX, Relativity Space, Vast, Bastion Technolog
 
 # Quality and mission assurance jobs in California for people with experience
 
-**219 open jobs, most at SpaceX, Relativity Space, Vast, Bastion Technologies. Updated Dec 31, 2026.** [All of California](../california.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**219 open jobs, most at SpaceX, Relativity Space, Vast, Bastion Technologies. Updated Jan 1, 2027.** [All of California](../california.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

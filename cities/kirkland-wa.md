@@ -5,7 +5,7 @@ description: "21 open jobs at Amazon Leo and others, with stated pay and who may
 
 # Experienced aerospace and defense engineering jobs in Kirkland, WA
 
-**21 open jobs, most at Amazon Leo. Updated Dec 31, 2026.** [All of Washington](../states/washington.md).
+**21 open jobs, most at Amazon Leo. Updated Jan 1, 2027.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "19 open jobs at Peraton, Sierra Lobo, Parsons, BAE Systems and oth
 
 # Experienced aerospace and defense engineering jobs in Las Cruces, NM
 
-**19 open jobs, most at Peraton, Sierra Lobo, Parsons, BAE Systems. Updated Dec 31, 2026.** [All of New Mexico](../states/new-mexico.md).
+**19 open jobs, most at Peraton, Sierra Lobo, Parsons, BAE Systems. Updated Jan 1, 2027.** [All of New Mexico](../states/new-mexico.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "6 open jobs at Northrop Grumman and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Magna, UT
 
-**6 open jobs, most at Northrop Grumman. Updated Dec 31, 2026.** [All of Utah](../states/utah.md).
+**6 open jobs, most at Northrop Grumman. Updated Jan 1, 2027.** [All of Utah](../states/utah.md).
 
 [The whole list](../README.md)
 

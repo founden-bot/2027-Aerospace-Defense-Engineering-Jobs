@@ -5,7 +5,7 @@ description: "218 open jobs at SpaceX, Amazon Leo, E-Space, Apex and others, wit
 
 # GNC and flight software jobs in California for people with experience
 
-**218 open jobs, most at SpaceX, Amazon Leo, E-Space, Apex. Updated Dec 31, 2026.** [All of California](../california.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**218 open jobs, most at SpaceX, Amazon Leo, E-Space, Apex. Updated Jan 1, 2027.** [All of California](../california.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "72 open jobs at Ursa Major and others, with stated pay and who may
 
 # Experienced aerospace and defense engineering jobs in Berthoud, CO
 
-**72 open jobs, most at Ursa Major. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**72 open jobs, most at Ursa Major. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

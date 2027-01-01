@@ -5,7 +5,7 @@ description: "273 open jobs at Varda Space Industries, CesiumAstro, Millennium S
 
 # Experienced aerospace and defense engineering jobs in El Segundo, CA
 
-**273 open jobs, most at Varda Space Industries, CesiumAstro, Millennium Space Systems, Space Kinetic. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**273 open jobs, most at Varda Space Industries, CesiumAstro, Millennium Space Systems, Space Kinetic. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

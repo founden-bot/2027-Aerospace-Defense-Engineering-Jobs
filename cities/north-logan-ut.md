@@ -5,7 +5,7 @@ description: "20 open jobs at Space Dynamics Laboratory and others, with stated 
 
 # Experienced aerospace and defense engineering jobs in North Logan, UT
 
-**20 open jobs, most at Space Dynamics Laboratory. Updated Dec 31, 2026.** [All of Utah](../states/utah.md).
+**20 open jobs, most at Space Dynamics Laboratory. Updated Jan 1, 2027.** [All of Utah](../states/utah.md).
 
 [The whole list](../README.md)
 

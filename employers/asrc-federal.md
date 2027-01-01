@@ -5,7 +5,7 @@ description: "41 open jobs at ASRC Federal and others, with stated pay and who m
 
 # ASRC Federal: open jobs for engineers and technicians with experience
 
-**41 open jobs, most at ASRC Federal. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/asrc-federal?utm_source=github&utm_medium=aerospace-engineering-list).
+**41 open jobs, most at ASRC Federal. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/asrc-federal?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

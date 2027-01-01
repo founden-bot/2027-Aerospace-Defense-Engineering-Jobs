@@ -5,7 +5,7 @@ description: "9 open jobs at Loft Federal and others, with stated pay and who ma
 
 # Loft Federal: open jobs for engineers and technicians with experience
 
-**9 open jobs, most at Loft Federal. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/loft-federal?utm_source=github&utm_medium=aerospace-engineering-list).
+**9 open jobs, most at Loft Federal. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/loft-federal?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

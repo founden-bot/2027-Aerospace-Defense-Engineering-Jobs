@@ -5,7 +5,7 @@ description: "152 open jobs at Northrop Grumman, Viasat, Rocket Lab, General Dyn
 
 # Experienced aerospace and defense engineering jobs in Arizona
 
-**152 open jobs, most at Northrop Grumman, Viasat, Rocket Lab, General Dynamics Mission Systems. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Arizona](https://spacejobs.now/states/arizona?utm_source=github&utm_medium=aerospace-engineering-list).
+**152 open jobs, most at Northrop Grumman, Viasat, Rocket Lab, General Dynamics Mission Systems. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Arizona](https://spacejobs.now/states/arizona?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Systems, integration and test](../states/arizona/systems-test.md) (49), [Avionics and electrical](../states/arizona/avionics-electrical.md) (22), [Manufacturing and technicians](../states/arizona/manufacturing.md) (21), [Mechanical, structures and thermal](../states/arizona/mechanical-structures.md) (17), [GNC and flight software](../states/arizona/gnc-flight-software.md) (12), [Software, data and IT](../states/arizona/ground-software.md) (9), [RF, antennas and satellite communications](../states/arizona/rf-communications.md) (7), [Quality and mission assurance](../states/arizona/quality-safety.md) (6), [Launch and mission operations](../states/arizona/launch-mission-ops.md) (5)
 

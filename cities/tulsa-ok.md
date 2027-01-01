@@ -5,7 +5,7 @@ description: "6 open jobs at Quantum Space and others, with stated pay and who m
 
 # Experienced aerospace and defense engineering jobs in Tulsa, OK
 
-**6 open jobs, most at Quantum Space. Updated Dec 31, 2026.** [All of Oklahoma](../states/oklahoma.md).
+**6 open jobs, most at Quantum Space. Updated Jan 1, 2027.** [All of Oklahoma](../states/oklahoma.md).
 
 [The whole list](../README.md)
 

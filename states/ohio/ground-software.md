@@ -5,7 +5,7 @@ description: "8 open jobs at SciTec, Northrop Grumman, Ursa Major and others, wi
 
 # Software, data and IT jobs in Ohio for people with experience
 
-**8 open jobs, most at SciTec, Northrop Grumman, Ursa Major. Updated Dec 31, 2026.** [All of Ohio](../ohio.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**8 open jobs, most at SciTec, Northrop Grumman, Ursa Major. Updated Jan 1, 2027.** [All of Ohio](../ohio.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

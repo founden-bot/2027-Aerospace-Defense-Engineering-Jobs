@@ -5,7 +5,7 @@ description: "21 open jobs at MIT Lincoln Laboratory, L3Harris, General Atomics,
 
 # Systems, integration and test jobs in Massachusetts for people with experience
 
-**21 open jobs, most at MIT Lincoln Laboratory, L3Harris, General Atomics, Redwire. Updated Dec 31, 2026.** [All of Massachusetts](../massachusetts.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**21 open jobs, most at MIT Lincoln Laboratory, L3Harris, General Atomics, Redwire. Updated Jan 1, 2027.** [All of Massachusetts](../massachusetts.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

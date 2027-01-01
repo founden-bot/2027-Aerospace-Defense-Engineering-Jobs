@@ -5,7 +5,7 @@ description: "8 open jobs at Sierra Lobo, Virgin Galactic, Redwire, X-Bow System
 
 # Manufacturing and technicians jobs in New Mexico for people with experience
 
-**8 open jobs, most at Sierra Lobo, Virgin Galactic, Redwire, X-Bow Systems. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**8 open jobs, most at Sierra Lobo, Virgin Galactic, Redwire, X-Bow Systems. Updated Jan 1, 2027.** [All of New Mexico](../new-mexico.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

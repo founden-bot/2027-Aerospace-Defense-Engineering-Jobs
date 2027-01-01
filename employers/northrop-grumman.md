@@ -5,7 +5,7 @@ description: "404 open jobs at Northrop Grumman and others, with stated pay and 
 
 # Northrop Grumman: open jobs for engineers and technicians with experience
 
-**404 open jobs, most at Northrop Grumman. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/northrop-grumman?utm_source=github&utm_medium=aerospace-engineering-list).
+**404 open jobs, most at Northrop Grumman. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/northrop-grumman?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md) | Jobs 1 to 292 of 404 | Part 1, [2](northrop-grumman-2.md)
 

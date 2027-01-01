@@ -5,7 +5,7 @@ description: "61 open jobs at Viasat, Rocket Lab, Iridium, Solestial and others,
 
 # Experienced aerospace and defense engineering jobs in Tempe, AZ
 
-**61 open jobs, most at Viasat, Rocket Lab, Iridium, Solestial. Updated Dec 31, 2026.** [All of Arizona](../states/arizona.md).
+**61 open jobs, most at Viasat, Rocket Lab, Iridium, Solestial. Updated Jan 1, 2027.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 

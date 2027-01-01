@@ -5,7 +5,7 @@ description: "22 open jobs at Planet and others, with stated pay and who may app
 
 # Planet: open jobs for engineers and technicians with experience
 
-**22 open jobs, most at Planet. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/planet?utm_source=github&utm_medium=aerospace-engineering-list).
+**22 open jobs, most at Planet. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/planet?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

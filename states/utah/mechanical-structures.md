@@ -5,7 +5,7 @@ description: "18 open jobs at Northrop Grumman, Space Dynamics Laboratory, Lockh
 
 # Mechanical, structures and thermal jobs in Utah for people with experience
 
-**18 open jobs, most at Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin. Updated Dec 31, 2026.** [All of Utah](../utah.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**18 open jobs, most at Northrop Grumman, Space Dynamics Laboratory, Lockheed Martin. Updated Jan 1, 2027.** [All of Utah](../utah.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "33 open jobs at Space Dynamics Laboratory and others, with stated 
 
 # Space Dynamics Laboratory: open jobs for engineers and technicians with experience
 
-**33 open jobs, most at Space Dynamics Laboratory. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/space-dynamics-laboratory?utm_source=github&utm_medium=aerospace-engineering-list).
+**33 open jobs, most at Space Dynamics Laboratory. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/space-dynamics-laboratory?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

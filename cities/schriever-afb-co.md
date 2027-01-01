@@ -5,7 +5,7 @@ description: "11 open jobs at L3Harris, Northrop Grumman, Peraton, Qwaltec and o
 
 # Experienced aerospace and defense engineering jobs in Schriever AFB, CO
 
-**11 open jobs, most at L3Harris, Northrop Grumman, Peraton, Qwaltec. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**11 open jobs, most at L3Harris, Northrop Grumman, Peraton, Qwaltec. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "391 open jobs at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Spa
 
 # Manufacturing and technicians jobs in Texas for people with experience
 
-**391 open jobs, most at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Space. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**391 open jobs, most at SpaceX, AST SpaceMobile, Firefly Aerospace, E-Space. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md) | Jobs 1 to 331 of 391 | Part 1, [2](manufacturing-2.md)
 

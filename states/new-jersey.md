@@ -5,7 +5,7 @@ description: "10 open jobs at L3Harris, CACI, SciTec and others, with stated pay
 
 # Experienced aerospace and defense engineering jobs in New Jersey
 
-**10 open jobs, most at L3Harris, CACI, SciTec. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in New Jersey](https://spacejobs.now/states/new-jersey?utm_source=github&utm_medium=aerospace-engineering-list).
+**10 open jobs, most at L3Harris, CACI, SciTec. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in New Jersey](https://spacejobs.now/states/new-jersey?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "20 open jobs at L3Harris and others, with stated pay and who may a
 
 # Experienced aerospace and defense engineering jobs in Rochester, NY
 
-**20 open jobs, most at L3Harris. Updated Dec 31, 2026.** [All of New York](../states/new-york.md).
+**20 open jobs, most at L3Harris. Updated Jan 1, 2027.** [All of New York](../states/new-york.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "493 open jobs at Amazon Leo and others, with stated pay and who ma
 
 # Amazon Leo: open jobs for engineers and technicians with experience
 
-**493 open jobs, most at Amazon Leo. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/amazon-leo?utm_source=github&utm_medium=aerospace-engineering-list).
+**493 open jobs, most at Amazon Leo. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/amazon-leo?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md) | Jobs 1 to 274 of 493 | Part 1, [2](amazon-leo-2.md)
 

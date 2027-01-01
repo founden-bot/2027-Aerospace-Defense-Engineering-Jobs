@@ -5,7 +5,7 @@ description: "12 open jobs at LeoLabs and others, with stated pay and who may ap
 
 # Experienced aerospace and defense engineering jobs in Menlo Park, CA
 
-**12 open jobs, most at LeoLabs. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**12 open jobs, most at LeoLabs. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

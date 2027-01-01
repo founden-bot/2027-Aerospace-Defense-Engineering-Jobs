@@ -5,7 +5,7 @@ description: "20 open jobs at Lunar Outpost and others, with stated pay and who 
 
 # Lunar Outpost: open jobs for engineers and technicians with experience
 
-**20 open jobs, most at Lunar Outpost. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lunar-outpost?utm_source=github&utm_medium=aerospace-engineering-list).
+**20 open jobs, most at Lunar Outpost. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lunar-outpost?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

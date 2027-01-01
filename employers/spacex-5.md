@@ -5,7 +5,7 @@ description: "1,390 open jobs at SpaceX and others, with stated pay and who may 
 
 # SpaceX: open jobs for engineers and technicians with experience, part 5
 
-Updated Dec 31, 2026.
+Updated Jan 1, 2027.
 
 [The whole list](../README.md) | Jobs 1,271 to 1,390 of 1,390 | Part [1](spacex.md), [2](spacex-2.md), [3](spacex-3.md), [4](spacex-4.md), 5
 

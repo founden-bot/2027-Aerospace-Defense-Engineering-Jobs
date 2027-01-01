@@ -5,7 +5,7 @@ description: "22 open jobs at Umbra, Iridium, ASRC Federal, Scout Space and othe
 
 # Experienced aerospace and defense engineering jobs in Reston, VA
 
-**22 open jobs, most at Umbra, Iridium, ASRC Federal, Scout Space. Updated Dec 31, 2026.** [All of Virginia](../states/virginia.md).
+**22 open jobs, most at Umbra, Iridium, ASRC Federal, Scout Space. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "6 open jobs at Quantum Space and others, with stated pay and who m
 
 # Experienced aerospace and defense engineering jobs in Oklahoma
 
-**6 open jobs, most at Quantum Space. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Oklahoma](https://spacejobs.now/states/oklahoma?utm_source=github&utm_medium=aerospace-engineering-list).
+**6 open jobs, most at Quantum Space. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Oklahoma](https://spacejobs.now/states/oklahoma?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/oklahoma/manufacturing.md) (5)
 

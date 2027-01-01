@@ -5,7 +5,7 @@ description: "11 open jobs at AST SpaceMobile and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Homestead, FL
 
-**11 open jobs, most at AST SpaceMobile. Updated Dec 31, 2026.** [All of Florida](../states/florida.md).
+**11 open jobs, most at AST SpaceMobile. Updated Jan 1, 2027.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "98 open jobs at Amazon Leo, Stoke Space, Karman Space & Defense, S
 
 # Systems, integration and test jobs in Washington for people with experience
 
-**98 open jobs, most at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX. Updated Dec 31, 2026.** [All of Washington](../washington.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**98 open jobs, most at Amazon Leo, Stoke Space, Karman Space & Defense, SpaceX. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

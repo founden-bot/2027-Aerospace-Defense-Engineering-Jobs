@@ -5,7 +5,7 @@ description: "22 open jobs at Enjet Aero, CACI, SpaceX and others, with stated p
 
 # Manufacturing and technicians jobs in Connecticut for people with experience
 
-**22 open jobs, most at Enjet Aero, CACI, SpaceX. Updated Dec 31, 2026.** [All of Connecticut](../connecticut.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**22 open jobs, most at Enjet Aero, CACI, SpaceX. Updated Jan 1, 2027.** [All of Connecticut](../connecticut.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

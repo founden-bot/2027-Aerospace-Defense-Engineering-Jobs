@@ -5,7 +5,7 @@ description: "67 open jobs at Amazon Leo, Lockheed Martin, Northrop Grumman, Iri
 
 # Software, data and IT jobs in Virginia for people with experience
 
-**67 open jobs, most at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium. Updated Dec 31, 2026.** [All of Virginia](../virginia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**67 open jobs, most at Amazon Leo, Lockheed Martin, Northrop Grumman, Iridium. Updated Jan 1, 2027.** [All of Virginia](../virginia.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

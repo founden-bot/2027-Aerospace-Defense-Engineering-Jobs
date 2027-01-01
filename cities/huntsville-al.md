@@ -5,7 +5,7 @@ description: "111 open jobs at Lockheed Martin, TriVector Services, L3Harris, Ae
 
 # Experienced aerospace and defense engineering jobs in Huntsville, AL
 
-**111 open jobs, most at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries. Updated Dec 31, 2026.** [All of Alabama](../states/alabama.md).
+**111 open jobs, most at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries. Updated Jan 1, 2027.** [All of Alabama](../states/alabama.md).
 
 [The whole list](../README.md)
 

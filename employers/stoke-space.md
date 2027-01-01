@@ -5,7 +5,7 @@ description: "57 open jobs at Stoke Space and others, with stated pay and who ma
 
 # Stoke Space: open jobs for engineers and technicians with experience
 
-**57 open jobs, most at Stoke Space. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/stoke-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**57 open jobs, most at Stoke Space. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/stoke-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

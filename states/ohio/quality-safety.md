@@ -5,7 +5,7 @@ description: "5 open jobs at Enjet Aero, Northrop Grumman, Sierra Lobo and other
 
 # Quality and mission assurance jobs in Ohio for people with experience
 
-**5 open jobs, most at Enjet Aero, Northrop Grumman, Sierra Lobo. Updated Dec 31, 2026.** [All of Ohio](../ohio.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**5 open jobs, most at Enjet Aero, Northrop Grumman, Sierra Lobo. Updated Jan 1, 2027.** [All of Ohio](../ohio.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

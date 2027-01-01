@@ -5,7 +5,7 @@ description: "9 open jobs at Intuitive Machines, Iridium, General Dynamics Missi
 
 # Software, data and IT jobs in Arizona for people with experience
 
-**9 open jobs, most at Intuitive Machines, Iridium, General Dynamics Mission Systems, Viasat. Updated Dec 31, 2026.** [All of Arizona](../arizona.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**9 open jobs, most at Intuitive Machines, Iridium, General Dynamics Mission Systems, Viasat. Updated Jan 1, 2027.** [All of Arizona](../arizona.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

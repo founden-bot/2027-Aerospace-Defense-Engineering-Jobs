@@ -5,7 +5,7 @@ description: "5 open jobs at Rocketdyne and others, with stated pay and who may 
 
 # Avionics and electrical jobs in Ohio for people with experience
 
-**5 open jobs, most at Rocketdyne. Updated Dec 31, 2026.** [All of Ohio](../ohio.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**5 open jobs, most at Rocketdyne. Updated Jan 1, 2027.** [All of Ohio](../ohio.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

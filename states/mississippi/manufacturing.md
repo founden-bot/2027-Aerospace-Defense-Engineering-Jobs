@@ -5,7 +5,7 @@ description: "14 open jobs at Rocket Lab, L3Harris, Lockheed Martin, Relativity 
 
 # Manufacturing and technicians jobs in Mississippi for people with experience
 
-**14 open jobs, most at Rocket Lab, L3Harris, Lockheed Martin, Relativity Space. Updated Dec 31, 2026.** [All of Mississippi](../mississippi.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**14 open jobs, most at Rocket Lab, L3Harris, Lockheed Martin, Relativity Space. Updated Jan 1, 2027.** [All of Mississippi](../mississippi.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

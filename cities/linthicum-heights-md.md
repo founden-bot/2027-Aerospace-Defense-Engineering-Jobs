@@ -5,7 +5,7 @@ description: "14 open jobs at Northrop Grumman, Viasat and others, with stated p
 
 # Experienced aerospace and defense engineering jobs in Linthicum Heights, MD
 
-**14 open jobs, most at Northrop Grumman, Viasat. Updated Dec 31, 2026.** [All of Maryland](../states/maryland.md).
+**14 open jobs, most at Northrop Grumman, Viasat. Updated Jan 1, 2027.** [All of Maryland](../states/maryland.md).
 
 [The whole list](../README.md)
 

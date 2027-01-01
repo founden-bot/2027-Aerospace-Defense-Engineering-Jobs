@@ -5,7 +5,7 @@ description: "13 open jobs at Northrop Grumman, Karman Space & Defense, Space Dy
 
 # Quality and mission assurance jobs in Utah for people with experience
 
-**13 open jobs, most at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory. Updated Dec 31, 2026.** [All of Utah](../utah.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**13 open jobs, most at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory. Updated Jan 1, 2027.** [All of Utah](../utah.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "342 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems 
 
 # RF, antennas and satellite communications jobs for people with experience, part 2
 
-Updated Dec 31, 2026.
+Updated Jan 1, 2027.
 
 [The whole list](../README.md) | Jobs 306 to 342 of 342 | Part [1](rf-communications.md), 2
 

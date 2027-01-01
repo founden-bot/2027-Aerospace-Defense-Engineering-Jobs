@@ -5,7 +5,7 @@ description: "79 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering &
 
 # Experienced aerospace and defense engineering jobs in Westminster, CO
 
-**79 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**79 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

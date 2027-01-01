@@ -5,7 +5,7 @@ description: "10 open jobs at Busek and others, with stated pay and who may appl
 
 # Experienced aerospace and defense engineering jobs in Natick, MA
 
-**10 open jobs, most at Busek. Updated Dec 31, 2026.** [All of Massachusetts](../states/massachusetts.md).
+**10 open jobs, most at Busek. Updated Jan 1, 2027.** [All of Massachusetts](../states/massachusetts.md).
 
 [The whole list](../README.md)
 

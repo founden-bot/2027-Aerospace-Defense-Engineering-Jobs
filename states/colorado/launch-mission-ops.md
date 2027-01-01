@@ -5,7 +5,7 @@ description: "42 open jobs at Northrop Grumman, BAE Systems, L3Harris, Lockheed 
 
 # Launch and mission operations jobs in Colorado for people with experience
 
-**42 open jobs, most at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**42 open jobs, most at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 

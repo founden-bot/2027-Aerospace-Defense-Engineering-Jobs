@@ -5,7 +5,7 @@ description: "15 open jobs at Busek, Enjet Aero, Northrop Grumman, L3Harris and 
 
 # Manufacturing and technicians jobs in Massachusetts for people with experience
 
-**15 open jobs, most at Busek, Enjet Aero, Northrop Grumman, L3Harris. Updated Dec 31, 2026.** [All of Massachusetts](../massachusetts.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**15 open jobs, most at Busek, Enjet Aero, Northrop Grumman, L3Harris. Updated Jan 1, 2027.** [All of Massachusetts](../massachusetts.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

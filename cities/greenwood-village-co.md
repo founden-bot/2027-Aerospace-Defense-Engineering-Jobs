@@ -5,7 +5,7 @@ description: "41 open jobs at York Space Systems and others, with stated pay and
 
 # Experienced aerospace and defense engineering jobs in Greenwood Village, CO
 
-**41 open jobs, most at York Space Systems. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**41 open jobs, most at York Space Systems. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

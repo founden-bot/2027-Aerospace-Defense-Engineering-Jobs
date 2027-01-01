@@ -5,7 +5,7 @@ description: "44 open jobs at Virgin Galactic and others, with stated pay and wh
 
 # Virgin Galactic: open jobs for engineers and technicians with experience
 
-**44 open jobs, most at Virgin Galactic. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/virgin-galactic?utm_source=github&utm_medium=aerospace-engineering-list).
+**44 open jobs, most at Virgin Galactic. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/virgin-galactic?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

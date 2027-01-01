@@ -5,7 +5,7 @@ description: "18 open jobs at Iridium, Northrop Grumman, Booz Allen Hamilton, SE
 
 # Experienced aerospace and defense engineering jobs in McLean, VA
 
-**18 open jobs, most at Iridium, Northrop Grumman, Booz Allen Hamilton, SES. Updated Dec 31, 2026.** [All of Virginia](../states/virginia.md).
+**18 open jobs, most at Iridium, Northrop Grumman, Booz Allen Hamilton, SES. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

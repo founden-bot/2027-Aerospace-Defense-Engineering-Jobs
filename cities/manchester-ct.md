@@ -5,7 +5,7 @@ description: "5 open jobs at Enjet Aero and others, with stated pay and who may 
 
 # Experienced aerospace and defense engineering jobs in Manchester, CT
 
-**5 open jobs, most at Enjet Aero. Updated Dec 31, 2026.** [All of Connecticut](../states/connecticut.md).
+**5 open jobs, most at Enjet Aero. Updated Jan 1, 2027.** [All of Connecticut](../states/connecticut.md).
 
 [The whole list](../README.md)
 

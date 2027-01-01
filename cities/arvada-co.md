@@ -5,7 +5,7 @@ description: "9 open jobs at Loft Federal and others, with stated pay and who ma
 
 # Experienced aerospace and defense engineering jobs in Arvada, CO
 
-**9 open jobs, most at Loft Federal. Updated Dec 31, 2026.** [All of Colorado](../states/colorado.md).
+**9 open jobs, most at Loft Federal. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

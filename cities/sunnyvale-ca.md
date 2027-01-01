@@ -5,7 +5,7 @@ description: "66 open jobs at Lockheed Martin, Amazon Leo and others, with state
 
 # Experienced aerospace and defense engineering jobs in Sunnyvale, CA
 
-**66 open jobs, most at Lockheed Martin, Amazon Leo. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**66 open jobs, most at Lockheed Martin, Amazon Leo. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

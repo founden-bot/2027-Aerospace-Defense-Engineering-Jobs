@@ -5,7 +5,7 @@ description: "22 open jobs at Array Labs and others, with stated pay and who may
 
 # Experienced aerospace and defense engineering jobs in Redwood City, CA
 
-**22 open jobs, most at Array Labs. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**22 open jobs, most at Array Labs. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

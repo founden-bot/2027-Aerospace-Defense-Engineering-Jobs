@@ -5,7 +5,7 @@ description: "268 open jobs at SpaceX, Northrop Grumman, Amazon Leo, L3Harris an
 
 # Launch and mission operations jobs for people with experience
 
-**268 open jobs, most at SpaceX, Northrop Grumman, Amazon Leo, L3Harris. Updated Dec 31, 2026.** [The same work with filters](https://spacejobs.now/roles/launch-mission-ops?utm_source=github&utm_medium=aerospace-engineering-list).
+**268 open jobs, most at SpaceX, Northrop Grumman, Amazon Leo, L3Harris. Updated Jan 1, 2027.** [The same work with filters](https://spacejobs.now/roles/launch-mission-ops?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/launch-mission-ops.md) (79), [Colorado](../states/colorado/launch-mission-ops.md) (42), [Texas](../states/texas/launch-mission-ops.md) (27), [Washington](../states/washington/launch-mission-ops.md) (27), [Florida](../states/florida/launch-mission-ops.md) (20), [Virginia](../states/virginia/launch-mission-ops.md) (33), [Maryland](../states/maryland/launch-mission-ops.md) (8), [Arizona](../states/arizona/launch-mission-ops.md) (5), [New Mexico](../states/new-mexico/launch-mission-ops.md) (6)
 

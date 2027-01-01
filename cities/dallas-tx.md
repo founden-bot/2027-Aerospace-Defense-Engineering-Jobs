@@ -5,7 +5,7 @@ description: "17 open jobs at AST SpaceMobile and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Dallas, TX
 
-**17 open jobs, most at AST SpaceMobile. Updated Dec 31, 2026.** [All of Texas](../states/texas.md).
+**17 open jobs, most at AST SpaceMobile. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 

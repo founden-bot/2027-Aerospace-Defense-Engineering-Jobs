@@ -5,7 +5,7 @@ description: "52 open jobs at Lockheed Martin, Ursa Major, CesiumAstro, Voyager 
 
 # Quality and mission assurance jobs in Colorado for people with experience
 
-**52 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**52 open jobs, most at Lockheed Martin, Ursa Major, CesiumAstro, Voyager Technologies. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

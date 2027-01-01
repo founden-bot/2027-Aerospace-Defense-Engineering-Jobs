@@ -5,7 +5,7 @@ description: "6 open jobs at Boeing, Enjet Aero, Lockheed Martin and others, wit
 
 # Experienced aerospace and defense engineering jobs in Missouri
 
-**6 open jobs, most at Boeing, Enjet Aero, Lockheed Martin. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Missouri](https://spacejobs.now/states/missouri?utm_source=github&utm_medium=aerospace-engineering-list).
+**6 open jobs, most at Boeing, Enjet Aero, Lockheed Martin. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Missouri](https://spacejobs.now/states/missouri?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

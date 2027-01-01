@@ -5,7 +5,7 @@ description: "90 open jobs at Lockheed Martin, Ursa Major, Voyager Technologies,
 
 # Manufacturing and technicians jobs in Colorado for people with experience
 
-**90 open jobs, most at Lockheed Martin, Ursa Major, Voyager Technologies, BAE Systems. Updated Dec 31, 2026.** [All of Colorado](../colorado.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**90 open jobs, most at Lockheed Martin, Ursa Major, Voyager Technologies, BAE Systems. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

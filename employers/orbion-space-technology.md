@@ -5,7 +5,7 @@ description: "13 open jobs at Orbion Space Technology and others, with stated pa
 
 # Orbion Space Technology: open jobs for engineers and technicians with experience
 
-**13 open jobs, most at Orbion Space Technology. Updated Dec 31, 2026.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/orbion-space-technology?utm_source=github&utm_medium=aerospace-engineering-list).
+**13 open jobs, most at Orbion Space Technology. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/orbion-space-technology?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

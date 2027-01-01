@@ -5,7 +5,7 @@ description: "60 open jobs at Virgin Galactic, Peraton, Sierra Lobo, Omitron and
 
 # Experienced aerospace and defense engineering jobs in New Mexico
 
-**60 open jobs, most at Virgin Galactic, Peraton, Sierra Lobo, Omitron. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in New Mexico](https://spacejobs.now/states/new-mexico?utm_source=github&utm_medium=aerospace-engineering-list).
+**60 open jobs, most at Virgin Galactic, Peraton, Sierra Lobo, Omitron. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in New Mexico](https://spacejobs.now/states/new-mexico?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Systems, integration and test](../states/new-mexico/systems-test.md) (12), [Mechanical, structures and thermal](../states/new-mexico/mechanical-structures.md) (10), [Software, data and IT](../states/new-mexico/ground-software.md) (9), [Manufacturing and technicians](../states/new-mexico/manufacturing.md) (8), [Launch and mission operations](../states/new-mexico/launch-mission-ops.md) (6), [Quality and mission assurance](../states/new-mexico/quality-safety.md) (6)
 

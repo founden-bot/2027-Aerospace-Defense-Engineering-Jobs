@@ -5,7 +5,7 @@ description: "289 open jobs at SpaceX, Astranis, Amazon Leo, CesiumAstro and oth
 
 # Avionics and electrical jobs in California for people with experience
 
-**289 open jobs, most at SpaceX, Astranis, Amazon Leo, CesiumAstro. Updated Dec 31, 2026.** [All of California](../california.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**289 open jobs, most at SpaceX, Astranis, Amazon Leo, CesiumAstro. Updated Jan 1, 2027.** [All of California](../california.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

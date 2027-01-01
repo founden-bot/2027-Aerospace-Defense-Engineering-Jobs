@@ -5,7 +5,7 @@ description: "52 open jobs at L3Harris, SpaceX, Frontgrade Technologies, Beyond 
 
 # Experienced aerospace and defense engineering jobs in New York
 
-**52 open jobs, most at L3Harris, SpaceX, Frontgrade Technologies, Beyond Reach Labs. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in New York](https://spacejobs.now/states/new-york?utm_source=github&utm_medium=aerospace-engineering-list).
+**52 open jobs, most at L3Harris, SpaceX, Frontgrade Technologies, Beyond Reach Labs. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in New York](https://spacejobs.now/states/new-york?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/new-york/manufacturing.md) (18), [Systems, integration and test](../states/new-york/systems-test.md) (10), [Software, data and IT](../states/new-york/ground-software.md) (9), [Mechanical, structures and thermal](../states/new-york/mechanical-structures.md) (5)
 

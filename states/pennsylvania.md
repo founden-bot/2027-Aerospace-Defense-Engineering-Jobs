@@ -5,7 +5,7 @@ description: "120 open jobs at Lockheed Martin, Voyager Technologies, Frontgrade
 
 # Experienced aerospace and defense engineering jobs in Pennsylvania
 
-**120 open jobs, most at Lockheed Martin, Voyager Technologies, Frontgrade Technologies, Enjet Aero. Updated Dec 31, 2026.** A job in several places is listed under the first one its posting names. More: [space jobs in Pennsylvania](https://spacejobs.now/states/pennsylvania?utm_source=github&utm_medium=aerospace-engineering-list).
+**120 open jobs, most at Lockheed Martin, Voyager Technologies, Frontgrade Technologies, Enjet Aero. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Pennsylvania](https://spacejobs.now/states/pennsylvania?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Software, data and IT](../states/pennsylvania/ground-software.md) (46), [Systems, integration and test](../states/pennsylvania/systems-test.md) (18), [Manufacturing and technicians](../states/pennsylvania/manufacturing.md) (17), [Mechanical, structures and thermal](../states/pennsylvania/mechanical-structures.md) (13), [Avionics and electrical](../states/pennsylvania/avionics-electrical.md) (10)
 

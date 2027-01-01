@@ -5,7 +5,7 @@ description: "49 open jobs at Northrop Grumman, General Dynamics Mission Systems
 
 # Systems, integration and test jobs in Arizona for people with experience
 
-**49 open jobs, most at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab. Updated Dec 31, 2026.** [All of Arizona](../arizona.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**49 open jobs, most at Northrop Grumman, General Dynamics Mission Systems, Viasat, Rocket Lab. Updated Jan 1, 2027.** [All of Arizona](../arizona.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

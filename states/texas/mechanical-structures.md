@@ -5,7 +5,7 @@ description: "138 open jobs at SpaceX, Firefly Aerospace, Intuitive Machines, Oc
 
 # Mechanical, structures and thermal jobs in Texas for people with experience
 
-**138 open jobs, most at SpaceX, Firefly Aerospace, Intuitive Machines, Oceaneering. Updated Dec 31, 2026.** [All of Texas](../texas.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**138 open jobs, most at SpaceX, Firefly Aerospace, Intuitive Machines, Oceaneering. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

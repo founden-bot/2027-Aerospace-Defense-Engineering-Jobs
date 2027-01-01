@@ -5,7 +5,7 @@ description: "90 open jobs at Lockheed Martin and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in King of Prussia, PA
 
-**90 open jobs, most at Lockheed Martin. Updated Dec 31, 2026.** [All of Pennsylvania](../states/pennsylvania.md).
+**90 open jobs, most at Lockheed Martin. Updated Jan 1, 2027.** [All of Pennsylvania](../states/pennsylvania.md).
 
 [The whole list](../README.md)
 

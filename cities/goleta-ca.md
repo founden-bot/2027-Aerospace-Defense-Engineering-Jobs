@@ -5,7 +5,7 @@ description: "24 open jobs at Redwire, RTX, Northrop Grumman and others, with st
 
 # Experienced aerospace and defense engineering jobs in Goleta, CA
 
-**24 open jobs, most at Redwire, RTX, Northrop Grumman. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**24 open jobs, most at Redwire, RTX, Northrop Grumman. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

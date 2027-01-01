@@ -5,7 +5,7 @@ description: "67 open jobs at Viasat, Frontgrade Technologies and others, with s
 
 # Experienced aerospace and defense engineering jobs in Carlsbad, CA
 
-**67 open jobs, most at Viasat, Frontgrade Technologies. Updated Dec 31, 2026.** [All of California](../states/california.md).
+**67 open jobs, most at Viasat, Frontgrade Technologies. Updated Jan 1, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

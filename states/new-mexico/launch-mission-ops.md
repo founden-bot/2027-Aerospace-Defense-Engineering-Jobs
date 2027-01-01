@@ -5,7 +5,7 @@ description: "6 open jobs at Peraton, Virgin Galactic, BAE Systems, Parsons and 
 
 # Launch and mission operations jobs in New Mexico for people with experience
 
-**6 open jobs, most at Peraton, Virgin Galactic, BAE Systems, Parsons. Updated Dec 31, 2026.** [All of New Mexico](../new-mexico.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**6 open jobs, most at Peraton, Virgin Galactic, BAE Systems, Parsons. Updated Jan 1, 2027.** [All of New Mexico](../new-mexico.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 

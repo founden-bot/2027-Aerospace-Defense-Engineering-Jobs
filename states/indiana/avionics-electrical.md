@@ -5,7 +5,7 @@ description: "5 open jobs at L3Harris and others, with stated pay and who may ap
 
 # Avionics and electrical jobs in Indiana for people with experience
 
-**5 open jobs, most at L3Harris. Updated Dec 31, 2026.** [All of Indiana](../indiana.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**5 open jobs, most at L3Harris. Updated Jan 1, 2027.** [All of Indiana](../indiana.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

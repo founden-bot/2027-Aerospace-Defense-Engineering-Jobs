@@ -5,7 +5,7 @@ description: "11 open jobs at L3Harris, Northrop Grumman, Rocket Lab, BAE System
 
 # Manufacturing and technicians jobs in Virginia for people with experience
 
-**11 open jobs, most at L3Harris, Northrop Grumman, Rocket Lab, BAE Systems. Updated Dec 31, 2026.** [All of Virginia](../virginia.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**11 open jobs, most at L3Harris, Northrop Grumman, Rocket Lab, BAE Systems. Updated Jan 1, 2027.** [All of Virginia](../virginia.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

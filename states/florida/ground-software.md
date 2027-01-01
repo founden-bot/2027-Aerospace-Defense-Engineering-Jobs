@@ -5,7 +5,7 @@ description: "32 open jobs at L3Harris, SpaceX, CesiumAstro, Lockheed Martin and
 
 # Software, data and IT jobs in Florida for people with experience
 
-**32 open jobs, most at L3Harris, SpaceX, CesiumAstro, Lockheed Martin. Updated Dec 31, 2026.** [All of Florida](../florida.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**32 open jobs, most at L3Harris, SpaceX, CesiumAstro, Lockheed Martin. Updated Jan 1, 2027.** [All of Florida](../florida.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

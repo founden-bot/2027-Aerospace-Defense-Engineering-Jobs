@@ -1,13 +1,13 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Redmond, WA"
-description: "472 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and others, with stated pay and who may apply. Updated every day."
+description: "473 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Redmond, WA
 
-**472 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Kapta Space. Updated Jan 2, 2027.** [All of Washington](../states/washington.md).
+**473 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Kapta Space. Updated Jan 2, 2027.** [All of Washington](../states/washington.md).
 
-[The whole list](../README.md) | Jobs 1 to 282 of 472 | Part 1, [2](redmond-wa-2.md)
+[The whole list](../README.md) | Jobs 1 to 282 of 473 | Part 1, [2](redmond-wa-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -101,6 +101,7 @@ description: "472 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and o
 | **Kapta Space** | [Systems Engineer](https://spacejobs.now/jobs/kapta-space/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $175,000–$225,000/yr | US persons, green card included | Dec 14 |
 | **Amazon Leo** | [Wireless Embedded Software Developer, KMM](https://spacejobs.now/jobs/amazon-leo/wireless-embedded-software-developer-kmm?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 14 |
 | **Amazon Leo** | [Sr. Front End Engineer, Amazon Leo e-commerce](https://spacejobs.now/jobs/amazon-leo/sr-front-end-engineer-amazon-leo-e-commerce?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Dec 14 |
+| **Amazon Leo** | [Sr. Data Engineer, ACE RTX](https://spacejobs.now/jobs/amazon-leo/sr-data-engineer-ace-rtx?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $154,600–$209,100/yr | US persons, green card included | Dec 14 |
 | **Amazon Leo** | [Software Development Manager, Leo Payload Core Team](https://spacejobs.now/jobs/amazon-leo/software-development-manager-leo-payload-core-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $184,900–$250,200/yr | No citizenship limit stated | Dec 14 |
 | **Amazon Leo** | [Software Development Engineer, EGSE](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 14 |
 | **Amazon Leo** | [Software Development Engineer, Central Tracking OTA](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-central-tracking-ota?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 14 |
@@ -292,4 +293,3 @@ description: "472 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and o
 | **SpaceX** | [Sr. Optical Transceiver Engineer - High Speed Links, Satellites (Starlink)](https://spacejobs.now/jobs/spacex/sr-optical-transceiver-engineer-high-speed-links-satellites-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$235,000/yr | US persons, or an export license | Oct 16 |
 | **Amazon Leo** | [Sr Software Development Engineer, Software Defined Network Agent](https://spacejobs.now/jobs/amazon-leo/sr-software-development-engineer-software-defined-network-agent?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [Sr. Software Dev Engineer, Antenna System Validation](https://spacejobs.now/jobs/amazon-leo/sr-software-dev-engineer-antenna-system-validation?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Oct 16 |
-| **Amazon Leo** | [Software Development Engineer – Embedded Networking, Amazon Leo Optical Inter-Satellite Link](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-embedded-networking-amazon-leo-optical-inter-satellite-link?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Oct 16 |

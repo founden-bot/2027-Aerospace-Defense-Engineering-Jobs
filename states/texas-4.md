@@ -1,13 +1,13 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Texas, part 4"
-description: "1,038 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
+description: "1,037 open jobs at SpaceX, Firefly Aerospace, AST SpaceMobile, Intuitive Machines and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Texas, part 4
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 966 to 1,038 of 1,038 | Part [1](texas.md), [2](texas-2.md), [3](texas-3.md), 4
+[The whole list](../README.md) | Jobs 965 to 1,037 of 1,037 | Part [1](texas.md), [2](texas-2.md), [3](texas-3.md), 4
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|

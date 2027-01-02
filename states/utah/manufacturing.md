@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing and technicians jobs in Utah for people with experience"
-description: "23 open jobs at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory and others, with stated pay and who may apply. Updated every day."
+description: "24 open jobs at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in Utah for people with experience
 
-**23 open jobs, most at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory. Updated Jan 2, 2027.** [All of Utah](../utah.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**24 open jobs, most at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory. Updated Jan 2, 2027.** [All of Utah](../utah.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 
@@ -33,4 +33,5 @@ description: "23 open jobs at Northrop Grumman, Karman Space & Defense, Space Dy
 | **Northrop Grumman** | [Engineer Process - Level 2](https://spacejobs.now/jobs/northrop-grumman/engineer-process-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Clearfield, UT | $89,000–$109,000/yr | US citizens only | Oct 7 |
 | **Northrop Grumman** | [Milling Machine Machinist 2/3](https://spacejobs.now/jobs/northrop-grumman/milling-machine-machinist-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $52,700–$87,900/yr | US citizens only | Sep 30 |
 | **Northrop Grumman** | [Principal Engineer Energetics Manufacturing - Weekend shift](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-energetics-manufacturing-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT |  | US citizens only | Sep 29 |
+| **Northrop Grumman** | [Principal/Sr Principal Engineer Energetics Manufacturing](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-engineer-energetics-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $98,400–$168,000/yr | US citizens only | Sep 28 |
 | **Northrop Grumman** | [Machinist 2 - D Shift](https://spacejobs.now/jobs/northrop-grumman/machinist-2-d-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, UT | $44,400–$74,000/yr | Ask about citizenship | Jul 23 |

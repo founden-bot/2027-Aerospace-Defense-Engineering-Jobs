@@ -1,13 +1,13 @@
 ---
 title: "Mechanical, structures and thermal jobs in California for people with experience"
-description: "349 open jobs at Relativity Space, K2 Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "351 open jobs at Relativity Space, K2 Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in California for people with experience
 
-**349 open jobs, most at Relativity Space, K2 Space, Vast, SpaceX. Updated Jan 2, 2027.** [All of California](../california.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**351 open jobs, most at Relativity Space, K2 Space, Vast, SpaceX. Updated Jan 2, 2027.** [All of California](../california.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
-[The whole list](../../README.md) | Jobs 1 to 309 of 349 | Part 1, [2](mechanical-structures-2.md)
+[The whole list](../../README.md) | Jobs 1 to 309 of 351 | Part 1, [2](mechanical-structures-2.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
@@ -49,6 +49,7 @@ description: "349 open jobs at Relativity Space, K2 Space, Vast, SpaceX and othe
 | **Virgin Galactic** | [Sr. Engineer, Loads](https://spacejobs.now/jobs/virgin-galactic/sr-engineer-loads?utm_source=github&utm_medium=aerospace-engineering-list) | Tustin, CA | $143,031–$218,132/yr | US persons, or an export license | Dec 17 |
 | **Relativity Space** | [Senior Materials & Processes Engineer, Stage](https://spacejobs.now/jobs/relativity-space/senior-materials-processes-engineer-stage?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $124,000–$186,000/yr | US persons, or an export license | Dec 17 |
 | **Redwire** | [Senior Staff Mechanical Engineer - Goleta, CA](https://spacejobs.now/jobs/redwire/senior-staff-mechanical-engineer-goleta-ca?utm_source=github&utm_medium=aerospace-engineering-list) | Goleta, CA | $170,000–$210,000/yr | US persons, or an export license | Dec 17 |
+| **Boeing** | [Structural Analysis Engineer, Associate, Mid-Level, or Senior](https://spacejobs.now/jobs/boeing/structural-analysis-engineer-associate-mid-level-or-senior?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $90,950–$123,050/yr | US citizens only | Dec 17 |
 | **Lockheed Martin** | [Mechanical Engineer Sr (Thermal Analysis III)](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-sr-thermal-analysis-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Sunnyvale, CA and 1 more | $106,600–$198,000/yr | US citizens only | Dec 16 |
 | **Relativity Space** | [Senior Mechanisms Engineer (Vehicle Actuators)](https://spacejobs.now/jobs/relativity-space/senior-mechanisms-engineer-vehicle-actuators?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $132,000–$198,000/yr | US persons, or an export license | Dec 16 |
 | **Relativity Space** | [Senior Vehicle Structures Engineer](https://spacejobs.now/jobs/relativity-space/senior-vehicle-structures-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $132,000–$198,000/yr | US persons, or an export license | Dec 16 |
@@ -143,6 +144,7 @@ description: "349 open jobs at Relativity Space, K2 Space, Vast, SpaceX and othe
 | **Rocket Lab** | [Senior Tool Design Engineer I](https://spacejobs.now/jobs/rocket-lab/senior-tool-design-engineer-i?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $95,200–$154,675/yr | US persons, or an export license | Nov 9 |
 | **Sierra Lobo** | [Sr. Opto-Mechanical Engineer](https://spacejobs.now/jobs/sierra-lobo/sr-opto-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA |  | No citizenship limit stated | Nov 9 |
 | **Bastion Technologies** | [Mechanical Thermal Engineer (BT-26151)](https://spacejobs.now/jobs/bastion-technologies/mechanical-thermal-engineer-bt-26151?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $140,000–$180,000/yr | US persons, green card included | Nov 9 |
+| **Boeing** | [Structural & Payload Design Engineer (Senior or Principal)](https://spacejobs.now/jobs/boeing/structural-payload-design-engineer-senior-or-principal?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $165,750–$224,250/yr | US citizens only | Nov 9 |
 | **Apex** | [Spacecraft Dynamics Engineer](https://spacejobs.now/jobs/apex/spacecraft-dynamics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $136,000–$220,000/yr | US persons, or an export license | Nov 7 |
 | **Umbra** | [Senior Spacecraft Mechanical Engineer - Composites and Structures](https://spacejobs.now/jobs/umbra/senior-spacecraft-mechanical-engineer-composites-and-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Barbara, California | $175,000–$215,000/yr | US persons, or an export license | Nov 7 |
 | **Momentus** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/momentus/senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Jose, CA | $145,000–$175,000/yr | US persons, green card included | Nov 6 |
@@ -318,5 +320,3 @@ description: "349 open jobs at Relativity Space, K2 Space, Vast, SpaceX and othe
 | **Inversion Space** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/inversion-space/senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $137,000–$193,000/yr | US citizens only | May 19 |
 | **Vast** | [Senior Mechanical Engineer, Life Support Systems](https://spacejobs.now/jobs/vast/senior-mechanical-engineer-life-support-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $112,300–$159,460/yr | US persons, or an export license | May 19 |
 | **Space Kinetic** | [Machine Design Engineer](https://spacejobs.now/jobs/space-kinetic/machine-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $100,000–$140,000/yr | US citizens only | May 16 |
-| **Inversion Space** | [Mechanical Engineer II](https://spacejobs.now/jobs/inversion-space/mechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $106,000–$150,000/yr | US citizens only | May 14 |
-| **Vast** | [Senior Mechanical Engineer, Structures](https://spacejobs.now/jobs/vast/senior-mechanical-engineer-structures?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $137,760–$195,552/yr | US persons, or an export license | May 6 |

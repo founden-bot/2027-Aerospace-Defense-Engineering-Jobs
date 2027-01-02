@@ -11,7 +11,7 @@ description: "238 open jobs at Lockheed Martin, Voyager Technologies, Rocket Lab
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [Senior Orion Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-orion-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr |  | Dec 30 |
+| **Lockheed Martin** | [Senior Orion Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-orion-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Dec 30 |
 | **Redwire** | [Contractor - Test Engineering Technician (Will Consider All Senior Levels) - Littleton, CO](https://spacejobs.now/jobs/redwire/contractor-test-engineering-technician-will-consider-all-senior-levels-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $28.00–$40.00/hr | US persons, or an export license | Dec 30 |
 | **Redwire** | [Quality Assurance Engineer (Engineer, Quality Control) - Littleton, CO](https://spacejobs.now/jobs/redwire/quality-assurance-engineer-engineer-quality-control-littleton-co?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $83,000–$115,000/yr | US persons, or an export license | Dec 29 |
 | **Voyager Technologies** | [Supplier Quality Engineer III](https://spacejobs.now/jobs/voyager/supplier-quality-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 3 more | $110,000–$135,000/yr | US persons, or an export license | Dec 24 |

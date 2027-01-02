@@ -1,16 +1,17 @@
 ---
 title: "Manufacturing and technicians jobs for people with experience, part 2"
-description: "1,574 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "1,576 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs for people with experience, part 2
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 311 to 629 of 1,574 | Part [1](manufacturing.md), 2, [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md)
+[The whole list](../README.md) | Jobs 311 to 629 of 1,576 | Part [1](manufacturing.md), 2, [3](manufacturing-3.md), [4](manufacturing-4.md), [5](manufacturing-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Impulse Space** | [Additive Technician](https://spacejobs.now/jobs/impulse-space/additive-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $35–$45/hr | US persons, or an export license | Dec 10 |
 | **SpaceX** | [Process Planner, Solar Cell Factory (Starlink)](https://spacejobs.now/jobs/spacex/process-planner-solar-cell-factory-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 10 |
 | **Northrop Grumman** | [Manager Mechanical Engineering - Level 2](https://spacejobs.now/jobs/northrop-grumman/manager-mechanical-engineering-level-2?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA and 1 more | $146,600–$226,000/yr | US citizens only | Dec 10 |
 | **Northrop Grumman** | [Machinist 3 - 2nd Shift](https://spacejobs.now/jobs/northrop-grumman/machinist-3-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Commerce, CA | $62,900–$104,900/yr | Ask about citizenship | Dec 10 |
@@ -191,6 +192,7 @@ Updated Jan 2, 2027.
 | **Busek** | [Testing Technician (Contract-to-Perm)-PMA](https://spacejobs.now/jobs/busek/testing-technician-contract-to-perm-pma?utm_source=github&utm_medium=aerospace-engineering-list) | United States | $65,000–$80,000/yr | US citizens only | Nov 30 |
 | **Amazon Leo** | [Production Manufacturing Technician (L4), ALG, ALG](https://spacejobs.now/jobs/amazon-leo/production-manufacturing-technician-l4-alg-alg?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $43.99–$57.21/hr | US citizens only | Nov 30 |
 | **Amazon Leo** | [Lead Research & Development Manufacturing Technician (L4), ALG](https://spacejobs.now/jobs/amazon-leo/lead-research-development-manufacturing-technician-l4-alg?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California and 1 more | $43.99–$58.75/hr | US citizens only | Nov 30 |
+| **Firefly Aerospace** | [GSE Welder III](https://spacejobs.now/jobs/firefly-aerospace/gse-welder-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 28 |
 | **Amazon Leo** | [Front Line Manager, 1st shift](https://spacejobs.now/jobs/amazon-leo/front-line-manager-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $104,300–$140,800/yr | US persons, green card included | Nov 28 |
 | **Amazon Leo** | [Senior Industrial Engineer](https://spacejobs.now/jobs/amazon-leo/senior-industrial-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | No citizenship limit stated | Nov 27 |
 | **Cowboy Space** | [Additive Manufacturing Engineer](https://spacejobs.now/jobs/cowboy-space/additive-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $125,000–$170,000/yr | US persons, or an export license | Nov 26 |
@@ -213,7 +215,6 @@ Updated Jan 2, 2027.
 | **Cowboy Space** | [Manufacturing Engineer II/III](https://spacejobs.now/jobs/cowboy-space/manufacturing-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $125,000–$170,000/yr | US persons, or an export license | Nov 24 |
 | **SpaceX** | [Machinist (Starlink Development) 2nd Shift](https://spacejobs.now/jobs/spacex/machinist-starlink-development-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $23.00–$29.00/hr | US persons, or an export license | Nov 24 |
 | **L3Harris** | [Manual Machinist- 2nd Shift](https://spacejobs.now/jobs/l3harris/manual-machinist-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Carlstadt, NJ | $18.50–$59.13/hr | US citizens only | Nov 24 |
-| **Firefly Aerospace** | [GSE Welder III](https://spacejobs.now/jobs/firefly-aerospace/gse-welder-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 24 |
 | **Busek** | [Cathode Technician](https://spacejobs.now/jobs/busek/cathode-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Natick, MA | $70,000–$80,000/yr | US citizens only | Nov 24 |
 | **Karman Space & Defense** | [CNC Operator](https://spacejobs.now/jobs/karman-space-defense/cnc-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Wilsonville, Oregon |  | US persons, green card included | Nov 23 |
 | **SpaceX** | [Starlink Production Associate](https://spacejobs.now/jobs/spacex/starlink-production-associate?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 23 |
@@ -329,4 +330,3 @@ Updated Jan 2, 2027.
 | **SpaceX** | [Paint Technician (Falcon)](https://spacejobs.now/jobs/spacex/paint-technician-falcon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $22.00–$24.50/hr | US persons, or an export license | Nov 13 |
 | **Voyager Technologies** | [Energetics Operator II - 1st shift](https://spacejobs.now/jobs/voyager/energetics-operator-ii-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $24.00/hr | US persons, or an export license | Nov 13 |
 | **Relativity Space** | [Staff Materials & Processes Engineer](https://spacejobs.now/jobs/relativity-space/staff-materials-processes-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $150,000–$226,000/yr | US persons, or an export license | Nov 13 |
-| **Rocket Lab** | [Senior Metrology Technician](https://spacejobs.now/jobs/rocket-lab/senior-metrology-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Middle River, MD | $33–$40/hr | US persons, or an export license | Nov 13 |

@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Washington, part 2"
-description: "812 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
+description: "813 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Washington, part 2
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 281 to 575 of 812 | Part [1](washington.md), 2, [3](washington-3.md)
+[The whole list](../README.md) | Jobs 281 to 575 of 813 | Part [1](washington.md), 2, [3](washington-3.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Sr. Software Engineer, High Performance Computing (Starlink)](https://spacejobs.now/jobs/spacex/sr-software-engineer-high-performance-computing-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA and 1 more | $165,000–$280,000/yr | US persons, or an export license | Nov 26 |
 | **SpaceX** | [Software Engineer, Starlink Network](https://spacejobs.now/jobs/spacex/software-engineer-starlink-network?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA and 1 more | $125,000–$175,000/yr | US persons, or an export license | Nov 26 |
 | **SpaceX** | [Software Engineer, C++ (Starlink)](https://spacejobs.now/jobs/spacex/software-engineer-c-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA and 1 more | $125,000–$175,000/yr | US persons, or an export license | Nov 26 |
 | **SpaceX** | [Network Software Integration Engineer (Starlink)](https://spacejobs.now/jobs/spacex/network-software-integration-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $125,000–$150,000/yr | US persons, or an export license | Nov 26 |
@@ -305,4 +306,3 @@ Updated Jan 2, 2027.
 | **Amazon Leo** | [Aerospace Manufacturing Engineer](https://spacejobs.now/jobs/amazon-leo/aerospace-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $117,300–$160,000/yr | US persons, green card included | Sep 21 |
 | **Rocketdyne** | [Senior Engineer - Electric Thruster Engineering](https://spacejobs.now/jobs/rocketdyne/senior-engineer-electric-thruster-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $120,000–$160,000/yr | US citizens only | Sep 18 |
 | **Amazon Leo** | [Software Development Engineer, Leo VirtSat Platform](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-leo-virtsat-platform?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Sep 18 |
-| **Amazon Leo** | [Software Development Engineer, Leo Flight Software Team](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-leo-flight-software-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Sep 18 |

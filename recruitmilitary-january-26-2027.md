@@ -11,7 +11,7 @@ description: "Boeing and Leidos roles, qualifications and questions for veterans
 
 SpaceJobs.Now checked the roster on December 30, 2026. This independent shortlist covers openings at participating employers. Ask which ones the representatives handle. Each job has its own citizenship and clearance rules.
 
-## Openings checked January 1, 2027
+## Openings checked January 2, 2027
 
 These roles require U.S. citizenship. SCI means sensitive compartmented information. Check the full posting for every requirement and confirm the role is still accepting applications.
 

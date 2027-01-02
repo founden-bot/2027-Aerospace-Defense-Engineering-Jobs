@@ -1,16 +1,19 @@
 ---
 title: "Manufacturing and technicians jobs for people with experience, part 5"
-description: "1,574 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "1,576 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs for people with experience, part 5
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 1,263 to 1,574 of 1,574 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), 5
+[The whole list](../README.md) | Jobs 1,262 to 1,576 of 1,576 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Manufacturing Engineer](https://spacejobs.now/jobs/amazon-leo/manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $96,600–$184,000/yr | US persons, green card included | Aug 25 |
+| **Amazon Leo** | [Controls Technician](https://spacejobs.now/jobs/amazon-leo/controls-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Kirkland, Washington | $39.47–$69.09/hr | US persons, green card included | Aug 25 |
+| **Relativity Space** | [Integration Technician II, Subassemblies, Second Shift](https://spacejobs.now/jobs/relativity-space/integration-technician-ii-subassemblies-second-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $28.27–$42.40/hr | US persons, or an export license | Aug 24 |
 | **Apex** | [Spacecraft Mechanisms Build Engineer](https://spacejobs.now/jobs/apex/spacecraft-mechanisms-build-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $120,000–$190,000/yr | US persons, or an export license | Aug 24 |
 | **Vast** | [CNC Machinist](https://spacejobs.now/jobs/vast/cnc-machinist?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $34.61–$49.13/hr | US persons, or an export license | Aug 24 |
 | **Terran Orbital** | [AIT Technician – Vehicle Integration (Weekday Shift)](https://spacejobs.now/jobs/terran-orbital/ait-technician-vehicle-integration-weekday-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine, CA | $28–$37/hr | US persons, green card included | Aug 24 |

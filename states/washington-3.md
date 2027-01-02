@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Washington, part 3"
-description: "812 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
+description: "813 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Washington, part 3
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 576 to 812 of 812 | Part [1](washington.md), [2](washington-2.md), 3
+[The whole list](../README.md) | Jobs 576 to 813 of 813 | Part [1](washington.md), [2](washington-2.md), 3
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Software Development Engineer, Leo Flight Software Team](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-leo-flight-software-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Sep 18 |
 | **Amazon Leo** | [Senior Software Engineer , VirtSat Team](https://spacejobs.now/jobs/amazon-leo/senior-software-engineer-virtsat-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Sep 18 |
 | **K2 Space** | [Senior MMIC Design Engineer](https://spacejobs.now/jobs/k2-space/senior-mmic-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $170,000–$250,000/yr | US persons, or an export license | Sep 17 |
 | **Amazon Leo** | [Systems Development Engineer, Amazon Leo OISL](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer-amazon-leo-oisl?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $129,200–$174,800/yr | US persons, green card included | Sep 16 |

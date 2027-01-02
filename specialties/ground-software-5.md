@@ -1,16 +1,30 @@
 ---
 title: "Software, data and IT jobs for people with experience, part 5"
-description: "1,303 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "1,316 open jobs at SpaceX, Amazon Leo, Lockheed Martin, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs for people with experience, part 5
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 1,217 to 1,303 of 1,303 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), [4](ground-software-4.md), 5
+[The whole list](../README.md) | Jobs 1,216 to 1,316 of 1,316 | Part [1](ground-software.md), [2](ground-software-2.md), [3](ground-software-3.md), [4](ground-software-4.md), 5
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **SpaceX** | [Software Engineer, Components Test (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-components-test-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US persons, or an export license | Jul 9 |
+| **SpaceX** | [Software Engineer, Components (Starshield)](https://spacejobs.now/jobs/spacex/software-engineer-components-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US persons, or an export license | Jul 9 |
+| **True Anomaly** | [Staff Platform Engineer, Infrastructure](https://spacejobs.now/jobs/true-anomaly/staff-platform-engineer-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 1 more | $205,000–$295,000/yr | US citizens only | Jul 8 |
+| **Xona Space Systems** | [Software Engineer - Build & Release](https://spacejobs.now/jobs/xona-space/software-engineer-build-release?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $132,000–$178,000/yr | US persons, green card included | Jul 8 |
+| **True Anomaly** | [Senior Platform Engineer, Infrastructure](https://spacejobs.now/jobs/true-anomaly/senior-platform-engineer-infrastructure?utm_source=github&utm_medium=aerospace-engineering-list) | Denver, CO and 2 more | $175,000–$250,000/yr | US citizens only | Jul 8 |
+| **SpaceX** | [Software Engineer, High Performance Computing](https://spacejobs.now/jobs/spacex/software-engineer-high-performance-computing?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US citizens only | Jul 6 |
+| **TRL11** | [Head of IT and Cybersecurity](https://spacejobs.now/jobs/trl11/head-of-it-and-cybersecurity?utm_source=github&utm_medium=aerospace-engineering-list) | Irvine |  | Ask about citizenship | Jul 3 |
+| **AST SpaceMobile** | [Ground Software Engineer (Senior)](https://spacejobs.now/jobs/ast-spacemobile/ground-software-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Lanham, Maryland |  | No citizenship limit stated | Jul 2 |
+| **K2 Space** | [Senior Ground Software Engineer](https://spacejobs.now/jobs/k2-space/senior-ground-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA and 1 more | $150,000–$200,000/yr | US persons, or an export license | Jul 1 |
+| **Amazon Leo** | [Systems Development Engineer](https://spacejobs.now/jobs/amazon-leo/systems-development-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, Virginia | $129,200–$174,800/yr | US persons, green card included | Jun 30 |
+| **SpaceX** | [Lead Software Engineer, Application Software (Manufacturing)](https://spacejobs.now/jobs/spacex/lead-software-engineer-application-software-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Jun 29 |
+| **SpaceX** | [Sr. Application Software Engineer](https://spacejobs.now/jobs/spacex/sr-application-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX and 1 more |  | US persons, or an export license | Jun 26 |
+| **SpaceX** | [Full Stack Software Engineer (Starshield)](https://spacejobs.now/jobs/spacex/full-stack-software-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $125,000–$150,000/yr | US citizens only | Jun 26 |
+| **SpaceX** | [Sr. Site Reliability Engineer (Application Software)](https://spacejobs.now/jobs/spacex/sr-site-reliability-engineer-application-software?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $165,000–$230,000/yr | US persons, or an export license | Jun 26 |
 | **Relativity Space** | [Infrastructure Engineer II](https://spacejobs.now/jobs/relativity-space/infrastructure-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $104,000–$156,000/yr | US persons, or an export license | Jun 26 |
 | **SpaceX** | [Sr. Network Engineer (Starshield)](https://spacejobs.now/jobs/spacex/sr-network-engineer-starshield?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA and 1 more | $165,000–$265,000/yr | US citizens only | Jun 26 |
 | **Umbra** | [Senior Software Engineer (Remote Sensing)](https://spacejobs.now/jobs/umbra/senior-software-engineer-remote-sensing?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $155,000–$185,000/yr | US persons, or an export license | Jun 25 |

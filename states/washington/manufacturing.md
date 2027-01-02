@@ -11,7 +11,7 @@ description: "144 open jobs at SpaceX, Amazon Leo, Cowboy Space, Karman Space & 
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Hubble Network** | [PCBA Process Engineer](https://spacejobs.now/jobs/hubble-network/pcba-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $113,000–$190,000/yr |  | Dec 31 |
+| **Hubble Network** | [PCBA Process Engineer](https://spacejobs.now/jobs/hubble-network/pcba-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $113,000–$190,000/yr | US persons, green card included | Dec 31 |
 | **SpaceX** | [Manufacturing Specialist, Components Test](https://spacejobs.now/jobs/spacex/manufacturing-specialist-components-test?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $37.00–$44.00/hr | US persons, or an export license | Dec 30 |
 | **SpaceX** | [Maintenance Technician - Level 4/5](https://spacejobs.now/jobs/spacex/maintenance-technician-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA and 2 more |  | US persons, or an export license | Dec 30 |
 | **SpaceX** | [Machine Maintenance Technician](https://spacejobs.now/jobs/spacex/machine-maintenance-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA and 1 more | $31.00–$37.00/hr | US persons, or an export license | Dec 30 |

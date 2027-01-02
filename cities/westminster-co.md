@@ -1,17 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Westminster, CO"
-description: "80 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering & Software and others, with stated pay and who may apply. Updated every day."
+description: "78 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering & Software and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Westminster, CO
 
-**80 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Jan 2, 2027.** [All of Colorado](../states/colorado.md).
+**78 open jobs, most at CesiumAstro, BAE Systems, Red Canyon Engineering & Software. Updated Jan 2, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr |  | Dec 31 |
+| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr | US citizens only | Dec 31 |
 | **CesiumAstro** | [Staff Wire Harness Engineer](https://spacejobs.now/jobs/cesiumastro/staff-wire-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $158,000–$189,000/yr | US persons, or an export license | Dec 30 |
 | **BAE Systems** | [Project Engineer II – Electrical Harness](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-electrical-harness?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Dec 23 |
 | **BAE Systems** | [Project Engineer II - Electrical](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-electrical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Dec 23 |
@@ -53,8 +53,6 @@ description: "80 open jobs at CesiumAstro, BAE Systems, Red Canyon Engineering &
 | **BAE Systems** | [Principal Senior Engineer - FPGA Design - $30K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/principal-senior-engineer-fpga-design-30k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer Senior – Quality Program](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-quality-program?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Senior Principal FPGA Verification Engineer - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-fpga-verification-engineer-30k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
-| **BAE Systems** | [Engineer Sr Principal - EMI/EMC - $40,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-sr-principal-emi-emc-40-000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
-| **BAE Systems** | [Engineer Senior - EMI/EMC - $10,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-emi-emc-10-000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr | US citizens only | Oct 30 |
 | **CesiumAstro** | [Staff Quality Engineer](https://spacejobs.now/jobs/cesiumastro/staff-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO and 1 more |  | US persons, or an export license | Oct 19 |
 | **CesiumAstro** | [Staff Power Electronics Engineer](https://spacejobs.now/jobs/cesiumastro/staff-power-electronics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $158,000–$189,000/yr | US persons, or an export license | Oct 19 |
 | **CesiumAstro** | [Senior Power Electronics Engineer](https://spacejobs.now/jobs/cesiumastro/senior-power-electronics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO and 1 more | $133,000–$168,000/yr | US persons, or an export license | Oct 19 |

@@ -1,16 +1,21 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Albuquerque, NM"
-description: "18 open jobs at Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory, Redwire and others, with stated pay and who may apply. Updated every day."
+description: "23 open jobs at Boeing, Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Albuquerque, NM
 
-**18 open jobs, most at Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory, Redwire. Updated Jan 2, 2027.** [All of New Mexico](../states/new-mexico.md).
+**23 open jobs, most at Boeing, Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory. Updated Jan 2, 2027.** [All of New Mexico](../states/new-mexico.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Boeing** | [Software Systems Engineer (Experienced or Senior)](https://spacejobs.now/jobs/boeing/software-systems-engineer-experienced-or-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $118,150–$171,350/yr | US citizens only | Dec 17 |
+| **Boeing** | [Software Test & Verification Engineer (Experienced or Senior)](https://spacejobs.now/jobs/boeing/software-test-verification-engineer-experienced-or-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $104,550–$151,800/yr | US citizens only | Dec 15 |
+| **Boeing** | [Software Engineer (Experienced or Senior)](https://spacejobs.now/jobs/boeing/software-engineer-experienced-or-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $126,650–$182,850/yr | US citizens only | Dec 15 |
+| **Boeing** | [Senior Software Engineer – Mission Systems Embedded Software Lead](https://spacejobs.now/jobs/boeing/senior-software-engineer-mission-systems-embedded-software-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $198,050–$286,350/yr | US citizens only | Dec 15 |
+| **Boeing** | [ASIC/FPGA Design and Verification Engineer - (Lead, Senior, or Principal)](https://spacejobs.now/jobs/boeing/asic-fpga-design-and-verification-engineer-lead-senior-or-principal?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $136,850–$185,150/yr | US citizens only | Dec 14 |
 | **Space Dynamics Laboratory** | [Mission Engineer - Spectrum Management & RF Coordination](https://spacejobs.now/jobs/space-dynamics-laboratory/mission-engineer-spectrum-management-rf-coordination?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 3 more | $123,000–$200,000/yr | US citizens only | Dec 12 |
 | **National Radio Astronomy Observatory** | [Systems Engineer II-III](https://spacejobs.now/jobs/national-radio-astronomy-observatory/systems-engineer-ii-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM and 3 more | $87,000–$121,000/yr | No visa sponsorship | Dec 11 |
 | **Boeing** | [Senior Software Engineer – Ground Segment Software Lead](https://spacejobs.now/jobs/boeing/senior-software-engineer-ground-segment-software-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Albuquerque, NM | $198,050–$286,350/yr | US citizens only | Nov 25 |

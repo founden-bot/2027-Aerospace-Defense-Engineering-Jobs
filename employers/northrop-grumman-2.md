@@ -1,17 +1,16 @@
 ---
 title: "Northrop Grumman: open jobs for engineers and technicians with experience, part 2"
-description: "400 open jobs at Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "401 open jobs at Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Northrop Grumman: open jobs for engineers and technicians with experience, part 2
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 292 to 400 of 400 | Part [1](northrop-grumman.md), 2
+[The whole list](../README.md) | Jobs 293 to 401 of 401 | Part [1](northrop-grumman.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Northrop Grumman** | [Mechanical Engineer - Additive Tank Product Design & Development Technical Lead - Level 5](https://spacejobs.now/jobs/northrop-grumman/mechanical-engineer-additive-tank-product-design-development-technical-lead-level-5?utm_source=github&utm_medium=aerospace-engineering-list) | Commerce, CA | $161,000–$241,400/yr | US citizens only | Oct 29 |
 | **Northrop Grumman** | [Flight Inspector Level 2 /3](https://spacejobs.now/jobs/northrop-grumman/flight-inspector-level-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Oxnard, CA | $61,100–$101,800/yr | US citizens only | Oct 29 |
 | **Northrop Grumman** | [Engineer Electrical - Level 3 or 4 - Space AHT](https://spacejobs.now/jobs/northrop-grumman/engineer-electrical-level-3-or-4-space-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $108,800–$163,200/yr | US citizens only | Oct 29 |
 | **Northrop Grumman** | [Sr. Principal Research Scientist - 4](https://spacejobs.now/jobs/northrop-grumman/sr-principal-research-scientist-4?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $122,800–$184,200/yr | US citizens only | Oct 28 |
@@ -108,6 +107,7 @@ Updated Jan 2, 2027.
 | **Northrop Grumman** | [Principal Engineer Energetics Manufacturing - Weekend shift](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-energetics-manufacturing-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT |  | US citizens only | Sep 29 |
 | **Northrop Grumman** | [Milling Machinist 4 - (2nd Shift)](https://spacejobs.now/jobs/northrop-grumman/milling-machinist-4-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $86,300–$143,800/yr | Ask about citizenship | Sep 29 |
 | **Northrop Grumman** | [Milling Machine Machinist 4 - (2nd Shift)](https://spacejobs.now/jobs/northrop-grumman/milling-machine-machinist-4-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, CA | $86,300–$143,800/yr | Ask about citizenship | Sep 29 |
+| **Northrop Grumman** | [Principal/Sr Principal Engineer Energetics Manufacturing](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-engineer-energetics-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $98,400–$168,000/yr | US citizens only | Sep 28 |
 | **Northrop Grumman** | [Mechanical Antenna Engineer - Level 3/4 - Dulles](https://spacejobs.now/jobs/northrop-grumman/mechanical-antenna-engineer-level-3-4-dulles?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA | $114,000–$171,000/yr | US citizens only | Sep 28 |
 | **Northrop Grumman** | [Manager Structural Engineering 2](https://spacejobs.now/jobs/northrop-grumman/manager-structural-engineering-2?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $161,100–$241,700/yr | US citizens only | Sep 24 |
 | **Northrop Grumman** | [Tool Engineer 2/3](https://spacejobs.now/jobs/northrop-grumman/tool-engineer-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Clearfield, UT | $79,300–$118,900/yr | Ask about citizenship | Sep 22 |

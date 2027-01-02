@@ -1,16 +1,23 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Florida, part 2"
-description: "402 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher and others, with stated pay and who may apply. Updated every day."
+description: "408 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Florida, part 2
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 309 to 402 of 402 | Part [1](florida.md), 2
+[The whole list](../README.md) | Jobs 308 to 408 of 408 | Part [1](florida.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Star Catcher** | [Senior Electrical Engineer - FPGA Firmware](https://spacejobs.now/jobs/star-catcher/senior-electrical-engineer-fpga-firmware?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
+| **Star Catcher** | [Electrical Engineer - FPGA Firmware](https://spacejobs.now/jobs/star-catcher/electrical-engineer-fpga-firmware?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
+| **Star Catcher** | [Software Engineer](https://spacejobs.now/jobs/star-catcher/software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
+| **Star Catcher** | [Senior Electrical Engineer - RF & Communications Systems](https://spacejobs.now/jobs/star-catcher/senior-electrical-engineer-rf-communications-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
+| **Star Catcher** | [Electrical Technician](https://spacejobs.now/jobs/star-catcher/electrical-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Oct 8 |
+| **ASRC Federal** | [ORION Thermal Protection System (TPS) Technician, Senior](https://spacejobs.now/jobs/asrc-federal/orion-thermal-protection-system-tps-technician-senior?utm_source=github&utm_medium=aerospace-engineering-list) | FL |  | US citizens only | Oct 8 |
+| **CACI** | [Systems Integration Test Engineer (2nd/3rd Shift)](https://spacejobs.now/jobs/caci/systems-integration-test-engineer-2nd-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Orlando, FL | $71,500–$150,200/yr | No citizenship limit stated | Oct 8 |
 | **SpaceX** | [Thermal Hardware Specialist, Kiln - Level 4/5](https://spacejobs.now/jobs/spacex/thermal-hardware-specialist-kiln-level-4-5?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Oct 7 |
 | **Star Catcher** | [IT Support Technician](https://spacejobs.now/jobs/star-catcher/it-support-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, green card included | Oct 7 |
 | **Lockheed Martin** | [Test Missile Integrator](https://spacejobs.now/jobs/lockheed-martin/test-missile-integrator?utm_source=github&utm_medium=aerospace-engineering-list) | Titusville, FL and 1 more | $79,300–$147,300/yr | US citizens only | Oct 7 |

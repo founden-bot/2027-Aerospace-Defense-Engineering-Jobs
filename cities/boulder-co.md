@@ -11,8 +11,8 @@ description: "126 open jobs at BAE Systems, SciTec, Lockheed Martin, Impulse Spa
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **ASRC Federal** | [Operations Products Coordinator](https://spacejobs.now/jobs/asrc-federal/operations-products-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO |  |  | Dec 31 |
-| **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $110,000–$157,000/yr |  | Dec 30 |
+| **ASRC Federal** | [Operations Products Coordinator](https://spacejobs.now/jobs/asrc-federal/operations-products-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO |  | US citizens only | Dec 31 |
+| **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $110,000–$157,000/yr | US citizens only | Dec 30 |
 | **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $164,000–$200,000/yr | US citizens only | Dec 29 |
 | **BAE Systems** | [Senior Principal Engineer – Fault Management Lead - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-fault-management-lead-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $130,355–$221,603/yr | US citizens only | Dec 28 |
 | **SciTec** | [Staff Integration & Test Engineer](https://spacejobs.now/jobs/scitec/staff-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $102,000–$124,000/yr | US citizens only | Dec 28 |

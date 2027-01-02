@@ -1,24 +1,25 @@
 ---
 title: "Launch and mission operations jobs in Colorado for people with experience"
-description: "43 open jobs at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "44 open jobs at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Launch and mission operations jobs in Colorado for people with experience
 
-**43 open jobs, most at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin. Updated Jan 2, 2027.** [All of Colorado](../colorado.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**44 open jobs, most at Northrop Grumman, BAE Systems, L3Harris, Lockheed Martin. Updated Jan 2, 2027.** [All of Colorado](../colorado.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **ASRC Federal** | [Operations Products Coordinator](https://spacejobs.now/jobs/asrc-federal/operations-products-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO |  |  | Dec 31 |
+| **ASRC Federal** | [Operations Products Coordinator](https://spacejobs.now/jobs/asrc-federal/operations-products-coordinator?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO |  | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Real Time Operations Analyst](https://spacejobs.now/jobs/booz-allen/real-time-operations-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |
-| **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $110,000–$157,000/yr |  | Dec 30 |
+| **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $110,000–$157,000/yr | US citizens only | Dec 30 |
 | **Blue Canyon Technologies** | [Sr. Mission Operations Engineer](https://spacejobs.now/jobs/blue-canyon-technologies/sr-mission-operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Lafayette, CO | $108,000–$160,000/yr | US citizens only | Dec 24 |
 | **Katalyst Space Technologies** | [Mission Operations Manager](https://spacejobs.now/jobs/katalyst-space/mission-operations-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, Colorado | $155,000–$220,000/yr | Ask about citizenship | Dec 21 |
 | **Rocket Lab** | [Mission Manager- TS/SCI Clearance](https://spacejobs.now/jobs/rocket-lab/mission-manager-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $107,200–$196,275/yr | US citizens only | Dec 21 |
 | **Lockheed Martin** | [Orion Mission & Execution Director](https://spacejobs.now/jobs/lockheed-martin/orion-mission-execution-director?utm_source=github&utm_medium=aerospace-engineering-list) | Highlands Ranch, CO | $180,000–$325,000/yr | No citizenship limit stated | Dec 15 |
 | **L3Harris** | [Specialist, Systems Engineering (Wideband Global SATCOM Planner)](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering-wideband-global-satcom-planner?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Dec 15 |
+| **Boeing** | [Ground MILSATCOM Systems Engineer Trainer – (Associate or Mid-Level)](https://spacejobs.now/jobs/boeing/ground-milsatcom-systems-engineer-trainer-associate-or-mid-level?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $91,800–$124,200/yr | US citizens only | Dec 14 |
 | **Tomorrow.io** | [Systems Engineer - Satellite Mission Operations](https://spacejobs.now/jobs/tomorrow-io/systems-engineer-satellite-mission-operations?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $120,000–$140,000/yr | US persons, or an export license | Dec 11 |
 | **Qwaltec** | [Satellite Systems Operator](https://spacejobs.now/jobs/qwaltec/satellite-systems-operator?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO |  | US citizens only | Dec 11 |
 | **Northrop Grumman** | [Spacecraft Operations Technician 2/3 TS/SCI & Poly](https://spacejobs.now/jobs/northrop-grumman/spacecraft-operations-technician-2-3-ts-sci-poly?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $55,500–$92,500/yr | US citizens only | Dec 11 |
@@ -33,7 +34,7 @@ description: "43 open jobs at Northrop Grumman, BAE Systems, L3Harris, Lockheed 
 | **Lockheed Martin** | [Satellite Mission Engr - E2](https://spacejobs.now/jobs/lockheed-martin/satellite-mission-engr-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $79,300–$147,300/yr | US citizens only | Nov 27 |
 | **CesiumAstro** | [Senior Flight Director](https://spacejobs.now/jobs/cesiumastro/senior-flight-director?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $133,000–$160,000/yr | US persons, or an export license | Nov 25 |
 | **True Anomaly** | [Operations Engineer](https://spacejobs.now/jobs/true-anomaly/operations-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $70,000–$100,000/yr | US citizens only | Nov 24 |
-| **Boeing** | [Systems Engineer - Operations and Systems Analysis (Associate and Expert)](https://spacejobs.now/jobs/boeing/systems-engineer-operations-and-systems-analysis-associate-and-expert?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever SFB, CO | $91,800–$124,200/yr |  | Nov 23 |
+| **Boeing** | [Systems Engineer - Operations and Systems Analysis (Associate and Expert)](https://spacejobs.now/jobs/boeing/systems-engineer-operations-and-systems-analysis-associate-and-expert?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever SFB, CO | $91,800–$124,200/yr | US citizens only | Nov 23 |
 | **Millennium Space Systems** | [Ground Systems Engineer (Lead/Senior)](https://spacejobs.now/jobs/millennium-space-systems/ground-systems-engineer-lead-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $111,000–$165,000/yr | US citizens only | Nov 22 |
 | **Booz Allen Hamilton** | [Orbital Warfare Expert](https://spacejobs.now/jobs/booz-allen/orbital-warfare-expert?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $86,800–$198,000/yr | US citizens only | Nov 6 |
 | **Northrop Grumman** | [Sr. Principal Operations Support Engineer – Level 4](https://spacejobs.now/jobs/northrop-grumman/sr-principal-operations-support-engineer-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $142,200–$213,400/yr | US citizens only | Oct 31 |

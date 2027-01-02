@@ -1,11 +1,11 @@
 ---
 title: "Quality and mission assurance jobs in Florida for people with experience"
-description: "53 open jobs at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
+description: "54 open jobs at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Quality and mission assurance jobs in Florida for people with experience
 
-**53 open jobs, most at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**54 open jobs, most at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 
@@ -24,6 +24,7 @@ description: "53 open jobs at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMo
 | **L3Harris** | [Lead, Quality Engineering (Subcontract Supplier Quality Engineer)](https://spacejobs.now/jobs/l3harris/lead-quality-engineering-subcontract-supplier-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 11 |
 | **Lockheed Martin** | [Program Quality Engineer](https://spacejobs.now/jobs/lockheed-martin/program-quality-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $70,500–$130,900/yr | US citizens only | Dec 10 |
 | **ASRC Federal** | [ORION Quality Configuration Analyst, Associate](https://spacejobs.now/jobs/asrc-federal/orion-quality-configuration-analyst-associate?utm_source=github&utm_medium=aerospace-engineering-list) | FL |  | US citizens only | Dec 8 |
+| **Boeing** | [X-37B Product Review, Liaison Engineer - Associate or Mid-Career – 2nd Shift](https://spacejobs.now/jobs/boeing/x-37b-product-review-liaison-engineer-associate-or-mid-career-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $85,000–$115,000/yr | US citizens only | Dec 8 |
 | **ASRC Federal** | [ORION Quality Engineer Senior, OWW Friday - Monday](https://spacejobs.now/jobs/asrc-federal/orion-quality-engineer-senior-oww-friday-monday?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | US citizens only | Dec 7 |
 | **ASRC Federal** | [ORION Quality Engineer Senior, 3rd shift](https://spacejobs.now/jobs/asrc-federal/orion-quality-engineer-senior-3rd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | US citizens only | Dec 7 |
 | **ASRC Federal** | [ORION Quality Engineer Senior, 2nd shift](https://spacejobs.now/jobs/asrc-federal/orion-quality-engineer-senior-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | US citizens only | Dec 7 |

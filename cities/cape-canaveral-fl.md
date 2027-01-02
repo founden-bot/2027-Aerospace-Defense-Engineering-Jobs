@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Cape Canaveral, FL"
-description: "153 open jobs at SpaceX, Lockheed Martin, Relativity Space, Sidus Space and others, with stated pay and who may apply. Updated every day."
+description: "152 open jobs at SpaceX, Lockheed Martin, Relativity Space, Sidus Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Cape Canaveral, FL
 
-**153 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Sidus Space. Updated Jan 2, 2027.** [All of Florida](../states/florida.md).
+**152 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Sidus Space. Updated Jan 2, 2027.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 
@@ -55,7 +55,6 @@ description: "153 open jobs at SpaceX, Lockheed Martin, Relativity Space, Sidus 
 | **SpaceX** | [Foreman, Welding (Starship) - Multiple Shifts](https://spacejobs.now/jobs/spacex/foreman-welding-starship-multiple-shifts?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 8 |
 | **Relativity Space** | [Senior Mobile Lift Technician](https://spacejobs.now/jobs/relativity-space/senior-mobile-lift-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, Florida | $34.40–$51.60/hr | US persons, or an export license | Dec 8 |
 | **Lockheed Martin** | [Systems Engineering Associate Manager](https://spacejobs.now/jobs/lockheed-martin/systems-engineering-associate-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $104,900–$194,700/yr | US citizens only | Dec 8 |
-| **L3Harris** | [Senior Associate, Software Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | Ask about citizenship | Dec 8 |
 | **SpaceX** | [Data & Control Systems Technician (Starship Launch Hardware)](https://spacejobs.now/jobs/spacex/data-control-systems-technician-starship-launch-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 7 |
 | **SpaceX** | [Hazardous Waste Specialist](https://spacejobs.now/jobs/spacex/hazardous-waste-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 5 |
 | **SpaceX** | [Telecommunications Technician (Night Shift)](https://spacejobs.now/jobs/spacex/telecommunications-technician-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 3 |

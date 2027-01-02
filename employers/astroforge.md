@@ -11,7 +11,7 @@ description: "12 open jobs at AstroForge and others, with stated pay and who may
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **AstroForge** | [Spacecraft Operations Lead](https://spacejobs.now/jobs/astroforge/spacecraft-operations-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Seal Beach | $150,000–$167,000/yr |  | Dec 30 |
+| **AstroForge** | [Spacecraft Operations Lead](https://spacejobs.now/jobs/astroforge/spacecraft-operations-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Seal Beach | $150,000–$167,000/yr | US persons, green card included | Dec 30 |
 | **AstroForge** | [Data Engineer](https://spacejobs.now/jobs/astroforge/data-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $155,000–$175,000/yr | US persons, or an export license | Nov 17 |
 | **AstroForge** | [Data Scientist](https://spacejobs.now/jobs/astroforge/data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco, CA | $145,000–$171,000/yr | US persons, or an export license | Nov 17 |
 | **AstroForge** | [GNC Engineer](https://spacejobs.now/jobs/astroforge/gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seal Beach | $130,000–$145,000/yr | US persons, or an export license | Nov 12 |

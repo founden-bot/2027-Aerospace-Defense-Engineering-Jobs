@@ -11,7 +11,7 @@ description: "46 open jobs at Lockheed Martin, Booz Allen Hamilton, True Anomaly
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr |  | Dec 31 |
+| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Remote Sensing Software Engineer, Mid](https://spacejobs.now/jobs/booz-allen/remote-sensing-software-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $69,400–$158,000/yr | US citizens only | Dec 31 |
 | **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [GEOINT Collection Manager, Mid](https://spacejobs.now/jobs/booz-allen/geoint-collection-manager-mid?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, CO | $61,900–$141,000/yr | US citizens only | Dec 30 |

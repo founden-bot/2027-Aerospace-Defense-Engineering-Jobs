@@ -11,7 +11,7 @@ description: "44 open jobs at SciTec and others, with stated pay and who may app
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $110,000–$157,000/yr |  | Dec 30 |
+| **SciTec** | [OPIR Space Crew Instructor](https://spacejobs.now/jobs/scitec/opir-space-crew-instructor?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $110,000–$157,000/yr | US citizens only | Dec 30 |
 | **SciTec** | [Chief Platform Engineer](https://spacejobs.now/jobs/scitec/chief-platform-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $164,000–$200,000/yr | US citizens only | Dec 29 |
 | **SciTec** | [Staff Integration & Test Engineer](https://spacejobs.now/jobs/scitec/staff-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $102,000–$124,000/yr | US citizens only | Dec 28 |
 | **SciTec** | [Associate / Staff Mission Data Analyst (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-mission-data-analyst-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, Colorado and 1 more | $88,000–$127,000/yr | US citizens only | Dec 22 |

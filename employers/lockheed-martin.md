@@ -11,7 +11,7 @@ description: "580 open jobs at Lockheed Martin and others, with stated pay and w
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [Senior Orion Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-orion-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr |  | Dec 30 |
+| **Lockheed Martin** | [Senior Orion Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-orion-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Dec 30 |
 | **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 8 more | $70,500–$163,700/yr | US citizens only | Dec 30 |
 | **Lockheed Martin** | [Systems Integration/Test Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/systems-integration-test-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 4 more | $70,500–$147,300/yr | US citizens only | Dec 23 |
 | **Lockheed Martin** | [Senior Battery Engineer III](https://spacejobs.now/jobs/lockheed-martin/senior-battery-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | King of Prussia, PA | $95,900–$178,100/yr | US citizens only | Dec 23 |

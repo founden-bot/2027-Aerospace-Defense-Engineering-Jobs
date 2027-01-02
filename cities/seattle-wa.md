@@ -11,7 +11,7 @@ description: "80 open jobs at Karman Space & Defense, K2 Space, Zeno Power, Hubb
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Hubble Network** | [PCBA Process Engineer](https://spacejobs.now/jobs/hubble-network/pcba-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $113,000–$190,000/yr |  | Dec 31 |
+| **Hubble Network** | [PCBA Process Engineer](https://spacejobs.now/jobs/hubble-network/pcba-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $113,000–$190,000/yr | US persons, green card included | Dec 31 |
 | **K2 Space** | [Senior Serdes Characterization & Post-Silicon Validation Engineer](https://spacejobs.now/jobs/k2-space/senior-serdes-characterization-post-silicon-validation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $170,000–$250,000/yr | US persons, or an export license | Dec 24 |
 | **K2 Space** | [Senior RF/mmWave Post-Silicon Validation Engineer](https://spacejobs.now/jobs/k2-space/senior-rf-mmwave-post-silicon-validation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $170,000–$250,000/yr | US persons, or an export license | Dec 24 |
 | **K2 Space** | [Senior Post-Silicon Validation Engineer](https://spacejobs.now/jobs/k2-space/senior-post-silicon-validation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, WA | $170,000–$250,000/yr | US persons, or an export license | Dec 24 |

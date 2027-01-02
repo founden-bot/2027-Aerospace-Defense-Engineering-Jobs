@@ -1,11 +1,11 @@
 ---
 title: "Software, data and IT jobs in Washington for people with experience"
-description: "205 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
+description: "206 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Software, data and IT jobs in Washington for people with experience
 
-**205 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Jan 2, 2027.** [All of Washington](../washington.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**206 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Jan 2, 2027.** [All of Washington](../washington.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 
@@ -42,6 +42,7 @@ description: "205 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and
 | **Amazon Leo** | [Software Development Engineer, ACE RTX](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-ace-rtx?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 15 |
 | **Amazon Leo** | [Business Intelligence Engineer, Global Service Compliance](https://spacejobs.now/jobs/amazon-leo/business-intelligence-engineer-global-service-compliance?utm_source=github&utm_medium=aerospace-engineering-list) | Bellevue, Washington | $99,500–$160,000/yr | US persons, green card included | Dec 15 |
 | **Amazon Leo** | [Sr. Front End Engineer, Amazon Leo e-commerce](https://spacejobs.now/jobs/amazon-leo/sr-front-end-engineer-amazon-leo-e-commerce?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | US persons, green card included | Dec 14 |
+| **Amazon Leo** | [Sr. Data Engineer, ACE RTX](https://spacejobs.now/jobs/amazon-leo/sr-data-engineer-ace-rtx?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $154,600–$209,100/yr | US persons, green card included | Dec 14 |
 | **Amazon Leo** | [Software Development Engineer, EGSE](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-egse?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 14 |
 | **Amazon Leo** | [Software Development Engineer, Central Tracking OTA](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-central-tracking-ota?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Dec 14 |
 | **Amazon Leo** | [Senior Software Development Engineer, Amazon Leo Commerce](https://spacejobs.now/jobs/amazon-leo/senior-software-development-engineer-amazon-leo-commerce?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $168,100–$227,400/yr | No citizenship limit stated | Dec 14 |

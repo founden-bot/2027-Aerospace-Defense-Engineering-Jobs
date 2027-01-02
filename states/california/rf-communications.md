@@ -1,11 +1,11 @@
 ---
 title: "RF, antennas and satellite communications jobs in California for people with experience"
-description: "128 open jobs at SpaceX, Amazon Leo, K2 Space, Impulse Space and others, with stated pay and who may apply. Updated every day."
+description: "135 open jobs at SpaceX, Amazon Leo, K2 Space, Boeing and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs in California for people with experience
 
-**128 open jobs, most at SpaceX, Amazon Leo, K2 Space, Impulse Space. Updated Jan 2, 2027.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**135 open jobs, most at SpaceX, Amazon Leo, K2 Space, Boeing. Updated Jan 2, 2027.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 
@@ -17,9 +17,16 @@ description: "128 open jobs at SpaceX, Amazon Leo, K2 Space, Impulse Space and o
 | **SpaceX** | [RFIC Design Engineer (RFIC Engineering)](https://spacejobs.now/jobs/spacex/rfic-design-engineer-rfic-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA and 2 more | $135,000–$165,000/yr | US persons, or an export license | Dec 22 |
 | **TrustPoint** | [Principal GNSS System Architect](https://spacejobs.now/jobs/trustpoint/principal-gnss-system-architect?utm_source=github&utm_medium=aerospace-engineering-list) | San Francisco Bay area, CA and 1 more |  | US persons, green card included | Dec 21 |
 | **Amazon Leo** | [HW Dev Engineer-Payload](https://spacejobs.now/jobs/amazon-leo/hw-dev-engineer-payload?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $136,000–$184,000/yr | US persons, green card included | Dec 18 |
+| **Boeing** | [Digital Telemetry and Command / Radio Frequency Electronics Hardware Design Engineer (Mid-Level or Senior)](https://spacejobs.now/jobs/boeing/digital-telemetry-and-command-radio-frequency-electronics-hardware-design-engineer-mid?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $119,850–$162,150/yr | US citizens only | Dec 16 |
 | **NASA Jet Propulsion Laboratory (JPL)** | [Systems Engineer V (Lead Payload Systems Engineer)](https://spacejobs.now/jobs/jpl/systems-engineer-v-lead-payload-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pasadena, CA | $213,824–$266,552/yr | Most nationalities | Dec 14 |
 | **K2 Space** | [RF Hardware Engineer, Integration](https://spacejobs.now/jobs/k2-space/rf-hardware-engineer-integration?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $115,000–$200,000/yr | US persons, or an export license | Dec 12 |
+| **Boeing** | [Systems Engineering Manager - Advanced Space Payload RF Communications](https://spacejobs.now/jobs/boeing/systems-engineering-manager-advanced-space-payload-rf-communications?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $151,300–$204,700/yr | US citizens only | Dec 11 |
 | **Northwood Space** | [Lead RF Engineer (Prism)](https://spacejobs.now/jobs/northwood-space/lead-rf-engineer-prism?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $160,000–$200,000/yr | US persons, or an export license | Dec 10 |
+| **Boeing** | [Systems Engineer - Digital Signal Processing (Lead or Senior)](https://spacejobs.now/jobs/boeing/systems-engineer-digital-signal-processing-lead-or-senior?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $146,200–$197,800/yr | US citizens only | Dec 10 |
+| **Boeing** | [Systems Engineer - Digital Signal Processing (Associate or Mid-level)](https://spacejobs.now/jobs/boeing/systems-engineer-digital-signal-processing-associate-or-mid-level?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $98,600–$133,400/yr | US citizens only | Dec 10 |
+| **Boeing** | [DSP Comm Engineer (Associate or Mid-level)](https://spacejobs.now/jobs/boeing/dsp-comm-engineer-associate-or-mid-level?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $98,600–$133,400/yr | US citizens only | Dec 10 |
+| **Boeing** | [DSP Algorithms Engineer (Lead or Senior)](https://spacejobs.now/jobs/boeing/dsp-algorithms-engineer-lead-or-senior?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $176,800–$239,200/yr | US citizens only | Dec 10 |
+| **Boeing** | [DSP Algorithms Engineer (Associate or Mid-Level)](https://spacejobs.now/jobs/boeing/dsp-algorithms-engineer-associate-or-mid-level?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $98,600–$133,400/yr | US citizens only | Dec 10 |
 | **Amazon Leo** | [Sr. RF DVT Engineer, Amazon Leo Silicon](https://spacejobs.now/jobs/amazon-leo/sr-rf-dvt-engineer-amazon-leo-silicon?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $185,200–$250,000/yr | US persons, green card included | Dec 10 |
 | **LeoLabs** | [Senior RF Engineer](https://spacejobs.now/jobs/leolabs/senior-rf-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Menlo Park, CA | $174,000/yr | US citizens only | Dec 9 |
 | **Northwood Space** | [Senior RF Systems Engineer (Prism)](https://spacejobs.now/jobs/northwood-space/senior-rf-systems-engineer-prism?utm_source=github&utm_medium=aerospace-engineering-list) | Torrance, CA | $152,000–$226,000/yr | US persons, or an export license | Dec 9 |

@@ -1,18 +1,18 @@
 ---
 title: "Systems, integration and test jobs in Colorado for people with experience"
-description: "275 open jobs at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "276 open jobs at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Colorado for people with experience
 
-**275 open jobs, most at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman. Updated Jan 2, 2027.** [All of Colorado](../colorado.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**276 open jobs, most at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman. Updated Jan 2, 2027.** [All of Colorado](../colorado.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Lockheed Martin** | [Senior Orion Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-orion-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr |  | Dec 30 |
-| **Boeing** | [Satellite Systems Engineer (Senior)](https://spacejobs.now/jobs/boeing/satellite-systems-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever SFB, CO | $164,900–$223,100/yr |  | Dec 30 |
+| **Lockheed Martin** | [Senior Orion Systems Engineer](https://spacejobs.now/jobs/lockheed-martin/senior-orion-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Dec 30 |
+| **Boeing** | [Satellite Systems Engineer (Senior)](https://spacejobs.now/jobs/boeing/satellite-systems-engineer-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever SFB, CO | $164,900–$223,100/yr | US citizens only | Dec 30 |
 | **BAE Systems** | [Senior Principal Engineer – Fault Management Lead - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-fault-management-lead-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $130,355–$221,603/yr | US citizens only | Dec 28 |
 | **SciTec** | [Staff Integration & Test Engineer](https://spacejobs.now/jobs/scitec/staff-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, Colorado | $102,000–$124,000/yr | US citizens only | Dec 28 |
 | **General Atomics** | [Space Mission Design Systems Engineer](https://spacejobs.now/jobs/general-atomics/space-mission-design-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, CO | $118,500–$207,750/yr | US citizens only | Dec 27 |
@@ -57,10 +57,12 @@ description: "275 open jobs at Lockheed Martin, BAE Systems, SciTec, Northrop Gr
 | **Tomorrow.io** | [Payload Integration System Engineer (Radar)](https://spacejobs.now/jobs/tomorrow-io/payload-integration-system-engineer-radar?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $120,000–$140,000/yr | US persons, or an export license | Dec 15 |
 | **SciTec** | [Associate / Staff Systems Analyst (Clearance Required)](https://spacejobs.now/jobs/scitec/associate-staff-systems-analyst-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Aurora, Colorado | $88,000–$124,000/yr | US citizens only | Dec 15 |
 | **L3Harris** | [Senior Specialist, Systems Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more |  | US citizens only | Dec 15 |
+| **Boeing** | [Ground MILSATCOM Systems Engineer Support Analyst](https://spacejobs.now/jobs/boeing/ground-milsatcom-systems-engineer-support-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,450–$134,550/yr | US citizens only | Dec 15 |
 | **CesiumAstro** | [Senior Radiation Test Engineer](https://spacejobs.now/jobs/cesiumastro/senior-radiation-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $133,000–$160,000/yr | US persons, or an export license | Dec 14 |
 | **Lockheed Martin** | [Systems Engineer V (Senior Staff) - Secret clearance](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-v-senior-staff-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $145,100–$269,500/yr | US citizens only | Dec 14 |
 | **Lockheed Martin** | [Systems Engineer Sr - E3 Survivability](https://spacejobs.now/jobs/lockheed-martin/systems-engineer-sr-e3-survivability?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $95,900–$178,100/yr | US citizens only | Dec 14 |
 | **L3Harris** | [Lead, Integration and Test Engineer (Colorado Springs, CO - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/lead-integration-and-test-engineer-colorado-springs-co-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $97,000–$180,000/yr | US citizens only | Dec 14 |
+| **Boeing** | [Ground MILSATCOM Systems Test and Integration Engineer – (Mid-Level or Lead)](https://spacejobs.now/jobs/boeing/ground-milsatcom-systems-test-and-integration-engineer-mid-level-or-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $112,200–$151,800/yr | US citizens only | Dec 14 |
 | **York Space Systems** | [Senior UxV Architect](https://spacejobs.now/jobs/york-space-systems/senior-uxv-architect?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO and 2 more | $185,000–$210,000/yr | US persons, green card included | Dec 11 |
 | **ispace** | [Manager, Software Test and Simulation](https://spacejobs.now/jobs/ispace/manager-software-test-and-simulation?utm_source=github&utm_medium=aerospace-engineering-list) | Englewood, Colorado | $133,000–$200,000/yr | US persons, or an export license | Dec 11 |
 | **L3Harris** | [Senior Associate, Systems Engineering (Orbital Analyst)](https://spacejobs.now/jobs/l3harris/senior-associate-systems-engineering-orbital-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO and 1 more | $80,500–$171,500/yr | US citizens only | Dec 11 |
@@ -126,7 +128,6 @@ description: "275 open jobs at Lockheed Martin, BAE Systems, SciTec, Northrop Gr
 | **Lockheed Martin** | [Software Systems, Integration, and Test (SEIT) Engineer Sr - Space Protection Programs - E3](https://spacejobs.now/jobs/lockheed-martin/software-systems-integration-and-test-seit-engineer-sr-space-protection-programs-e3?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Nov 19 |
 | **Northrop Grumman** | [Systems Engineer - Global SE Interface Lead - (26-504)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-global-se-interface-lead-26-504?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $134,000–$201,000/yr | US citizens only | Nov 19 |
 | **Northrop Grumman** | [Sr Principal Engineer Systems (Global Interface) (26-505)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems-global-interface-26-505?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $134,000–$201,000/yr | US citizens only | Nov 19 |
-| **L3Harris** | [Sr. Associate, Systems Engineering](https://spacejobs.now/jobs/l3harris/sr-associate-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $70,500–$130,500/yr | Ask about citizenship | Nov 19 |
 | **L3Harris** | [Senior Specialist, Systems Engineer (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-colorado-springs-co?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $93,500–$171,500/yr | US citizens only | Nov 19 |
 | **Loft Federal** | [Mission Systems - Satellite](https://spacejobs.now/jobs/loft-federal/mission-systems-satellite?utm_source=github&utm_medium=aerospace-engineering-list) | Arvada, Colorado | $136,000–$175,000/yr | US citizens only | Nov 18 |
 | **Lockheed Martin** | [Software Systems Testing Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/software-systems-testing-engineer-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $110,300–$204,900/yr | US citizens only | Nov 17 |

@@ -11,7 +11,7 @@ description: "302 open jobs at SpaceX and others, with stated pay and who may ap
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Workplace Health](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-workplace-health?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  |  | Dec 31 |
+| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Workplace Health](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-workplace-health?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [OT Network Engineer](https://spacejobs.now/jobs/spacex/ot-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Sr. Environmental Health & Safety Specialist, Construction Safety](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-construction-safety?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Reliability Engineer (Starmind)](https://spacejobs.now/jobs/spacex/reliability-engineer-starmind?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |

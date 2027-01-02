@@ -1,11 +1,11 @@
 ---
 title: "Science, imaging and Earth data jobs in Virginia for people with experience"
-description: "13 open jobs at Booz Allen Hamilton, Anduril, CACI, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "12 open jobs at Booz Allen Hamilton, Anduril, CACI, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Science, imaging and Earth data jobs in Virginia for people with experience
 
-**13 open jobs, most at Booz Allen Hamilton, Anduril, CACI, Lockheed Martin. Updated Jan 2, 2027.** [All of Virginia](../virginia.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**12 open jobs, most at Booz Allen Hamilton, Anduril, CACI, Lockheed Martin. Updated Jan 2, 2027.** [All of Virginia](../virginia.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 
@@ -17,7 +17,6 @@ description: "13 open jobs at Booz Allen Hamilton, Anduril, CACI, Lockheed Marti
 | **Booz Allen Hamilton** | [Data Scientist](https://spacejobs.now/jobs/booz-allen/data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Analytic Methodologist, Senior](https://spacejobs.now/jobs/booz-allen/analytic-methodologist-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Springfield, VA | $77,600–$176,000/yr | US citizens only | Dec 30 |
 | **US Space Force** | [Intelligence Specialist](https://spacejobs.now/jobs/us-space-force/intelligence-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA | $143,913–$187,093/yr | US citizens only | Dec 23 |
-| **Vantor** | [Machine Learning Engineer (TS/SCI)](https://spacejobs.now/jobs/vantor/machine-learning-engineer-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $165,000–$205,700/yr | US citizens only | Dec 18 |
 | **Anduril** | [Computer Vision Engineer, Space Special Programs](https://spacejobs.now/jobs/anduril/computer-vision-engineer-space-special-programs?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, Virginia | $191,000–$254,000/yr | US citizens only | Dec 14 |
 | **Lockheed Martin** | [A/AI Machine Learning Engineering Stf - E4](https://spacejobs.now/jobs/lockheed-martin/a-ai-machine-learning-engineering-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA and 5 more | $135,700–$280,000/yr | US citizens only | Dec 11 |
 | **Planet** | [Geospatial Data Scientist](https://spacejobs.now/jobs/planet/geospatial-data-scientist?utm_source=github&utm_medium=aerospace-engineering-list) | Arlington, VA | $142,800–$178,500/yr | US citizens only | Dec 1 |

@@ -1,17 +1,17 @@
 ---
 title: "BAE Systems: open jobs for engineers and technicians with experience"
-description: "122 open jobs at BAE Systems and others, with stated pay and who may apply. Updated every day."
+description: "120 open jobs at BAE Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # BAE Systems: open jobs for engineers and technicians with experience
 
-**122 open jobs, most at BAE Systems. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/bae-systems-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**120 open jobs, most at BAE Systems. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/bae-systems-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr |  | Dec 31 |
+| **BAE Systems** | [Engineer II – Optical](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-optical?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $79,365–$134,921/yr | US citizens only | Dec 31 |
 | **BAE Systems** | [Senior Principal Engineer – Fault Management Lead - $10K Sign on Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-fault-management-lead-10k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $130,355–$221,603/yr | US citizens only | Dec 28 |
 | **BAE Systems** | [Engineer II – Space Vehicle Networking](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-space-vehicle-networking?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $79,365–$134,921/yr | US citizens only | Dec 23 |
 | **BAE Systems** | [Senior Project Engineer – Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/senior-project-engineer-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $149,603–$254,317/yr | US citizens only | Dec 23 |
@@ -119,7 +119,6 @@ description: "122 open jobs at BAE Systems and others, with stated pay and who m
 | **BAE Systems** | [Machinist V – Prototype DMG DMU Mills](https://spacejobs.now/jobs/bae-systems-space/machinist-v-prototype-dmg-dmu-mills?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $75,998–$121,597/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Machinist IV – Prototype DMG CMX Mills](https://spacejobs.now/jobs/bae-systems-space/machinist-iv-prototype-dmg-cmx-mills?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $66,017–$105,628/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Lead Systems Engineer - Principal SE](https://spacejobs.now/jobs/bae-systems-space/lead-systems-engineer-principal-se?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $118,095–$200,762/yr | US citizens only | Oct 30 |
-| **BAE Systems** | [Engineer Sr Principal - EMI/EMC - $40,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-sr-principal-emi-emc-40-000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal – Systems - Mission Architect $15,000 SIGN-ON BONUS](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-systems-mission-architect-15-000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal - Structural](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-structural?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal II – RF Systems Analyst - $25K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-ii-rf-systems-analyst-25k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $149,603–$254,317/yr | US citizens only | Oct 30 |
@@ -127,7 +126,6 @@ description: "122 open jobs at BAE Systems and others, with stated pay and who m
 | **BAE Systems** | [Engineer Senior Principal – GN&C - $15k Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-gn-c-15k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer Senior Principal - CONOPS - $10,000 SIGN-ON BONUS](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-principal-conops-10-000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer Senior - Mission Integration and Test Systems](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-mission-integration-and-test-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $97,008–$164,914/yr | US citizens only | Oct 30 |
-| **BAE Systems** | [Engineer Senior - EMI/EMC - $10,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-emi-emc-10-000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Engineer II – Core Systems Engineering](https://spacejobs.now/jobs/bae-systems-space/engineer-ii-core-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Boulder, CO | $79,365–$134,921/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Chief Systems Engineer – Sr Principal SE](https://spacejobs.now/jobs/bae-systems-space/chief-systems-engineer-sr-principal-se?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Senior Principal Engineer II – Mission Operations Systems Engineer](https://spacejobs.now/jobs/bae-systems-space/senior-principal-engineer-ii-mission-operations-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Broomfield, CO | $149,603–$254,317/yr | US citizens only | Oct 30 |

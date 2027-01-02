@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Houston, TX"
-description: "179 open jobs at Intuitive Machines, Barrios Technology, CACI, Oceaneering and others, with stated pay and who may apply. Updated every day."
+description: "178 open jobs at Intuitive Machines, Barrios Technology, CACI, Oceaneering and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Houston, TX
 
-**179 open jobs, most at Intuitive Machines, Barrios Technology, CACI, Oceaneering. Updated Jan 2, 2027.** [All of Texas](../states/texas.md).
+**178 open jobs, most at Intuitive Machines, Barrios Technology, CACI, Oceaneering. Updated Jan 2, 2027.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 
@@ -66,7 +66,6 @@ description: "179 open jobs at Intuitive Machines, Barrios Technology, CACI, Oce
 | **Intuitive Machines** | [Thermal Protection System Engineer](https://spacejobs.now/jobs/intuitive-machines/thermal-protection-system-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Dec 4 |
 | **Barrios Technology** | [Increment Payload Manager (IPM)](https://spacejobs.now/jobs/barrios-technology/increment-payload-manager-ipm?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Dec 3 |
 | **Venus Aerospace** | [Quality Inspector](https://spacejobs.now/jobs/venus-aerospace/quality-inspector?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Dec 3 |
-| **Aerodyne Industries** | [Thermal/Fluids Analysis Engineer (R0176170) (A)](https://spacejobs.now/jobs/aerodyne-industries/thermal-fluids-analysis-engineer-r0176170-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500–$120,000/yr | Ask about citizenship | Dec 2 |
 | **Barrios Technology** | [Systems Engineer](https://spacejobs.now/jobs/barrios-technology/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Dec 2 |
 | **Intuitive Machines** | [GN&C Engineer – Rendezvous & Proximity Operations (RPO)](https://spacejobs.now/jobs/intuitive-machines/gn-c-engineer-rendezvous-proximity-operations-rpo?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Nov 30 |
 | **Bastion Technologies** | [Rarefied Gas Dynamics Engineer (BT-26230)](https://spacejobs.now/jobs/bastion-technologies/rarefied-gas-dynamics-engineer-bt-26230?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US persons, green card included | Nov 25 |

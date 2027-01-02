@@ -1,11 +1,11 @@
 ---
 title: "L3Harris: open jobs for engineers and technicians with experience"
-description: "226 open jobs at L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "224 open jobs at L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # L3Harris: open jobs for engineers and technicians with experience
 
-**226 open jobs, most at L3Harris. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/l3harris?utm_source=github&utm_medium=aerospace-engineering-list).
+**224 open jobs, most at L3Harris. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/l3harris?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -17,7 +17,7 @@ description: "226 open jobs at L3Harris and others, with stated pay and who may 
 | **L3Harris** | [Specialist, Integration and Test Engineer (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/specialist-integration-and-test-engineer-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Senior Associate, Test Engineer - Instrumentation](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer-instrumentation?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Dec 30 |
 | **L3Harris** | [Senior Associate, Test Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | US citizens only | Dec 30 |
-| **L3Harris** | [Senior Associate, Software/Integration Engineer - TS/SCI](https://spacejobs.now/jobs/l3harris/senior-associate-software-integration-engineer-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  |  | Dec 30 |
+| **L3Harris** | [Senior Associate, Software/Integration Engineer - TS/SCI](https://spacejobs.now/jobs/l3harris/senior-associate-software-integration-engineer-ts-sci?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Senior Associate, Facilities Engineer - Ground Support Equipment (GSE)](https://spacejobs.now/jobs/l3harris/senior-associate-facilities-engineer-ground-support-equipment-gse?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | Ask about citizenship | Dec 30 |
 | **L3Harris** | [Lead, Software Engineer - Backend /Integration - TS Clearance](https://spacejobs.now/jobs/l3harris/lead-software-engineer-backend-integration-ts-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Patrick AFB, FL |  | US citizens only | Dec 30 |
 | **L3Harris** | [Manufacturing Technician C](https://spacejobs.now/jobs/l3harris/manufacturing-technician-c?utm_source=github&utm_medium=aerospace-engineering-list) | MS and 1 more |  | US citizens only | Dec 29 |
@@ -115,12 +115,11 @@ description: "226 open jobs at L3Harris and others, with stated pay and who may 
 | **L3Harris** | [Sr. Associate, Integration and Test Engineer](https://spacejobs.now/jobs/l3harris/sr-associate-integration-and-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $67,000–$124,000/yr | US citizens only | Dec 8 |
 | **L3Harris** | [Specialist, Technical Support Engineer (Wideband Watch Office) Analyst](https://spacejobs.now/jobs/l3harris/specialist-technical-support-engineer-wideband-watch-office-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $63,500–$117,500/yr | US citizens only | Dec 8 |
 | **L3Harris** | [Specialist, Technical Support Engineer (COMSAT Analyst / Planner)](https://spacejobs.now/jobs/l3harris/specialist-technical-support-engineer-comsat-analyst-planner?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $63,500–$117,500/yr | US citizens only | Dec 8 |
-| **L3Harris** | [Senior Associate, Software Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | Ask about citizenship | Dec 8 |
 | **L3Harris** | [Machinist B - Weekend Day Shift](https://spacejobs.now/jobs/l3harris/machinist-b-weekend-day-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | Ask about citizenship | Dec 8 |
 | **L3Harris** | [Lead, Technical Support Engineer (Wideband Global SATCOM)](https://spacejobs.now/jobs/l3harris/lead-technical-support-engineer-wideband-global-satcom?utm_source=github&utm_medium=aerospace-engineering-list) | Schriever AFB, CO | $87,500–$162,500/yr | US citizens only | Dec 8 |
 | **L3Harris** | [Lead, Mechanical Engineer - Structural Analyst (Space Systems)](https://spacejobs.now/jobs/l3harris/lead-mechanical-engineer-structural-analyst-space-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Rochester, NY | $106,000–$197,000/yr | US citizens only | Dec 8 |
 | **L3Harris** | [Associate Manager, Quality Management](https://spacejobs.now/jobs/l3harris/associate-manager-quality-management?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA |  | Ask about citizenship | Dec 8 |
-| **L3Harris** | [Specialist, Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, UT and 1 more |  | US citizens only | Dec 7 |
+| **L3Harris** | [Specialist, Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Salt Lake City, UT |  | US citizens only | Dec 7 |
 | **L3Harris** | [Specialist, Cyber Infrastructure Systems Engineer](https://spacejobs.now/jobs/l3harris/specialist-cyber-infrastructure-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL |  | US citizens only | Dec 7 |
 | **L3Harris** | [Senior Specialist, Systems Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Yorba Linda, CA | $111,500–$207,500/yr | US citizens only | Dec 7 |
 | **L3Harris** | [Senior Specialist, Software Engineering (Colorado Springs, CO - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering-colorado-springs-co-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $97,000–$180,000/yr | US citizens only | Dec 7 |
@@ -163,7 +162,6 @@ description: "226 open jobs at L3Harris and others, with stated pay and who may 
 | **L3Harris** | [FPGA Design Engineer (SMES)](https://spacejobs.now/jobs/l3harris/fpga-design-engineer-smes?utm_source=github&utm_medium=aerospace-engineering-list) | Camden, NJ | $111,515–$181,500/yr | US citizens only | Nov 23 |
 | **L3Harris** | [Scientist, Systems Engineer - Signal Processing (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/scientist-systems-engineer-signal-processing-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Nov 20 |
 | **L3Harris** | [Lead Spacecraft Systems Engineer - Bus Integration and Test (Palm Bay, FL - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/lead-spacecraft-systems-engineer-bus-integration-and-test-palm-bay-fl-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Nov 20 |
-| **L3Harris** | [Sr. Associate, Systems Engineering](https://spacejobs.now/jobs/l3harris/sr-associate-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $70,500–$130,500/yr | Ask about citizenship | Nov 19 |
 | **L3Harris** | [Specialist, Design](https://spacejobs.now/jobs/l3harris/specialist-design?utm_source=github&utm_medium=aerospace-engineering-list) | Mason, OH |  | Ask about citizenship | Nov 19 |
 | **L3Harris** | [Senior Specialist, Systems Engineer (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-colorado-springs-co?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $93,500–$171,500/yr | US citizens only | Nov 19 |
 | **L3Harris** | [Lead, Mechanical Engineering (Space Payloads) : Sign-On Bonus ($40K Max)](https://spacejobs.now/jobs/l3harris/lead-mechanical-engineering-space-payloads-sign-on-bonus-40k-max?utm_source=github&utm_medium=aerospace-engineering-list) | Fort Wayne, IN |  | US citizens only | Nov 19 |

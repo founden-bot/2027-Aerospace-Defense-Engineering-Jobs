@@ -1,16 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Redmond, WA, part 2"
-description: "472 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and others, with stated pay and who may apply. Updated every day."
+description: "473 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Redmond, WA, part 2
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 283 to 472 of 472 | Part [1](redmond-wa.md), 2
+[The whole list](../README.md) | Jobs 283 to 473 of 473 | Part [1](redmond-wa.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Amazon Leo** | [Software Development Engineer – Embedded Networking, Amazon Leo Optical Inter-Satellite Link](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-embedded-networking-amazon-leo-optical-inter-satellite-link?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [Production Quality Engineer - Night Shift](https://spacejobs.now/jobs/amazon-leo/production-quality-engineer-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $117,300–$160,000/yr | US persons, green card included | Oct 16 |
 | **Amazon Leo** | [Sr. RF Test Systems Development Engineer, Avionics Verification and Test](https://spacejobs.now/jobs/amazon-leo/sr-rf-test-systems-development-engineer-avionics-verification-and-test?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Oct 15 |
 | **Amazon Leo** | [Software Development Engineer, Amazon Leo - SPORT Team](https://spacejobs.now/jobs/amazon-leo/software-development-engineer-amazon-leo-sport-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $143,700–$194,400/yr | US persons, green card included | Oct 15 |

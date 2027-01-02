@@ -1,16 +1,24 @@
 ---
 title: "GNC and flight software jobs for people with experience, part 2"
-description: "569 open jobs at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "577 open jobs at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # GNC and flight software jobs for people with experience, part 2
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 296 to 569 of 569 | Part [1](gnc-flight-software.md), 2
+[The whole list](../README.md) | Jobs 296 to 577 of 577 | Part [1](gnc-flight-software.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Northrop Grumman** | [GNC Engineer/Technical Lead: Nav Modeling Analysis & Sim - Level 5](https://spacejobs.now/jobs/northrop-grumman/gnc-engineer-technical-lead-nav-modeling-analysis-sim-level-5?utm_source=github&utm_medium=aerospace-engineering-list) | Chandler, AZ | $152,900–$229,300/yr | US citizens only | Oct 30 |
+| **CACI** | [NASA Commercial Spacecraft Flight Software Systems Engineer](https://spacejobs.now/jobs/caci/nasa-commercial-spacecraft-flight-software-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $76,000–$155,700/yr | US persons, green card included | Oct 30 |
+| **Johns Hopkins APL** | [Mission Design / Navigation Engineer](https://spacejobs.now/jobs/johns-hopkins-apl/mission-design-navigation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Laurel, MD | $105,000/yr | US citizens only | Oct 29 |
+| **Xona Space Systems** | [Navigation Engineer](https://spacejobs.now/jobs/xona-space/navigation-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $120,000–$170,000/yr | US persons, green card included | Oct 29 |
+| **Apex** | [Spacecraft GNC Engineer](https://spacejobs.now/jobs/apex/spacecraft-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $112,000–$180,000/yr | US persons, green card included | Oct 29 |
+| **Apex** | [Software Engineer, Operating Systems](https://spacejobs.now/jobs/apex/software-engineer-operating-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $140,000–$200,000/yr | US persons, green card included | Oct 29 |
+| **Apex** | [Software Engineer, Embedded](https://spacejobs.now/jobs/apex/software-engineer-embedded?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $140,000–$200,000/yr | US persons, green card included | Oct 29 |
+| **Apex** | [Senior Software Engineer, Operating Systems](https://spacejobs.now/jobs/apex/senior-software-engineer-operating-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $205,000–$300,000/yr | US persons, green card included | Oct 29 |
 | **Apex** | [Senior Flight Software Engineer (TS Cleared)](https://spacejobs.now/jobs/apex/senior-flight-software-engineer-ts-cleared?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $205,000–$300,000/yr | US citizens only | Oct 29 |
 | **Apex** | [Principal Spacecraft GNC Engineer](https://spacejobs.now/jobs/apex/principal-spacecraft-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $200,000–$260,000/yr | US persons, or an export license | Oct 29 |
 | **Apex** | [Flight Software Engineer](https://spacejobs.now/jobs/apex/flight-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA and 1 more | $140,000–$200,000/yr | US persons, green card included | Oct 29 |

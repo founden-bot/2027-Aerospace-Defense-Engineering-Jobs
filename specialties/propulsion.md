@@ -1,13 +1,13 @@
 ---
 title: "Propulsion jobs for people with experience"
-description: "249 open jobs at Rocket Lab, Ursa Major, Voyager Technologies, Relativity Space and others, with stated pay and who may apply. Updated every day."
+description: "250 open jobs at Rocket Lab, Ursa Major, Voyager Technologies, Relativity Space and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Propulsion jobs for people with experience
 
-**249 open jobs, most at Rocket Lab, Ursa Major, Voyager Technologies, Relativity Space. Updated Jan 2, 2027.** [The same work with filters](https://spacejobs.now/roles/propulsion?utm_source=github&utm_medium=aerospace-engineering-list).
+**250 open jobs, most at Rocket Lab, Ursa Major, Voyager Technologies, Relativity Space. Updated Jan 2, 2027.** [The same work with filters](https://spacejobs.now/roles/propulsion?utm_source=github&utm_medium=aerospace-engineering-list).
 
-**By state:** [California](../states/california/propulsion.md) (107), [Colorado](../states/colorado/propulsion.md) (51), [Texas](../states/texas/propulsion.md) (24), [Washington](../states/washington/propulsion.md) (18), [Florida](../states/florida/propulsion.md) (6), [Alabama](../states/alabama/propulsion.md) (13), [Michigan](../states/michigan/propulsion.md) (5)
+**By state:** [California](../states/california/propulsion.md) (107), [Colorado](../states/colorado/propulsion.md) (51), [Texas](../states/texas/propulsion.md) (24), [Washington](../states/washington/propulsion.md) (18), [Florida](../states/florida/propulsion.md) (7), [Alabama](../states/alabama/propulsion.md) (13), [Michigan](../states/michigan/propulsion.md) (5)
 
 [The whole list](../README.md)
 
@@ -43,6 +43,7 @@ description: "249 open jobs at Rocket Lab, Ursa Major, Voyager Technologies, Rel
 | **Portal Space Systems** | [Propulsion Engineer II (Additive Manufacturing)](https://spacejobs.now/jobs/portal-space-systems/propulsion-engineer-ii-additive-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Bothell, WA | $95,000–$145,000/yr | US persons, or an export license | Dec 16 |
 | **United Launch Alliance** | [Propulsion Design Leader 5](https://spacejobs.now/jobs/united-launch-alliance/propulsion-design-leader-5?utm_source=github&utm_medium=aerospace-engineering-list) | Centennial, CO | $140,737–$261,369/yr | US persons, green card included | Dec 16 |
 | **Sierra Lobo** | [Sr. Liquid Rocket Research Engineer](https://spacejobs.now/jobs/sierra-lobo/sr-liquid-rocket-research-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Edwards AFB, CA |  | US citizens only | Dec 15 |
+| **Boeing** | [Propulsion Systems Engineer, Mid-Career and Senior](https://spacejobs.now/jobs/boeing/propulsion-systems-engineer-mid-career-and-senior?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $112,200–$151,800/yr | US citizens only | Dec 15 |
 | **Northrop Grumman** | [Propulsion Mechanical Engineer - Level 2 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/propulsion-mechanical-engineer-level-2-northern-virginia?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA and 1 more | $94,000–$141,500/yr | US citizens only | Dec 14 |
 | **Portal Space Systems** | [Propulsion Engineer II (Fluid Systems)](https://spacejobs.now/jobs/portal-space-systems/propulsion-engineer-ii-fluid-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Bothell, WA | $95,000–$145,000/yr | US persons, or an export license | Dec 11 |
 | **Portal Space Systems** | [Senior Propulsion Engineer (Valves)](https://spacejobs.now/jobs/portal-space-systems/senior-propulsion-engineer-valves?utm_source=github&utm_medium=aerospace-engineering-list) | Bothell, WA |  | US persons, or an export license | Dec 11 |

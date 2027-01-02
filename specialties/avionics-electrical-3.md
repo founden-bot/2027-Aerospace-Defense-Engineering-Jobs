@@ -1,16 +1,31 @@
 ---
 title: "Avionics and electrical jobs for people with experience, part 3"
-description: "765 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo and others, with stated pay and who may apply. Updated every day."
+description: "778 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs for people with experience, part 3
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 618 to 765 of 765 | Part [1](avionics-electrical.md), [2](avionics-electrical-2.md), 3
+[The whole list](../README.md) | Jobs 616 to 778 of 778 | Part [1](avionics-electrical.md), [2](avionics-electrical-2.md), 3
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Lockheed Martin** | [Hardware Engineer Stf](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-stf?utm_source=github&utm_medium=aerospace-engineering-list) | Bethesda, MD | $118,000–$219,100/yr | US citizens only | Aug 28 |
+| **Elveo Mobile** | [Senior FPGA/AIE Engineer](https://spacejobs.now/jobs/elveo-mobile/senior-fpga-aie-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Chantilly, VA |  | US persons, or an export license | Aug 27 |
+| **Frontgrade Technologies** | [PWB Designer V](https://spacejobs.now/jobs/frontgrade/pwb-designer-v?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $48.35–$60.44/hr | Ask about citizenship | Aug 27 |
+| **Intuitive Machines** | [Avionics PCB Librarian/Designer](https://spacejobs.now/jobs/intuitive-machines/avionics-pcb-librarian-designer?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | Ask about citizenship | Aug 27 |
+| **Lockheed Martin** | [Electronics Engineer IV, Responsible Product Engineer](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iv-responsible-product-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | No citizenship limit stated | Aug 26 |
+| **Lockheed Martin** | [Circuit Design Engineering Asc Mgr, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineering-asc-mgr-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $135,700–$251,900/yr | US citizens only | Aug 26 |
+| **Mid-Continent Instruments and Avionics** | [Electrical Design Engineer (Li-ion Battery Management Systems)](https://spacejobs.now/jobs/mid-continent-instruments/electrical-design-engineer-li-ion-battery-management-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Wichita, KS | $90,000–$130,000/yr | No citizenship limit stated | Aug 26 |
+| **SpaceX** | [Avionics Development Specialist](https://spacejobs.now/jobs/spacex/avionics-development-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $30.00–$39.00/hr | US persons, or an export license | Aug 26 |
+| **Northrop Grumman** | [eCad Electrical Engineer - Level 3/4 - Northern Virginia](https://spacejobs.now/jobs/northrop-grumman/ecad-electrical-engineer-level-3-4-northern-virginia?utm_source=github&utm_medium=aerospace-engineering-list) | Dulles, VA | $114,000–$171,000/yr | US citizens only | Aug 26 |
+| **Amazon Leo** | [Sr. Formal Verification Engineer](https://spacejobs.now/jobs/amazon-leo/sr-formal-verification-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Austin, Texas | $185,200–$250,000/yr | US persons, green card included | Aug 26 |
+| **Kapta Space** | [Senior FPGA Engineer](https://spacejobs.now/jobs/kapta-space/senior-fpga-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $215,000–$250,000/yr | US persons, green card included | Aug 25 |
+| **K2 Space** | [Radiation Effects Engineer](https://spacejobs.now/jobs/k2-space/radiation-effects-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$150,000/yr | US persons, or an export license | Aug 25 |
+| **Amazon Leo** | [Sr. Harness Design Engineer, Harness Design](https://spacejobs.now/jobs/amazon-leo/sr-harness-design-engineer-harness-design?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $137,300–$185,700/yr | US persons, green card included | Aug 25 |
+| **Amazon Leo** | [Sr. Engineer, Electronics Packaging, , Configuration Management](https://spacejobs.now/jobs/amazon-leo/sr-engineer-electronics-packaging-configuration-management?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
+| **Amazon Leo** | [Senior Electrical Engineer, Satellite Avionics](https://spacejobs.now/jobs/amazon-leo/senior-electrical-engineer-satellite-avionics?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $159,200–$215,300/yr | US persons, green card included | Aug 24 |
 | **Amazon Leo** | [Power Electronics Engineer, Amazon Leo Power Team](https://spacejobs.now/jobs/amazon-leo/power-electronics-engineer-amazon-leo-power-team?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, Washington | $136,000–$184,000/yr | US persons, green card included | Aug 24 |
 | **Voyager Technologies** | [Senior Components Engineer](https://spacejobs.now/jobs/voyager/senior-components-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA | $145,000–$185,000/yr | US citizens only | Aug 21 |
 | **Starcloud** | [Senior Harness Engineer](https://spacejobs.now/jobs/starcloud/senior-harness-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $130,000–$160,000/yr | No citizenship limit stated | Aug 21 |

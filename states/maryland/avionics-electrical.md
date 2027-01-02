@@ -11,7 +11,7 @@ description: "21 open jobs at Lockheed Martin, Northrop Grumman, Quantum Space, 
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Northrop Grumman** | [Principal Engineer Digital - Linthicum](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-digital-linthicum?utm_source=github&utm_medium=aerospace-engineering-list) | Linthicum Heights, MD | $123,500–$185,500/yr | US citizens only | Dec 23 |
+| **Northrop Grumman** | [Principal Engineer Digital - Linthicum](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-digital-linthicum?utm_source=github&utm_medium=aerospace-engineering-list) | Linthicum, MD | $123,500–$185,500/yr | US citizens only | Dec 23 |
 | **Quantum Space** | [Electrical Engineer IV - Power Systems](https://spacejobs.now/jobs/quantum-space/electrical-engineer-iv-power-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Rockville, MD |  | US persons, or an export license | Dec 22 |
 | **Lockheed Martin** | [Electronics Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Severn, MD and 1 more | $85,300–$178,100/yr | US citizens only | Dec 11 |
 | **Lockheed Martin** | [Hardware Engineer Stf - E4](https://spacejobs.now/jobs/lockheed-martin/hardware-engineer-stf-e4?utm_source=github&utm_medium=aerospace-engineering-list) | Bethesda, MD | $118,000–$219,100/yr | US citizens only | Dec 10 |

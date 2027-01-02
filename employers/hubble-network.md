@@ -11,7 +11,7 @@ description: "8 open jobs at Hubble Network and others, with stated pay and who 
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Hubble Network** | [PCBA Process Engineer](https://spacejobs.now/jobs/hubble-network/pcba-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $113,000–$190,000/yr |  | Dec 31 |
+| **Hubble Network** | [PCBA Process Engineer](https://spacejobs.now/jobs/hubble-network/pcba-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $113,000–$190,000/yr | US persons, green card included | Dec 31 |
 | **Hubble Network** | [Embedded Systems Engineer – System Calibration](https://spacejobs.now/jobs/hubble-network/embedded-systems-engineer-system-calibration?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $113,000–$190,000/yr | US persons, green card included | Nov 30 |
 | **Hubble Network** | [Senior Wireless Systems Engineer, R&D](https://spacejobs.now/jobs/hubble-network/senior-wireless-systems-engineer-r-d?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $128,000–$286,000/yr | US persons, green card included | Sep 23 |
 | **Hubble Network** | [Senior Antenna Hardware Engineer](https://spacejobs.now/jobs/hubble-network/senior-antenna-hardware-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Seattle, Washington | $107,000–$240,000/yr | US persons, green card included | Sep 23 |

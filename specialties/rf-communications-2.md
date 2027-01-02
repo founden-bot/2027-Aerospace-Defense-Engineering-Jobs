@@ -1,16 +1,24 @@
 ---
 title: "RF, antennas and satellite communications jobs for people with experience, part 2"
-description: "336 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems and others, with stated pay and who may apply. Updated every day."
+description: "343 open jobs at SpaceX, Amazon Leo, Lockheed Martin, BAE Systems and others, with stated pay and who may apply. Updated every day."
 ---
 
 # RF, antennas and satellite communications jobs for people with experience, part 2
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 307 to 336 of 336 | Part [1](rf-communications.md), 2
+[The whole list](../README.md) | Jobs 306 to 343 of 343 | Part [1](rf-communications.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Umbra** | [Senior Cryptographic Systems Engineer](https://spacejobs.now/jobs/umbra/senior-cryptographic-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Reston, Virginia | $190,000–$220,000/yr | US citizens only | Jul 21 |
+| **Xona Space Systems** | [RF Electrical Engineer](https://spacejobs.now/jobs/xona-space/rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $130,000–$180,000/yr | US persons, green card included | Jul 17 |
+| **SpaceX** | [Sr. 3GPP RAN Standardization Engineer (Starlink Mobile)](https://spacejobs.now/jobs/spacex/sr-3gpp-ran-standardization-engineer-starlink-mobile?utm_source=github&utm_medium=aerospace-engineering-list) | Palo Alto, CA | $170,000–$230,000/yr | US persons, or an export license | Jul 15 |
+| **Inversion Space** | [Senior Antenna Engineer](https://spacejobs.now/jobs/inversion-space/senior-antenna-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, California | $161,000–$221,000/yr | US citizens only | Jul 13 |
+| **HawkEye 360** | [Senior RF Electrical Engineer](https://spacejobs.now/jobs/hawkeye-360/senior-rf-electrical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Herndon, VA | $130,000–$175,000/yr | US persons, green card included | Jul 10 |
+| **SpaceX** | [Sr. RF Software Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-rf-software-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 10 |
+| **SpaceX** | [Sr. RF Engineer (Starlink)](https://spacejobs.now/jobs/spacex/sr-rf-engineer-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Jul 10 |
+| **Logos Space** | [Lead RF Engineer, Reflector Antenna](https://spacejobs.now/jobs/logos-space/lead-rf-engineer-reflector-antenna?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, CA and 2 more | $180,000–$260,000/yr | Ask about citizenship | Jul 8 |
 | **K2 Space** | [Mission Payload Engineer (Commercial)](https://spacejobs.now/jobs/k2-space/mission-payload-engineer-commercial?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$135,000/yr | US persons, or an export license | Jul 8 |
 | **BlackSky** | [Staff Electro-Optical Payload Engineer](https://spacejobs.now/jobs/blacksky/staff-electro-optical-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Tukwila, WA | $155,000–$180,000/yr | US citizens only | Jul 6 |
 | **Tomorrow.io** | [GNSS Payload Engineer](https://spacejobs.now/jobs/tomorrow-io/gnss-payload-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, Colorado | $140,000–$160,000/yr | US persons, or an export license | Jul 1 |

@@ -1,11 +1,11 @@
 ---
 title: "Systems, integration and test jobs in Florida for people with experience"
-description: "66 open jobs at L3Harris, Lockheed Martin, Sidus Space, Star Catcher and others, with stated pay and who may apply. Updated every day."
+description: "68 open jobs at L3Harris, Lockheed Martin, Sidus Space, Star Catcher and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in Florida for people with experience
 
-**66 open jobs, most at L3Harris, Lockheed Martin, Sidus Space, Star Catcher. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**68 open jobs, most at L3Harris, Lockheed Martin, Sidus Space, Star Catcher. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 
@@ -18,6 +18,8 @@ description: "66 open jobs at L3Harris, Lockheed Martin, Sidus Space, Star Catch
 | **Republic Space** | [Sr. Systems Engineer (Modeling & Analysis)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-systems-engineer-modeling-analysis?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL and 1 more |  | US citizens only | Dec 22 |
 | **United Launch Alliance** | [Systems Engineer 4 (Vehicle Systems Support Engineer)](https://spacejobs.now/jobs/united-launch-alliance/systems-engineer-4-vehicle-systems-support-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, green card included | Dec 22 |
 | **L3Harris** | [Senior Specialist, Integration and Test Engineer (2nd Shift - Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/senior-specialist-integration-and-test-engineer-2nd-shift-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | Ask about citizenship | Dec 22 |
+| **Boeing** | [Senior Systems Engineer](https://spacejobs.now/jobs/boeing/senior-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $136,850–$185,150/yr | US citizens only | Dec 22 |
+| **Boeing** | [Experienced Systems Engineer](https://spacejobs.now/jobs/boeing/experienced-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $112,200–$151,800/yr | US citizens only | Dec 22 |
 | **Sidus Space** | [Hardware Systems Engineer](https://spacejobs.now/jobs/sidus-space/hardware-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 21 |
 | **Sidus Space** | [Satellite Systems Engineer](https://spacejobs.now/jobs/sidus-space/satellite-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 21 |
 | **ASRC Federal** | [Orion Production Integrator Odd Work Week](https://spacejobs.now/jobs/asrc-federal/orion-production-integrator-odd-work-week?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL |  | US citizens only | Dec 21 |

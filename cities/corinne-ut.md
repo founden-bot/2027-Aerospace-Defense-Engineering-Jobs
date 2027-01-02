@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Corinne, UT"
-description: "28 open jobs at Northrop Grumman and others, with stated pay and who may apply. Updated every day."
+description: "29 open jobs at Northrop Grumman and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Corinne, UT
 
-**28 open jobs, most at Northrop Grumman. Updated Jan 2, 2027.** [All of Utah](../states/utah.md).
+**29 open jobs, most at Northrop Grumman. Updated Jan 2, 2027.** [All of Utah](../states/utah.md).
 
 [The whole list](../README.md)
 
@@ -39,3 +39,4 @@ description: "28 open jobs at Northrop Grumman and others, with stated pay and w
 | **Northrop Grumman** | [NDT Engineer – Level 3 or Level 4](https://spacejobs.now/jobs/northrop-grumman/ndt-engineer-level-3-or-level-4?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $89,400–$134,200/yr | US citizens only | Oct 4 |
 | **Northrop Grumman** | [Milling Machine Machinist 2/3](https://spacejobs.now/jobs/northrop-grumman/milling-machine-machinist-2-3?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $52,700–$87,900/yr | US citizens only | Sep 30 |
 | **Northrop Grumman** | [Principal Engineer Energetics Manufacturing - Weekend shift](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-energetics-manufacturing-weekend-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT |  | US citizens only | Sep 29 |
+| **Northrop Grumman** | [Principal/Sr Principal Engineer Energetics Manufacturing](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-engineer-energetics-manufacturing?utm_source=github&utm_medium=aerospace-engineering-list) | Corinne, UT | $98,400–$168,000/yr | US citizens only | Sep 28 |

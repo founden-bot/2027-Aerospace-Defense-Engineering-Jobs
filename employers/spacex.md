@@ -12,7 +12,7 @@ description: "1,392 open jobs at SpaceX and others, with stated pay and who may 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **SpaceX** | [Data Engineer, Ground Network Engineering (Gateway)](https://spacejobs.now/jobs/spacex/data-engineer-ground-network-engineering-gateway?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $140,000–$165,000/yr | US persons, or an export license | Dec 31 |
-| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Workplace Health](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-workplace-health?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  |  | Dec 31 |
+| **SpaceX** | [Sr. Environmental Health & Safety Specialist, Workplace Health](https://spacejobs.now/jobs/spacex/sr-environmental-health-safety-specialist-workplace-health?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Sr. Storage Reliability Engineer](https://spacejobs.now/jobs/spacex/sr-storage-reliability-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Memphis, TN |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [OT Network Engineer](https://spacejobs.now/jobs/spacex/ot-network-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Dec 31 |
 | **SpaceX** | [Hardware Reliability Specialist (Starlink Aviation)](https://spacejobs.now/jobs/spacex/hardware-reliability-specialist-starlink-aviation?utm_source=github&utm_medium=aerospace-engineering-list) | Woodinville, WA | $34–$44/hr | US persons, or an export license | Dec 31 |

@@ -1,11 +1,11 @@
 ---
 title: "Manufacturing and technicians jobs in Florida for people with experience"
-description: "105 open jobs at SpaceX, ASRC Federal, Lockheed Martin, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "106 open jobs at SpaceX, ASRC Federal, Lockheed Martin, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs in Florida for people with experience
 
-**105 open jobs, most at SpaceX, ASRC Federal, Lockheed Martin, L3Harris. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**106 open jobs, most at SpaceX, ASRC Federal, Lockheed Martin, L3Harris. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 
@@ -25,6 +25,7 @@ description: "105 open jobs at SpaceX, ASRC Federal, Lockheed Martin, L3Harris a
 | **SpaceX** | [Prefabrication Technician (Starship Launch Hardware)](https://spacejobs.now/jobs/spacex/prefabrication-technician-starship-launch-hardware?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 17 |
 | **SpaceX** | [Machine Maintenance Technician (Critical Lift & Transport)](https://spacejobs.now/jobs/spacex/machine-maintenance-technician-critical-lift-transport?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 17 |
 | **SpaceX** | [Combo Welder, Mobile Construction - Multiple Shifts](https://spacejobs.now/jobs/spacex/combo-welder-mobile-construction-multiple-shifts?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 17 |
+| **Boeing** | [X-37B Manufacturing Engineer (Mid-Career, Senior) - 2nd Shift](https://spacejobs.now/jobs/boeing/x-37b-manufacturing-engineer-mid-career-senior-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | FL | $103,700–$140,300/yr | US citizens only | Dec 17 |
 | **Lockheed Martin** | [Missile Mechanic Sr](https://spacejobs.now/jobs/lockheed-martin/missile-mechanic-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $27.90–$51.61/hr | No citizenship limit stated | Dec 15 |
 | **SpaceX** | [Foreman, Welding (ArmyX)](https://spacejobs.now/jobs/spacex/foreman-welding-armyx?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Dec 15 |
 | **L3Harris** | [Engineering Technician C (Palm Bay, FL - Secret Clearance)](https://spacejobs.now/jobs/l3harris/engineering-technician-c-palm-bay-fl-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Palm Bay, FL |  | US citizens only | Dec 15 |

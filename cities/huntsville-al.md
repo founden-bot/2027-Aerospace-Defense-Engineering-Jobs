@@ -1,18 +1,17 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Huntsville, AL"
-description: "109 open jobs at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
+description: "108 open jobs at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Huntsville, AL
 
-**109 open jobs, most at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries. Updated Jan 2, 2027.** [All of Alabama](../states/alabama.md).
+**108 open jobs, most at Lockheed Martin, TriVector Services, L3Harris, Aerodyne Industries. Updated Jan 2, 2027.** [All of Alabama](../states/alabama.md).
 
 [The whole list](../README.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
 | **Lockheed Martin** | [Mechanical Engineer - E2](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-e2?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 8 more | $70,500–$163,700/yr | US citizens only | Dec 30 |
-| **Universities Space Research Association** | [Postdoc Researcher, Science, Visiting](https://spacejobs.now/jobs/usra/postdoc-researcher-science-visiting?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $53,130–$79,695/yr | No citizenship limit stated | Dec 28 |
 | **CesiumAstro** | [Senior Mechanical Engineer](https://spacejobs.now/jobs/cesiumastro/senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL and 5 more |  | US persons, or an export license | Dec 23 |
 | **CesiumAstro** | [Staff Avionics Engineer](https://spacejobs.now/jobs/cesiumastro/staff-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, or an export license | Dec 23 |
 | **CesiumAstro** | [Senior Avionics Engineer](https://spacejobs.now/jobs/cesiumastro/senior-avionics-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US persons, or an export license | Dec 23 |

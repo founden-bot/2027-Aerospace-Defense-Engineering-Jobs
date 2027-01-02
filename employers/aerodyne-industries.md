@@ -1,11 +1,11 @@
 ---
 title: "Aerodyne Industries: open jobs for engineers and technicians with experience"
-description: "21 open jobs at Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
+description: "20 open jobs at Aerodyne Industries and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Aerodyne Industries: open jobs for engineers and technicians with experience
 
-**21 open jobs, most at Aerodyne Industries. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/aerodyne-industries?utm_source=github&utm_medium=aerospace-engineering-list).
+**20 open jobs, most at Aerodyne Industries. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/aerodyne-industries?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 
@@ -24,7 +24,6 @@ description: "21 open jobs at Aerodyne Industries and others, with stated pay an
 | **Aerodyne Industries** | [Thermography Engineering Technician (R0163220) (J)](https://spacejobs.now/jobs/aerodyne-industries/thermography-engineering-technician-r0163220-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $30–$50/hr | US citizens only | Dec 9 |
 | **Aerodyne Industries** | [Materials Test Engineer (R0175203) (A)](https://spacejobs.now/jobs/aerodyne-industries/materials-test-engineer-r0175203-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $60,000–$70,000/yr | US citizens only | Dec 9 |
 | **Aerodyne Industries** | [Electrical Design and Test Engineer (R0176139) (A)](https://spacejobs.now/jobs/aerodyne-industries/electrical-design-and-test-engineer-r0176139-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $83,700–$103,700/yr | Ask about citizenship | Dec 9 |
-| **Aerodyne Industries** | [Thermal/Fluids Analysis Engineer (R0176170) (A)](https://spacejobs.now/jobs/aerodyne-industries/thermal-fluids-analysis-engineer-r0176170-a?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX | $98,500–$120,000/yr | Ask about citizenship | Dec 2 |
 | **Aerodyne Industries** | [Senior Mechanical Designer / Senior Mechanical Engineer](https://spacejobs.now/jobs/aerodyne-industries/senior-mechanical-designer-senior-mechanical-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenbelt, MD |  | US persons, green card included | Nov 27 |
 | **Aerodyne Industries** | [Radio Frequency Engineer R0169636-40 (J)](https://spacejobs.now/jobs/aerodyne-industries/radio-frequency-engineer-r0169636-40-j?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $83,000–$98,000/yr | US citizens only | Nov 18 |
 | **Aerodyne Industries** | [Materials Test Engineer (R0175202-3) A](https://spacejobs.now/jobs/aerodyne-industries/materials-test-engineer-r0175202-3-a?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL | $70,000–$100,000/yr | US citizens only | Nov 14 |

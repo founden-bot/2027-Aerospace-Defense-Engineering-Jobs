@@ -1,16 +1,28 @@
 ---
 title: "Systems, integration and test jobs in California for people with experience, part 2"
-description: "429 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
+description: "441 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Systems, integration and test jobs in California for people with experience, part 2
 
 Updated Jan 2, 2027.
 
-[The whole list](../../README.md) | Jobs 309 to 429 of 429 | Part [1](systems-test.md), 2
+[The whole list](../../README.md) | Jobs 309 to 441 of 441 | Part [1](systems-test.md), 2
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **L3Harris** | [Engineering Manager - Military GPS & Position, Navigation, and Timing (PNT)](https://spacejobs.now/jobs/l3harris/engineering-manager-military-gps-position-navigation-and-timing-pnt?utm_source=github&utm_medium=aerospace-engineering-list) | Yorba Linda, CA | $127,500–$236,500/yr | US citizens only | Oct 6 |
+| **Viasat** | [Systems Design Engineer](https://spacejobs.now/jobs/viasat/systems-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $180,500–$285,000/yr | US citizens only | Oct 5 |
+| **Antares** | [Senior Test Engineer - Space](https://spacejobs.now/jobs/antares/senior-test-engineer-space?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $155,000–$205,000/yr | US persons, or an export license | Oct 5 |
+| **Viasat** | [Modeling & Simulation Engineer - Communication & Sensing Systems](https://spacejobs.now/jobs/viasat/modeling-simulation-engineer-communication-sensing-systems?utm_source=github&utm_medium=aerospace-engineering-list) | Carlsbad, CA | $141,500–$224,000/yr | US citizens only | Oct 2 |
+| **Northrop Grumman** | [Systems Requirements & Development Engineer 3 or 4 (AHT)](https://spacejobs.now/jobs/northrop-grumman/systems-requirements-development-engineer-3-or-4-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $114,000–$171,000/yr | US citizens only | Oct 2 |
+| **General Galactic** | [Director of Engineering](https://spacejobs.now/jobs/general-galactic/director-of-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA | $150,000–$300,000/yr | US persons, green card included | Oct 1 |
+| **Relativity Space** | [Senior Propulsion Test Responsible Engineer](https://spacejobs.now/jobs/relativity-space/senior-propulsion-test-responsible-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $132,000–$198,000/yr | US persons, or an export license | Sep 30 |
+| **Apex** | [Avionics Test Engineer](https://spacejobs.now/jobs/apex/avionics-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $165,000–$195,000/yr | US persons, green card included | Sep 30 |
+| **Varda Space Industries** | [Senior Payload Systems Integration & Test Engineer](https://spacejobs.now/jobs/varda/senior-payload-systems-integration-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $140,333–$202,703/yr | US persons, green card included | Sep 30 |
+| **Xona Space Systems** | [Spacecraft Test Engineer](https://spacejobs.now/jobs/xona-space/spacecraft-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Burlingame, California | $145,000–$175,000/yr | US persons, green card included | Sep 29 |
+| **CesiumAstro** | [Staff Communication Systems Modeling & Simulation](https://spacejobs.now/jobs/cesiumastro/staff-communication-systems-modeling-simulation?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, CA and 1 more |  | US persons, or an export license | Sep 29 |
+| **E-Space** | [Senior Communications Systems Engineer – Satellite & NTN](https://spacejobs.now/jobs/e-space/senior-communications-systems-engineer-satellite-ntn?utm_source=github&utm_medium=aerospace-engineering-list) | Santa Clara, CA | $150,000–$200,000/yr | No visa sponsorship | Sep 29 |
 | **EnduroSat** | [Manager of Environmental Testing](https://spacejobs.now/jobs/endurosat/manager-of-environmental-testing?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $150,000–$200,000/yr | US persons, or an export license | Sep 29 |
 | **Amazon Leo** | [5G NTN Payload Verification Architect, Payload Architecture Team](https://spacejobs.now/jobs/amazon-leo/5g-ntn-payload-verification-architect-payload-architecture-team?utm_source=github&utm_medium=aerospace-engineering-list) | San Diego, California | $159,200–$215,300/yr | US persons, green card included | Sep 29 |
 | **Varda Space Industries** | [Director, Payload Systems Integration & Test](https://spacejobs.now/jobs/varda/director-payload-systems-integration-test?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $192,500–$278,056/yr | US persons, green card included | Sep 26 |

@@ -1,11 +1,11 @@
 ---
 title: "Mechanical, structures and thermal jobs in Florida for people with experience"
-description: "51 open jobs at Star Catcher, Relativity Space, SpaceX, Gravitics and others, with stated pay and who may apply. Updated every day."
+description: "53 open jobs at Star Catcher, Relativity Space, SpaceX, Gravitics and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Mechanical, structures and thermal jobs in Florida for people with experience
 
-**51 open jobs, most at Star Catcher, Relativity Space, SpaceX, Gravitics. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**53 open jobs, most at Star Catcher, Relativity Space, SpaceX, Gravitics. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 
@@ -21,6 +21,8 @@ description: "51 open jobs at Star Catcher, Relativity Space, SpaceX, Gravitics 
 | **Rocketdyne** | [Associate Materials and Process Engineer](https://spacejobs.now/jobs/rocketdyne/associate-materials-and-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Jupiter, FL | $60,000–$90,000/yr | No citizenship limit stated | Dec 19 |
 | **Republic Space** | [Sr. Manager (Mechanical Engineering)](https://spacejobs.now/jobs/airbus-us-space-and-defense/sr-manager-mechanical-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Merritt Island, FL and 1 more |  | US citizens only | Dec 18 |
 | **Lockheed Martin** | [Mechanical Engineer Lead](https://spacejobs.now/jobs/lockheed-martin/mechanical-engineer-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL | $104,900–$194,700/yr | US citizens only | Dec 17 |
+| **Boeing** | [Senior Structural & Payloads Design Engineer](https://spacejobs.now/jobs/boeing/senior-structural-payloads-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Titusville, FL | $126,650–$171,350/yr | US citizens only | Dec 17 |
+| **Boeing** | [Experienced Structural & Payload Design Engineer](https://spacejobs.now/jobs/boeing/experienced-structural-payload-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Titusville, FL | $103,700–$140,300/yr | US citizens only | Dec 17 |
 | **Star Catcher** | [Senior Spacecraft Radiator Engineer](https://spacejobs.now/jobs/star-catcher/senior-spacecraft-radiator-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Dec 15 |
 | **Star Catcher** | [Senior Spacecraft Thermal Engineer](https://spacejobs.now/jobs/star-catcher/senior-spacecraft-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Dec 15 |
 | **Star Catcher** | [Spacecraft Thermal Engineer](https://spacejobs.now/jobs/star-catcher/spacecraft-thermal-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Jacksonville, Florida |  | US persons, or an export license | Dec 15 |

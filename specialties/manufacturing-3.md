@@ -1,16 +1,17 @@
 ---
 title: "Manufacturing and technicians jobs for people with experience, part 3"
-description: "1,574 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
+description: "1,576 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rocket Lab and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Manufacturing and technicians jobs for people with experience, part 3
 
 Updated Jan 2, 2027.
 
-[The whole list](../README.md) | Jobs 630 to 946 of 1,574 | Part [1](manufacturing.md), [2](manufacturing-2.md), 3, [4](manufacturing-4.md), [5](manufacturing-5.md)
+[The whole list](../README.md) | Jobs 630 to 945 of 1,576 | Part [1](manufacturing.md), [2](manufacturing-2.md), 3, [4](manufacturing-4.md), [5](manufacturing-5.md)
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
+| **Rocket Lab** | [Senior Metrology Technician](https://spacejobs.now/jobs/rocket-lab/senior-metrology-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Middle River, MD | $33–$40/hr | US persons, or an export license | Nov 13 |
 | **SpaceX** | [Supervisor, Machining (Starship Components)](https://spacejobs.now/jobs/spacex/supervisor-machining-starship-components?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $115,000–$155,000/yr | US persons, or an export license | Nov 13 |
 | **Firefly Aerospace** | [CNC Programming](https://spacejobs.now/jobs/firefly-aerospace/cnc-programming?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 13 |
 | **SpaceX** | [Development Test Technician, Mechanical](https://spacejobs.now/jobs/spacex/development-test-technician-mechanical?utm_source=github&utm_medium=aerospace-engineering-list) | McGregor, TX |  | US persons, or an export license | Nov 12 |
@@ -116,6 +117,7 @@ Updated Jan 2, 2027.
 | **Barrios Technology** | [Avionics Technician](https://spacejobs.now/jobs/barrios-technology/avionics-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Houston, TX |  | US citizens only | Nov 9 |
 | **SpaceX** | [Hardware Reliability Technician (Starlink)](https://spacejobs.now/jobs/spacex/hardware-reliability-technician-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 9 |
 | **Firefly Aerospace** | [Supervisor, Composites (Weekend-2nd Shift)](https://spacejobs.now/jobs/firefly-aerospace/supervisor-composites-weekend-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 8 |
+| **Firefly Aerospace** | [Machine Shop Lead - Weekend](https://spacejobs.now/jobs/firefly-aerospace/machine-shop-lead-weekend?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 8 |
 | **Impulse Space** | [CNC Programmer (2nd Shift)](https://spacejobs.now/jobs/impulse-space/cnc-programmer-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Redondo Beach, California | $45–$60/hr | US persons, or an export license | Nov 8 |
 | **United Launch Alliance** | [Mechanical Engineer 2](https://spacejobs.now/jobs/united-launch-alliance/mechanical-engineer-2?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL |  | US persons, green card included | Nov 8 |
 | **United Launch Alliance** | [Aerospace Production Technician (CNC) - Friday-Sunday 6am-6:30pm](https://spacejobs.now/jobs/united-launch-alliance/aerospace-production-technician-cnc-friday-sunday-6am-6-30pm?utm_source=github&utm_medium=aerospace-engineering-list) | Decatur, AL |  | US persons, green card included | Nov 8 |
@@ -131,6 +133,7 @@ Updated Jan 2, 2027.
 | **SpaceX** | [Sr. Mechanical Engineer, Insource Manufacturing (Starlink)](https://spacejobs.now/jobs/spacex/sr-mechanical-engineer-insource-manufacturing-starlink?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 6 |
 | **Vast** | [Manufacturing Engineering, Thermal Control](https://spacejobs.now/jobs/vast/manufacturing-engineering-thermal-control?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, California | $86,100–$122,220/yr | US persons, or an export license | Nov 6 |
 | **SpaceX** | [Manufacturing Engineer (Starlink Development)](https://spacejobs.now/jobs/spacex/manufacturing-engineer-starlink-development?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Nov 6 |
+| **Firefly Aerospace** | [Machine Shop Lead](https://spacejobs.now/jobs/firefly-aerospace/machine-shop-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 6 |
 | **SpaceX** | [Manufacturing Specialist (Optical Production) - Both Shifts](https://spacejobs.now/jobs/spacex/manufacturing-specialist-optical-production-both-shifts?utm_source=github&utm_medium=aerospace-engineering-list) | Redmond, WA | $34.00–$40.00/hr | US persons, or an export license | Nov 6 |
 | **Varda Space Industries** | [Senior CNC 5-Axis Mill Machinist, Prototype Shop](https://spacejobs.now/jobs/varda/senior-cnc-5-axis-mill-machinist-prototype-shop?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $46.75–$63.25/hr | US persons, green card included | Nov 6 |
 | **Varda Space Industries** | [Senior CNC Multi-Axis Lathe Machinist, Prototype Shop](https://spacejobs.now/jobs/varda/senior-cnc-multi-axis-lathe-machinist-prototype-shop?utm_source=github&utm_medium=aerospace-engineering-list) | El Segundo, California | $46.75–$63.25/hr | US persons, green card included | Nov 6 |
@@ -140,8 +143,6 @@ Updated Jan 2, 2027.
 | **Lockheed Martin** | [Ordinance Engineer Sr](https://spacejobs.now/jobs/lockheed-martin/ordinance-engineer-sr?utm_source=github&utm_medium=aerospace-engineering-list) | Courtland, AL | $85,300–$158,300/yr | US citizens only | Nov 6 |
 | **SpaceX** | [Fiber Supervisor](https://spacejobs.now/jobs/spacex/fiber-supervisor?utm_source=github&utm_medium=aerospace-engineering-list) | College Station, TX and 1 more |  | US persons, or an export license | Nov 6 |
 | **Infleqtion** | [Senior Materials and Process Engineer](https://spacejobs.now/jobs/infleqtion/senior-materials-and-process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Louisville, Colorado | $130,000–$170,000/yr | Ask about citizenship | Nov 6 |
-| **Firefly Aerospace** | [Machine Shop Lead - Weekend](https://spacejobs.now/jobs/firefly-aerospace/machine-shop-lead-weekend?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 6 |
-| **Firefly Aerospace** | [Machine Shop Lead](https://spacejobs.now/jobs/firefly-aerospace/machine-shop-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Nov 6 |
 | **TriVector Services** | [Machine Tool Operator (2nd Shift)](https://spacejobs.now/jobs/trivector-services/machine-tool-operator-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Nov 5 |
 | **TriVector Services** | [Machine Tool Operator (1st Shift)](https://spacejobs.now/jobs/trivector-services/machine-tool-operator-1st-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Huntsville, AL |  | US citizens only | Nov 5 |
 | **Rocket Lab** | [Propulsion Assembly Technician III - A Shift](https://spacejobs.now/jobs/rocket-lab/propulsion-assembly-technician-iii-a-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $30–$40/hr | US persons, or an export license | Nov 5 |
@@ -292,9 +293,12 @@ Updated Jan 2, 2027.
 | **Apex** | [Spacecraft Manufacturing Engineer](https://spacejobs.now/jobs/apex/spacecraft-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $100,000–$145,000/yr | US persons, green card included | Oct 29 |
 | **Apex** | [Senior Spacecraft Manufacturing Engineer](https://spacejobs.now/jobs/apex/senior-spacecraft-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $124,000–$165,000/yr | US persons, green card included | Oct 29 |
 | **Firefly Aerospace** | [Vehicle Integration Technician III](https://spacejobs.now/jobs/firefly-aerospace/vehicle-integration-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
+| **Firefly Aerospace** | [Vehicle Integration Technician II](https://spacejobs.now/jobs/firefly-aerospace/vehicle-integration-technician-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Program Operations Manager - Alpha](https://spacejobs.now/jobs/firefly-aerospace/program-operations-manager-alpha?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
+| **Firefly Aerospace** | [Manufacturing Engineer III-Composites](https://spacejobs.now/jobs/firefly-aerospace/manufacturing-engineer-iii-composites?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Launch Integration Technician III](https://spacejobs.now/jobs/firefly-aerospace/launch-integration-technician-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Flight Tig Welder](https://spacejobs.now/jobs/firefly-aerospace/flight-tig-welder?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
+| **Firefly Aerospace** | [Environmental Test Technician II, (2nd Shift)](https://spacejobs.now/jobs/firefly-aerospace/environmental-test-technician-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Cedar Park, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Composites Technician III-2nd Shift](https://spacejobs.now/jobs/firefly-aerospace/composites-technician-iii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **Firefly Aerospace** | [Composite Technician II-2nd Shift](https://spacejobs.now/jobs/firefly-aerospace/composite-technician-ii-2nd-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Briggs, TX |  | US persons, or an export license | Oct 29 |
 | **Stoke Space** | [Test Technician](https://spacejobs.now/jobs/stoke-space/test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Kent, Washington | $32.11–$60.17/hr | US persons, green card included | Oct 29 |
@@ -323,8 +327,3 @@ Updated Jan 2, 2027.
 | **SpaceX** | [IT Network Infrastructure Technician (Night Shift)](https://spacejobs.now/jobs/spacex/it-network-infrastructure-technician-night-shift?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 28 |
 | **L3Harris** | [Senior Associate, Manufacturing Engineering](https://spacejobs.now/jobs/l3harris/senior-associate-manufacturing-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Wilmington, MA and 1 more |  | US citizens only | Oct 28 |
 | **L3Harris** | [Senior Associate, Manufacturing Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-manufacturing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | MS |  | Ask about citizenship | Oct 28 |
-| **SpaceX** | [Machine Operator (Falcon)](https://spacejobs.now/jobs/spacex/machine-operator-falcon?utm_source=github&utm_medium=aerospace-engineering-list) | Hawthorne, CA | $23.00–$27.00/hr | US persons, or an export license | Oct 27 |
-| **Voyager Technologies** | [Process Engineer](https://spacejobs.now/jobs/voyager/process-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Pueblo, CO | $90,000–$115,000/yr | US persons, or an export license | Oct 27 |
-| **Loft Orbital** | [Test Technician](https://spacejobs.now/jobs/loft-orbital/test-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $68,000–$95,000/yr | No citizenship limit stated | Oct 27 |
-| **York Space Systems** | [Industrial Engineer III](https://spacejobs.now/jobs/york-space-systems/industrial-engineer-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $140,000–$160,000/yr | US citizens only | Oct 27 |
-| **SpaceX** | [Lead Network Infrastructure Technician](https://spacejobs.now/jobs/spacex/lead-network-infrastructure-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Bastrop, TX |  | US persons, or an export license | Oct 27 |

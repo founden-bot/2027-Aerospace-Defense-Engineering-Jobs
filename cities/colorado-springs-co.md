@@ -1,11 +1,11 @@
 ---
 title: "Experienced aerospace and defense engineering jobs in Colorado Springs, CO"
-description: "120 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
+description: "122 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Experienced aerospace and defense engineering jobs in Colorado Springs, CO
 
-**120 open jobs, most at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin. Updated Jan 2, 2027.** [All of Colorado](../states/colorado.md).
+**122 open jobs, most at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin. Updated Jan 2, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 
@@ -14,7 +14,7 @@ description: "120 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, 
 | **Booz Allen Hamilton** | [Software Lead and Integration Manager](https://spacejobs.now/jobs/booz-allen/software-lead-and-integration-manager?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $86,800–$198,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Network Architect and Integration Lead](https://spacejobs.now/jobs/booz-allen/network-architect-and-integration-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
 | **Booz Allen Hamilton** | [Intelligence Targeting Analyst, Senior](https://spacejobs.now/jobs/booz-allen/intelligence-targeting-analyst-senior?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,000–$225,000/yr | US citizens only | Dec 30 |
-| **Millennium Space Systems** | [Mission Assurance Engineer, OPS](https://spacejobs.now/jobs/millennium-space-systems/mission-assurance-engineer-ops?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  |  | Dec 29 |
+| **Millennium Space Systems** | [Mission Assurance Engineer, OPS](https://spacejobs.now/jobs/millennium-space-systems/mission-assurance-engineer-ops?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Dec 29 |
 | **Parsons** | [Systems Engineer](https://spacejobs.now/jobs/parsons/systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $112,200–$196,400/yr | US citizens only | Dec 27 |
 | **Parsons** | [System Administrator](https://spacejobs.now/jobs/parsons/system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $103,500–$181,100/yr | US citizens only | Dec 27 |
 | **Parsons** | [Space Situational Awareness SME](https://spacejobs.now/jobs/parsons/space-situational-awareness-sme?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $134,100–$241,400/yr | US citizens only | Dec 27 |
@@ -42,7 +42,10 @@ description: "120 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, 
 | **Northrop Grumman** | [Principal/Sr. Principal Systems Administrator (Panama Schedule)](https://spacejobs.now/jobs/northrop-grumman/principal-sr-principal-systems-administrator-panama-schedule?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $97,500–$146,000/yr | US citizens only | Dec 15 |
 | **L3Harris** | [Specialist, Systems Engineering (Wideband Global SATCOM Planner)](https://spacejobs.now/jobs/l3harris/specialist-systems-engineering-wideband-global-satcom-planner?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Dec 15 |
 | **L3Harris** | [Senior Specialist, Systems Engineer](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 3 more |  | US citizens only | Dec 15 |
+| **Boeing** | [Ground MILSATCOM Systems Engineer Support Analyst](https://spacejobs.now/jobs/boeing/ground-milsatcom-systems-engineer-support-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $99,450–$134,550/yr | US citizens only | Dec 15 |
 | **L3Harris** | [Lead, Integration and Test Engineer (Colorado Springs, CO - TS/SCI Clearance)](https://spacejobs.now/jobs/l3harris/lead-integration-and-test-engineer-colorado-springs-co-ts-sci-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $97,000–$180,000/yr | US citizens only | Dec 14 |
+| **Boeing** | [Ground MILSATCOM Systems Test and Integration Engineer – (Mid-Level or Lead)](https://spacejobs.now/jobs/boeing/ground-milsatcom-systems-test-and-integration-engineer-mid-level-or-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $112,200–$151,800/yr | US citizens only | Dec 14 |
+| **Boeing** | [Ground MILSATCOM Systems Engineer Trainer – (Associate or Mid-Level)](https://spacejobs.now/jobs/boeing/ground-milsatcom-systems-engineer-trainer-associate-or-mid-level?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $91,800–$124,200/yr | US citizens only | Dec 14 |
 | **Northrop Grumman** | [Spacecraft Operations Technician 2/3 TS/SCI & Poly](https://spacejobs.now/jobs/northrop-grumman/spacecraft-operations-technician-2-3-ts-sci-poly?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $55,500–$92,500/yr | US citizens only | Dec 11 |
 | **Lockheed Martin** | [Information Systems Security Officer - E4 (Clearance Required)](https://spacejobs.now/jobs/lockheed-martin/information-systems-security-officer-e4-clearance-required?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO and 1 more | $104,900–$219,100/yr | No citizenship limit stated | Dec 10 |
 | **Omitron** | [SOLACE - Software Test Engineer](https://spacejobs.now/jobs/omitron/solace-software-test-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $115,000–$145,000/yr | US citizens only | Dec 10 |
@@ -72,7 +75,6 @@ description: "120 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, 
 | **Northrop Grumman** | [Principal Engineer Software (26-513) AHT](https://spacejobs.now/jobs/northrop-grumman/principal-engineer-software-26-513-aht?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $107,000–$160,500/yr | US citizens only | Nov 24 |
 | **Northrop Grumman** | [Systems Engineer - Global SE Interface Lead - (26-504)](https://spacejobs.now/jobs/northrop-grumman/systems-engineer-global-se-interface-lead-26-504?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $134,000–$201,000/yr | US citizens only | Nov 19 |
 | **Northrop Grumman** | [Sr Principal Engineer Systems (Global Interface) (26-505)](https://spacejobs.now/jobs/northrop-grumman/sr-principal-engineer-systems-global-interface-26-505?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $134,000–$201,000/yr | US citizens only | Nov 19 |
-| **L3Harris** | [Sr. Associate, Systems Engineering](https://spacejobs.now/jobs/l3harris/sr-associate-systems-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $70,500–$130,500/yr | Ask about citizenship | Nov 19 |
 | **L3Harris** | [Senior Specialist, Systems Engineer (Colorado Springs, CO)](https://spacejobs.now/jobs/l3harris/senior-specialist-systems-engineer-colorado-springs-co?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $93,500–$171,500/yr | US citizens only | Nov 19 |
 | **ASRC Federal** | [GPS Senior Systems Engineer](https://spacejobs.now/jobs/asrc-federal/gps-senior-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO |  | US citizens only | Nov 17 |
 | **L3Harris** | [Senior Specialist, Software Engineering (Full Stack)](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering-full-stack?utm_source=github&utm_medium=aerospace-engineering-list) | Colorado Springs, CO | $97,000–$180,000/yr | US citizens only | Nov 16 |

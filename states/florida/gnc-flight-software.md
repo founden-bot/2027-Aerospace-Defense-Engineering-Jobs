@@ -1,11 +1,11 @@
 ---
 title: "GNC and flight software jobs in Florida for people with experience"
-description: "23 open jobs at Republic Space, Star Catcher, CesiumAstro, L3Harris and others, with stated pay and who may apply. Updated every day."
+description: "22 open jobs at Republic Space, Star Catcher, CesiumAstro, L3Harris and others, with stated pay and who may apply. Updated every day."
 ---
 
 # GNC and flight software jobs in Florida for people with experience
 
-**23 open jobs, most at Republic Space, Star Catcher, CesiumAstro, L3Harris. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**22 open jobs, most at Republic Space, Star Catcher, CesiumAstro, L3Harris. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 
@@ -26,7 +26,6 @@ description: "23 open jobs at Republic Space, Star Catcher, CesiumAstro, L3Harri
 | **CesiumAstro** | [Senior Staff GNC Engineer](https://spacejobs.now/jobs/cesiumastro/senior-staff-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Dec 16 |
 | **CesiumAstro** | [Staff GNC Engineer](https://spacejobs.now/jobs/cesiumastro/staff-gnc-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Melbourne, FL and 4 more |  | US persons, or an export license | Dec 16 |
 | **L3Harris** | [Senior Specialist, Software Engineering](https://spacejobs.now/jobs/l3harris/senior-specialist-software-engineering?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 2 more |  | US citizens only | Dec 10 |
-| **L3Harris** | [Senior Associate, Software Engineer](https://spacejobs.now/jobs/l3harris/senior-associate-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | Ask about citizenship | Dec 8 |
 | **SpaceX** | [Software Engineer, Flight Software (Starship)](https://spacejobs.now/jobs/spacex/software-engineer-flight-software-starship?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL and 2 more |  | US persons, or an export license | Nov 25 |
 | **Sidus Space** | [Embedded Software Engineer](https://spacejobs.now/jobs/sidus-space/embedded-software-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Cape Canaveral, FL |  | US persons, or an export license | Nov 24 |
 | **Viasat** | [Embedded Rust Software Developer, Viasat Government](https://spacejobs.now/jobs/viasat/embedded-rust-software-developer-viasat-government?utm_source=github&utm_medium=aerospace-engineering-list) | Tampa, FL | $117,000–$185,000/yr | US citizens only | Nov 6 |

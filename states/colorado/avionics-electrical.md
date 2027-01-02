@@ -1,11 +1,11 @@
 ---
 title: "Avionics and electrical jobs in Colorado for people with experience"
-description: "142 open jobs at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro and others, with stated pay and who may apply. Updated every day."
+description: "140 open jobs at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro and others, with stated pay and who may apply. Updated every day."
 ---
 
 # Avionics and electrical jobs in Colorado for people with experience
 
-**142 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro. Updated Jan 2, 2027.** [All of Colorado](../colorado.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**140 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro. Updated Jan 2, 2027.** [All of Colorado](../colorado.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 
@@ -86,8 +86,6 @@ description: "142 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Cesiu
 | **BAE Systems** | [Project Engineer II – FPGA Lead & Design Engineer - $20K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/project-engineer-ii-fpga-lead-design-engineer-20k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Principal Senior Engineer - FPGA Design - $30K Sign On Bonus](https://spacejobs.now/jobs/bae-systems-space/principal-senior-engineer-fpga-design-30k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
 | **BAE Systems** | [Senior Principal FPGA Verification Engineer - $30K Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/senior-principal-fpga-verification-engineer-30k-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
-| **BAE Systems** | [Engineer Sr Principal - EMI/EMC - $40,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-sr-principal-emi-emc-40-000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $132,962–$226,035/yr | US citizens only | Oct 30 |
-| **BAE Systems** | [Engineer Senior - EMI/EMC - $10,000 Sign-On Bonus](https://spacejobs.now/jobs/bae-systems-space/engineer-senior-emi-emc-10-000-sign-on-bonus?utm_source=github&utm_medium=aerospace-engineering-list) | Westminster, CO | $97,008–$164,914/yr | US citizens only | Oct 30 |
 | **Lunar Outpost** | [Staff Harnessing Engineer](https://spacejobs.now/jobs/lunar-outpost/staff-harnessing-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Golden, CO | $140/hr | US persons, green card included | Oct 30 |
 | **Lockheed Martin** | [Circuit Design Engineering Asc Mgr - L4](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineering-asc-mgr-l4?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $135,700–$251,900/yr | US citizens only | Oct 29 |
 | **Lockheed Martin** | [Circuit Design Engineer IV, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $135,700–$251,900/yr | US citizens only | Oct 27 |
@@ -123,7 +121,7 @@ description: "142 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Cesiu
 | **York Space Systems** | [Senior Electrical Design Engineer](https://spacejobs.now/jobs/york-space-systems/senior-electrical-design-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Greenwood Village, CO | $130,000–$205,000/yr | US citizens only | Sep 18 |
 | **Lockheed Martin** | [Component Engineer Staff](https://spacejobs.now/jobs/lockheed-martin/component-engineer-staff?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Sep 17 |
 | **Ursa Major** | [Electromechanical Engineer II](https://spacejobs.now/jobs/ursa-major/electromechanical-engineer-ii?utm_source=github&utm_medium=aerospace-engineering-list) | Longmont, Colorado | $85,000–$105,000/yr | US citizens only | Sep 15 |
-| **Loft Federal** | [Senior Electrical Systems Engineer](https://spacejobs.now/jobs/loft-federal/senior-electrical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arvada, Colorado | $131,750–$178,250/yr |  | Sep 14 |
+| **Loft Federal** | [Senior Electrical Systems Engineer](https://spacejobs.now/jobs/loft-federal/senior-electrical-systems-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Arvada, Colorado | $131,750–$178,250/yr | US citizens only | Sep 14 |
 | **Lockheed Martin** | [Circuit Design Engineer IV, Responsible Engineer, Secret Clearance](https://spacejobs.now/jobs/lockheed-martin/circuit-design-engineer-iv-responsible-engineer-secret-clearance?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $135,700–$251,900/yr | US citizens only | Sep 9 |
 | **Lockheed Martin** | [Responsible Electronics Product Engineer IV, Hypersonics](https://spacejobs.now/jobs/lockheed-martin/responsible-electronics-product-engineer-iv-hypersonics?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO | $118,000–$219,100/yr | US citizens only | Sep 8 |
 | **Lockheed Martin** | [Electronics Engineer III, Interim Secret](https://spacejobs.now/jobs/lockheed-martin/electronics-engineer-iii-interim-secret?utm_source=github&utm_medium=aerospace-engineering-list) | Littleton, CO and 1 more | $95,900–$178,100/yr | US citizens only | Sep 8 |

@@ -11,7 +11,7 @@ description: "18 open jobs at Omitron and others, with stated pay and who may ap
 
 | Company | Job | Where | Pay in the posting | Who may apply | Posted |
 |---|---|---|---|---|---|
-| **Omitron** | [Linux and Windows System Administrator](https://spacejobs.now/jobs/omitron/linux-and-windows-system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Alexandria, VA | $119,000–$149,000/yr |  | Dec 30 |
+| **Omitron** | [Linux and Windows System Administrator](https://spacejobs.now/jobs/omitron/linux-and-windows-system-administrator?utm_source=github&utm_medium=aerospace-engineering-list) | Alexandria, VA | $119,000–$149,000/yr | US citizens only | Dec 30 |
 | **Omitron** | [Space Situational Awareness (SSA) Engineer](https://spacejobs.now/jobs/omitron/space-situational-awareness-ssa-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | US citizens only | Dec 22 |
 | **Omitron** | [Orbital Safety Analyst](https://spacejobs.now/jobs/omitron/orbital-safety-analyst?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | US citizens only | Dec 22 |
 | **Omitron** | [Orbital Analyst Engineer](https://spacejobs.now/jobs/omitron/orbital-analyst-engineer?utm_source=github&utm_medium=aerospace-engineering-list) | Vandenberg AFB, CA | $100,000–$125,000/yr | US citizens only | Dec 22 |

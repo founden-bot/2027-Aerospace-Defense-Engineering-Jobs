@@ -5,7 +5,7 @@ description: "6 open jobs at Gravitics, L3Harris, Republic Space, SpaceX and oth
 
 # Propulsion jobs in Florida for people with experience
 
-**6 open jobs, most at Gravitics, L3Harris, Republic Space, SpaceX. Updated Jan 1, 2027.** [All of Florida](../florida.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**6 open jobs, most at Gravitics, L3Harris, Republic Space, SpaceX. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 

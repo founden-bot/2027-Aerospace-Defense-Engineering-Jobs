@@ -5,7 +5,7 @@ description: "6 open jobs at National Radio Astronomy Observatory and others, wi
 
 # National Radio Astronomy Observatory: open jobs for engineers and technicians with experience
 
-**6 open jobs, most at National Radio Astronomy Observatory. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/national-radio-astronomy-observatory?utm_source=github&utm_medium=aerospace-engineering-list).
+**6 open jobs, most at National Radio Astronomy Observatory. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/national-radio-astronomy-observatory?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

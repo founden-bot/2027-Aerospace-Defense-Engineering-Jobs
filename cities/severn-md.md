@@ -5,7 +5,7 @@ description: "14 open jobs at Lockheed Martin and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Severn, MD
 
-**14 open jobs, most at Lockheed Martin. Updated Jan 1, 2027.** [All of Maryland](../states/maryland.md).
+**14 open jobs, most at Lockheed Martin. Updated Jan 2, 2027.** [All of Maryland](../states/maryland.md).
 
 [The whole list](../README.md)
 

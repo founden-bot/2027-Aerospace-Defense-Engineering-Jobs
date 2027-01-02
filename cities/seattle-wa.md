@@ -5,7 +5,7 @@ description: "80 open jobs at Karman Space & Defense, K2 Space, Zeno Power, Hubb
 
 # Experienced aerospace and defense engineering jobs in Seattle, WA
 
-**80 open jobs, most at Karman Space & Defense, K2 Space, Zeno Power, Hubble Network. Updated Jan 1, 2027.** [All of Washington](../states/washington.md).
+**80 open jobs, most at Karman Space & Defense, K2 Space, Zeno Power, Hubble Network. Updated Jan 2, 2027.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 

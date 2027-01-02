@@ -5,7 +5,7 @@ description: "54 open jobs at L3Harris and others, with stated pay and who may a
 
 # Experienced aerospace and defense engineering jobs in Palm Bay, FL
 
-**54 open jobs, most at L3Harris. Updated Jan 1, 2027.** [All of Florida](../states/florida.md).
+**54 open jobs, most at L3Harris. Updated Jan 2, 2027.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

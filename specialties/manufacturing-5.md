@@ -5,7 +5,7 @@ description: "1,574 open jobs at SpaceX, Lockheed Martin, Relativity Space, Rock
 
 # Manufacturing and technicians jobs for people with experience, part 5
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 1,263 to 1,574 of 1,574 | Part [1](manufacturing.md), [2](manufacturing-2.md), [3](manufacturing-3.md), [4](manufacturing-4.md), 5
 
@@ -268,7 +268,7 @@ Updated Jan 1, 2027.
 | **True Anomaly** | [Fluids & Propulsion Technician (I-III)](https://spacejobs.now/jobs/true-anomaly/fluids-propulsion-technician-i-iii?utm_source=github&utm_medium=aerospace-engineering-list) | Long Beach, CA | $26.50–$36/hr | US persons, or an export license | Mar 17 |
 | **SpaceX** | [Industrial HVAC Technician](https://spacejobs.now/jobs/spacex/industrial-hvac-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Starbase, TX |  | US persons, or an export license | Mar 12 |
 | **AST SpaceMobile** | [Lead Spacecraft Mechanisms Engineering Technician](https://spacejobs.now/jobs/ast-spacemobile/lead-spacecraft-mechanisms-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 9 |
-| **AST SpaceMobile** | [Electronics Soldering Technician / PCBA Rework Specialist](https://spacejobs.now/jobs/ast-spacemobile/electronics-soldering-technician-pcba-rework-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 8 |
+| **AST SpaceMobile** | [Electronics Soldering Technician / PCBA Rework Specialist](https://spacejobs.now/jobs/ast-spacemobile/electronics-soldering-technician-pcba-rework-specialist?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
 | **AST SpaceMobile** | [Shift Structures Mechanic Lead](https://spacejobs.now/jobs/ast-spacemobile/shift-structures-mechanic-lead?utm_source=github&utm_medium=aerospace-engineering-list) | Midland, Texas |  | No citizenship limit stated | Mar 2026 |
 | **K2 Space** | [Solar Production Technician](https://spacejobs.now/jobs/k2-space/solar-production-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $30–$40/hr | US persons, or an export license | Mar 2026 |
 | **K2 Space** | [Senior Electro-Mechanical Engineering Technician](https://spacejobs.now/jobs/k2-space/senior-electro-mechanical-engineering-technician?utm_source=github&utm_medium=aerospace-engineering-list) | Los Angeles, CA | $38–$48/hr | US persons, or an export license | Mar 2026 |

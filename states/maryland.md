@@ -5,7 +5,7 @@ description: "159 open jobs at AST SpaceMobile, Quantum Space, Northrop Grumman,
 
 # Experienced aerospace and defense engineering jobs in Maryland
 
-**159 open jobs, most at AST SpaceMobile, Quantum Space, Northrop Grumman, Johns Hopkins APL. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Maryland](https://spacejobs.now/states/maryland?utm_source=github&utm_medium=aerospace-engineering-list).
+**159 open jobs, most at AST SpaceMobile, Quantum Space, Northrop Grumman, Johns Hopkins APL. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Maryland](https://spacejobs.now/states/maryland?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Systems, integration and test](../states/maryland/systems-test.md) (33), [Manufacturing and technicians](../states/maryland/manufacturing.md) (22), [Avionics and electrical](../states/maryland/avionics-electrical.md) (21), [Mechanical, structures and thermal](../states/maryland/mechanical-structures.md) (20), [Software, data and IT](../states/maryland/ground-software.md) (16), [GNC and flight software](../states/maryland/gnc-flight-software.md) (12), [RF, antennas and satellite communications](../states/maryland/rf-communications.md) (10), [Launch and mission operations](../states/maryland/launch-mission-ops.md) (8), [Science, imaging and Earth data](../states/maryland/science-imaging.md) (7), [Quality and mission assurance](../states/maryland/quality-safety.md) (6)
 

@@ -5,7 +5,7 @@ description: "5 open jobs at Iridium, York Space Systems and others, with stated
 
 # Experienced aerospace and defense engineering jobs in Grand Forks AFB, ND
 
-**5 open jobs, most at Iridium, York Space Systems. Updated Jan 1, 2027.** [All of North Dakota](../states/north-dakota.md).
+**5 open jobs, most at Iridium, York Space Systems. Updated Jan 2, 2027.** [All of North Dakota](../states/north-dakota.md).
 
 [The whole list](../README.md)
 

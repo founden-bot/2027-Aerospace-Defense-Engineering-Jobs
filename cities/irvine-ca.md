@@ -5,7 +5,7 @@ description: "32 open jobs at Terran Orbital, Turion Space, TRL11, SpaceX and ot
 
 # Experienced aerospace and defense engineering jobs in Irvine, CA
 
-**32 open jobs, most at Terran Orbital, Turion Space, TRL11, SpaceX. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**32 open jobs, most at Terran Orbital, Turion Space, TRL11, SpaceX. Updated Jan 2, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "6 open jobs at Quantum Space, Johns Hopkins APL, Lockheed Martin, 
 
 # Quality and mission assurance jobs in Maryland for people with experience
 
-**6 open jobs, most at Quantum Space, Johns Hopkins APL, Lockheed Martin, Rocket Lab. Updated Jan 1, 2027.** [All of Maryland](../maryland.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**6 open jobs, most at Quantum Space, Johns Hopkins APL, Lockheed Martin, Rocket Lab. Updated Jan 2, 2027.** [All of Maryland](../maryland.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

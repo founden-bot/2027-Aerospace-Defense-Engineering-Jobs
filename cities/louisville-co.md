@@ -5,7 +5,7 @@ description: "30 open jobs at Lockheed Martin, Capella Space, Infleqtion, Red Ca
 
 # Experienced aerospace and defense engineering jobs in Louisville, CO
 
-**30 open jobs, most at Lockheed Martin, Capella Space, Infleqtion, Red Canyon Engineering & Software. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
+**30 open jobs, most at Lockheed Martin, Capella Space, Infleqtion, Red Canyon Engineering & Software. Updated Jan 2, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

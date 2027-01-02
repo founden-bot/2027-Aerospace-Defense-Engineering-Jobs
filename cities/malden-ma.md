@@ -5,7 +5,7 @@ description: "5 open jobs at Enjet Aero and others, with stated pay and who may 
 
 # Experienced aerospace and defense engineering jobs in Malden, MA
 
-**5 open jobs, most at Enjet Aero. Updated Jan 1, 2027.** [All of Massachusetts](../states/massachusetts.md).
+**5 open jobs, most at Enjet Aero. Updated Jan 2, 2027.** [All of Massachusetts](../states/massachusetts.md).
 
 [The whole list](../README.md)
 

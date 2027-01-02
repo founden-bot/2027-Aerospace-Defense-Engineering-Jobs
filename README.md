@@ -2,7 +2,7 @@
 
 Open jobs in the United States for engineers and technicians with experience: rockets, satellites, spacecraft, missile defense and the ground systems behind them, by specialty, with the pay each posting states and whether it is open to US citizens only, to US persons or to anyone.
 
-**8,084 open jobs at 175 employers, 6,122 with the pay in the posting. Updated Jan 1, 2027.**
+**8,084 open jobs at 175 employers, 6,122 with the pay in the posting. Updated Jan 2, 2027.**
 
 [SpaceJobs.Now](https://spacejobs.now/?utm_source=github&utm_medium=aerospace-engineering-list), a free job board for the space industry, reads each employer's own careers site every night, and this list follows twice a day. A job leaves it when the employer takes it down. Each link opens the job's page: the whole posting, what it asks for and how to apply.
 

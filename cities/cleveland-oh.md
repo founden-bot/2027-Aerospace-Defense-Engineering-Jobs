@@ -5,7 +5,7 @@ description: "11 open jobs at Sierra Lobo, Northrop Grumman, Universities Space 
 
 # Experienced aerospace and defense engineering jobs in Cleveland, OH
 
-**11 open jobs, most at Sierra Lobo, Northrop Grumman, Universities Space Research Association. Updated Jan 1, 2027.** [All of Ohio](../states/ohio.md).
+**11 open jobs, most at Sierra Lobo, Northrop Grumman, Universities Space Research Association. Updated Jan 2, 2027.** [All of Ohio](../states/ohio.md).
 
 [The whole list](../README.md)
 

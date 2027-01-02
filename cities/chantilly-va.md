@@ -5,7 +5,7 @@ description: "56 open jobs at Elveo Mobile, Booz Allen Hamilton, Anduril, Redwir
 
 # Experienced aerospace and defense engineering jobs in Chantilly, VA
 
-**56 open jobs, most at Elveo Mobile, Booz Allen Hamilton, Anduril, Redwire. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
+**56 open jobs, most at Elveo Mobile, Booz Allen Hamilton, Anduril, Redwire. Updated Jan 2, 2027.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

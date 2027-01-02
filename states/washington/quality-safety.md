@@ -5,7 +5,7 @@ description: "47 open jobs at Amazon Leo, SpaceX, Rocketdyne, Stoke Space and ot
 
 # Quality and mission assurance jobs in Washington for people with experience
 
-**47 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Stoke Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**47 open jobs, most at Amazon Leo, SpaceX, Rocketdyne, Stoke Space. Updated Jan 2, 2027.** [All of Washington](../washington.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

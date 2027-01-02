@@ -5,7 +5,7 @@ description: "6 open jobs at MIT Lincoln Laboratory, General Atomics, L3Harris a
 
 # Avionics and electrical jobs in Massachusetts for people with experience
 
-**6 open jobs, most at MIT Lincoln Laboratory, General Atomics, L3Harris. Updated Jan 1, 2027.** [All of Massachusetts](../massachusetts.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**6 open jobs, most at MIT Lincoln Laboratory, General Atomics, L3Harris. Updated Jan 2, 2027.** [All of Massachusetts](../massachusetts.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

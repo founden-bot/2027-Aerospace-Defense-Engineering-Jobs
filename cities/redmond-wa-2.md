@@ -5,7 +5,7 @@ description: "472 open jobs at Amazon Leo, SpaceX, Rocketdyne, Kapta Space and o
 
 # Experienced aerospace and defense engineering jobs in Redmond, WA, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 283 to 472 of 472 | Part [1](redmond-wa.md), 2
 

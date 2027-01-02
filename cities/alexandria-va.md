@@ -5,7 +5,7 @@ description: "6 open jobs at Omitron, Booz Allen Hamilton, L3Harris, RTX and oth
 
 # Experienced aerospace and defense engineering jobs in Alexandria, VA
 
-**6 open jobs, most at Omitron, Booz Allen Hamilton, L3Harris, RTX. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
+**6 open jobs, most at Omitron, Booz Allen Hamilton, L3Harris, RTX. Updated Jan 2, 2027.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

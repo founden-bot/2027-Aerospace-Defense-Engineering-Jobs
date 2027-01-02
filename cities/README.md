@@ -1,6 +1,6 @@
 # Experienced aerospace and defense engineering jobs, by city
 
-With 5 open jobs or more, the most first. Updated Jan 1, 2027. [The whole list](../README.md)
+With 5 open jobs or more, the most first. Updated Jan 2, 2027. [The whole list](../README.md)
 
 - [Long Beach, CA](long-beach-ca.md) (485)
 - [Redmond, WA](redmond-wa.md) (472)

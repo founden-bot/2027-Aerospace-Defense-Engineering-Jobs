@@ -5,7 +5,7 @@ description: "59 open jobs at Anduril and others, with stated pay and who may ap
 
 # Anduril: open jobs for engineers and technicians with experience
 
-**59 open jobs, most at Anduril. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/anduril?utm_source=github&utm_medium=aerospace-engineering-list).
+**59 open jobs, most at Anduril. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/anduril?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

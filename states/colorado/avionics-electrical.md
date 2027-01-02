@@ -5,7 +5,7 @@ description: "142 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Cesiu
 
 # Avionics and electrical jobs in Colorado for people with experience
 
-**142 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**142 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, CesiumAstro. Updated Jan 2, 2027.** [All of Colorado](../colorado.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "88 open jobs at Stoke Space, Cowboy Space, Boeing and others, with
 
 # Experienced aerospace and defense engineering jobs in Kent, WA
 
-**88 open jobs, most at Stoke Space, Cowboy Space, Boeing. Updated Jan 1, 2027.** [All of Washington](../states/washington.md).
+**88 open jobs, most at Stoke Space, Cowboy Space, Boeing. Updated Jan 2, 2027.** [All of Washington](../states/washington.md).
 
 [The whole list](../README.md)
 

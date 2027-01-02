@@ -5,7 +5,7 @@ description: "172 open jobs at Lockheed Martin, United Launch Alliance, TriVecto
 
 # Experienced aerospace and defense engineering jobs in Alabama
 
-**172 open jobs, most at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Alabama](https://spacejobs.now/states/alabama?utm_source=github&utm_medium=aerospace-engineering-list).
+**172 open jobs, most at Lockheed Martin, United Launch Alliance, TriVector Services, L3Harris. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Alabama](https://spacejobs.now/states/alabama?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/alabama/manufacturing.md) (36), [Quality and mission assurance](../states/alabama/quality-safety.md) (31), [Mechanical, structures and thermal](../states/alabama/mechanical-structures.md) (27), [Systems, integration and test](../states/alabama/systems-test.md) (23), [Avionics and electrical](../states/alabama/avionics-electrical.md) (21), [Propulsion](../states/alabama/propulsion.md) (13), [Software, data and IT](../states/alabama/ground-software.md) (12)
 

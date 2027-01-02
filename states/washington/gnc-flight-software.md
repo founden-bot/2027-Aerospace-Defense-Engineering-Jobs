@@ -5,7 +5,7 @@ description: "91 open jobs at Amazon Leo, SpaceX, K2 Space, Portal Space Systems
 
 # GNC and flight software jobs in Washington for people with experience
 
-**91 open jobs, most at Amazon Leo, SpaceX, K2 Space, Portal Space Systems. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**91 open jobs, most at Amazon Leo, SpaceX, K2 Space, Portal Space Systems. Updated Jan 2, 2027.** [All of Washington](../washington.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 

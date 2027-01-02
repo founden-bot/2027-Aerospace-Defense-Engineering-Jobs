@@ -5,7 +5,7 @@ description: "765 open jobs at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo 
 
 # Avionics and electrical jobs for people with experience
 
-**765 open jobs, most at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo. Updated Jan 1, 2027.** [The same work with filters](https://spacejobs.now/roles/avionics-electrical?utm_source=github&utm_medium=aerospace-engineering-list).
+**765 open jobs, most at SpaceX, Lockheed Martin, CesiumAstro, Amazon Leo. Updated Jan 2, 2027.** [The same work with filters](https://spacejobs.now/roles/avionics-electrical?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/avionics-electrical.md) (288), [Colorado](../states/colorado/avionics-electrical.md) (142), [Texas](../states/texas/avionics-electrical.md) (80), [Washington](../states/washington/avionics-electrical.md) (60), [Florida](../states/florida/avionics-electrical.md) (34), [Virginia](../states/virginia/avionics-electrical.md) (22), [Alabama](../states/alabama/avionics-electrical.md) (21), [Maryland](../states/maryland/avionics-electrical.md) (21), [Arizona](../states/arizona/avionics-electrical.md) (22), [Pennsylvania](../states/pennsylvania/avionics-electrical.md) (10), [Utah](../states/utah/avionics-electrical.md) (5), [Massachusetts](../states/massachusetts/avionics-electrical.md) (6), [Tennessee](../states/tennessee/avionics-electrical.md) (10), [Ohio](../states/ohio/avionics-electrical.md) (5), [Indiana](../states/indiana/avionics-electrical.md) (5)
 

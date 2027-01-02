@@ -5,7 +5,7 @@ description: "36 open jobs at Star Catcher and others, with stated pay and who m
 
 # Star Catcher: open jobs for engineers and technicians with experience
 
-**36 open jobs, most at Star Catcher. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/star-catcher?utm_source=github&utm_medium=aerospace-engineering-list).
+**36 open jobs, most at Star Catcher. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/star-catcher?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

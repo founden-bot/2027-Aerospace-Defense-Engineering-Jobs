@@ -5,7 +5,7 @@ description: "87 open jobs at Apex and others, with stated pay and who may apply
 
 # Apex: open jobs for engineers and technicians with experience
 
-**87 open jobs, most at Apex. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/apex?utm_source=github&utm_medium=aerospace-engineering-list).
+**87 open jobs, most at Apex. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/apex?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

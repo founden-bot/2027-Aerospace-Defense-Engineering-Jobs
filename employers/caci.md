@@ -5,7 +5,7 @@ description: "65 open jobs at CACI and others, with stated pay and who may apply
 
 # CACI: open jobs for engineers and technicians with experience
 
-**65 open jobs, most at CACI. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/caci?utm_source=github&utm_medium=aerospace-engineering-list).
+**65 open jobs, most at CACI. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/caci?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

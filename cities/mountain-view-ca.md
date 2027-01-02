@@ -5,7 +5,7 @@ description: "21 open jobs at Logos Space, Muon Space, Bastion Technologies, Sky
 
 # Experienced aerospace and defense engineering jobs in Mountain View, CA
 
-**21 open jobs, most at Logos Space, Muon Space, Bastion Technologies, Skylo. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**21 open jobs, most at Logos Space, Muon Space, Bastion Technologies, Skylo. Updated Jan 2, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

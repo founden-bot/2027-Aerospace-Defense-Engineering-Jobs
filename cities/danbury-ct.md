@@ -5,7 +5,7 @@ description: "17 open jobs at CACI and others, with stated pay and who may apply
 
 # Experienced aerospace and defense engineering jobs in Danbury, CT
 
-**17 open jobs, most at CACI. Updated Jan 1, 2027.** [All of Connecticut](../states/connecticut.md).
+**17 open jobs, most at CACI. Updated Jan 2, 2027.** [All of Connecticut](../states/connecticut.md).
 
 [The whole list](../README.md)
 

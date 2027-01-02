@@ -5,7 +5,7 @@ description: "7 open jobs at Karman Space & Defense and others, with stated pay 
 
 # Experienced aerospace and defense engineering jobs in Huntington Beach, CA
 
-**7 open jobs, most at Karman Space & Defense. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**7 open jobs, most at Karman Space & Defense. Updated Jan 2, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

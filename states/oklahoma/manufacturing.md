@@ -5,7 +5,7 @@ description: "5 open jobs at Quantum Space and others, with stated pay and who m
 
 # Manufacturing and technicians jobs in Oklahoma for people with experience
 
-**5 open jobs, most at Quantum Space. Updated Jan 1, 2027.** [All of Oklahoma](../oklahoma.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**5 open jobs, most at Quantum Space. Updated Jan 2, 2027.** [All of Oklahoma](../oklahoma.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

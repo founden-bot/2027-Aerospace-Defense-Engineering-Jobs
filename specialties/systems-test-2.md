@@ -5,7 +5,7 @@ description: "1,296 open jobs at Lockheed Martin, Northrop Grumman, Amazon Leo, 
 
 # Systems, integration and test jobs for people with experience, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 302 to 608 of 1,296 | Part [1](systems-test.md), 2, [3](systems-test-3.md), [4](systems-test-4.md), [5](systems-test-5.md)
 

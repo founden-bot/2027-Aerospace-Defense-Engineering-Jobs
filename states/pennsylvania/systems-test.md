@@ -5,7 +5,7 @@ description: "18 open jobs at Lockheed Martin, Frontgrade Technologies, General 
 
 # Systems, integration and test jobs in Pennsylvania for people with experience
 
-**18 open jobs, most at Lockheed Martin, Frontgrade Technologies, General Dynamics Mission Systems, Voyager Technologies. Updated Jan 1, 2027.** [All of Pennsylvania](../pennsylvania.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**18 open jobs, most at Lockheed Martin, Frontgrade Technologies, General Dynamics Mission Systems, Voyager Technologies. Updated Jan 2, 2027.** [All of Pennsylvania](../pennsylvania.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

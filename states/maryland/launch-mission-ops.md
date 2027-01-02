@@ -5,7 +5,7 @@ description: "8 open jobs at AST SpaceMobile, ASRC Federal, L3Harris, Northrop G
 
 # Launch and mission operations jobs in Maryland for people with experience
 
-**8 open jobs, most at AST SpaceMobile, ASRC Federal, L3Harris, Northrop Grumman. Updated Jan 1, 2027.** [All of Maryland](../maryland.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**8 open jobs, most at AST SpaceMobile, ASRC Federal, L3Harris, Northrop Grumman. Updated Jan 2, 2027.** [All of Maryland](../maryland.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "14 open jobs at SpaceX and others, with stated pay and who may app
 
 # Manufacturing and technicians jobs in Tennessee for people with experience
 
-**14 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Tennessee](../tennessee.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**14 open jobs, most at SpaceX. Updated Jan 2, 2027.** [All of Tennessee](../tennessee.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "32 open jobs at Northrop Grumman, Comtech, Iridium and others, wit
 
 # Experienced aerospace and defense engineering jobs in Chandler, AZ
 
-**32 open jobs, most at Northrop Grumman, Comtech, Iridium. Updated Jan 1, 2027.** [All of Arizona](../states/arizona.md).
+**32 open jobs, most at Northrop Grumman, Comtech, Iridium. Updated Jan 2, 2027.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 

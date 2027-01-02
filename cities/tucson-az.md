@@ -5,7 +5,7 @@ description: "12 open jobs at Rocket Lab, Planet, RTX and others, with stated pa
 
 # Experienced aerospace and defense engineering jobs in Tucson, AZ
 
-**12 open jobs, most at Rocket Lab, Planet, RTX. Updated Jan 1, 2027.** [All of Arizona](../states/arizona.md).
+**12 open jobs, most at Rocket Lab, Planet, RTX. Updated Jan 2, 2027.** [All of Arizona](../states/arizona.md).
 
 [The whole list](../README.md)
 

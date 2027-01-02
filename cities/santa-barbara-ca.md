@@ -5,7 +5,7 @@ description: "7 open jobs at Umbra and others, with stated pay and who may apply
 
 # Experienced aerospace and defense engineering jobs in Santa Barbara, CA
 
-**7 open jobs, most at Umbra. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**7 open jobs, most at Umbra. Updated Jan 2, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

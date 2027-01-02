@@ -5,7 +5,7 @@ description: "5 open jobs at Orbion Space Technology and others, with stated pay
 
 # Propulsion jobs in Michigan for people with experience
 
-**5 open jobs, most at Orbion Space Technology. Updated Jan 1, 2027.** [All of Michigan](../michigan.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**5 open jobs, most at Orbion Space Technology. Updated Jan 2, 2027.** [All of Michigan](../michigan.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "812 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and
 
 # Experienced aerospace and defense engineering jobs in Washington, part 3
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 576 to 812 of 812 | Part [1](washington.md), [2](washington-2.md), 3
 

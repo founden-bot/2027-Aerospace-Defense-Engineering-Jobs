@@ -5,7 +5,7 @@ description: "5 open jobs at Mid-Continent Instruments and Avionics and others, 
 
 # Experienced aerospace and defense engineering jobs in Wichita, KS
 
-**5 open jobs, most at Mid-Continent Instruments and Avionics. Updated Jan 1, 2027.** [All of Kansas](../states/kansas.md).
+**5 open jobs, most at Mid-Continent Instruments and Avionics. Updated Jan 2, 2027.** [All of Kansas](../states/kansas.md).
 
 [The whole list](../README.md)
 

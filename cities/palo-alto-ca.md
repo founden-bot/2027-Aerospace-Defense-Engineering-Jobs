@@ -5,7 +5,7 @@ description: "82 open jobs at SpaceX, Lockheed Martin and others, with stated pa
 
 # Experienced aerospace and defense engineering jobs in Palo Alto, CA
 
-**82 open jobs, most at SpaceX, Lockheed Martin. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**82 open jobs, most at SpaceX, Lockheed Martin. Updated Jan 2, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

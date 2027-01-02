@@ -5,7 +5,7 @@ description: "166 open jobs at CesiumAstro and others, with stated pay and who m
 
 # CesiumAstro: open jobs for engineers and technicians with experience
 
-**166 open jobs, most at CesiumAstro. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cesiumastro?utm_source=github&utm_medium=aerospace-engineering-list).
+**166 open jobs, most at CesiumAstro. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/cesiumastro?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

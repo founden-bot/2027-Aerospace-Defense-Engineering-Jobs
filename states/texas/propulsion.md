@@ -5,7 +5,7 @@ description: "24 open jobs at Firefly Aerospace, SpaceX, Venus Aerospace, Intuit
 
 # Propulsion jobs in Texas for people with experience
 
-**24 open jobs, most at Firefly Aerospace, SpaceX, Venus Aerospace, Intuitive Machines. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**24 open jobs, most at Firefly Aerospace, SpaceX, Venus Aerospace, Intuitive Machines. Updated Jan 2, 2027.** [All of Texas](../texas.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 

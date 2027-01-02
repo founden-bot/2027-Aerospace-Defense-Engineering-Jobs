@@ -5,7 +5,7 @@ description: "13 open jobs at Lockheed Martin, SpaceX, Voyager Technologies, Bas
 
 # Experienced aerospace and defense engineering jobs in Louisiana
 
-**13 open jobs, most at Lockheed Martin, SpaceX, Voyager Technologies, Bastion Technologies. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Louisiana](https://spacejobs.now/states/louisiana?utm_source=github&utm_medium=aerospace-engineering-list).
+**13 open jobs, most at Lockheed Martin, SpaceX, Voyager Technologies, Bastion Technologies. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Louisiana](https://spacejobs.now/states/louisiana?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/louisiana/manufacturing.md) (6), [Quality and mission assurance](../states/louisiana/quality-safety.md) (6)
 

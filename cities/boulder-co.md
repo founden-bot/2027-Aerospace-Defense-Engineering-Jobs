@@ -5,7 +5,7 @@ description: "126 open jobs at BAE Systems, SciTec, Lockheed Martin, Impulse Spa
 
 # Experienced aerospace and defense engineering jobs in Boulder, CO
 
-**126 open jobs, most at BAE Systems, SciTec, Lockheed Martin, Impulse Space. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
+**126 open jobs, most at BAE Systems, SciTec, Lockheed Martin, Impulse Space. Updated Jan 2, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

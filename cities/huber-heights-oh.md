@@ -5,7 +5,7 @@ description: "15 open jobs at Enjet Aero and others, with stated pay and who may
 
 # Experienced aerospace and defense engineering jobs in Huber Heights, OH
 
-**15 open jobs, most at Enjet Aero. Updated Jan 1, 2027.** [All of Ohio](../states/ohio.md).
+**15 open jobs, most at Enjet Aero. Updated Jan 2, 2027.** [All of Ohio](../states/ohio.md).
 
 [The whole list](../README.md)
 

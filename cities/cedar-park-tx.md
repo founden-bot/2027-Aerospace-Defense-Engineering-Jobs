@@ -5,7 +5,7 @@ description: "55 open jobs at Firefly Aerospace and others, with stated pay and 
 
 # Experienced aerospace and defense engineering jobs in Cedar Park, TX
 
-**55 open jobs, most at Firefly Aerospace. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
+**55 open jobs, most at Firefly Aerospace. Updated Jan 2, 2027.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 

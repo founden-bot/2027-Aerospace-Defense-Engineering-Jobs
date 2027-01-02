@@ -5,7 +5,7 @@ description: "608 open jobs at SpaceX, Lockheed Martin, Relativity Space, Bastio
 
 # Quality and mission assurance jobs for people with experience, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 313 to 608 of 608 | Part [1](quality-safety.md), 2
 

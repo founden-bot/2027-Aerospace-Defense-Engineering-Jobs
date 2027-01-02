@@ -5,7 +5,7 @@ description: "53 open jobs at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMo
 
 # Quality and mission assurance jobs in Florida for people with experience
 
-**53 open jobs, most at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile. Updated Jan 1, 2027.** [All of Florida](../florida.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**53 open jobs, most at Lockheed Martin, SpaceX, ASRC Federal, AST SpaceMobile. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

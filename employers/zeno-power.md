@@ -5,7 +5,7 @@ description: "13 open jobs at Zeno Power and others, with stated pay and who may
 
 # Zeno Power: open jobs for engineers and technicians with experience
 
-**13 open jobs, most at Zeno Power. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/zeno-power?utm_source=github&utm_medium=aerospace-engineering-list).
+**13 open jobs, most at Zeno Power. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/zeno-power?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

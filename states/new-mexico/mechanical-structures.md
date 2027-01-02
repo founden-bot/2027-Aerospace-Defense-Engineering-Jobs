@@ -5,7 +5,7 @@ description: "10 open jobs at Virgin Galactic, National Radio Astronomy Observat
 
 # Mechanical, structures and thermal jobs in New Mexico for people with experience
 
-**10 open jobs, most at Virgin Galactic, National Radio Astronomy Observatory, Peraton, Redwire. Updated Jan 1, 2027.** [All of New Mexico](../new-mexico.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**10 open jobs, most at Virgin Galactic, National Radio Astronomy Observatory, Peraton, Redwire. Updated Jan 2, 2027.** [All of New Mexico](../new-mexico.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

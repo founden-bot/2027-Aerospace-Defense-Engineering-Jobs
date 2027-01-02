@@ -5,7 +5,7 @@ description: "19 open jobs at Matter Intelligence and others, with stated pay an
 
 # Matter Intelligence: open jobs for engineers and technicians with experience
 
-**19 open jobs, most at Matter Intelligence. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/matter-intelligence?utm_source=github&utm_medium=aerospace-engineering-list).
+**19 open jobs, most at Matter Intelligence. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/matter-intelligence?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

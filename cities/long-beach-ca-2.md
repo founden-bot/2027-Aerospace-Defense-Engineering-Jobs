@@ -5,7 +5,7 @@ description: "485 open jobs at Relativity Space, Vast, Rocket Lab, True Anomaly 
 
 # Experienced aerospace and defense engineering jobs in Long Beach, CA, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 305 to 485 of 485 | Part [1](long-beach-ca.md), 2
 

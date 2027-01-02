@@ -5,7 +5,7 @@ description: "21 open jobs at Johns Hopkins APL and others, with stated pay and 
 
 # Johns Hopkins APL: open jobs for engineers and technicians with experience
 
-**21 open jobs, most at Johns Hopkins APL. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/johns-hopkins-apl?utm_source=github&utm_medium=aerospace-engineering-list).
+**21 open jobs, most at Johns Hopkins APL. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/johns-hopkins-apl?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

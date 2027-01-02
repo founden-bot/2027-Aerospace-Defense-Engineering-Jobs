@@ -5,7 +5,7 @@ description: "5 open jobs at SpaceX and others, with stated pay and who may appl
 
 # Experienced aerospace and defense engineering jobs in Canandaigua, NY
 
-**5 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of New York](../states/new-york.md).
+**5 open jobs, most at SpaceX. Updated Jan 2, 2027.** [All of New York](../states/new-york.md).
 
 [The whole list](../README.md)
 

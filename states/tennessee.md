@@ -5,7 +5,7 @@ description: "64 open jobs at SpaceX and others, with stated pay and who may app
 
 # Experienced aerospace and defense engineering jobs in Tennessee
 
-**64 open jobs, most at SpaceX. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Tennessee](https://spacejobs.now/states/tennessee?utm_source=github&utm_medium=aerospace-engineering-list).
+**64 open jobs, most at SpaceX. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Tennessee](https://spacejobs.now/states/tennessee?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Software, data and IT](../states/tennessee/ground-software.md) (22), [Manufacturing and technicians](../states/tennessee/manufacturing.md) (14), [Quality and mission assurance](../states/tennessee/quality-safety.md) (12), [Avionics and electrical](../states/tennessee/avionics-electrical.md) (10)
 

@@ -5,7 +5,7 @@ description: "23 open jobs at Northrop Grumman, Karman Space & Defense, Space Dy
 
 # Manufacturing and technicians jobs in Utah for people with experience
 
-**23 open jobs, most at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory. Updated Jan 1, 2027.** [All of Utah](../utah.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**23 open jobs, most at Northrop Grumman, Karman Space & Defense, Space Dynamics Laboratory. Updated Jan 2, 2027.** [All of Utah](../utah.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

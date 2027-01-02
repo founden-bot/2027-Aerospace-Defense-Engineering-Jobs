@@ -5,7 +5,7 @@ description: "71 open jobs at Karman Space & Defense and others, with stated pay
 
 # Karman Space & Defense: open jobs for engineers and technicians with experience
 
-**71 open jobs, most at Karman Space & Defense. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/karman-space-defense?utm_source=github&utm_medium=aerospace-engineering-list).
+**71 open jobs, most at Karman Space & Defense. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/karman-space-defense?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

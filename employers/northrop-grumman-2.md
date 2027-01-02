@@ -5,7 +5,7 @@ description: "400 open jobs at Northrop Grumman and others, with stated pay and 
 
 # Northrop Grumman: open jobs for engineers and technicians with experience, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 292 to 400 of 400 | Part [1](northrop-grumman.md), 2
 

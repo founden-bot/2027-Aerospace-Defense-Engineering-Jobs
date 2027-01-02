@@ -5,7 +5,7 @@ description: "128 open jobs at SpaceX, Amazon Leo, K2 Space, Impulse Space and o
 
 # RF, antennas and satellite communications jobs in California for people with experience
 
-**128 open jobs, most at SpaceX, Amazon Leo, K2 Space, Impulse Space. Updated Jan 1, 2027.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**128 open jobs, most at SpaceX, Amazon Leo, K2 Space, Impulse Space. Updated Jan 2, 2027.** [All of California](../california.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

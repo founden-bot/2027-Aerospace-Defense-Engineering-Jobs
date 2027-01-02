@@ -5,7 +5,7 @@ description: "117 open jobs at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazo
 
 # Systems, integration and test jobs in Texas for people with experience
 
-**117 open jobs, most at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**117 open jobs, most at AST SpaceMobile, SpaceX, Firefly Aerospace, Amazon Leo. Updated Jan 2, 2027.** [All of Texas](../texas.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

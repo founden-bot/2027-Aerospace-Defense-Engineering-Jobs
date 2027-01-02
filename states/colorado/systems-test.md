@@ -5,7 +5,7 @@ description: "275 open jobs at Lockheed Martin, BAE Systems, SciTec, Northrop Gr
 
 # Systems, integration and test jobs in Colorado for people with experience
 
-**275 open jobs, most at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman. Updated Jan 1, 2027.** [All of Colorado](../colorado.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**275 open jobs, most at Lockheed Martin, BAE Systems, SciTec, Northrop Grumman. Updated Jan 2, 2027.** [All of Colorado](../colorado.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

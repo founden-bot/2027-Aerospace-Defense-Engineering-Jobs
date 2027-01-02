@@ -5,7 +5,7 @@ description: "10 open jobs at Cowboy Space and others, with stated pay and who m
 
 # Experienced aerospace and defense engineering jobs in San Carlos, CA
 
-**10 open jobs, most at Cowboy Space. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**10 open jobs, most at Cowboy Space. Updated Jan 2, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

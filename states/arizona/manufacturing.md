@@ -5,7 +5,7 @@ description: "20 open jobs at Rocket Lab, Solestial, Viasat, Northrop Grumman an
 
 # Manufacturing and technicians jobs in Arizona for people with experience
 
-**20 open jobs, most at Rocket Lab, Solestial, Viasat, Northrop Grumman. Updated Jan 1, 2027.** [All of Arizona](../arizona.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**20 open jobs, most at Rocket Lab, Solestial, Viasat, Northrop Grumman. Updated Jan 2, 2027.** [All of Arizona](../arizona.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

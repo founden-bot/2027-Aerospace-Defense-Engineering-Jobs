@@ -5,7 +5,7 @@ description: "39 open jobs at SpaceX, Northrop Grumman, Firefly Aerospace, Omitr
 
 # Experienced aerospace and defense engineering jobs in Vandenberg AFB, CA
 
-**39 open jobs, most at SpaceX, Northrop Grumman, Firefly Aerospace, Omitron. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**39 open jobs, most at SpaceX, Northrop Grumman, Firefly Aerospace, Omitron. Updated Jan 2, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "205 open jobs at Amazon Leo, SpaceX, Stoke Space, Cowboy Space and
 
 # Software, data and IT jobs in Washington for people with experience
 
-**205 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**205 open jobs, most at Amazon Leo, SpaceX, Stoke Space, Cowboy Space. Updated Jan 2, 2027.** [All of Washington](../washington.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

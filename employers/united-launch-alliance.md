@@ -5,7 +5,7 @@ description: "95 open jobs at United Launch Alliance and others, with stated pay
 
 # United Launch Alliance: open jobs for engineers and technicians with experience
 
-**95 open jobs, most at United Launch Alliance. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/united-launch-alliance?utm_source=github&utm_medium=aerospace-engineering-list).
+**95 open jobs, most at United Launch Alliance. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/united-launch-alliance?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

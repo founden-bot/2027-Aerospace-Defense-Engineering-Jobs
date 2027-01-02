@@ -5,7 +5,7 @@ description: "13 open jobs at Booz Allen Hamilton, Anduril, CACI, Lockheed Marti
 
 # Science, imaging and Earth data jobs in Virginia for people with experience
 
-**13 open jobs, most at Booz Allen Hamilton, Anduril, CACI, Lockheed Martin. Updated Jan 1, 2027.** [All of Virginia](../virginia.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**13 open jobs, most at Booz Allen Hamilton, Anduril, CACI, Lockheed Martin. Updated Jan 2, 2027.** [All of Virginia](../virginia.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 

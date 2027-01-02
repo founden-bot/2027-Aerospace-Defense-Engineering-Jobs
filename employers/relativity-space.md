@@ -5,7 +5,7 @@ description: "225 open jobs at Relativity Space and others, with stated pay and 
 
 # Relativity Space: open jobs for engineers and technicians with experience
 
-**225 open jobs, most at Relativity Space. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/relativity-space?utm_source=github&utm_medium=aerospace-engineering-list).
+**225 open jobs, most at Relativity Space. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/relativity-space?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

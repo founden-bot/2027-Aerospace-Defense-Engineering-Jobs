@@ -5,7 +5,7 @@ description: "390 open jobs at SpaceX, Astrolab, Reflect Orbital, Vast and other
 
 # Experienced aerospace and defense engineering jobs in Hawthorne, CA, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 314 to 390 of 390 | Part [1](hawthorne-ca.md), 2
 

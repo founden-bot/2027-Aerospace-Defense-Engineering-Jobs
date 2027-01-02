@@ -5,7 +5,7 @@ description: "1,205 open jobs at Lockheed Martin, BAE Systems, True Anomaly, Urs
 
 # Experienced aerospace and defense engineering jobs in Colorado
 
-**1,205 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Colorado](https://spacejobs.now/states/colorado?utm_source=github&utm_medium=aerospace-engineering-list).
+**1,205 open jobs, most at Lockheed Martin, BAE Systems, True Anomaly, Ursa Major. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Colorado](https://spacejobs.now/states/colorado?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Systems, integration and test](../states/colorado/systems-test.md) (275), [Software, data and IT](../states/colorado/ground-software.md) (231), [Avionics and electrical](../states/colorado/avionics-electrical.md) (142), [Mechanical, structures and thermal](../states/colorado/mechanical-structures.md) (123), [GNC and flight software](../states/colorado/gnc-flight-software.md) (92), [Manufacturing and technicians](../states/colorado/manufacturing.md) (90), [RF, antennas and satellite communications](../states/colorado/rf-communications.md) (61), [Propulsion](../states/colorado/propulsion.md) (51), [Quality and mission assurance](../states/colorado/quality-safety.md) (51), [Science, imaging and Earth data](../states/colorado/science-imaging.md) (46), [Launch and mission operations](../states/colorado/launch-mission-ops.md) (43)
 

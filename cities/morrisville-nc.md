@@ -5,7 +5,7 @@ description: "9 open jobs at Northrop Grumman and others, with stated pay and wh
 
 # Experienced aerospace and defense engineering jobs in Morrisville, NC
 
-**9 open jobs, most at Northrop Grumman. Updated Jan 1, 2027.** [All of North Carolina](../states/north-carolina.md).
+**9 open jobs, most at Northrop Grumman. Updated Jan 2, 2027.** [All of North Carolina](../states/north-carolina.md).
 
 [The whole list](../README.md)
 

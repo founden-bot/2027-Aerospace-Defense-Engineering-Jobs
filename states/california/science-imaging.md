@@ -5,7 +5,7 @@ description: "70 open jobs at NASA Jet Propulsion Laboratory (JPL), Array Labs, 
 
 # Science, imaging and Earth data jobs in California for people with experience
 
-**70 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Array Labs, Lockheed Martin, Muon Space. Updated Jan 1, 2027.** [All of California](../california.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**70 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Array Labs, Lockheed Martin, Muon Space. Updated Jan 2, 2027.** [All of California](../california.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "402 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher a
 
 # Experienced aerospace and defense engineering jobs in Florida
 
-**402 open jobs, most at SpaceX, L3Harris, Lockheed Martin, Star Catcher. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Florida](https://spacejobs.now/states/florida?utm_source=github&utm_medium=aerospace-engineering-list).
+**402 open jobs, most at SpaceX, L3Harris, Lockheed Martin, Star Catcher. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Florida](https://spacejobs.now/states/florida?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/florida/manufacturing.md) (105), [Systems, integration and test](../states/florida/systems-test.md) (66), [Quality and mission assurance](../states/florida/quality-safety.md) (53), [Mechanical, structures and thermal](../states/florida/mechanical-structures.md) (51), [Avionics and electrical](../states/florida/avionics-electrical.md) (34), [Software, data and IT](../states/florida/ground-software.md) (32), [GNC and flight software](../states/florida/gnc-flight-software.md) (23), [Launch and mission operations](../states/florida/launch-mission-ops.md) (20), [RF, antennas and satellite communications](../states/florida/rf-communications.md) (11), [Propulsion](../states/florida/propulsion.md) (6)
 

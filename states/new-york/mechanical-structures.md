@@ -5,7 +5,7 @@ description: "5 open jobs at Beyond Reach Labs, L3Harris, Frontgrade Technologie
 
 # Mechanical, structures and thermal jobs in New York for people with experience
 
-**5 open jobs, most at Beyond Reach Labs, L3Harris, Frontgrade Technologies. Updated Jan 1, 2027.** [All of New York](../new-york.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**5 open jobs, most at Beyond Reach Labs, L3Harris, Frontgrade Technologies. Updated Jan 2, 2027.** [All of New York](../new-york.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

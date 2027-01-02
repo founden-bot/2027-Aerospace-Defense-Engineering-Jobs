@@ -5,7 +5,7 @@ description: "27 open jobs at United Launch Alliance, Lockheed Martin, L3Harris,
 
 # Mechanical, structures and thermal jobs in Alabama for people with experience
 
-**27 open jobs, most at United Launch Alliance, Lockheed Martin, L3Harris, Aerodyne Industries. Updated Jan 1, 2027.** [All of Alabama](../alabama.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**27 open jobs, most at United Launch Alliance, Lockheed Martin, L3Harris, Aerodyne Industries. Updated Jan 2, 2027.** [All of Alabama](../alabama.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

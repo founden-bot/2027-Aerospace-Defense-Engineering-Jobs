@@ -5,7 +5,7 @@ description: "15 open jobs at EnduroSat and others, with stated pay and who may 
 
 # EnduroSat: open jobs for engineers and technicians with experience
 
-**15 open jobs, most at EnduroSat. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/endurosat?utm_source=github&utm_medium=aerospace-engineering-list).
+**15 open jobs, most at EnduroSat. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/endurosat?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

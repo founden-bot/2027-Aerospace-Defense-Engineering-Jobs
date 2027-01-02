@@ -5,7 +5,7 @@ description: "8 open jobs at Relativity Space, L3Harris, Rocket Lab and others, 
 
 # Systems, integration and test jobs in Mississippi for people with experience
 
-**8 open jobs, most at Relativity Space, L3Harris, Rocket Lab. Updated Jan 1, 2027.** [All of Mississippi](../mississippi.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**8 open jobs, most at Relativity Space, L3Harris, Rocket Lab. Updated Jan 2, 2027.** [All of Mississippi](../mississippi.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

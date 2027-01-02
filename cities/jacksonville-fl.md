@@ -5,7 +5,7 @@ description: "36 open jobs at Star Catcher and others, with stated pay and who m
 
 # Experienced aerospace and defense engineering jobs in Jacksonville, FL
 
-**36 open jobs, most at Star Catcher. Updated Jan 1, 2027.** [All of Florida](../states/florida.md).
+**36 open jobs, most at Star Catcher. Updated Jan 2, 2027.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

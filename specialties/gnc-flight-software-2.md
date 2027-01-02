@@ -5,7 +5,7 @@ description: "569 open jobs at Amazon Leo, SpaceX, Northrop Grumman, Lockheed Ma
 
 # GNC and flight software jobs for people with experience, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 296 to 569 of 569 | Part [1](gnc-flight-software.md), 2
 

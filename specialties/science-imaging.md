@@ -5,7 +5,7 @@ description: "184 open jobs at NASA Jet Propulsion Laboratory (JPL), Lockheed Ma
 
 # Science, imaging and Earth data jobs for people with experience
 
-**184 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space. Updated Jan 1, 2027.** [The same work with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
+**184 open jobs, most at NASA Jet Propulsion Laboratory (JPL), Lockheed Martin, Booz Allen Hamilton, Muon Space. Updated Jan 2, 2027.** [The same work with filters](https://spacejobs.now/roles/science-imaging?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/science-imaging.md) (70), [Colorado](../states/colorado/science-imaging.md) (46), [Washington](../states/washington/science-imaging.md) (5), [Virginia](../states/virginia/science-imaging.md) (13), [Maryland](../states/maryland/science-imaging.md) (7), [Ohio](../states/ohio/science-imaging.md) (6)
 

@@ -5,7 +5,7 @@ description: "78 open jobs at SpaceX, Northrop Grumman, K2 Space, Apex and other
 
 # Launch and mission operations jobs in California for people with experience
 
-**78 open jobs, most at SpaceX, Northrop Grumman, K2 Space, Apex. Updated Jan 1, 2027.** [All of California](../california.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**78 open jobs, most at SpaceX, Northrop Grumman, K2 Space, Apex. Updated Jan 2, 2027.** [All of California](../california.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 

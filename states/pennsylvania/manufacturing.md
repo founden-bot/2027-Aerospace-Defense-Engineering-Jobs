@@ -5,7 +5,7 @@ description: "17 open jobs at Lockheed Martin, Enjet Aero, Frontgrade Technologi
 
 # Manufacturing and technicians jobs in Pennsylvania for people with experience
 
-**17 open jobs, most at Lockheed Martin, Enjet Aero, Frontgrade Technologies, Voyager Technologies. Updated Jan 1, 2027.** [All of Pennsylvania](../pennsylvania.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**17 open jobs, most at Lockheed Martin, Enjet Aero, Frontgrade Technologies, Voyager Technologies. Updated Jan 2, 2027.** [All of Pennsylvania](../pennsylvania.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "17 open jobs at Northrop Grumman, Rocket Lab, Viasat, Honeywell Ae
 
 # Mechanical, structures and thermal jobs in Arizona for people with experience
 
-**17 open jobs, most at Northrop Grumman, Rocket Lab, Viasat, Honeywell Aerospace. Updated Jan 1, 2027.** [All of Arizona](../arizona.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**17 open jobs, most at Northrop Grumman, Rocket Lab, Viasat, Honeywell Aerospace. Updated Jan 2, 2027.** [All of Arizona](../arizona.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

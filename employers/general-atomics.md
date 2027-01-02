@@ -5,7 +5,7 @@ description: "26 open jobs at General Atomics and others, with stated pay and wh
 
 # General Atomics: open jobs for engineers and technicians with experience
 
-**26 open jobs, most at General Atomics. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/general-atomics?utm_source=github&utm_medium=aerospace-engineering-list).
+**26 open jobs, most at General Atomics. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/general-atomics?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

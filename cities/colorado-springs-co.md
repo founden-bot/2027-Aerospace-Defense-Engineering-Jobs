@@ -5,7 +5,7 @@ description: "120 open jobs at Northrop Grumman, L3Harris, Booz Allen Hamilton, 
 
 # Experienced aerospace and defense engineering jobs in Colorado Springs, CO
 
-**120 open jobs, most at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
+**120 open jobs, most at Northrop Grumman, L3Harris, Booz Allen Hamilton, Lockheed Martin. Updated Jan 2, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

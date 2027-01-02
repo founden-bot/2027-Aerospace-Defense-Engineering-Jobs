@@ -5,7 +5,7 @@ description: "608 open jobs at SpaceX, Lockheed Martin, Relativity Space, Bastio
 
 # Quality and mission assurance jobs for people with experience
 
-**608 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Bastion Technologies. Updated Jan 1, 2027.** [The same work with filters](https://spacejobs.now/roles/quality-safety?utm_source=github&utm_medium=aerospace-engineering-list).
+**608 open jobs, most at SpaceX, Lockheed Martin, Relativity Space, Bastion Technologies. Updated Jan 2, 2027.** [The same work with filters](https://spacejobs.now/roles/quality-safety?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/quality-safety.md) (219), [Colorado](../states/colorado/quality-safety.md) (51), [Texas](../states/texas/quality-safety.md) (92), [Washington](../states/washington/quality-safety.md) (47), [Florida](../states/florida/quality-safety.md) (53), [Virginia](../states/virginia/quality-safety.md) (5), [Alabama](../states/alabama/quality-safety.md) (31), [Maryland](../states/maryland/quality-safety.md) (6), [Arizona](../states/arizona/quality-safety.md) (5), [Utah](../states/utah/quality-safety.md) (12), [Massachusetts](../states/massachusetts/quality-safety.md) (7), [Tennessee](../states/tennessee/quality-safety.md) (12), [Ohio](../states/ohio/quality-safety.md) (5), [New Mexico](../states/new-mexico/quality-safety.md) (5), [Mississippi](../states/mississippi/quality-safety.md) (13), [Connecticut](../states/connecticut/quality-safety.md) (11), [Louisiana](../states/louisiana/quality-safety.md) (6)
 

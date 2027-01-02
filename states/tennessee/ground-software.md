@@ -5,7 +5,7 @@ description: "22 open jobs at SpaceX and others, with stated pay and who may app
 
 # Software, data and IT jobs in Tennessee for people with experience
 
-**22 open jobs, most at SpaceX. Updated Jan 1, 2027.** [All of Tennessee](../tennessee.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
+**22 open jobs, most at SpaceX. Updated Jan 2, 2027.** [All of Tennessee](../tennessee.md), or [Software, data and IT in every state](../../specialties/ground-software.md).
 
 [The whole list](../../README.md)
 

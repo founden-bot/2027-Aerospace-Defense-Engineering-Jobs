@@ -5,7 +5,7 @@ description: "22 open jobs at Northrop Grumman, General Atomics, Elveo Mobile, B
 
 # Avionics and electrical jobs in Virginia for people with experience
 
-**22 open jobs, most at Northrop Grumman, General Atomics, Elveo Mobile, Booz Allen Hamilton. Updated Jan 1, 2027.** [All of Virginia](../virginia.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**22 open jobs, most at Northrop Grumman, General Atomics, Elveo Mobile, Booz Allen Hamilton. Updated Jan 2, 2027.** [All of Virginia](../virginia.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

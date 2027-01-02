@@ -5,7 +5,7 @@ description: "28 open jobs at Northrop Grumman, Shield AI, Elveo Mobile, Redwire
 
 # GNC and flight software jobs in Virginia for people with experience
 
-**28 open jobs, most at Northrop Grumman, Shield AI, Elveo Mobile, Redwire. Updated Jan 1, 2027.** [All of Virginia](../virginia.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
+**28 open jobs, most at Northrop Grumman, Shield AI, Elveo Mobile, Redwire. Updated Jan 2, 2027.** [All of Virginia](../virginia.md), or [GNC and flight software in every state](../../specialties/gnc-flight-software.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "6 open jobs at ispace and others, with stated pay and who may appl
 
 # ispace: open jobs for engineers and technicians with experience
 
-**6 open jobs, most at ispace. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/ispace?utm_source=github&utm_medium=aerospace-engineering-list).
+**6 open jobs, most at ispace. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/ispace?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

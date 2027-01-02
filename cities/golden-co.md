@@ -5,7 +5,7 @@ description: "58 open jobs at Lunar Outpost, Loft Orbital, Rendezvous Robotics, 
 
 # Experienced aerospace and defense engineering jobs in Golden, CO
 
-**58 open jobs, most at Lunar Outpost, Loft Orbital, Rendezvous Robotics, PlanetiQ. Updated Jan 1, 2027.** [All of Colorado](../states/colorado.md).
+**58 open jobs, most at Lunar Outpost, Loft Orbital, Rendezvous Robotics, PlanetiQ. Updated Jan 2, 2027.** [All of Colorado](../states/colorado.md).
 
 [The whole list](../README.md)
 

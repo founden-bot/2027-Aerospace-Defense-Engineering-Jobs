@@ -5,7 +5,7 @@ description: "21 open jobs at Aerodyne Industries and others, with stated pay an
 
 # Aerodyne Industries: open jobs for engineers and technicians with experience
 
-**21 open jobs, most at Aerodyne Industries. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/aerodyne-industries?utm_source=github&utm_medium=aerospace-engineering-list).
+**21 open jobs, most at Aerodyne Industries. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/aerodyne-industries?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

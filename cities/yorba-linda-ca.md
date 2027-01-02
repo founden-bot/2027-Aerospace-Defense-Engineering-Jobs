@@ -5,7 +5,7 @@ description: "10 open jobs at L3Harris and others, with stated pay and who may a
 
 # Experienced aerospace and defense engineering jobs in Yorba Linda, CA
 
-**10 open jobs, most at L3Harris. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**10 open jobs, most at L3Harris. Updated Jan 2, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "107 open jobs at Rocket Lab, Impulse Space, Relativity Space, Spac
 
 # Propulsion jobs in California for people with experience
 
-**107 open jobs, most at Rocket Lab, Impulse Space, Relativity Space, SpaceX. Updated Jan 1, 2027.** [All of California](../california.md), or [Propulsion in every state](../../specialties/propulsion.md).
+**107 open jobs, most at Rocket Lab, Impulse Space, Relativity Space, SpaceX. Updated Jan 2, 2027.** [All of California](../california.md), or [Propulsion in every state](../../specialties/propulsion.md).
 
 [The whole list](../../README.md)
 

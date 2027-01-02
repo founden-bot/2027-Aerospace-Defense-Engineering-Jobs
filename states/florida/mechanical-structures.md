@@ -5,7 +5,7 @@ description: "51 open jobs at Star Catcher, Relativity Space, SpaceX, Gravitics 
 
 # Mechanical, structures and thermal jobs in Florida for people with experience
 
-**51 open jobs, most at Star Catcher, Relativity Space, SpaceX, Gravitics. Updated Jan 1, 2027.** [All of Florida](../florida.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
+**51 open jobs, most at Star Catcher, Relativity Space, SpaceX, Gravitics. Updated Jan 2, 2027.** [All of Florida](../florida.md), or [Mechanical, structures and thermal in every state](../../specialties/mechanical-structures.md).
 
 [The whole list](../../README.md)
 

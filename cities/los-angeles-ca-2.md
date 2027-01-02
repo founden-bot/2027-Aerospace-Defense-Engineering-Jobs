@@ -5,7 +5,7 @@ description: "386 open jobs at K2 Space, Apex, Inversion Space, Amazon Leo and o
 
 # Experienced aerospace and defense engineering jobs in Los Angeles, CA, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 322 to 386 of 386 | Part [1](los-angeles-ca.md), 2
 

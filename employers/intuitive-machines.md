@@ -5,7 +5,7 @@ description: "52 open jobs at Intuitive Machines and others, with stated pay and
 
 # Intuitive Machines: open jobs for engineers and technicians with experience
 
-**52 open jobs, most at Intuitive Machines. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/intuitive-machines?utm_source=github&utm_medium=aerospace-engineering-list).
+**52 open jobs, most at Intuitive Machines. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/intuitive-machines?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

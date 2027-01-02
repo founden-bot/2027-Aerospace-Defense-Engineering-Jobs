@@ -5,7 +5,7 @@ description: "47 open jobs at Rocket Lab, L3Harris, Relativity Space, Lockheed M
 
 # Experienced aerospace and defense engineering jobs in Mississippi
 
-**47 open jobs, most at Rocket Lab, L3Harris, Relativity Space, Lockheed Martin. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Mississippi](https://spacejobs.now/states/mississippi?utm_source=github&utm_medium=aerospace-engineering-list).
+**47 open jobs, most at Rocket Lab, L3Harris, Relativity Space, Lockheed Martin. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Mississippi](https://spacejobs.now/states/mississippi?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/mississippi/manufacturing.md) (14), [Quality and mission assurance](../states/mississippi/quality-safety.md) (13), [Systems, integration and test](../states/mississippi/systems-test.md) (8)
 

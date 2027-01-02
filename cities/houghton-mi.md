@@ -5,7 +5,7 @@ description: "11 open jobs at Orbion Space Technology and others, with stated pa
 
 # Experienced aerospace and defense engineering jobs in Houghton, MI
 
-**11 open jobs, most at Orbion Space Technology. Updated Jan 1, 2027.** [All of Michigan](../states/michigan.md).
+**11 open jobs, most at Orbion Space Technology. Updated Jan 2, 2027.** [All of Michigan](../states/michigan.md).
 
 [The whole list](../README.md)
 

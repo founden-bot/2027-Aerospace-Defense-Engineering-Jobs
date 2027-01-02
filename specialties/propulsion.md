@@ -5,7 +5,7 @@ description: "249 open jobs at Rocket Lab, Ursa Major, Voyager Technologies, Rel
 
 # Propulsion jobs for people with experience
 
-**249 open jobs, most at Rocket Lab, Ursa Major, Voyager Technologies, Relativity Space. Updated Jan 1, 2027.** [The same work with filters](https://spacejobs.now/roles/propulsion?utm_source=github&utm_medium=aerospace-engineering-list).
+**249 open jobs, most at Rocket Lab, Ursa Major, Voyager Technologies, Relativity Space. Updated Jan 2, 2027.** [The same work with filters](https://spacejobs.now/roles/propulsion?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By state:** [California](../states/california/propulsion.md) (107), [Colorado](../states/colorado/propulsion.md) (51), [Texas](../states/texas/propulsion.md) (24), [Washington](../states/washington/propulsion.md) (18), [Florida](../states/florida/propulsion.md) (6), [Alabama](../states/alabama/propulsion.md) (13), [Michigan](../states/michigan/propulsion.md) (5)
 

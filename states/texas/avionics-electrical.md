@@ -5,7 +5,7 @@ description: "80 open jobs at SpaceX, Firefly Aerospace, CesiumAstro, Bastion Te
 
 # Avionics and electrical jobs in Texas for people with experience
 
-**80 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Bastion Technologies. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**80 open jobs, most at SpaceX, Firefly Aerospace, CesiumAstro, Bastion Technologies. Updated Jan 2, 2027.** [All of Texas](../texas.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

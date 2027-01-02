@@ -5,7 +5,7 @@ description: "429 open jobs at Northrop Grumman, Impulse Space, Vast, SpaceX and
 
 # Systems, integration and test jobs in California for people with experience
 
-**429 open jobs, most at Northrop Grumman, Impulse Space, Vast, SpaceX. Updated Jan 1, 2027.** [All of California](../california.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**429 open jobs, most at Northrop Grumman, Impulse Space, Vast, SpaceX. Updated Jan 2, 2027.** [All of California](../california.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md) | Jobs 1 to 308 of 429 | Part 1, [2](systems-test-2.md)
 

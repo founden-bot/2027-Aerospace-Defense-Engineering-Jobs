@@ -5,7 +5,7 @@ description: "60 open jobs at Amazon Leo, SpaceX, K2 Space, BlackSky and others,
 
 # Avionics and electrical jobs in Washington for people with experience
 
-**60 open jobs, most at Amazon Leo, SpaceX, K2 Space, BlackSky. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
+**60 open jobs, most at Amazon Leo, SpaceX, K2 Space, BlackSky. Updated Jan 2, 2027.** [All of Washington](../washington.md), or [Avionics and electrical in every state](../../specialties/avionics-electrical.md).
 
 [The whole list](../../README.md)
 

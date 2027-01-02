@@ -5,7 +5,7 @@ description: "29 open jobs at Barrios Technology and others, with stated pay and
 
 # Barrios Technology: open jobs for engineers and technicians with experience
 
-**29 open jobs, most at Barrios Technology. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/barrios-technology?utm_source=github&utm_medium=aerospace-engineering-list).
+**29 open jobs, most at Barrios Technology. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/barrios-technology?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

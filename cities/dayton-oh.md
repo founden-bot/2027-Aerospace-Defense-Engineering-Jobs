@@ -5,7 +5,7 @@ description: "6 open jobs at SciTec, Booz Allen Hamilton and others, with stated
 
 # Experienced aerospace and defense engineering jobs in Dayton, OH
 
-**6 open jobs, most at SciTec, Booz Allen Hamilton. Updated Jan 1, 2027.** [All of Ohio](../states/ohio.md).
+**6 open jobs, most at SciTec, Booz Allen Hamilton. Updated Jan 2, 2027.** [All of Ohio](../states/ohio.md).
 
 [The whole list](../README.md)
 

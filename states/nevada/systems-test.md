@@ -5,7 +5,7 @@ description: "5 open jobs at Voyager Technologies and others, with stated pay an
 
 # Systems, integration and test jobs in Nevada for people with experience
 
-**5 open jobs, most at Voyager Technologies. Updated Jan 1, 2027.** [All of Nevada](../nevada.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
+**5 open jobs, most at Voyager Technologies. Updated Jan 2, 2027.** [All of Nevada](../nevada.md), or [Systems, integration and test in every state](../../specialties/systems-test.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "58 open jobs at CesiumAstro, Amazon Leo, SpaceX, York Space System
 
 # Experienced aerospace and defense engineering jobs in Austin, TX
 
-**58 open jobs, most at CesiumAstro, Amazon Leo, SpaceX, York Space Systems. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
+**58 open jobs, most at CesiumAstro, Amazon Leo, SpaceX, York Space Systems. Updated Jan 2, 2027.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 

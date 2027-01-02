@@ -5,7 +5,7 @@ description: "18 open jobs at Omitron, Space Dynamics Laboratory, National Radio
 
 # Experienced aerospace and defense engineering jobs in Albuquerque, NM
 
-**18 open jobs, most at Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory, Redwire. Updated Jan 1, 2027.** [All of New Mexico](../states/new-mexico.md).
+**18 open jobs, most at Omitron, Space Dynamics Laboratory, National Radio Astronomy Observatory, Redwire. Updated Jan 2, 2027.** [All of New Mexico](../states/new-mexico.md).
 
 [The whole list](../README.md)
 

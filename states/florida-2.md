@@ -5,7 +5,7 @@ description: "402 open jobs at SpaceX, L3Harris, Lockheed Martin, Star Catcher a
 
 # Experienced aerospace and defense engineering jobs in Florida, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 309 to 402 of 402 | Part [1](florida.md), 2
 

@@ -5,7 +5,7 @@ description: "18 open jobs at Oceaneering and others, with stated pay and who ma
 
 # Oceaneering: open jobs for engineers and technicians with experience
 
-**18 open jobs, most at Oceaneering. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/oceaneering?utm_source=github&utm_medium=aerospace-engineering-list).
+**18 open jobs, most at Oceaneering. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/oceaneering?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

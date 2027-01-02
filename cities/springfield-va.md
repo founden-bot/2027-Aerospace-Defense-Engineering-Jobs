@@ -5,7 +5,7 @@ description: "17 open jobs at L3Harris, Booz Allen Hamilton, RTX, Lockheed Marti
 
 # Experienced aerospace and defense engineering jobs in Springfield, VA
 
-**17 open jobs, most at L3Harris, Booz Allen Hamilton, RTX, Lockheed Martin. Updated Jan 1, 2027.** [All of Virginia](../states/virginia.md).
+**17 open jobs, most at L3Harris, Booz Allen Hamilton, RTX, Lockheed Martin. Updated Jan 2, 2027.** [All of Virginia](../states/virginia.md).
 
 [The whole list](../README.md)
 

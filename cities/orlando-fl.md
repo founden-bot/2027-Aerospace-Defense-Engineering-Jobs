@@ -5,7 +5,7 @@ description: "9 open jobs at CACI, Lockheed Martin and others, with stated pay a
 
 # Experienced aerospace and defense engineering jobs in Orlando, FL
 
-**9 open jobs, most at CACI, Lockheed Martin. Updated Jan 1, 2027.** [All of Florida](../states/florida.md).
+**9 open jobs, most at CACI, Lockheed Martin. Updated Jan 2, 2027.** [All of Florida](../states/florida.md).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "19 open jobs at Venus Aerospace and others, with stated pay and wh
 
 # Venus Aerospace: open jobs for engineers and technicians with experience
 
-**19 open jobs, most at Venus Aerospace. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/venus-aerospace?utm_source=github&utm_medium=aerospace-engineering-list).
+**19 open jobs, most at Venus Aerospace. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/venus-aerospace?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

@@ -5,7 +5,7 @@ description: "5 open jobs at Amazon Leo, Constellation Space and others, with st
 
 # Science, imaging and Earth data jobs in Washington for people with experience
 
-**5 open jobs, most at Amazon Leo, Constellation Space. Updated Jan 1, 2027.** [All of Washington](../washington.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
+**5 open jobs, most at Amazon Leo, Constellation Space. Updated Jan 2, 2027.** [All of Washington](../washington.md), or [Science, imaging and Earth data in every state](../../specialties/science-imaging.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "933 open jobs at SpaceX, Lockheed Martin, Northrop Grumman, Relati
 
 # Mechanical, structures and thermal jobs for people with experience, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../README.md) | Jobs 302 to 616 of 933 | Part [1](mechanical-structures.md), 2, [3](mechanical-structures-3.md), [4](mechanical-structures-4.md)
 

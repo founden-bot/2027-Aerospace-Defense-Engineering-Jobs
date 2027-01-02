@@ -5,7 +5,7 @@ description: "27 open jobs at Sierra Lobo, Enjet Aero, Rocketdyne and others, wi
 
 # Manufacturing and technicians jobs in Ohio for people with experience
 
-**27 open jobs, most at Sierra Lobo, Enjet Aero, Rocketdyne. Updated Jan 1, 2027.** [All of Ohio](../ohio.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
+**27 open jobs, most at Sierra Lobo, Enjet Aero, Rocketdyne. Updated Jan 2, 2027.** [All of Ohio](../ohio.md), or [Manufacturing and technicians in every state](../../specialties/manufacturing.md).
 
 [The whole list](../../README.md)
 

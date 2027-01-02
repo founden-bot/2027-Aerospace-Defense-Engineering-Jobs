@@ -5,7 +5,7 @@ description: "73 open jobs at MIT Lincoln Laboratory, L3Harris, Busek, General A
 
 # Experienced aerospace and defense engineering jobs in Massachusetts
 
-**73 open jobs, most at MIT Lincoln Laboratory, L3Harris, Busek, General Atomics. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Massachusetts](https://spacejobs.now/states/massachusetts?utm_source=github&utm_medium=aerospace-engineering-list).
+**73 open jobs, most at MIT Lincoln Laboratory, L3Harris, Busek, General Atomics. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Massachusetts](https://spacejobs.now/states/massachusetts?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Systems, integration and test](../states/massachusetts/systems-test.md) (21), [Manufacturing and technicians](../states/massachusetts/manufacturing.md) (15), [GNC and flight software](../states/massachusetts/gnc-flight-software.md) (8), [Mechanical, structures and thermal](../states/massachusetts/mechanical-structures.md) (7), [Quality and mission assurance](../states/massachusetts/quality-safety.md) (7), [Avionics and electrical](../states/massachusetts/avionics-electrical.md) (6), [RF, antennas and satellite communications](../states/massachusetts/rf-communications.md) (6)
 

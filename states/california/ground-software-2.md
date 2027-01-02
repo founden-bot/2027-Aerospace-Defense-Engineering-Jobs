@@ -5,7 +5,7 @@ description: "441 open jobs at SpaceX, Northrop Grumman, Viasat, K2 Space and ot
 
 # Software, data and IT jobs in California for people with experience, part 2
 
-Updated Jan 1, 2027.
+Updated Jan 2, 2027.
 
 [The whole list](../../README.md) | Jobs 313 to 441 of 441 | Part [1](ground-software.md), 2
 

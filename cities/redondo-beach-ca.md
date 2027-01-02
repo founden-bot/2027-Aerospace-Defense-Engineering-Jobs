@@ -5,7 +5,7 @@ description: "237 open jobs at Impulse Space, Northrop Grumman, CesiumAstro and 
 
 # Experienced aerospace and defense engineering jobs in Redondo Beach, CA
 
-**237 open jobs, most at Impulse Space, Northrop Grumman, CesiumAstro. Updated Jan 1, 2027.** [All of California](../states/california.md).
+**237 open jobs, most at Impulse Space, Northrop Grumman, CesiumAstro. Updated Jan 2, 2027.** [All of California](../states/california.md).
 
 [The whole list](../README.md)
 

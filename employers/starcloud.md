@@ -5,7 +5,7 @@ description: "13 open jobs at Starcloud and others, with stated pay and who may 
 
 # Starcloud: open jobs for engineers and technicians with experience
 
-**13 open jobs, most at Starcloud. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/starcloud?utm_source=github&utm_medium=aerospace-engineering-list).
+**13 open jobs, most at Starcloud. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/starcloud?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

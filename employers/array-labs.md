@@ -5,7 +5,7 @@ description: "22 open jobs at Array Labs and others, with stated pay and who may
 
 # Array Labs: open jobs for engineers and technicians with experience
 
-**22 open jobs, most at Array Labs. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/array-labs?utm_source=github&utm_medium=aerospace-engineering-list).
+**22 open jobs, most at Array Labs. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/array-labs?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md)
 

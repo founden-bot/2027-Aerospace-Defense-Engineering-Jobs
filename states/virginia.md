@@ -5,7 +5,7 @@ description: "298 open jobs at Northrop Grumman, Elveo Mobile, Rocket Lab, HawkE
 
 # Experienced aerospace and defense engineering jobs in Virginia
 
-**298 open jobs, most at Northrop Grumman, Elveo Mobile, Rocket Lab, HawkEye 360. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Virginia](https://spacejobs.now/states/virginia?utm_source=github&utm_medium=aerospace-engineering-list).
+**298 open jobs, most at Northrop Grumman, Elveo Mobile, Rocket Lab, HawkEye 360. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Virginia](https://spacejobs.now/states/virginia?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Systems, integration and test](../states/virginia/systems-test.md) (70), [Software, data and IT](../states/virginia/ground-software.md) (67), [Launch and mission operations](../states/virginia/launch-mission-ops.md) (33), [GNC and flight software](../states/virginia/gnc-flight-software.md) (28), [Mechanical, structures and thermal](../states/virginia/mechanical-structures.md) (24), [Avionics and electrical](../states/virginia/avionics-electrical.md) (22), [RF, antennas and satellite communications](../states/virginia/rf-communications.md) (22), [Science, imaging and Earth data](../states/virginia/science-imaging.md) (13), [Manufacturing and technicians](../states/virginia/manufacturing.md) (11), [Quality and mission assurance](../states/virginia/quality-safety.md) (5)
 

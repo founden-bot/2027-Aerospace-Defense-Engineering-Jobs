@@ -5,7 +5,7 @@ description: "6 open jobs at Sierra Lobo and others, with stated pay and who may
 
 # Experienced aerospace and defense engineering jobs in Sandusky, OH
 
-**6 open jobs, most at Sierra Lobo. Updated Jan 1, 2027.** [All of Ohio](../states/ohio.md).
+**6 open jobs, most at Sierra Lobo. Updated Jan 2, 2027.** [All of Ohio](../states/ohio.md).
 
 [The whole list](../README.md)
 

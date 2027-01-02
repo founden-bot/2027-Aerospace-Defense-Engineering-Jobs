@@ -5,7 +5,7 @@ description: "25 open jobs at MIT Lincoln Laboratory and others, with stated pay
 
 # Experienced aerospace and defense engineering jobs in Lexington, MA
 
-**25 open jobs, most at MIT Lincoln Laboratory. Updated Jan 1, 2027.** [All of Massachusetts](../states/massachusetts.md).
+**25 open jobs, most at MIT Lincoln Laboratory. Updated Jan 2, 2027.** [All of Massachusetts](../states/massachusetts.md).
 
 [The whole list](../README.md)
 

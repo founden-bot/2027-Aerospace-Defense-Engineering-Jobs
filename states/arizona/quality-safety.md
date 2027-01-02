@@ -5,7 +5,7 @@ description: "5 open jobs at Iridium, Northrop Grumman, Rocket Lab, Viasat and o
 
 # Quality and mission assurance jobs in Arizona for people with experience
 
-**5 open jobs, most at Iridium, Northrop Grumman, Rocket Lab, Viasat. Updated Jan 1, 2027.** [All of Arizona](../arizona.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
+**5 open jobs, most at Iridium, Northrop Grumman, Rocket Lab, Viasat. Updated Jan 2, 2027.** [All of Arizona](../arizona.md), or [Quality and mission assurance in every state](../../specialties/quality-safety.md).
 
 [The whole list](../../README.md)
 

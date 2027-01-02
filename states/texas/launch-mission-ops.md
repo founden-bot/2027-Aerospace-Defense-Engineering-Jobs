@@ -5,7 +5,7 @@ description: "27 open jobs at SpaceX, Intuitive Machines, Firefly Aerospace, Bar
 
 # Launch and mission operations jobs in Texas for people with experience
 
-**27 open jobs, most at SpaceX, Intuitive Machines, Firefly Aerospace, Barrios Technology. Updated Jan 1, 2027.** [All of Texas](../texas.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
+**27 open jobs, most at SpaceX, Intuitive Machines, Firefly Aerospace, Barrios Technology. Updated Jan 2, 2027.** [All of Texas](../texas.md), or [Launch and mission operations in every state](../../specialties/launch-mission-ops.md).
 
 [The whole list](../../README.md)
 

@@ -5,7 +5,7 @@ description: "24 open jobs at E-Space and others, with stated pay and who may ap
 
 # Experienced aerospace and defense engineering jobs in Arlington, TX
 
-**24 open jobs, most at E-Space. Updated Jan 1, 2027.** [All of Texas](../states/texas.md).
+**24 open jobs, most at E-Space. Updated Jan 2, 2027.** [All of Texas](../states/texas.md).
 
 [The whole list](../README.md)
 

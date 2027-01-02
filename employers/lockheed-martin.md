@@ -5,7 +5,7 @@ description: "580 open jobs at Lockheed Martin and others, with stated pay and w
 
 # Lockheed Martin: open jobs for engineers and technicians with experience
 
-**580 open jobs, most at Lockheed Martin. Updated Jan 1, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=aerospace-engineering-list).
+**580 open jobs, most at Lockheed Martin. Updated Jan 2, 2027.** More about the employer: [pay, places and all its jobs](https://spacejobs.now/employers/lockheed-martin?utm_source=github&utm_medium=aerospace-engineering-list).
 
 [The whole list](../README.md) | Jobs 1 to 313 of 580 | Part 1, [2](lockheed-martin-2.md)
 

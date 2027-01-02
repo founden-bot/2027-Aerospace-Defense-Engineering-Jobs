@@ -5,7 +5,7 @@ description: "26 open jobs at Quantum Space and others, with stated pay and who 
 
 # Experienced aerospace and defense engineering jobs in Rockville, MD
 
-**26 open jobs, most at Quantum Space. Updated Jan 1, 2027.** [All of Maryland](../states/maryland.md).
+**26 open jobs, most at Quantum Space. Updated Jan 2, 2027.** [All of Maryland](../states/maryland.md).
 
 [The whole list](../README.md)
 

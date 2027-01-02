@@ -5,7 +5,7 @@ description: "45 open jobs at Enjet Aero, CACI, SpaceX, RTX and others, with sta
 
 # Experienced aerospace and defense engineering jobs in Connecticut
 
-**45 open jobs, most at Enjet Aero, CACI, SpaceX, RTX. Updated Jan 1, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Connecticut](https://spacejobs.now/states/connecticut?utm_source=github&utm_medium=aerospace-engineering-list).
+**45 open jobs, most at Enjet Aero, CACI, SpaceX, RTX. Updated Jan 2, 2027.** A job in several places is listed under the first one its posting names. More: [space jobs in Connecticut](https://spacejobs.now/states/connecticut?utm_source=github&utm_medium=aerospace-engineering-list).
 
 **By specialty:** [Manufacturing and technicians](../states/connecticut/manufacturing.md) (22), [Quality and mission assurance](../states/connecticut/quality-safety.md) (11), [Mechanical, structures and thermal](../states/connecticut/mechanical-structures.md) (6)
 

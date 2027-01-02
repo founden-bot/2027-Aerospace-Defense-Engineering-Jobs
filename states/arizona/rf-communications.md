@@ -5,7 +5,7 @@ description: "6 open jobs at Comtech, Viasat, General Dynamics Mission Systems, 
 
 # RF, antennas and satellite communications jobs in Arizona for people with experience
 
-**6 open jobs, most at Comtech, Viasat, General Dynamics Mission Systems, Rocket Lab. Updated Jan 1, 2027.** [All of Arizona](../arizona.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
+**6 open jobs, most at Comtech, Viasat, General Dynamics Mission Systems, Rocket Lab. Updated Jan 2, 2027.** [All of Arizona](../arizona.md), or [RF, antennas and satellite communications in every state](../../specialties/rf-communications.md).
 
 [The whole list](../../README.md)
 

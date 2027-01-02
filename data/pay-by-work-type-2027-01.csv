@@ -1,0 +1,15 @@
+slug,label,open_total,median_usd,typical_low_usd,typical_high_usd,rate_samples,employers,as_of
+propulsion,"Propulsion & Engines",374,150000,120000,240000,222,39,2027-01-01
+mechanical-structures,"Mechanical, Structures & Thermal",1548,146000,116000,235000,891,103,2027-01-01
+avionics-electrical,"Avionics & Electrical",1310,158000,125000,253000,810,102,2027-01-01
+rf-communications,"RF, Communications & Payloads",597,164000,139000,270000,376,66,2027-01-01
+gnc-flight-software,"Flight Software & GNC",1013,165000,137000,265000,637,93,2027-01-01
+ground-software,"Ground Software & IT",2590,158000,137000,270000,1494,102,2027-01-01
+systems-test,"Systems, Integration & Test",2369,149000,120000,252000,1407,117,2027-01-01
+manufacturing,"Manufacturing & Technicians",2458,93600,68600,190000,1266,94,2027-01-01
+launch-mission-ops,"Launch & Mission Operations",488,132000,110000,220000,270,67,2027-01-01
+quality-safety,"Quality & Mission Assurance",1035,119000,85000,219000,524,69,2027-01-01
+science-imaging,"Science, Imaging & Earth Data",467,139000,86300,269000,242,58,2027-01-01
+supply-chain-facilities,"Supply Chain & Facilities",1453,107000,72800,200000,673,83,2027-01-01
+business-programs,"Programs & Business",3384,149000,111000,266000,1818,126,2027-01-01
+ai-training,"AI Training for Engineers & Scientists",1350,167000,83200,312000,408,13,2027-01-01

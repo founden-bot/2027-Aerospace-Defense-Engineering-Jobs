@@ -10,6 +10,8 @@ Open jobs in the United States for engineers and technicians with experience: ro
 
 **Jan 26, 2027 · [RecruitMilitary National Virtual Career Fair](recruitmilitary-january-26-2027.md)** · Check Boeing and Leidos jobs, clearance requirements and application dates.
 
+**Checking ITAR, clearance, or certifications?** [2027 Aerospace Clearance, ITAR & Certification Readiness Guide](clearance-itar-certification-readiness-2027.md) · Interactive matcher at [SpaceJobs.Now](https://spacejobs.now/tools/clearance-certification-matcher?utm_source=github&utm_medium=aerospace-engineering-list).
+
 **Jump to:** [GNC and flight software](#gnc-and-flight-software) (569), [Propulsion](#propulsion) (249), [Avionics and electrical](#avionics-and-electrical) (765), [RF, antennas and satellite communications](#rf-antennas-and-satellite-communications) (336), [Systems, integration and test](#systems-integration-and-test) (1,296), [Mechanical, structures and thermal](#mechanical-structures-and-thermal) (933), [Software, data and IT](#software-data-and-it) (1,303), [Manufacturing and technicians](#manufacturing-and-technicians) (1,574), [Quality and mission assurance](#quality-and-mission-assurance) (608), [Launch and mission operations](#launch-and-mission-operations) (267), [Science, imaging and Earth data](#science-imaging-and-earth-data) (184), [by state](#by-state), [by city](#by-city), [employers](#employers), [who may apply](#who-may-apply)
 
 ## By state
